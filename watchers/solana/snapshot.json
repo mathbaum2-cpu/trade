@@ -2,31 +2,76 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-11-29T18:49:12+00:00",
-  "price": 66.19,
+  "timestamp": "2026-11-29T19:02:28+00:00",
+  "price": 66.28,
   "currency": "EUR",
-  "summary": "Solana steht bei 66,19 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,77 % und über 7 Tage gestiegen um 1,94 %. Der Kurs liegt 76,83 % unter dem Allzeithoch. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,77 %)",
+  "summary": "Solana steht bei 66,28 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,92 % und über 7 Tage gestiegen um 3,16 %. Der Kurs liegt 76,79 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 6 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (11 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,92 %)",
   "changes_pct": {
-    "15 Min": -0.07548309178743533,
+    "15 Min": 0.135972201238863,
     "1 Std": null,
-    "24 Std": 2.77121,
-    "7 Tage": 1.9392
+    "24 Std": 2.91552,
+    "7 Tage": 3.1601
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1680278084,
-    "market_cap": 39214314275,
+    "volume_24h": 1691148525,
+    "market_cap": 39272023162,
     "market_cap_rank": 7,
-    "high_24h": 65.97,
-    "low_24h": 63.23,
-    "change_1h_pct": -0.2145,
-    "change_24h_pct": 2.77121,
-    "change_7d_pct": 1.9392,
-    "change_30d_pct": -24.1212,
+    "high_24h": 66.0,
+    "low_24h": 63.25,
+    "change_1h_pct": 0.7645,
+    "change_24h_pct": 2.91552,
+    "change_7d_pct": 3.1601,
+    "change_30d_pct": -23.1177,
     "ath": 285.6,
-    "ath_change_pct": -76.82563
+    "ath_change_pct": -76.79152
   },
   "alerts": [],
-  "rules": []
+  "rules": [],
+  "media": {
+    "anzahl": 6,
+    "positiv": 0,
+    "negativ": 0,
+    "neutral": 6,
+    "tendenz": "gemischt",
+    "kategorien": {},
+    "schlagzeilen": [
+      {
+        "titel": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wTkc2dFRHZWpqbWM1UkNvTnpCN0dDcXJjUjRTdllVNWVxZU1KS3R3Wm5TMHFDT0kwOXp1ZExqWUlIWXlZRk9hcGFuTjRSbFU1MEZpcnFSVmU4QQ?oc=5"
+      },
+      {
+        "titel": "Solana's Yakovenko Says AI Can Mimic Identities but Not Forge Cryptographic Keys",
+        "quelle": "BigGo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84UlBhekZfZ2VsaEFIM0ZjQ05QRmtIclRHUy1xN3A5NWt5dGk1SHp6bGVkN05iaDAtYUtnZExkejd4VzBHdkdDOG92ZlltX1g4bExxeWdRdHJIdXpGcmh0eEhwaWM4aHVfN2k5U05qWTBCSXlXVGc?oc=5"
+      },
+      {
+        "titel": "Solana-Kurs: Wallet löst rund 528.000 SOL aus Staking",
+        "quelle": "ad-hoc-news.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3N6V3dfVC1sSDV6QmNkLV9SUVJoYUNEcFFybmFfTXFIRXo1cENjOHBlX29QYnZ5OXNTZXJKcUQxSjRvdHd4c2pRSmZUZmtjNndRMFlzU0Jfb2o4SXgxd3hFWFptVjB6aVBUd1h4Z3lmQXV1Q24xbXU5STB3dG0xXy1kZTdFVzdtTVRhUVk2SGR2MGNZN0FJaG9RMzhlXzhacmU2a1YyenY1ZWl3bVU3ZGJFdlhWZw?oc=5"
+      },
+      {
+        "titel": "Solana (SOL) Kurs Prognose bis 2026 2027 2028 - 2040",
+        "quelle": "Changelly",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OOVBuVDhldmIyZ2xkYjdwZkFfQkpHQzRnTXl5OVV1RHFURVEwSFFoMjc5bFZfNjhvN2c4MTRnVFQ1Yk9qVVdBZVR0cGJmeUtvOHRXYlRmblEzN290Ym5GZXM4UmFKUQ?oc=5"
+      },
+      {
+        "titel": "Solana-Kurs: Tokenisierte US-Staatsanleihen erreichen 1,88 Mrd. USD",
+        "quelle": "ad-hoc-news.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0IzR0lSY1lvdWhhVkVTc2pjdXQ0OWNpTmtnZG5xZ1pPZE5WbDNkMlNWeE1RSmJvZnl6VGRBZzFYazVMWWVPdzZxc19zMkwzV0tQeU5uWV9fZDQ0dlBEcDY4ZVBtdkJ3R3ctMW1yYk9iYWlRV1UtVFdFWDVoaHNoWDRUb01FMGd5TUlQOWZ5NG5pSkFOeGVoUEZ3amN0UUU1a3FtZExpOW9KbHhNV2FMX184UUVVWnNNMnFpVUlEMGxMd2lpalE?oc=5"
+      }
+    ]
+  },
+  "fear_greed": {
+    "wert": 11,
+    "stimmung": "extreme Angst",
+    "vor_einer_woche": 11
+  }
 }

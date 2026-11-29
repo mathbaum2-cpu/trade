@@ -2,31 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-11-29T18:49:12+00:00",
-  "price": 55397.0,
+  "timestamp": "2026-11-29T19:02:28+00:00",
+  "price": 55377.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 55.397,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,01 % und über 7 Tage gefallen um 1,90 %. Der Kurs liegt 48,55 % unter dem Allzeithoch. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,01 %)",
+  "summary": "Bitcoin steht bei 55.377,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,95 % und über 7 Tage gefallen um 0,29 %. Der Kurs liegt 48,56 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 97 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (11 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +1,95 %)",
   "changes_pct": {
-    "15 Min": -0.16939683912706563,
+    "15 Min": -0.03610303807065365,
     "1 Std": null,
-    "24 Std": 2.01434,
-    "7 Tage": -1.9016
+    "24 Std": 1.94624,
+    "7 Tage": -0.2908
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 16847858471,
-    "market_cap": 1114463335159,
+    "volume_24h": 16900905641,
+    "market_cap": 1114063887547,
     "market_cap_rank": 1,
-    "high_24h": 54953,
-    "low_24h": 53298,
-    "change_1h_pct": -0.0696,
-    "change_24h_pct": 2.01434,
-    "change_7d_pct": -1.9016,
-    "change_30d_pct": -22.3445,
+    "high_24h": 54974,
+    "low_24h": 53319,
+    "change_1h_pct": 0.9345,
+    "change_24h_pct": 1.94624,
+    "change_7d_pct": -0.2908,
+    "change_30d_pct": -21.4229,
     "ath": 107662,
-    "ath_change_pct": -48.5457
+    "ath_change_pct": -48.56415
   },
   "alerts": [],
-  "rules": []
+  "rules": [],
+  "media": {
+    "anzahl": 97,
+    "positiv": 10,
+    "negativ": 23,
+    "neutral": 64,
+    "tendenz": "eher negativ",
+    "kategorien": {
+      "Regulierung": 9,
+      "schwerer Schaden": 6
+    },
+    "schlagzeilen": [
+      {
+        "titel": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy",
+        "quelle": "Coinpedia",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUpuQkswcWx4T21NRjRQUzRLdmVGRzdZZ0JsWnVlU0tjSW5BQVJLVGlBaE1fNk9IenV6TWpOZXY1ZG9PWEZiTV9LWThTQlNubTZHWjg5QlJmNDBENmYyNnBsZ01oWGtsSmh0ZlFnUmFnMXRvOFVMMk10M2tVeTJtLWdVWUhRZElCQzdtd210a3VyaG430gGaAUFVX3lxTE8zaG5rdGlOUE1YSVctNi1oT0poM09sTXhyUEs1WWw5dE1lMzFuZ0h3aUJPQThSdmZMWVJqTUVYelQ5U0ZhVGRqMXRMSDUxMkFOdUNSVEtkVFI4TU5EWE05V1NhZGJhZTlydkFIUm5YVW5fNjBaYW5LNmRlT01RMTRUQWdsYXVpZGNjY2hsOTJCYlljZXFxWG9hVEE?oc=5"
+      },
+      {
+        "titel": "U.S. spot Bitcoin ETFs post record monthly outflows as tokenized asset push advances",
+        "quelle": "Traders Union",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmxucnRNWG1lQVg5c051eVFHVHRiNm9icUNKU1ZaeEZoS2FBcEI5b3VUUVZDS0VSdjBFNWs1MzlBS0tuTERtM0FiRDdmT2VkbVhLVklMRkY5Z3M0ZDBYVDQtdzQtQmF4X0VKZExOWGh2X3VEdjlJTUd4ZDRlMHViV1NQMFk0OV9mYjFIa3h5SVZ6Wk4tM1pJ?oc=5"
+      },
+      {
+        "titel": "BTC price range on Nov 29, 2026 at 2pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUno3Q2I5enFTbjlqb01wdno2UWdjanNSdlU3bFNDX3hoTTROeGd0SFY3VERLM1ZONUpVTkMxWjFnbXhpR0I4bGplVF9NbGhsWERfWHVkU1VCUWpaUjdYcndkQVBxVm9QcENueWdfN0xNblhDNm5DVjltNUhYUHJvT2xqZTl3a2R6blFWTURpeXplNGJTNkdYaDVaLWVHQ0FFYTdGRmJxcEw0N044QVFCbkdjMjZ4QQ?oc=5"
+      },
+      {
+        "titel": "MicroStrategy Faces $1 Billion Sell-Off as Saylor Signals More Bitcoin Buys",
+        "quelle": "KuCoin",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOS03eXEtdURrR2hUaW9EeGlkcGhESExEbXVQdUlIVDRobF9RQ2VwY3pUSDZZZUpDbVE0Z3FnV1JmTWNNUjRrQ1lsSEZMMzFrY244d3g3cWttMzNxOEduNzBwU2NLR1ZYZ2s2cWM5ckhlZHdscjY2YzFOeUdTVXJaU3YyWTZ0eGxCVTVrY1A1bExSZjh5RnZoTFFZeXpUNF9oOW93SmlKUzhXQlVZ?oc=5"
+      },
+      {
+        "titel": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+        "quelle": "The Seattle Times",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVYwOHVyR1U4cjFwN25MVC1LYS03X1VsNm1BSVY4bEdsNlVvZXh3LUUxNmhSNXM3SGVvczhRNGF4RmZ2Vm4xTHp1eDEyVzR3ZTRscktOUWRTN0Vxb21aZDdNYVdIdV9nTDdTZWtfTmc0cDhxWXpZc2ZUMzh5bW1NZGdGaDZSV3ZQUXFkUEJLRGo0R3Q1akpxanF6cFFXZTg4dy1IdlJWOTFOWktxQ0tDMkxmYWdZSE1iWmFOVEJrcW1QUkZQQ1lsSl9kaFRFT1g4WFZr?oc=5"
+      }
+    ]
+  },
+  "fear_greed": {
+    "wert": 11,
+    "stimmung": "extreme Angst",
+    "vor_einer_woche": 11
+  }
 }

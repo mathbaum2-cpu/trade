@@ -2,13 +2,13 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-11-29T18:49:12+00:00",
+  "timestamp": "2026-11-29T19:02:28+00:00",
   "price": 7297.49,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 77 Meldungen, gemischt. Keine auffälligen Bewegungen.",
   "trend": "📈 aufwärts (24 Std: +1,60 %)",
   "changes_pct": {
-    "15 Min": null,
+    "15 Min": 0.0,
     "1 Std": null,
     "24 Std": null,
     "7 Tage": null
@@ -27,5 +27,49 @@
     "market_open": false
   },
   "alerts": [],
-  "rules": []
+  "rules": [],
+  "media": {
+    "anzahl": 77,
+    "positiv": 11,
+    "negativ": 14,
+    "neutral": 52,
+    "tendenz": "gemischt",
+    "kategorien": {
+      "Regulierung": 5,
+      "schwerer Schaden": 1
+    },
+    "schlagzeilen": [
+      {
+        "titel": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
+        "quelle": "Crypto Briefing",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWF4NUs5ZWFKUldXNWk3Zm10YmlEQ2c3bk4wRXV6S3RsNm1RTndTSUZjQmdvbjl0QUZTRjVFa2h0cFZqNlotTEpTZ3p0TFpYVHVWdUpVQWstUGxsVTc5V2NBeXRSTkdVS3hFd3VVdVpxM3lRZFN5RFcxek5kdzVSVFZB?oc=5"
+      },
+      {
+        "titel": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next",
+        "quelle": "BigGo Finance",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5"
+      },
+      {
+        "titel": "Why investors flocked to Australia when Wall Street fell apart",
+        "quelle": "SMH.com.au",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV29nRUpLRU5DeXRERWJ6MGR2YXZ2LTlOUDBRX25GV09fQmFiN0Y0Q1Q5VXhMSGs2aS1RV1Jqdy1wY3N2a1R2WE9UT3ZrV3lSdXd1UzBkemx2dWp1RkRFYk83SERBb3FoWGxIZ0NUQTUtSVNTV2JGbFNhS2hrM2JwV2MyTmpKSjVBb1lCSnkyNmFpa1VkUzdmZDJ0b0FUV3BkV1Zfcm96NUxpZzBmdHI3NU9xcUYyRnN6RjVtUHUySVdPMFE1Y3RjTDRJQWRTRFl6?oc=5"
+      },
+      {
+        "titel": "Form 4 SPDR® S&P 500® ETF Trust For: 29 November By Investing.com",
+        "quelle": "Investing.com UK",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMW1ZZG9oRC1ZYUJnVERVR3VhY3pUb2NlVE5XSnBhWDNpXy1GVHFvUmVvcndiNjBNR1NTeWhMckVPNEhhNnlxVk9Jel9UelEyeVFUWnpXUFlWNXl0MzktVWpjOGJTLVRjZVdlWWlqdDJjNHpfcDR1ZDdvYWp0LVUtQmx3UVZJeEYxOS05NkUzWDloQl9pN29BbElDRElwZURvczVoalNxUlM?oc=5"
+      },
+      {
+        "titel": "Wall Street to Go 23-Hour From December 6: What This Could Mean for Crypto",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sbnUxSzJGeV9wZ1FMdGtnMVRwby1yRVZpUnBFdUMxUXUyVTNrY2tRcVhtdVJFX0RDR3B1NFFlcHR2TzlDUXlJVUJTM0xtSzM1czhOSktTNXo?oc=5"
+      }
+    ]
+  },
+  "fear_greed": null
 }
