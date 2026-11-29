@@ -78,9 +78,13 @@ def build_summary(results, windows, now):
 
     if movers:
         movers.sort()
-        lines.append(f"**Seit dem letzten Lauf:** am stärksten gestiegen: {movers[-1][1]} ({fmt_pct(movers[-1][0])}), "
-                     f"am stärksten gefallen: {movers[0][1]} ({fmt_pct(movers[0][0])}).")
-        lines.append("")
+        parts = []
+        if movers[-1][0] > 0:
+            parts.append(f"am stärksten gestiegen: {movers[-1][1]} ({fmt_pct(movers[-1][0])})")
+        if movers[0][0] < 0:
+            parts.append(f"am stärksten gefallen: {movers[0][1]} ({fmt_pct(movers[0][0])})")
+        if parts:
+            lines += ["**Seit dem letzten Lauf:** " + ", ".join(parts) + ".", ""]
     lines += ["## Warnungen", ""]
     lines += [f"- ⚠️ {a['text']}" for a in all_alerts] or ["- ✅ Keine auffälligen Bewegungen."]
     lines += ["", "_Details zu jedem Asset: auf den Namen in der Tabelle klicken._  ",
