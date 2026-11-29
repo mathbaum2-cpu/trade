@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 
 from . import watcher
 from .sources import SOURCES
-from .util import PRICES, ROOT, fmt_change, fmt_pct, fmt_price, fmt_time, load_history
+from .util import PRICES, ROOT, append_extras, fmt_change, fmt_pct, fmt_price, fmt_time, load_extras_history, load_history
 
 CONFIG = ROOT / "config.json"
 LATEST = ROOT / "data" / "latest.json"
@@ -110,12 +110,17 @@ def main():
         return 1
 
     append_history(watchers, prices, now)
+    append_extras(now, prices)
     LATEST.write_text(json.dumps({"timestamp": now.isoformat(), "prices": prices}, indent=2, ensure_ascii=False) + "\n",
                       encoding="utf-8")
 
     history, currencies = load_history()
+    volumes = load_extras_history("volume_24h")
     results = [watcher.run(w, history.get(w["symbol"], []), currencies.get(w["symbol"], "EUR"),
-                           windows, now, errors.get(w["symbol"])) for w in watchers]
+                           windows, now, errors.get(w["symbol"]),
+                           extra=(prices.get(w["symbol"]) or {}).get("extra") or {},
+                           volume_history=volumes.get(w["symbol"], []))
+               for w in watchers]
     summary = build_summary(results, windows, now)
     SUMMARY.write_text(summary, encoding="utf-8")
     print(summary)

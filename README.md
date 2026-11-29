@@ -18,9 +18,11 @@ jeder **Watcher** schreibt seinen eigenen Bericht.
 - **Watcher** (`watchers/<name>/`): ein Ordner pro Coin/Aktie/Index.
   - `watcher.json`: was beobachtet wird und ab wie viel Prozent Bewegung gewarnt wird
   - `rules.py`: Platz für eigene Regeln und weitere Faktoren
-  - `REPORT.md`: der Bericht (Kurs, Trend, Tageshoch/-tief, Warnungen)
+  - `REPORT.md`: der Bericht mit „Kurz gesagt“ zum Vorlesen, Kurs, Trend, Volumen, Marktwert, Hoch/Tief, Warnungen
+  - `snapshot.json`: dieselben Infos maschinenlesbar (für Claude)
   - `alerts.csv`: alle bisherigen Warnungen
 - **Verlauf** (`data/prices.csv`): alle Kurse mit Uhrzeit, lässt sich in Excel öffnen.
+- **Faktoren** (`data/extras.csv`): Volumen, Marktwert usw. mit Uhrzeit.
 - Kursquellen: CoinGecko (Krypto) und Yahoo Finance (Aktien/Indizes), ohne API-Schlüssel.
 
 ## Neuen Watcher hinzufügen
