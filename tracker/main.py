@@ -9,7 +9,7 @@ import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 
-from . import watcher
+from . import media, watcher
 from .sources import SOURCES
 from .util import PRICES, ROOT, append_extras, fmt_change, fmt_pct, fmt_price, fmt_time, load_extras_history, load_history
 
@@ -52,7 +52,7 @@ def append_history(assets, prices, now):
                                  "source": a["source"]})
 
 
-def build_summary(results, windows, now):
+def build_summary(results, windows, now, media_snap=None):
     lines = [
         "# 📈 Kurs-Übersicht",
         "",
@@ -87,6 +87,13 @@ def build_summary(results, windows, now):
             lines += ["**Seit dem letzten Lauf:** " + ", ".join(parts) + ".", ""]
     lines += ["## Warnungen", ""]
     lines += [f"- ⚠️ {a['text']}" for a in all_alerts] or ["- ✅ Keine auffälligen Bewegungen."]
+    if media_snap:
+        lines += ["", "## [Medien](media/REPORT.md)", ""]
+        fng = media_snap.get("fear_greed")
+        if fng:
+            lines.append(f"- Krypto-Stimmung (Fear & Greed): **{fng['wert']}/100 – {fng['stimmung']}**")
+        for sym, a in (media_snap.get("assets") or {}).items():
+            lines.append(f"- {media.NAMES.get(sym, sym)}: {a['anzahl']} {'Meldung' if a['anzahl'] == 1 else 'Meldungen'} in 24 Std, {a['tendenz']}")
     lines += ["", "_Details zu jedem Asset: auf den Namen in der Tabelle klicken._  ",
               "_– bedeutet: noch nicht genug Verlauf für diesen Zeitraum._", ""]
     return "\n".join(lines)
@@ -116,12 +123,15 @@ def main():
 
     history, currencies = load_history()
     volumes = load_extras_history("volume_24h")
+    media_snap = media.load_snapshot()
     results = [watcher.run(w, history.get(w["symbol"], []), currencies.get(w["symbol"], "EUR"),
                            windows, now, errors.get(w["symbol"]),
                            extra=(prices.get(w["symbol"]) or {}).get("extra") or {},
-                           volume_history=volumes.get(w["symbol"], []))
+                           volume_history=volumes.get(w["symbol"], []),
+                           media=(media_snap.get("assets") or {}).get(w["symbol"]),
+                           fear_greed=media_snap.get("fear_greed") if w.get("type") == "krypto" else None)
                for w in watchers]
-    summary = build_summary(results, windows, now)
+    summary = build_summary(results, windows, now, media_snap)
     SUMMARY.write_text(summary, encoding="utf-8")
     print(summary)
     return 0

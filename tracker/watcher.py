@@ -83,7 +83,7 @@ def _recent_alerts(folder, n=5):
     return rows[-n:][::-1]
 
 
-def run(cfg, points, currency, windows, now, error=None, extra=None, volume_history=None):
+def run(cfg, points, currency, windows, now, error=None, extra=None, volume_history=None, media=None, fear_greed=None):
     """Wertet ein Asset aus, schreibt REPORT.md und gibt eine Kurzinfo für die Übersicht zurück."""
     folder, name, kind = cfg["folder"], cfg["name"], cfg.get("type")
     alerts_cfg = cfg.get("alerts", {})
@@ -148,7 +148,8 @@ def run(cfg, points, currency, windows, now, error=None, extra=None, volume_hist
     trend = _trend(trend_basis, alerts_cfg.get("move_24h_pct", 2.0) / 4)
     p = lambda v: fmt_price(v, currency, kind)
 
-    short = _short_summary(cfg, price, currency, changes, extra, closed, volume_note, alerts, rule_notes)
+    short = _short_summary(cfg, price, currency, changes, extra, closed, volume_note, alerts, rule_notes,
+                           _media_sentence(media, fear_greed))
     lines += [
         f"Stand: **{fmt_time(now)} Uhr** (deutsche Zeit)",
         "",
@@ -176,6 +177,19 @@ def run(cfg, points, currency, windows, now, error=None, extra=None, volume_hist
     if factors:
         lines += ["## Markt & Faktoren", "", *factors, ""]
 
+    if media or fear_greed:
+        lines += ["## Medien", ""]
+        if fear_greed:
+            lines.append(f"- **Krypto-Stimmung (Fear & Greed):** {fear_greed['wert']}/100 – {fear_greed['stimmung']}")
+        if media:
+            lines.append(f"- **Meldungen 24 Std:** {media['anzahl']} ({media['positiv']} positiv, {media['negativ']} negativ) – {media['tendenz']}")
+            if media.get("kategorien"):
+                lines.append("- **Kategorien:** " + ", ".join(f"{k} ({v})" for k, v in media["kategorien"].items()))
+            for h in media.get("schlagzeilen", [])[:3]:
+                icon = {"positiv": "🟢", "negativ": "🔴"}.get(h["stimmung"], "⚪")
+                lines.append(f"  - {icon} [{h['titel']}]({h['link']}) – _{h['quelle']}_")
+        lines += ["- _Mehr im [Media Watcher](../../media/REPORT.md)._", ""]
+
     lines += ["## Warnungen", ""]
     if alerts:
         lines += [f"- ⚠️ {a['text']}" for a in alerts]
@@ -202,7 +216,8 @@ def run(cfg, points, currency, windows, now, error=None, extra=None, volume_hist
     snapshot = {"name": name, "symbol": cfg["symbol"], "type": kind, "timestamp": now.isoformat(),
                 "price": price, "currency": currency, "summary": short, "trend": trend,
                 "changes_pct": changes, "market_open": not closed if kind != "krypto" else None,
-                "factors": extra, "alerts": [a["text"] for a in alerts], "rules": rule_notes}
+                "factors": extra, "alerts": [a["text"] for a in alerts], "rules": rule_notes,
+                "media": media, "fear_greed": fear_greed}
     (folder / "snapshot.json").write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     return {"cfg": cfg, "price": price, "currency": currency, "changes": changes,
             "alerts": alerts, "trend": trend, "closed": closed}
@@ -263,7 +278,7 @@ def _factor_lines(extra, currency, kind, volume_note):
     return out
 
 
-def _short_summary(cfg, price, currency, changes, extra, closed, volume_note, alerts, rule_notes):
+def _short_summary(cfg, price, currency, changes, extra, closed, volume_note, alerts, rule_notes, media_txt=""):
     """Zwei bis vier Sätze zum Vorlesen."""
     name, kind = cfg["name"], cfg.get("type")
     der = "Der " if kind == "index" else ""
@@ -303,9 +318,20 @@ def _short_summary(cfg, price, currency, changes, extra, closed, volume_note, al
             s.append(f"Bis zum 52-Wochen-Hoch fehlen {fmt_pct(gap).lstrip('+')}.")
         elif gap is not None:
             s.append("Der Kurs ist nah am 52-Wochen-Hoch.")
+    if media_txt:
+        s.append(media_txt)
     if alerts:
         s.append("Achtung: " + "; ".join(a["text"] for a in alerts) + ".")
     else:
         s.append("Keine auffälligen Bewegungen.")
     s += [str(n) for n in rule_notes]
     return " ".join(s)
+
+
+def _media_sentence(media, fear_greed):
+    parts = []
+    if media and media.get("anzahl"):
+        parts.append(f"In den Medien gab es in den letzten 24 Stunden {media['anzahl']} {'Meldung' if media['anzahl'] == 1 else 'Meldungen'}, {media['tendenz']}.")
+    if fear_greed:
+        parts.append(f"Die Stimmung im Kryptomarkt steht auf {fear_greed['stimmung']} ({fear_greed['wert']} von 100).")
+    return " ".join(parts)

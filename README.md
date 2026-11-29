@@ -25,6 +25,20 @@ jeder **Watcher** schreibt seinen eigenen Bericht.
 - **Faktoren** (`data/extras.csv`): Volumen, Marktwert usw. mit Uhrzeit.
 - Kursquellen: CoinGecko (Krypto) und Yahoo Finance (Aktien/Indizes), ohne API-Schlüssel.
 
+## Media Watcher
+
+Ein Watcher für den ganzen Markt (`media/`). Er läuft im selben 15-Minuten-Takt **vor** den Kursen
+(die Kurse kommen 2 Minuten später).
+
+- Liest Nachrichten aus Google News, CoinDesk und Cointelegraph (`media/config.json` → `feeds`).
+- Markiert jede Meldung: **für wen** (BTC, SOL, SPX oder MARKT), **Stimmung** (positiv/negativ/neutral)
+  und **Kategorien** (z.B. „schwerer Schaden“, „Regulierung“). Alles über Stichwörter in `media/config.json`.
+- Holt den **Fear & Greed Index** (Stimmung im Kryptomarkt, 0 = extreme Angst, 100 = extreme Gier).
+- Ergebnis: [media/REPORT.md](media/REPORT.md), alle Meldungen in `data/news.csv`.
+  Jeder Coin-Watcher übernimmt die Meldungen, die ihn betreffen.
+
+Neue Kategorie anlegen: in `media/config.json` unter `categories` einen Namen mit Stichwörtern eintragen.
+
 ## Neuen Watcher hinzufügen
 
 Einen Watcher-Ordner kopieren, umbenennen und `watcher.json` anpassen. Beispiel Nvidia:

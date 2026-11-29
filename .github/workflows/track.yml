@@ -15,7 +15,7 @@ concurrency:
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v5
 
@@ -23,14 +23,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Kurse holen und Zusammenfassung schreiben
+      - name: 1. Medien prüfen (Media Watcher)
+        run: python -m tracker.media || echo "Media Watcher fehlgeschlagen – Kurse laufen trotzdem weiter."
+
+      - name: 2. Kurz warten (Kurse kommen 2 Minuten nach den Medien)
+        if: github.event_name == 'schedule'
+        run: sleep 120
+
+      - name: 3. Kurse holen und Berichte schreiben
         run: python -m tracker.main
 
       - name: Ergebnisse speichern
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data watchers SUMMARY.md
+          git add data watchers media SUMMARY.md
           if git diff --cached --quiet; then
             echo "Keine Änderungen."
             exit 0

@@ -1,0 +1,33 @@
+{
+  "feeds": [
+    { "name": "Google News DE – Krypto",  "url": "https://news.google.com/rss/search?q=Bitcoin+OR+Solana+OR+Krypto+when:1d&hl=de&gl=DE&ceid=DE:de" },
+    { "name": "Google News EN – Crypto",  "url": "https://news.google.com/rss/search?q=Bitcoin+OR+Solana+OR+crypto+when:1d&hl=en-US&gl=US&ceid=US:en" },
+    { "name": "Google News DE – Börse",   "url": "https://news.google.com/rss/search?q=%22S%26P+500%22+OR+B%C3%B6rse+OR+Wall+Street+when:1d&hl=de&gl=DE&ceid=DE:de" },
+    { "name": "Google News EN – Stocks",  "url": "https://news.google.com/rss/search?q=%22S%26P+500%22+OR+%22stock+market%22+OR+%22Wall+Street%22+when:1d&hl=en-US&gl=US&ceid=US:en" },
+    { "name": "CoinDesk",                 "url": "https://www.coindesk.com/arc/outboundfeeds/rss/" },
+    { "name": "Cointelegraph",            "url": "https://cointelegraph.com/rss" }
+  ],
+
+  "assets": {
+    "BTC":   ["bitcoin", "btc"],
+    "SOL":   ["solana", "sol "],
+    "SPX":   ["s&p 500", "s&p500", "sp500", "wall street", "stock market", "aktienmarkt", "us-börse", "nasdaq", "dow jones"],
+    "MARKT": ["fed ", "federal reserve", "zins", "interest rate", "inflation", "sec ", "regulation", "regulierung",
+              "etf", "recession", "rezession", "tariff", "zölle", "krypto", "crypto"]
+  },
+
+  "words": {
+    "positiv": ["surge", "soar", "rally", "jump", "gain", "record", "bull", "rise", "rising", "climb", "rebound",
+                "approv", "adopt", "inflow", "boost", "breakout", "all-time high",
+                "steig", "rekord", "gewinn", "erholung", "zulassung", "zugelassen", "aufschwung", "kursplus", "hoch"],
+    "negativ": ["crash", "plunge", "drop", "fall", "slump", "bear", "loss", "hack", "exploit", "ban", "lawsuit",
+                "sue", "fraud", "liquidat", "outflow", "sell-off", "selloff", "fear", "warn", "collapse", "tumbl", "sink",
+                "fällt", "fallen", "einbruch", "absturz", "verlust", "verbot", "betrug", "klage", "warnung", "tief", "panik"]
+  },
+
+  "categories": {
+    "_info": "Platz für deine späteren Kategorien, z.B. 'schwerer Verlust', 'großer Gewinn', 'schneller Trend', 'Langzeit', 'Social Media'. Jede Kategorie = Liste von Stichwörtern.",
+    "schwerer Schaden": ["hack", "exploit", "collapse", "insolvenz", "bankrupt", "betrug", "fraud", "absturz", "crash"],
+    "Regulierung": ["sec ", "regulation", "regulierung", "verbot", "ban", "gesetz", "law", "etf"]
+  }
+}
