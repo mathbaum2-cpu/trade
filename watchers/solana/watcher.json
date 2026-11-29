@@ -1,0 +1,12 @@
+{
+  "symbol": "SOL",
+  "name": "Solana",
+  "type": "krypto",
+  "source": "coingecko",
+  "id": "solana",
+  "alerts": {
+    "move_15min_pct": 2.5,
+    "move_1h_pct": 5.0,
+    "move_24h_pct": 8.0
+  }
+}

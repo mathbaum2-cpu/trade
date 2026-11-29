@@ -1,39 +1,46 @@
 # Krypto & Aktien Tracker
 
-Ein kleines Skript, das **alle 15 Minuten automatisch** die Kurse von
-Bitcoin, Ethereum, Solana und Apple abruft, sie speichert und zusammenfasst,
-ob sie gestiegen oder gefallen sind.
+Alle **15 Minuten** holt GitHub automatisch die Kurse, speichert sie und
+jeder **Watcher** schreibt seinen eigenen Bericht.
 
-👉 **Die aktuelle Zusammenfassung steht in [SUMMARY.md](SUMMARY.md).**
+👉 **Übersicht über alles: [SUMMARY.md](SUMMARY.md)**
+
+| Watcher | Bericht |
+|---|---|
+| Bitcoin | [watchers/bitcoin/REPORT.md](watchers/bitcoin/REPORT.md) |
+| Solana | [watchers/solana/REPORT.md](watchers/solana/REPORT.md) |
+| S&P 500 | [watchers/sp500/REPORT.md](watchers/sp500/REPORT.md) |
 
 ## Wie funktioniert das?
 
 - **GitHub Action** (`.github/workflows/track.yml`): GitHub startet alle 15 Minuten
-  kostenlos einen kleinen Computer, der das Skript ausführt. Hinweis: GitHub
-  garantiert die Uhrzeit nicht genau, oft startet es ein paar Minuten später.
-- **Skript** (`tracker/`): holt die Kurse von kostenlosen Quellen
-  (CoinGecko für Krypto, Yahoo Finance für Aktien, kein API-Schlüssel nötig).
-- **Verlauf** (`data/prices.csv`): jede Zeile ist ein Kurs zu einem Zeitpunkt.
-  Diese Datei kann man auch in Excel öffnen.
-- **Zusammenfassung** (`SUMMARY.md`): Veränderung über 15 Min, 1 Std, 24 Std und 7 Tage.
+  einen kleinen Computer, der das Skript ausführt. Oft ein paar Minuten später, das ist normal.
+- **Watcher** (`watchers/<name>/`): ein Ordner pro Coin/Aktie/Index.
+  - `watcher.json`: was beobachtet wird und ab wie viel Prozent Bewegung gewarnt wird
+  - `rules.py`: Platz für eigene Regeln und weitere Faktoren
+  - `REPORT.md`: der Bericht (Kurs, Trend, Tageshoch/-tief, Warnungen)
+  - `alerts.csv`: alle bisherigen Warnungen
+- **Verlauf** (`data/prices.csv`): alle Kurse mit Uhrzeit, lässt sich in Excel öffnen.
+- Kursquellen: CoinGecko (Krypto) und Yahoo Finance (Aktien/Indizes), ohne API-Schlüssel.
 
-## Coins oder Aktien ändern
+## Neuen Watcher hinzufügen
 
-Alles steht in **`config.json`**. Beispiel für eine weitere Aktie:
+Einen Watcher-Ordner kopieren, umbenennen und `watcher.json` anpassen. Beispiel Nvidia:
 
 ```json
-{ "symbol": "SAP", "name": "SAP", "source": "yahoo", "id": "SAP.DE" }
+{
+  "symbol": "NVDA",
+  "name": "Nvidia",
+  "type": "aktie",
+  "source": "yahoo",
+  "id": "NVDA",
+  "alerts": { "move_15min_pct": 1.0, "move_1h_pct": 2.0, "move_24h_pct": 4.0 }
+}
 ```
 
-- Krypto: `"source": "coingecko"`, die `id` findet man in der Adresse auf
-  coingecko.com (z.B. `coingecko.com/de/munze/`**`cardano`**).
-- Aktien: `"source": "yahoo"`, die `id` ist das Kürzel von finance.yahoo.com
-  (z.B. `AAPL`, `TSLA`, `SAP.DE` für die deutsche Börse in Euro).
-
-## Später erweitern
-
-Neue Datenquellen (z.B. weitere Faktoren) kommen als neue Datei in
-`tracker/sources/` und werden in `tracker/sources/__init__.py` eingetragen.
+- Krypto: `"source": "coingecko"`, `"type": "krypto"`, die `id` steht in der Adresse auf coingecko.com.
+- Aktien/Indizes: `"source": "yahoo"`, die `id` ist das Kürzel von finance.yahoo.com
+  (z.B. `NVDA`, `SAP.DE`, `^GSPC` für den S&P 500).
 
 ## Selbst ausführen (optional)
 

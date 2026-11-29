@@ -1,0 +1,12 @@
+{
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "type": "krypto",
+  "source": "coingecko",
+  "id": "bitcoin",
+  "alerts": {
+    "move_15min_pct": 1.5,
+    "move_1h_pct": 3.0,
+    "move_24h_pct": 5.0
+  }
+}

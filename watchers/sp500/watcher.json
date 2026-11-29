@@ -1,0 +1,12 @@
+{
+  "symbol": "SPX",
+  "name": "S&P 500",
+  "type": "index",
+  "source": "yahoo",
+  "id": "^GSPC",
+  "alerts": {
+    "move_15min_pct": 0.5,
+    "move_1h_pct": 1.0,
+    "move_24h_pct": 2.0
+  }
+}
