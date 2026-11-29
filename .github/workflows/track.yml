@@ -2,7 +2,7 @@ name: Kurse abrufen
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # alle 15 Minuten (GitHub kann ein paar Minuten später starten)
+    - cron: "7,22,37,52 * * * *"   # alle 15 Minuten, bewusst nicht zur vollen Stunde (da ist GitHub überlastet)
   workflow_dispatch:          # erlaubt den Start per Knopfdruck im Tab "Actions"
 
 permissions:
