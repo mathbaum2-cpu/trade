@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T19:02:26+00:00",
-  "neue_meldungen": 242,
+  "timestamp": "2026-11-29T19:14:46+00:00",
+  "neue_meldungen": 173,
   "fear_greed": {
     "wert": 11,
     "stimmung": "extreme Angst",
@@ -8,21 +8,37 @@
   },
   "assets": {
     "BTC": {
-      "anzahl": 97,
-      "positiv": 10,
-      "negativ": 23,
-      "neutral": 64,
+      "anzahl": 115,
+      "positiv": 12,
+      "negativ": 24,
+      "neutral": 79,
       "tendenz": "eher negativ",
       "kategorien": {
-        "Regulierung": 9,
+        "Regulierung": 10,
         "schwerer Schaden": 6
       },
+      "personen": {
+        "Donald Trump": 5,
+        "Michael Saylor (Strategy)": 2
+      },
       "schlagzeilen": [
+        {
+          "titel": "BTC price range on Nov 29, 2026 at 3pm EST Crypto Prediction Market",
+          "quelle": "Robinhood",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjkxV3hWZ3lha01ldEM5dWpPalQ0ZWhVTjJVYzBzaTdVVEFSbC1vR1diTGVPUEtQQXV0dURPZXhtMVVETGxULURyRC14SE03ZThGV3E5cVRuWmQ2MjZ3Ry1EaDUzYzZUY3RGRDZsYUZwd3NUbXc0Q1ZYTEwyTXlnamR6R1BYMjVmdHhpcHE3a25rc1N3M28xaXU5WTZaTU1rU0J5QXF6Q1NxU1ROTzY4MXhtalNiQQ?oc=5"
+        },
         {
           "titel": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy",
           "quelle": "Coinpedia",
           "stimmung": "negativ",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUpuQkswcWx4T21NRjRQUzRLdmVGRzdZZ0JsWnVlU0tjSW5BQVJLVGlBaE1fNk9IenV6TWpOZXY1ZG9PWEZiTV9LWThTQlNubTZHWjg5QlJmNDBENmYyNnBsZ01oWGtsSmh0ZlFnUmFnMXRvOFVMMk10M2tVeTJtLWdVWUhRZElCQzdtd210a3VyaG430gGaAUFVX3lxTE8zaG5rdGlOUE1YSVctNi1oT0poM09sTXhyUEs1WWw5dE1lMzFuZ0h3aUJPQThSdmZMWVJqTUVYelQ5U0ZhVGRqMXRMSDUxMkFOdUNSVEtkVFI4TU5EWE05V1NhZGJhZTlydkFIUm5YVW5fNjBaYW5LNmRlT01RMTRUQWdsYXVpZGNjY2hsOTJCYlljZXFxWG9hVEE?oc=5"
+        },
+        {
+          "titel": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News",
+          "quelle": "ABC News - Breaking News, Latest News and Videos",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG51TUNTWGRKcXVLWTlLeC1seHVQV2ZDdWtIY2hOZldIQTBNQ1RPanl6VnNaNXhXWWxsbzFYT09RRFF2NmRQNnh1ZTdyRTlKQ0tEeE15UmxfSG1fUk1ITmJCOFFYMDJySFBrdVRTMGRyakNiNXlsS0IyN0hRVkdHd01GOG9vU1RSZ0N1Y0pGNkd1S25JbnlUV0txdXdnWmFkUTdXOEJIa9IBrAFBVV95cUxNYVZ3YXFYbnRaMlJKWEE5MFk1OWVURmlDTjZHOXIwTTA4VHlvVnZOd2lHT2pUTFhkWDFpSGF3M211dEhXc1lydjdSLTRURDJqRjRRd0MxYWQwU0RzVS03UW5KUmJrM2ZQN1EwMk5pTUNwNk5QS3drUUNjNU1aeGFzSHFUSHJNVDZEZnpUUFhrY0JSUGtuOFpucVpNcEVnMHZZaGFFdUthUWYzcTNZ?oc=5"
         },
         {
           "titel": "U.S. spot Bitcoin ETFs post record monthly outflows as tokenized asset push advances",
@@ -31,32 +47,23 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmxucnRNWG1lQVg5c051eVFHVHRiNm9icUNKU1ZaeEZoS2FBcEI5b3VUUVZDS0VSdjBFNWs1MzlBS0tuTERtM0FiRDdmT2VkbVhLVklMRkY5Z3M0ZDBYVDQtdzQtQmF4X0VKZExOWGh2X3VEdjlJTUd4ZDRlMHViV1NQMFk0OV9mYjFIa3h5SVZ6Wk4tM1pJ?oc=5"
         },
         {
-          "titel": "BTC price range on Nov 29, 2026 at 2pm EST Crypto Prediction Market",
-          "quelle": "Robinhood",
+          "titel": "Michael Saylor Signals Potential New Strategy Bitcoin Purchase as Holdings Reach 851,305 BTC",
+          "quelle": "Hokanews",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUno3Q2I5enFTbjlqb01wdno2UWdjanNSdlU3bFNDX3hoTTROeGd0SFY3VERLM1ZONUpVTkMxWjFnbXhpR0I4bGplVF9NbGhsWERfWHVkU1VCUWpaUjdYcndkQVBxVm9QcENueWdfN0xNblhDNm5DVjltNUhYUHJvT2xqZTl3a2R6blFWTURpeXplNGJTNkdYaDVaLWVHQ0FFYTdGRmJxcEw0N044QVFCbkdjMjZ4QQ?oc=5"
-        },
-        {
-          "titel": "MicroStrategy Faces $1 Billion Sell-Off as Saylor Signals More Bitcoin Buys",
-          "quelle": "KuCoin",
-          "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOS03eXEtdURrR2hUaW9EeGlkcGhESExEbXVQdUlIVDRobF9RQ2VwY3pUSDZZZUpDbVE0Z3FnV1JmTWNNUjRrQ1lsSEZMMzFrY244d3g3cWttMzNxOEduNzBwU2NLR1ZYZ2s2cWM5ckhlZHdscjY2YzFOeUdTVXJaU3YyWTZ0eGxCVTVrY1A1bExSZjh5RnZoTFFZeXpUNF9oOW93SmlKUzhXQlVZ?oc=5"
-        },
-        {
-          "titel": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-          "quelle": "The Seattle Times",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcVYwOHVyR1U4cjFwN25MVC1LYS03X1VsNm1BSVY4bEdsNlVvZXh3LUUxNmhSNXM3SGVvczhRNGF4RmZ2Vm4xTHp1eDEyVzR3ZTRscktOUWRTN0Vxb21aZDdNYVdIdV9nTDdTZWtfTmc0cDhxWXpZc2ZUMzh5bW1NZGdGaDZSV3ZQUXFkUEJLRGo0R3Q1akpxanF6cFFXZTg4dy1IdlJWOTFOWktxQ0tDMkxmYWdZSE1iWmFOVEJrcW1QUkZQQ1lsSl9kaFRFT1g4WFZr?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GWGg0VUx4TWFoZUYyX3NoQmRzdks5RHp1VnVvdWRvNGVIYS1RYXhxLVFsbTZybXdnVWFUMzNncE1obHhONzU3ajEtQ2I0ZWhsLXBRZ1ZRc3M5RlQ2TWVQbktqR2tXQl81NFp0WGdKQnZiUW1uQnl4cGpnYXNJSzg?oc=5"
         }
       ]
     },
     "SOL": {
-      "anzahl": 6,
+      "anzahl": 16,
       "positiv": 0,
       "negativ": 0,
-      "neutral": 6,
+      "neutral": 16,
       "tendenz": "gemischt",
       "kategorien": {},
+      "personen": {
+        "Anatoly Yakovenko (Solana)": 4
+      },
       "schlagzeilen": [
         {
           "titel": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'",
@@ -71,36 +78,46 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84UlBhekZfZ2VsaEFIM0ZjQ05QRmtIclRHUy1xN3A5NWt5dGk1SHp6bGVkN05iaDAtYUtnZExkejd4VzBHdkdDOG92ZlltX1g4bExxeWdRdHJIdXpGcmh0eEhwaWM4aHVfN2k5U05qWTBCSXlXVGc?oc=5"
         },
         {
+          "titel": "Samsung Wallet Supports USDC on Solana and Sui",
+          "quelle": "TradingView",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjN0cndiZHNhbW1kaDRjWFpnRjM4TEx6S1NUS0lVcmpNRmxSR21pZFVyNE83Y0JGQUJEZ1pKY3dHS2dsRjl3cF9GQXNJRG1KR0ZLZHVjekJ1LWt1dDBaM3pYaWJKUDlDU0Jvbmhrb0RSYmRJUklnVl9hMTZ2dTAtMU01dDRIY2lqdS1MVXNMZW03MUNSSGVpWE1oYjQyejk4Zkd3bVh0cmRKZHhqU1E?oc=5"
+        },
+        {
+          "titel": "SOL Co-Founder Anatoly Yakovenko Wants a World Index Fund on Solana, but With Nine Stocks",
+          "quelle": "CryptoDaily",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2NRcmVoLXhoczA5c3hCLXBZbkYyaVdCcjducjc5b3dDQkJqQWNuU3c1OG1FcHFWUWcydVNyTTA1Y2dIam1qam1YZVVFVmw2VUlyeFhKd0F0TlM3QjQ0WFY1cGdxclVacDJQVFF2XzdEdWhXd0t1Z3R0Qmw2eWN0aVpIcWZwQVpwbmdKVXlCZTRkOHNJT0QyZDNYRW5McUFzcFFDak8wa1FkTERkZmpUaXlBVXV2bl9EMmhNOHVUOA?oc=5"
+        },
+        {
           "titel": "Solana-Kurs: Wallet löst rund 528.000 SOL aus Staking",
           "quelle": "ad-hoc-news.de",
           "stimmung": "neutral",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3N6V3dfVC1sSDV6QmNkLV9SUVJoYUNEcFFybmFfTXFIRXo1cENjOHBlX29QYnZ5OXNTZXJKcUQxSjRvdHd4c2pRSmZUZmtjNndRMFlzU0Jfb2o4SXgxd3hFWFptVjB6aVBUd1h4Z3lmQXV1Q24xbXU5STB3dG0xXy1kZTdFVzdtTVRhUVk2SGR2MGNZN0FJaG9RMzhlXzhacmU2a1YyenY1ZWl3bVU3ZGJFdlhWZw?oc=5"
-        },
-        {
-          "titel": "Solana (SOL) Kurs Prognose bis 2026 2027 2028 - 2040",
-          "quelle": "Changelly",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OOVBuVDhldmIyZ2xkYjdwZkFfQkpHQzRnTXl5OVV1RHFURVEwSFFoMjc5bFZfNjhvN2c4MTRnVFQ1Yk9qVVdBZVR0cGJmeUtvOHRXYlRmblEzN290Ym5GZXM4UmFKUQ?oc=5"
-        },
-        {
-          "titel": "Solana-Kurs: Tokenisierte US-Staatsanleihen erreichen 1,88 Mrd. USD",
-          "quelle": "ad-hoc-news.de",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0IzR0lSY1lvdWhhVkVTc2pjdXQ0OWNpTmtnZG5xZ1pPZE5WbDNkMlNWeE1RSmJvZnl6VGRBZzFYazVMWWVPdzZxc19zMkwzV0tQeU5uWV9fZDQ0dlBEcDY4ZVBtdkJ3R3ctMW1yYk9iYWlRV1UtVFdFWDVoaHNoWDRUb01FMGd5TUlQOWZ5NG5pSkFOeGVoUEZ3amN0UUU1a3FtZExpOW9KbHhNV2FMX184UUVVWnNNMnFpVUlEMGxMd2lpalE?oc=5"
         }
       ]
     },
     "SPX": {
-      "anzahl": 77,
-      "positiv": 11,
+      "anzahl": 89,
+      "positiv": 14,
       "negativ": 14,
-      "neutral": 52,
+      "neutral": 61,
       "tendenz": "gemischt",
       "kategorien": {
         "Regulierung": 5,
         "schwerer Schaden": 1
       },
+      "personen": {
+        "Donald Trump": 6,
+        "Jensen Huang (Nvidia)": 1
+      },
       "schlagzeilen": [
+        {
+          "titel": "S&P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold?",
+          "quelle": "Benzinga",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFRQTHBwcG1RMHQwd0VtTWd3bFJEZHlYTmNsVXFrTWlaQWkwNW82ZjZ1S080RGhUYXlzN2tnemluNm9WTEJnaXhya0NtS2psVnVNQUNXa3NNM25acDEtLWh5NjVyRE1TLTFNRm0wMEJlem15NlAtMVhwVHNjeW1sVktOd1RPdy1EQzZEbVZWTTNma09UOHV4eDhYQmxCc2FaczN0b3VENTNIbmdqTmEwOGtRYlptM2Y0NjBn?oc=5"
+        },
         {
           "titel": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
           "quelle": "Crypto Briefing",
@@ -108,42 +125,55 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWF4NUs5ZWFKUldXNWk3Zm10YmlEQ2c3bk4wRXV6S3RsNm1RTndTSUZjQmdvbjl0QUZTRjVFa2h0cFZqNlotTEpTZ3p0TFpYVHVWdUpVQWstUGxsVTc5V2NBeXRSTkdVS3hFd3VVdVpxM3lRZFN5RFcxek5kdzVSVFZB?oc=5"
         },
         {
+          "titel": "ASX set to rise as Wall Street bounces higher",
+          "quelle": "شبكة تواصل الإخبارية",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15OFQ0SWlBekRoZExBNkxuLUdhaGQzcHVIaWxPWDktY3JDVjRyUllzMzRnX1YtWVZJS2wxUnY2djZjdG0yaVNlOGMyUXg4ZXVRd1M4?oc=5"
+        },
+        {
+          "titel": "ASX set to rise as AI trade comes alive on Wall Street",
+          "quelle": "SMH.com.au",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGJDaml1OWtrZXFCUUhHaXFudkNuQU1HNUlXMVhqNTFWZ1FsblJQSUh5bXMzQXQ0SlFQR25UZmx2eF9ybDU0S2sxbllEZ0NNYlV1YmhUMFFwWmt5SFNLZV9aTF8wT2haNnl5dXJIbldTRGl1bmhfMzQzMnVtd1hWNWltTFplbmtNdWlKa1R1TmZ5U0NTeDk4d2w0ZGplcnd5ZktSTV84X0xhUQ?oc=5"
+        },
+        {
           "titel": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next",
           "quelle": "BigGo Finance",
           "stimmung": "positiv",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5"
-        },
-        {
-          "titel": "Why investors flocked to Australia when Wall Street fell apart",
-          "quelle": "SMH.com.au",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV29nRUpLRU5DeXRERWJ6MGR2YXZ2LTlOUDBRX25GV09fQmFiN0Y0Q1Q5VXhMSGs2aS1RV1Jqdy1wY3N2a1R2WE9UT3ZrV3lSdXd1UzBkemx2dWp1RkRFYk83SERBb3FoWGxIZ0NUQTUtSVNTV2JGbFNhS2hrM2JwV2MyTmpKSjVBb1lCSnkyNmFpa1VkUzdmZDJ0b0FUV3BkV1Zfcm96NUxpZzBmdHI3NU9xcUYyRnN6RjVtUHUySVdPMFE1Y3RjTDRJQWRTRFl6?oc=5"
-        },
-        {
-          "titel": "Form 4 SPDR® S&P 500® ETF Trust For: 29 November By Investing.com",
-          "quelle": "Investing.com UK",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMW1ZZG9oRC1ZYUJnVERVR3VhY3pUb2NlVE5XSnBhWDNpXy1GVHFvUmVvcndiNjBNR1NTeWhMckVPNEhhNnlxVk9Jel9UelEyeVFUWnpXUFlWNXl0MzktVWpjOGJTLVRjZVdlWWlqdDJjNHpfcDR1ZDdvYWp0LVUtQmx3UVZJeEYxOS05NkUzWDloQl9pN29BbElDRElwZURvczVoalNxUlM?oc=5"
-        },
-        {
-          "titel": "Wall Street to Go 23-Hour From December 6: What This Could Mean for Crypto",
-          "quelle": "Cryptonews.net",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sbnUxSzJGeV9wZ1FMdGtnMVRwby1yRVZpUnBFdUMxUXUyVTNrY2tRcVhtdVJFX0RDR3B1NFFlcHR2TzlDUXlJVUJTM0xtSzM1czhOSktTNXo?oc=5"
         }
       ]
     },
     "MARKT": {
-      "anzahl": 93,
-      "positiv": 7,
-      "negativ": 24,
-      "neutral": 62,
+      "anzahl": 231,
+      "positiv": 16,
+      "negativ": 63,
+      "neutral": 152,
       "tendenz": "eher negativ",
       "kategorien": {
-        "Regulierung": 19,
-        "schwerer Schaden": 12
+        "Regulierung": 28,
+        "schwerer Schaden": 28,
+        "Social Media": 1
+      },
+      "personen": {
+        "Donald Trump": 100,
+        "Jensen Huang (Nvidia)": 9,
+        "Elon Musk": 3,
+        "Anatoly Yakovenko (Solana)": 1
       },
       "schlagzeilen": [
+        {
+          "titel": "BTC price range on Nov 29, 2026 at 3pm EST Crypto Prediction Market",
+          "quelle": "Robinhood",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjkxV3hWZ3lha01ldEM5dWpPalQ0ZWhVTjJVYzBzaTdVVEFSbC1vR1diTGVPUEtQQXV0dURPZXhtMVVETGxULURyRC14SE03ZThGV3E5cVRuWmQ2MjZ3Ry1EaDUzYzZUY3RGRDZsYUZwd3NUbXc0Q1ZYTEwyTXlnamR6R1BYMjVmdHhpcHE3a25rc1N3M28xaXU5WTZaTU1rU0J5QXF6Q1NxU1ROTzY4MXhtalNiQQ?oc=5"
+        },
+        {
+          "titel": "Trump-backed WLFI token plunges 50% amid futures closures",
+          "quelle": "Dosya Haber",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTnhOV2xKUmpxeW9lREZwaDAxU1A1ZF94ZjViVkpicmFydjAxUE4wa0dMSUNvRW16RDBONUJoeEg4UDNQc3g2b1JiMmpDSjgzbS1hbGpGNHc3TkROVVM3SEpOcVpZeHM1aWZaQzl1MV9vMXJjT3BpWlNMR0FSSEhkc0h6SGNJQ184bV83LTVTS1YtRUpPSHphMFJSS2xQTDlw?oc=5"
+        },
         {
           "titel": "Trump's Crypto Grift Is Collapsing, Costing Investors Billions—But His Family Has Already Cashed In",
           "quelle": "Common Dreams",
@@ -161,21 +191,162 @@
           "quelle": "CoinDesk",
           "stimmung": "neutral",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcXp4ZXFBaXB1dEpEMUFCaXc5aGdIME1Hak1VYXZnRmtUTktFSFFBMUY1cDdhWjVrdVRjUzBKWmtGTEQ5X1VUVFpTbVR1bVVZVUF1QzhUVGRFSFZvbC1TRUhSdHFIT1I1b3E0NnNmdHd4MjAtbGphN1p5WEgtNTdUaGs0NHNDclQtbzQ2REVqU18zNXFWb0NJT3ktMUVxc1dGc0xZX2J1R19nN2dMQzBTUmdLcXRndE8tREl4akp4TXRKTTlHQ2pVVWVQR3g?oc=5"
-        },
-        {
-          "titel": "Top cryptographers prepare for AI advances as rumors of encryption breakthroughs spread",
-          "quelle": "CoinDesk",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUG1FTVZzVnkwWHFfU2ZwR0hSbUNNV3RkalRaaGdtVzU4SmdGVU45U2VpQk51QlFZaHpuTFlIT0ZJNFpXN1hDMlRLNkNpclhTU0RUWE5YVnV5cVNTMWVydlo4NUtXSW1ob180aVBlRnkzV2xNbDJmLTFodFdRZDJKSTdBS0lrMm5mTC03U1kyc2dTRnhOcXZxaTFfVXNabk5PUDZGUFdsbEdiMmc4SGhmUXQyZU1sZ0FSbVpDdHF4enpnOUQ3WGo3Zg?oc=5"
-        },
-        {
-          "titel": "Wintermute Bets on More Crypto Market Downturn With $131.89M Shorts",
-          "quelle": "CoinGape",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1Y4MXd2U1pyV0ZMU0JyMzhKRWZaYllOOHpESGpWS01tWHUzVHo1R2pqWlA1a0wxMVVwLWJ3TEI2d2dScmIwbldjbzdTSTFNaFQ5SW1oXzhvX0hBWUtfWjEyNlV3ZTVydDdSUkVobDdMYWo3Rjk1SXMtSWlXNWdDajF5N0RyTTVHQ2NTVjB2T2FOUQ?oc=5"
         }
       ]
     }
   },
-  "fehler": []
+  "fehler": [],
+  "personen": {
+    "Donald Trump": {
+      "anzahl": 109,
+      "schlagzeilen": [
+        {
+          "titel": "Trump-backed WLFI token plunges 50% amid futures closures",
+          "quelle": "Dosya Haber",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTnhOV2xKUmpxeW9lREZwaDAxU1A1ZF94ZjViVkpicmFydjAxUE4wa0dMSUNvRW16RDBONUJoeEg4UDNQc3g2b1JiMmpDSjgzbS1hbGpGNHc3TkROVVM3SEpOcVpZeHM1aWZaQzl1MV9vMXJjT3BpWlNMR0FSSEhkc0h6SGNJQ184bV83LTVTS1YtRUpPSHphMFJSS2xQTDlw?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "White House economic adviser defends Trump’s remaining tariff powers",
+          "quelle": "Social News XYZ",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWFfWlRhdXB6dm9DTUhOYmJ1RkI4NllLd3JQcmJMU0ZJRHdwY3kySTdKR0x0elJLd1Ytb2ZBWjZLVzBVbThSMVEzcFpPbEZnaU9rQVN6VXIzaFh5T2EwMVlJeWFLcWtlOFM5XzdWcV9HbWFaYzB1N1JmM1hvVkhIVUxydF9lLWs2WllINHlyaV9Pcmd5LVhpb0trRTBHYndUTm53TXY0TE1WUdIBqgFBVV95cUxNcWFfWlRhdXB6dm9DTUhOYmJ1RkI4NllLd3JQcmJMU0ZJRHdwY3kySTdKR0x0elJLd1Ytb2ZBWjZLVzBVbThSMVEzcFpPbEZnaU9rQVN6VXIzaFh5T2EwMVlJeWFLcWtlOFM5XzdWcV9HbWFaYzB1N1JmM1hvVkhIVUxydF9lLWs2WllINHlyaV9Pcmd5LVhpb0trRTBHYndUTm53TXY0TE1WUQ?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "Trump-Kryptowährung WLFI verliert über Nacht rund 50 Prozent",
+          "quelle": "Berliner Zeitung",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1NyUkhlYXJkRVRFczdpVUpNN213dmRXNXBLX01CWjBRYmRCQUF4S1N4QWhQTkhUN2Z0dkExRl9CY05TVWVMRUpBU2s2eFZ6cE5sXzJ6WElRNzdZb1F4aVBwc0dlSHRoRnZUN1pQdTZNZ2o4LWpkN0FWcFRyWnZlSkQwbEM2TElKSktQVFhOQUc5ZHJPZ19TMXhsR0lTSlIzQnFVUld1Q2FubWVvOXNhMA?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        }
+      ]
+    },
+    "Jensen Huang (Nvidia)": {
+      "anzahl": 10,
+      "schlagzeilen": [
+        {
+          "titel": "Nvidia’s Jensen Huang returns as CEO, sparking a sharp market rebound",
+          "quelle": "Crypto Briefing",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXaWJxX0g3U3daTFZVUnBBeXBEdDJBTlNnamVabTA5RE9zT2xsSjBRT2g0R3pSTkVwaFFWanRFX1RINnJxTkxTWldlRWlPbVJ3eXBkeFhrYUFfT3VRc3BGWERiRy10bkRobGJMMWFPZGdPT1NYcHJ5ak1mdGdudw?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return",
+          "quelle": "The Motley Fool",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTdCSGtRRFd0UnRkd2E5T1pWZDZZaEZEQTRiYkk2OG54ajRvOGdmM1RyaTBiRDRETDhBRmoyTUlyZE81dzZHcm5BbnBIU2F3Zjh1aWg2a2liTEJYcDNxTUU0ZUV1NTB1TERsZENpN05zWS1CNEQ5Z3RLeEtBd3ZxUG15QW9fcVdJMUg4ZEFxNjZReFhYMFRPcFZWU2tHUmx2S3Atb3BMaHktM2lHd2FmU3hCSzJoNjEzWU5xbg?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
+          "quelle": "The Motley Fool",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTW5BTFlVYUN2clpxbHp0MDRFNU1nNlBJT29pWUNHNEVyN1B3SFQ4dk5qMmFVQkU4bmpwU25IUmRKcGYxMVJzRGVXdmZPRVpnVUVIWEpxd1RpUjczcThDelJZY0l3R2ZxcXloVjFsZ1I0WHR4cnowNEZaWkFoNlVLN3hjMnhLQTE3QUdJV3pQREFpdnBCTUxTTV9oajZyVWljczN6TkQzUVRva3RuVWwybFE2ZzNfM1o1OUpoNTh2THdmdm5acVFKa19oOHQ1WlFlRDdQVm5iSlJISjlrZk1zaW5HZlc2bXJyVlJJQ2c5dVVUSzZ4YS1HU1BRNUttd19n?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        }
+      ]
+    },
+    "Anatoly Yakovenko (Solana)": {
+      "anzahl": 5,
+      "schlagzeilen": [
+        {
+          "titel": "SOL Co-Founder Anatoly Yakovenko Wants a World Index Fund on Solana, but With Nine Stocks",
+          "quelle": "CryptoDaily",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2NRcmVoLXhoczA5c3hCLXBZbkYyaVdCcjducjc5b3dDQkJqQWNuU3c1OG1FcHFWUWcydVNyTTA1Y2dIam1qam1YZVVFVmw2VUlyeFhKd0F0TlM3QjQ0WFY1cGdxclVacDJQVFF2XzdEdWhXd0t1Z3R0Qmw2eWN0aVpIcWZwQVpwbmdKVXlCZTRkOHNJT0QyZDNYRW5McUFzcFFDak8wa1FkTERkZmpUaXlBVXV2bl9EMmhNOHVUOA?oc=5",
+          "assets": [
+            "SOL"
+          ]
+        },
+        {
+          "titel": "Solana's Yakovenko says AI can't fake public ke...",
+          "quelle": "Pluang",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGxXakZpUVlRVkdsQW5UVDJ1TjY1Z1ROQU9fb1JMNjdZck5tazg1QTEwbzN1MndZVlZCdFlGb29lbVhlSWFQU3QxZmlIYk1jQWdwM0tnWGFMWnNOX2IzamxNb0Noa3BucTRhZDJoRHNQbElmR2JhaHlaTk1UU0k2cllVVzIxU19Oc29CM2pCdDRWekdOdFZ3?oc=5",
+          "assets": [
+            "SOL"
+          ]
+        },
+        {
+          "titel": "Solana Co-Founder Yakovenko Says AI Cannot Fake Public Keys",
+          "quelle": "www.tokenpost.com",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MczB3TjVmTTNPZTdhN21lNVlCVW80QkJVX3VXZlhDa3BxNnpibC1RVkFCNjhXZ2R5OUhYbzFDcG9zZFNaNVhDQXBabjk3WGxtcTcwWkRRRkZCSEk?oc=5",
+          "assets": [
+            "SOL"
+          ]
+        }
+      ]
+    },
+    "Elon Musk": {
+      "anzahl": 3,
+      "schlagzeilen": [
+        {
+          "titel": "Musk says Google is interested in renting more computing capacity from SpaceX",
+          "quelle": "Cointelegraph",
+          "stimmung": "neutral",
+          "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "Elon Musk sends SpaceX stock investors a blunt verdict for 2027",
+          "quelle": "TheStreet",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmdMQnU4bXhHVTlTcGJxNzBkNVdSQU4yYjhJMGFKOG0zZHJEcTIydlFidWJUbFVLZUFMR3dVQng0RDJ2V2VrSkFObGNycFdIX08yWnF1Z2Y4cHY3UGUwUmQxWk9VNkFRSXlSc1VveF83OVZ1RHFxSzBZR2IxZWFnNFdLZ3A2MnJfd1AzQ0RlMHFFQTlfTjhOY2I3cExwY2JGV2lxa2lQR2U?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "Elon Musk winkt eine Billion Dollar – Norwegens Staatsfonds stimmt dagegen",
+          "quelle": "Newsbit.de",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV3hNYTN6M3lYTWh6VHllbjRYeVFIeVczblRkOWZlQzRlZFZBUXV6c3Y2V3FGX1Utd2JfUlg3bldnLVpxRUE5Wm1LNzlpX1pqVFNmaXVjeEtiZWdySmxDSHdmbEM4YkNOZWNvRXJVUm9TLU1JYlpaZEdERVd5b1k2QXdJYk5BMW82OWg3RXJ4YkVHQUpyOHpV?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        }
+      ]
+    },
+    "Michael Saylor (Strategy)": {
+      "anzahl": 2,
+      "schlagzeilen": [
+        {
+          "titel": "Michael Saylor Signals Potential New Strategy Bitcoin Purchase as Holdings Reach 851,305 BTC",
+          "quelle": "Hokanews",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GWGg0VUx4TWFoZUYyX3NoQmRzdks5RHp1VnVvdWRvNGVIYS1RYXhxLVFsbTZybXdnVWFUMzNncE1obHhONzU3ajEtQ2I0ZWhsLXBRZ1ZRc3M5RlQ2TWVQbktqR2tXQl81NFp0WGdKQnZiUW1uQnl4cGpnYXNJSzg?oc=5",
+          "assets": [
+            "BTC"
+          ]
+        },
+        {
+          "titel": "'The Dots Add Up': Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater",
+          "quelle": "Bitcoin News",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDJSekNzWHAwaG9lQTVEWjFOZ1RZSGRGSHZOSG9mb3FPSEtPMExWcS1nX3VCS3dVM3ZyQ2ZYZFdQZnZCdVQ2Qy1LV0FmajdZYUhSWUtod3dSR1JMcWZPZzRFSGJDV2lUSWpoeHVfaS1ENWFub1Bub3RwcVI1TUJsUWt5T0dpdlNLdERoUm16MXFvamZXUlEtSW9UbTB3c3JBVGpKSmtfS2NYUG5rVjI2VXJR?oc=5",
+          "assets": [
+            "BTC"
+          ]
+        }
+      ]
+    }
+  }
 }

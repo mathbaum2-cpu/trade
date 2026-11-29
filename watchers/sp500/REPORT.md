@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **29.11.2026 20:02 Uhr** (deutsche Zeit)
+Stand: **29.11.2026 20:14 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 77 Meldungen, gemischt. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 89 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.297,49 Pkt
 
@@ -32,11 +32,12 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 77 (11 positiv, 14 negativ) – gemischt
+- **Meldungen 24 Std:** 89 (14 positiv, 14 negativ) – gemischt
 - **Kategorien:** Regulierung (5), schwerer Schaden (1)
+- **Wichtige Personen:** Donald Trump (6), Jensen Huang (Nvidia) (1)
+  - ⚪ [S&P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFRQTHBwcG1RMHQwd0VtTWd3bFJEZHlYTmNsVXFrTWlaQWkwNW82ZjZ1S080RGhUYXlzN2tnemluNm9WTEJnaXhya0NtS2psVnVNQUNXa3NNM25acDEtLWh5NjVyRE1TLTFNRm0wMEJlem15NlAtMVhwVHNjeW1sVktOd1RPdy1EQzZEbVZWTTNma09UOHV4eDhYQmxCc2FaczN0b3VENTNIbmdqTmEwOGtRYlptM2Y0NjBn?oc=5) – _Benzinga_
   - ⚪ [Nasdaq 100 and copper prices hit their highest correlation since 2012](https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWF4NUs5ZWFKUldXNWk3Zm10YmlEQ2c3bk4wRXV6S3RsNm1RTndTSUZjQmdvbjl0QUZTRjVFa2h0cFZqNlotTEpTZ3p0TFpYVHVWdUpVQWstUGxsVTc5V2NBeXRSTkdVS3hFd3VVdVpxM3lRZFN5RFcxek5kdzVSVFZB?oc=5) – _Crypto Briefing_
-  - 🟢 [S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next](https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5) – _BigGo Finance_
-  - ⚪ [Why investors flocked to Australia when Wall Street fell apart](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV29nRUpLRU5DeXRERWJ6MGR2YXZ2LTlOUDBRX25GV09fQmFiN0Y0Q1Q5VXhMSGs2aS1RV1Jqdy1wY3N2a1R2WE9UT3ZrV3lSdXd1UzBkemx2dWp1RkRFYk83SERBb3FoWGxIZ0NUQTUtSVNTV2JGbFNhS2hrM2JwV2MyTmpKSjVBb1lCSnkyNmFpa1VkUzdmZDJ0b0FUV3BkV1Zfcm96NUxpZzBmdHI3NU9xcUYyRnN6RjVtUHUySVdPMFE1Y3RjTDRJQWRTRFl6?oc=5) – _SMH.com.au_
+  - 🟢 [ASX set to rise as Wall Street bounces higher](https://news.google.com/rss/articles/CBMiU0FVX3lxTE15OFQ0SWlBekRoZExBNkxuLUdhaGQzcHVIaWxPWDktY3JDVjRyUllzMzRnX1YtWVZJS2wxUnY2djZjdG0yaVNlOGMyUXg4ZXVRd1M4?oc=5) – _شبكة تواصل الإخبارية_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

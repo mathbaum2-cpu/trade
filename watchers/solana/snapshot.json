@@ -2,40 +2,43 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-11-29T19:02:28+00:00",
-  "price": 66.28,
+  "timestamp": "2026-11-29T19:14:50+00:00",
+  "price": 66.32,
   "currency": "EUR",
-  "summary": "Solana steht bei 66,28 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,92 % und über 7 Tage gestiegen um 3,16 %. Der Kurs liegt 76,79 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 6 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (11 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,92 %)",
+  "summary": "Solana steht bei 66,32 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,14 % und über 7 Tage gestiegen um 3,16 %. Der Kurs liegt 76,78 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (11 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +3,14 %)",
   "changes_pct": {
-    "15 Min": 0.135972201238863,
+    "15 Min": 0.060350030175003073,
     "1 Std": null,
-    "24 Std": 2.91552,
+    "24 Std": 3.13801,
     "7 Tage": 3.1601
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1691148525,
-    "market_cap": 39272023162,
+    "volume_24h": 1746127275,
+    "market_cap": 39292666629,
     "market_cap_rank": 7,
-    "high_24h": 66.0,
+    "high_24h": 66.4,
     "low_24h": 63.25,
     "change_1h_pct": 0.7645,
-    "change_24h_pct": 2.91552,
+    "change_24h_pct": 3.13801,
     "change_7d_pct": 3.1601,
     "change_30d_pct": -23.1177,
     "ath": 285.6,
-    "ath_change_pct": -76.79152
+    "ath_change_pct": -76.77776
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 6,
+    "anzahl": 16,
     "positiv": 0,
     "negativ": 0,
-    "neutral": 6,
+    "neutral": 16,
     "tendenz": "gemischt",
     "kategorien": {},
+    "personen": {
+      "Anatoly Yakovenko (Solana)": 4
+    },
     "schlagzeilen": [
       {
         "titel": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'",
@@ -50,22 +53,22 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84UlBhekZfZ2VsaEFIM0ZjQ05QRmtIclRHUy1xN3A5NWt5dGk1SHp6bGVkN05iaDAtYUtnZExkejd4VzBHdkdDOG92ZlltX1g4bExxeWdRdHJIdXpGcmh0eEhwaWM4aHVfN2k5U05qWTBCSXlXVGc?oc=5"
       },
       {
+        "titel": "Samsung Wallet Supports USDC on Solana and Sui",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjN0cndiZHNhbW1kaDRjWFpnRjM4TEx6S1NUS0lVcmpNRmxSR21pZFVyNE83Y0JGQUJEZ1pKY3dHS2dsRjl3cF9GQXNJRG1KR0ZLZHVjekJ1LWt1dDBaM3pYaWJKUDlDU0Jvbmhrb0RSYmRJUklnVl9hMTZ2dTAtMU01dDRIY2lqdS1MVXNMZW03MUNSSGVpWE1oYjQyejk4Zkd3bVh0cmRKZHhqU1E?oc=5"
+      },
+      {
+        "titel": "SOL Co-Founder Anatoly Yakovenko Wants a World Index Fund on Solana, but With Nine Stocks",
+        "quelle": "CryptoDaily",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM2NRcmVoLXhoczA5c3hCLXBZbkYyaVdCcjducjc5b3dDQkJqQWNuU3c1OG1FcHFWUWcydVNyTTA1Y2dIam1qam1YZVVFVmw2VUlyeFhKd0F0TlM3QjQ0WFY1cGdxclVacDJQVFF2XzdEdWhXd0t1Z3R0Qmw2eWN0aVpIcWZwQVpwbmdKVXlCZTRkOHNJT0QyZDNYRW5McUFzcFFDak8wa1FkTERkZmpUaXlBVXV2bl9EMmhNOHVUOA?oc=5"
+      },
+      {
         "titel": "Solana-Kurs: Wallet löst rund 528.000 SOL aus Staking",
         "quelle": "ad-hoc-news.de",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3N6V3dfVC1sSDV6QmNkLV9SUVJoYUNEcFFybmFfTXFIRXo1cENjOHBlX29QYnZ5OXNTZXJKcUQxSjRvdHd4c2pRSmZUZmtjNndRMFlzU0Jfb2o4SXgxd3hFWFptVjB6aVBUd1h4Z3lmQXV1Q24xbXU5STB3dG0xXy1kZTdFVzdtTVRhUVk2SGR2MGNZN0FJaG9RMzhlXzhacmU2a1YyenY1ZWl3bVU3ZGJFdlhWZw?oc=5"
-      },
-      {
-        "titel": "Solana (SOL) Kurs Prognose bis 2026 2027 2028 - 2040",
-        "quelle": "Changelly",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OOVBuVDhldmIyZ2xkYjdwZkFfQkpHQzRnTXl5OVV1RHFURVEwSFFoMjc5bFZfNjhvN2c4MTRnVFQ1Yk9qVVdBZVR0cGJmeUtvOHRXYlRmblEzN290Ym5GZXM4UmFKUQ?oc=5"
-      },
-      {
-        "titel": "Solana-Kurs: Tokenisierte US-Staatsanleihen erreichen 1,88 Mrd. USD",
-        "quelle": "ad-hoc-news.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0IzR0lSY1lvdWhhVkVTc2pjdXQ0OWNpTmtnZG5xZ1pPZE5WbDNkMlNWeE1RSmJvZnl6VGRBZzFYazVMWWVPdzZxc19zMkwzV0tQeU5uWV9fZDQ0dlBEcDY4ZVBtdkJ3R3ctMW1yYk9iYWlRV1UtVFdFWDVoaHNoWDRUb01FMGd5TUlQOWZ5NG5pSkFOeGVoUEZ3amN0UUU1a3FtZExpOW9KbHhNV2FMX184UUVVWnNNMnFpVUlEMGxMd2lpalE?oc=5"
       }
     ]
   },
