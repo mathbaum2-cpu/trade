@@ -37,6 +37,11 @@ Ein Watcher für den ganzen Markt (`media/`). Er läuft im selben 15-Minuten-Tak
 - Ergebnis: [media/REPORT.md](media/REPORT.md), alle Meldungen in `data/news.csv`.
   Jeder Coin-Watcher übernimmt die Meldungen, die ihn betreffen.
 
+**X / wichtige Personen:** Der Watcher sucht gezielt nach Meldungen über Posts und Aussagen von Personen wie
+Elon Musk, Donald Trump, Jerome Powell oder CEOs (Liste unter `people` in `media/config.json`). Meldungen über
+Posts auf X oder Truth Social bekommen die Kategorie „Social Media“. Direkt von X lesen geht nur über die
+kostenpflichtige X-API; hier kommen die Posts über die Nachrichten, die darüber berichten.
+
 Neue Kategorie anlegen: in `media/config.json` unter `categories` einen Namen mit Stichwörtern eintragen.
 
 ## Neuen Watcher hinzufügen

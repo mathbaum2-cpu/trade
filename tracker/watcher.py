@@ -185,6 +185,8 @@ def run(cfg, points, currency, windows, now, error=None, extra=None, volume_hist
             lines.append(f"- **Meldungen 24 Std:** {media['anzahl']} ({media['positiv']} positiv, {media['negativ']} negativ) – {media['tendenz']}")
             if media.get("kategorien"):
                 lines.append("- **Kategorien:** " + ", ".join(f"{k} ({v})" for k, v in media["kategorien"].items()))
+            if media.get("personen"):
+                lines.append("- **Wichtige Personen:** " + ", ".join(f"{k} ({v})" for k, v in media["personen"].items()))
             for h in media.get("schlagzeilen", [])[:3]:
                 icon = {"positiv": "🟢", "negativ": "🔴"}.get(h["stimmung"], "⚪")
                 lines.append(f"  - {icon} [{h['titel']}]({h['link']}) – _{h['quelle']}_")
@@ -332,6 +334,9 @@ def _media_sentence(media, fear_greed):
     parts = []
     if media and media.get("anzahl"):
         parts.append(f"In den Medien gab es in den letzten 24 Stunden {media['anzahl']} {'Meldung' if media['anzahl'] == 1 else 'Meldungen'}, {media['tendenz']}.")
+    if media and media.get("personen"):
+        top = list(media["personen"])[:2]
+        parts.append("Besonders im Gespräch: " + " und ".join(n.split(" (")[0] for n in top) + ".")
     if fear_greed:
         parts.append(f"Die Stimmung im Kryptomarkt steht auf {fear_greed['stimmung']} ({fear_greed['wert']} von 100).")
     return " ".join(parts)

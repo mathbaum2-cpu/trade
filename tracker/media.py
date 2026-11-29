@@ -4,6 +4,7 @@ Jede Nachricht bekommt:
   - assets:     wen betrifft sie? (BTC, SOL, SPX, MARKT = allgemeiner Markt)
   - stimmung:   positiv / negativ / neutral (einfache Stichwort-Suche)
   - kategorien: aus media/config.json -> "categories" (später erweiterbar)
+  - personen:   wichtige Personen (Musk, Trump, CEOs ...) aus "people"
 
 Ergebnisse:
   data/news.csv          alle Nachrichten (jede nur einmal)
@@ -29,7 +30,7 @@ from .util import ROOT, fmt_time
 MEDIA = ROOT / "media"
 CONFIG = MEDIA / "config.json"
 NEWS = ROOT / "data" / "news.csv"
-FIELDS = ["first_seen", "published", "source", "title", "link", "assets", "stimmung", "score", "kategorien"]
+FIELDS = ["first_seen", "published", "source", "title", "link", "assets", "stimmung", "score", "kategorien", "personen"]
 FNG_URL = "https://api.alternative.me/fng/?limit=8"
 FNG_DE = {"Extreme Fear": "extreme Angst", "Fear": "Angst", "Neutral": "neutral",
           "Greed": "Gier", "Extreme Greed": "extreme Gier"}
@@ -100,7 +101,11 @@ def classify(title, config):
     stimmung = "positiv" if score > 0 else ("negativ" if score < 0 else "neutral")
     kategorien = [name for name, words in config.get("categories", {}).items()
                   if not name.startswith("_") and any(w in text for w in words)]
-    return assets, stimmung, score, kategorien
+    personen = [name for name, words in config.get("people", {}).items()
+                if not name.startswith("_") and any(w in text for w in words)]
+    if personen and not assets:
+        assets = ["MARKT"]  # Aussage einer wichtigen Person ohne konkretes Asset = allgemeiner Markt
+    return assets, stimmung, score, kategorien, personen
 
 
 def _norm(title):
@@ -113,7 +118,16 @@ def load_news():
     if not NEWS.exists():
         return []
     with open(NEWS, newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        reader = csv.DictReader(f)
+        rows = list(reader)
+        header = reader.fieldnames or []
+    if header != FIELDS:  # neue Spalte dazugekommen -> Datei einmal umschreiben
+        with open(NEWS, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS)
+            w.writeheader()
+            w.writerows({k: r.get(k) or "" for k in FIELDS} for r in rows)
+        rows = [{k: r.get(k) or "" for k in FIELDS} for r in rows]
+    return rows
 
 
 def append_news(rows):
@@ -182,7 +196,7 @@ def main():
             pub = it["published"] or now
             if now - pub > MAX_AGE or it["link"] in seen_links or _norm(it["title"]) in seen_titles:
                 continue
-            assets, stimmung, score, kategorien = classify(it["title"], config)
+            assets, stimmung, score, kategorien, personen = classify(it["title"], config)
             if not assets:
                 continue  # betrifft keins unserer Themen
             seen_links.add(it["link"])
@@ -191,7 +205,7 @@ def main():
                              "published": pub.astimezone(timezone.utc).isoformat(timespec="seconds"),
                              "source": it["source"], "title": it["title"], "link": it["link"],
                              "assets": "|".join(assets), "stimmung": stimmung, "score": score,
-                             "kategorien": "|".join(kategorien)})
+                             "kategorien": "|".join(kategorien), "personen": "|".join(personen)})
     append_news(new_rows)
 
     fng = None
@@ -206,8 +220,19 @@ def main():
         rows = recent_news(24, sym, now)
         snapshot["assets"][sym] = {**mood_of(rows),
                                    "kategorien": dict(Counter(k for r in rows for k in r["kategorien"].split("|") if k)),
+                                   "personen": dict(Counter(k for r in rows for k in r["personen"].split("|") if k).most_common()),
                                    "schlagzeilen": [{"titel": r["title"], "quelle": r["source"], "stimmung": r["stimmung"],
                                                      "link": r["link"]} for r in rows[:5]]}
+    people_rows = [r for r in recent_news(24, None, now) if r["personen"]]
+    snapshot["personen"] = {}
+    for r in people_rows:
+        for name in r["personen"].split("|"):
+            entry = snapshot["personen"].setdefault(name, {"anzahl": 0, "schlagzeilen": []})
+            entry["anzahl"] += 1
+            if len(entry["schlagzeilen"]) < 3:
+                entry["schlagzeilen"].append({"titel": r["title"], "quelle": r["source"], "stimmung": r["stimmung"],
+                                              "link": r["link"], "assets": r["assets"].split("|")})
+    snapshot["personen"] = dict(sorted(snapshot["personen"].items(), key=lambda kv: -kv[1]["anzahl"]))
     (MEDIA / "snapshot.json").write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     report = build_report(snapshot, now)
     (MEDIA / "REPORT.md").write_text(report, encoding="utf-8")
@@ -232,6 +257,13 @@ def build_report(snap, now):
     for sym, a in snap["assets"].items():
         lines.append(f"| {NAMES.get(sym, sym)} | {a['anzahl']} | {a['positiv']} | {a['negativ']} | {a['tendenz']} |")
     lines.append("")
+    if snap.get("personen"):
+        lines += ["## 🗣️ Wichtige Personen (24 Std)", ""]
+        for name, p in snap["personen"].items():
+            lines.append(f"**{name}** – {p['anzahl']} {'Meldung' if p['anzahl'] == 1 else 'Meldungen'}")
+            lines += [f"- {ICON[s['stimmung']]} [{s['titel']}]({s['link']}) – _{s['quelle']}_ "
+                      f"({', '.join(NAMES.get(a, a) for a in s['assets'])})" for s in p["schlagzeilen"]]
+            lines.append("")
     for sym, a in snap["assets"].items():
         if not a["schlagzeilen"]:
             continue
