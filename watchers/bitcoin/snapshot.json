@@ -1,0 +1,32 @@
+{
+  "name": "Bitcoin",
+  "symbol": "BTC",
+  "type": "krypto",
+  "timestamp": "2026-11-29T18:49:12+00:00",
+  "price": 55397.0,
+  "currency": "EUR",
+  "summary": "Bitcoin steht bei 55.397,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,01 % und über 7 Tage gefallen um 1,90 %. Der Kurs liegt 48,55 % unter dem Allzeithoch. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,01 %)",
+  "changes_pct": {
+    "15 Min": -0.16939683912706563,
+    "1 Std": null,
+    "24 Std": 2.01434,
+    "7 Tage": -1.9016
+  },
+  "market_open": null,
+  "factors": {
+    "volume_24h": 16847858471,
+    "market_cap": 1114463335159,
+    "market_cap_rank": 1,
+    "high_24h": 54953,
+    "low_24h": 53298,
+    "change_1h_pct": -0.0696,
+    "change_24h_pct": 2.01434,
+    "change_7d_pct": -1.9016,
+    "change_30d_pct": -22.3445,
+    "ath": 107662,
+    "ath_change_pct": -48.5457
+  },
+  "alerts": [],
+  "rules": []
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Solana",
+  "symbol": "SOL",
+  "type": "krypto",
+  "timestamp": "2026-11-29T18:49:12+00:00",
+  "price": 66.19,
+  "currency": "EUR",
+  "summary": "Solana steht bei 66,19 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,77 % und über 7 Tage gestiegen um 1,94 %. Der Kurs liegt 76,83 % unter dem Allzeithoch. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,77 %)",
+  "changes_pct": {
+    "15 Min": -0.07548309178743533,
+    "1 Std": null,
+    "24 Std": 2.77121,
+    "7 Tage": 1.9392
+  },
+  "market_open": null,
+  "factors": {
+    "volume_24h": 1680278084,
+    "market_cap": 39214314275,
+    "market_cap_rank": 7,
+    "high_24h": 65.97,
+    "low_24h": 63.23,
+    "change_1h_pct": -0.2145,
+    "change_24h_pct": 2.77121,
+    "change_7d_pct": 1.9392,
+    "change_30d_pct": -24.1212,
+    "ath": 285.6,
+    "ath_change_pct": -76.82563
+  },
+  "alerts": [],
+  "rules": []
+}
