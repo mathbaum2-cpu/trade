@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-11-29T18:32:26+00:00",
+  "prices": {
+    "BTC": {
+      "price": 55491.0,
+      "currency": "EUR"
+    },
+    "ETH": {
+      "price": 1527.85,
+      "currency": "EUR"
+    },
+    "SOL": {
+      "price": 66.24,
+      "currency": "EUR"
+    },
+    "AAPL": {
+      "price": 358.54,
+      "currency": "USD"
+    }
+  }
+}
