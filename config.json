@@ -1,0 +1,15 @@
+{
+  "currency": "eur",
+  "assets": [
+    { "symbol": "BTC",  "name": "Bitcoin",  "source": "coingecko", "id": "bitcoin" },
+    { "symbol": "ETH",  "name": "Ethereum", "source": "coingecko", "id": "ethereum" },
+    { "symbol": "SOL",  "name": "Solana",   "source": "coingecko", "id": "solana" },
+    { "symbol": "AAPL", "name": "Apple",    "source": "yahoo",     "id": "AAPL" }
+  ],
+  "summary_windows": {
+    "15 Min": 15,
+    "1 Std": 60,
+    "24 Std": 1440,
+    "7 Tage": 10080
+  }
+}

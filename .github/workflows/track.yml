@@ -1,0 +1,42 @@
+name: Kurse abrufen
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # alle 15 Minuten (GitHub kann ein paar Minuten später starten)
+  workflow_dispatch:          # erlaubt den Start per Knopfdruck im Tab "Actions"
+
+permissions:
+  contents: write             # damit die Action die neuen Daten speichern darf
+
+concurrency:
+  group: track-prices
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kurse holen und Zusammenfassung schreiben
+        run: python -m tracker.main
+
+      - name: Ergebnisse speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data SUMMARY.md
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "Kurse $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 5
+          done
