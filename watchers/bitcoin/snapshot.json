@@ -2,77 +2,81 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-11-30T01:42:00+00:00",
-  "price": 54678.0,
+  "timestamp": "2026-11-30T10:42:43+00:00",
+  "price": 54676.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 54.678,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,24 % und über 7 Tage gefallen um 1,70 %. Der Kurs liegt 49,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 148 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,24 %)",
+  "summary": "Bitcoin steht bei 54.676,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,59 % und über 7 Tage gefallen um 3,62 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 49,22 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 242 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,59 %)",
   "changes_pct": {
-    "15 Min": -1.2711711386371023,
-    "1 Std": -1.2711711386371023,
-    "24 Std": 1.24183,
-    "7 Tage": -1.7031
+    "15 Min": -0.003657778265481547,
+    "1 Std": -0.003657778265481547,
+    "24 Std": 2.58988,
+    "7 Tage": -3.6224
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21880317723,
-    "market_cap": 1100168746155,
+    "volume_24h": 23465623316,
+    "market_cap": 1099963671222,
     "market_cap_rank": 1,
-    "high_24h": 55802,
-    "low_24h": 53463,
-    "change_1h_pct": 0.2579,
-    "change_24h_pct": 1.24183,
-    "change_7d_pct": -1.7031,
-    "change_30d_pct": -22.1868,
+    "high_24h": 55838,
+    "low_24h": 53633,
+    "change_1h_pct": -0.5092,
+    "change_24h_pct": 2.58988,
+    "change_7d_pct": -3.6224,
+    "change_30d_pct": -23.3703,
     "ath": 107662,
-    "ath_change_pct": -49.21333
+    "ath_change_pct": -49.21515
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 148,
-    "positiv": 14,
-    "negativ": 32,
-    "neutral": 102,
+    "anzahl": 242,
+    "positiv": 33,
+    "negativ": 55,
+    "neutral": 154,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 15,
-      "schwerer Schaden": 6
+      "Regulierung": 25,
+      "schwerer Schaden": 13
     },
     "personen": {
-      "Michael Saylor (Strategy)": 7,
-      "Brian Armstrong (Coinbase)": 3
+      "Michael Saylor (Strategy)": 12,
+      "Brian Armstrong (Coinbase)": 3,
+      "Donald Trump": 2,
+      "Elon Musk": 2,
+      "Changpeng Zhao (Binance)": 1,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin: Twenty One Capital kauft trotz ETF-Abflüssen",
-        "quelle": "Börse Express",
+        "titel": "Is Bitcoin Nearing the Bottom? Binance Founder CZ Makes a Striking Statement After $60,000!",
+        "quelle": "Cryptonews.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG1NTFBua1dNSzBoLWpxTjZfUkpmUy03bm9KaFZUMng0c3RVOURoMnVaN082ekotbmo0LXBsMDI2aVY2WUVPcWJQYk5Bdk8zWmpTWVM0ZEw4N0J3UnZJeG5QeWFLLWN3VUpfcUJQY3pvVzRVbGU0d1JaSmpENGVKSlhNbko4ZVYwa2pFSVBSc2UtMFhqbHM0YUNfZW5pLW1kS0NadTdPWF8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPM3ZVb0pkRGFtTDBDWlNhSkk4V0pDck5pNW9jbHhFcDFuaTZ6QkhpYy1GTEs1eGhCUU1oSGtNWFFDckprZWNGdEo3RGFwVUhjUlhKUUM4UFY?oc=5"
       },
       {
-        "titel": "Brian Armstrong: Bitcoin case remains strong as money printing and deficits persist",
-        "quelle": "Traders Union",
+        "titel": "Bitcoin unter 60.000 Dollar: Mehr als die Hälfte unter dem Rekordhoch",
+        "quelle": "AktienCheck.de",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDhlaHd2eU13MnliRzBCRFFUdFVCbmY4QVJBMWItbkV5Q1ItOUdLVUNEVENZZ21kdEl4Zm4xdDl1N1NhWFEwbFdyMnFxNHJGSmQ1c1docEJvR0hSV2puWGZka1NLbzloa0ZUbUV6QUo0M3kwMHhkcFlfamV0cUZuYTJxem9waW45dURNUnN6S2V1S09teEo0Tl9MVDk5VEt4?oc=5"
+      },
+      {
+        "titel": "Can Bitcoin Bridges Work Without a Custodian?",
+        "quelle": "Securities.io",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObzQ0NlJ2UUJPUUFjcFVlVkx2dUY4aE9ZbVVBakpjYmw4VlJWbHNOUGZGSktWLV8tODk2ek1BSk1IR1dKSTFNeVhzYzdDZ1lncnFPMXFSNHh1OTc2ZkQ1TDF6ZjZGWTd0VFVuS3R3cktaQmoycWx0TVZuWncwNDVHYVN6ZkJzbTRpZU43OXNR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRdkwxREs0elI5X3JUZjIyQUdQWEN6MU9QbUFpWUZWQUVXUTJvSG15ZUYzTDg5ZzlkTjhQMWkxMmR4Vk5DdlRpV2I2MDNDQWZFcUlJN0E3dDRDNWtPd01vQ3FGNU1yOUtxeUJfRW9DZVlSOHVLbjZr?oc=5"
       },
       {
-        "titel": "Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000",
-        "quelle": "Businesskorea",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GaDY3bmV1ZENLdDk4RktIZV9meDVta3ZVVVBLb1M4bEF6bEgwUjNDLXlWcFlqWFlqbjhRd0RyZXhJZEZ1R3AwTGltaElreUZaS0U4V3RBUUphNUlWMHNvVURzQ1oyTzI2a1hMS0NZV2J3REs1?oc=5"
-      },
-      {
-        "titel": "Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook",
-        "quelle": "조선일보",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3BSRVdVeDdXNFR4LUdXaDdDaVJ0REtnZUg1LTNsVkxIS0JfQzFoc0toN2stUWh5dE1MQzBPaEE3cDM1R2JUa0YyaXFTVERkYm9EcDZtWWV1WDFwN2N0ZzJ3UFE4d3NVS3p6VjBuUWhtWTNzblVsTllhdjF6Z1RjZFBYazFyU1FmTGw1MjZ3?oc=5"
-      },
-      {
-        "titel": "Michael Saylor says bitcoin competes in savings market, not payments, rebuts critics",
-        "quelle": "디지털투데이",
+        "titel": "Schlechtester November seit 2018: Drei Dinge, die man diese Woche über Bitcoin wissen sollte",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUllGRnlwOGhncmI1anM2T3VRMm5ZYmtwUWppVkhjZERVbnNrOUpKNWhtN0c0MDRPY0tNZjBxMDg5VjBPbFJnQzlZbndSNUt6NmRKRUlUbFpfLWcxTm1PWU41V29sUXlYUXM4YTlOaHJvY1k1WmZ5WmZibjFvTTFFTC13Uzd5R3VGUHhGMUFuUnVYSHMwYkRXLTNSWWRVS0tCVHpMNlpLNVU3V1BnS050dEowUUx2ZDU1VnZoa0syTjQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51VGhJV0NzcEo1U3p4UWcyd3RpMzE5QldwNk1vRjR4WUZiRmY5b25RNmxkcjNLUHNfM3lhbUpWM2xvb2MtYXNNZ2Zlb0FlUFZjSlNsUE53TUpqLWRXaWhfR3lZR3FSQW1faE5DcENVWQ?oc=5"
+      },
+      {
+        "titel": "Worst November since 2018: Three things to know in Bitcoin this week",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXR3U1lURlZ0VkJGOHdHUDNrZ1JxUUItOHZaSHRGdkFaMXpWVEdyU2hyWG5fcXY4UVVzaUpoaGpTM2NHX0pzREhyRjlJU0p3ek1nRTNVREVSNEhvdHQxR0J2X3hTTE0yYm00WVZacFVod2s1TU0xUkJDMDJUb0Npa1NNbzJ0MDFva1lSQUUtekdkbXBzUnJSQ1VJY2M1MVBpNE5wVlVHY0p4MEpZRGFVS0JpbV9mV0NsU2tzSkVCeVhxb2FYYWVqbE16WQ?oc=5"
       }
     ]
   },

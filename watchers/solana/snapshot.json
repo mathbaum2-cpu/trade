@@ -2,76 +2,76 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-11-30T01:42:00+00:00",
-  "price": 64.89,
+  "timestamp": "2026-11-30T10:42:43+00:00",
+  "price": 65.6,
   "currency": "EUR",
-  "summary": "Solana steht bei 64,89 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,12 % und über 7 Tage gestiegen um 1,15 %. Der Kurs liegt 77,28 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 23 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,12 %)",
+  "summary": "Solana steht bei 65,60 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,71 % und über 7 Tage gefallen um 1,63 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 77,03 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 35 Meldungen, eher positiv. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +3,71 %)",
   "changes_pct": {
-    "15 Min": -2.1562123039806886,
-    "1 Std": -2.1562123039806886,
-    "24 Std": 1.11831,
-    "7 Tage": 1.145
+    "15 Min": 1.0941593465865214,
+    "1 Std": 1.0941593465865214,
+    "24 Std": 3.71111,
+    "7 Tage": -1.629
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2038339294,
-    "market_cap": 38453542221,
+    "volume_24h": 2005534581,
+    "market_cap": 38869915079,
     "market_cap_rank": 7,
-    "high_24h": 66.58,
-    "low_24h": 63.42,
-    "change_1h_pct": 0.1015,
-    "change_24h_pct": 1.11831,
-    "change_7d_pct": 1.145,
-    "change_30d_pct": -25.805,
+    "high_24h": 66.63,
+    "low_24h": 63.64,
+    "change_1h_pct": -0.552,
+    "change_24h_pct": 3.71111,
+    "change_7d_pct": -1.629,
+    "change_30d_pct": -25.2762,
     "ath": 285.6,
-    "ath_change_pct": -77.27813
+    "ath_change_pct": -77.0313
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 23,
-    "positiv": 1,
-    "negativ": 1,
-    "neutral": 21,
-    "tendenz": "gemischt",
+    "anzahl": 35,
+    "positiv": 4,
+    "negativ": 2,
+    "neutral": 29,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "schwerer Schaden": 1,
-      "Regulierung": 2
+      "Regulierung": 6,
+      "schwerer Schaden": 1
     },
     "personen": {
-      "Anatoly Yakovenko (Solana)": 5
+      "Anatoly Yakovenko (Solana)": 4
     },
     "schlagzeilen": [
       {
-        "titel": "Jake Wujastyk: Bitcoin and Solana weekly closes diverge for first time since September",
-        "quelle": "Traders Union",
+        "titel": "DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?",
+        "quelle": "Cryptonews",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0EyVmd5Mllkam9JRTZnVldDcktwSG5wbkg3YW11NmdkMnhjUjdIMERxdThMTnlQanJSMkI0YWF6RUhJMU5BeWMxdERmcGhBSXVSVnBRZEg3T3QxZUtUaEJ1VnNsMVl0SE5RMkpJZnpzaFhwX2Y2TUNUd0hueTZGNktEeWNUUlc4TTdvczdFTnE4ZWRV?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQODJHNjRENnYwMHB1bDRGMEVOZkdBMlI2MXpFaWsxZWhYczB6aXZtZWtRQkVXSlh1S0k3VkZUM25Sb3hCVWtjLVpqX2VJTkFOZURoLW1zYWNkTkJycmJxcjJNdXptZHhacjdORkNldnp4clhzeXBIVFNCSUV5cm12RFBHMA?oc=5"
       },
       {
-        "titel": "Could Solana’s Market Value Pass XRP’s by 2030?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Solana’s DeFi TVL in stablecoins and tokenized assets grows 48.7x to $2.27 billion",
+        "quelle": "Crypto Briefing",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0NBZ1ByclFRVnNsMzZKVHlyZHdpN05YQk9DVEd0SmVvUElQYk1BOVl0UGlKN2xqQ24wTzBLWnpCS2NTa2QzY1ZiYm5vOFdMbFRjM0JaTmljTk9rX2dGUnNZQjhIQ09TTlVtcnU3S3ZoQ0RKaUVCSkRGcWNnVmgxMXpxTEktemJObGh2NmVoY1JxY2RJLTg2SzFqV1E1WVluSnlrM0xB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQZFpydEh4VkstTzg4ajJ2R2Z4SFgycVlFZWNaUVU1elMxU1hFYVNNRjhULVZQai01QkdWYzRWX3dReDM0QVpoN1BhdklXOFpHVnJQeGVDMXhjSFNiVnlNRURvenN6cU9XTDg0b2lITEdvZWlscmM1V1Z3ZXA?oc=5"
       },
       {
-        "titel": "Can AI really hack crypto? Yakovenko reveals Solana's secret weapon",
-        "quelle": "Cointribune",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW9HUnh6cHdWWTg0VXFBN09VMDVHRlBRcGdKVGRXRF9PWGh2QVEycnI0Ql9yVkNWLWF5b3NkM3V4bG40Vl9ZS1BFdzhxbDk5S3Z4VGk2dG9jUnp3WERmTnNpRDYtRXFPUWR1ZmNzd0ZERTNObzB0MmczWFFCek9Pcm5Nc2JoWXR6QXljOTZJeFgzeGY5WXdn?oc=5"
+        "titel": "Solana Says Weekly Stablecoin Transfers Doubled From a Year Ago to 114 Million",
+        "quelle": "bloomingbit",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04SEFmZTd2c3p3UHNwZkNXQ0I1ZG5MamFmMm1uVVluYWY5Vi1aRjhUS3pCLWpXUEJQTHd0RmZnTzAxakZNSVJwNjlNRmRnamtuaUtYTQ?oc=5"
       },
       {
-        "titel": "Solana unter Druck durch schwache ETF-Nachfrage: Können höhere Zuflüsse den Preisausblick verbessern?",
-        "quelle": "Traders Union",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1ZTZF8xQjVueWNCY0ZQUk8ybE9hSHgzTDh4bjB4SEpiVnVaNlhpTUZHMUFBaU5WeVFVb3d4Slgzb3lmNndJeW94Xzh5R1NxTkhoRDZuVzlOMVVOQnAwT2tfOXN5ei1yVHhTejRzclF3N1dobVR5VzA4dktHZmw5emcybjZBUVN3bjhfbl8tejhQVVJKbG0wcEpkZkRiUQ?oc=5"
+        "titel": "Solana weekly stablecoin transfers climb 97% as monthly senders hit 8.3M",
+        "quelle": "Crypto News",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV19KenZlaUxLTExraFJnNHVMZi1ZQkhONWl6WnVXcGkwWVY2WGVWVjJBdnpneGNDc0VmVWZwTnpsdXdPcHctUHpieEkySTBFSlZTVk44eDJkeDIwRjlHMktWa0xlSDBrODZ2QWVmTzdJd1ZiSEdNX0tidUZTNVpxLWk4Nms3dEp1QWNpMUZweUFTQzNQUmtR?oc=5"
       },
       {
-        "titel": "Solana faces risk from weak ETF demand; will higher flows strengthen price outlook?",
-        "quelle": "Traders Union",
+        "titel": "Solana co-founder reveals all 16 Rust versions of Percolator suffered security failures within 24 hours",
+        "quelle": "Crypto News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDVNRVhaUm5KZndfV3lBNW9xM3NvSVpGb0U1N1l0ZGtVWHo4S21VU1VmU1lBcmh4LUFyU3dtWVlvRGI5cS1BMHh1ZTJ4RzJGalZIWHNIbi1pNXhIRDdjSXMzTUlwSHFLV2ZwQ0tGMThKMXBfT0Q3WkV3MW5NbFI3Z3laelhmUFgyMzZYVjBhcV92RTJ4YW5ZaGVn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelV6V0RrWkZCeTBIcHpadDdFWlcxeEtZS0FmWWEyX2I2WTJUNk1kcHhkTFVydDlBRjd1UmpzSGJOZHQxSkstQTZjdzljTTNNM0xaSThDdmhLVEtLbXh4ZVhydnJlb2oteFJZUVdaWWhBbEpnd2lLODhPWnVOdURwaGc0TU1ZQQ?oc=5"
       }
     ]
   },
