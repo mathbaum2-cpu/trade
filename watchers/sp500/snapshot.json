@@ -2,76 +2,79 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-11-30T10:42:43+00:00",
-  "price": 7297.49,
+  "timestamp": "2026-11-30T23:47:30+00:00",
+  "price": 7344.73,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 180 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +1,60 %)",
+  "summary": "Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,65 %, über einen Monat gefallen um 2,61 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,80 %. In den Medien gab es in den letzten 24 Stunden 207 Meldungen, eher positiv. Besonders im Gespräch: Jensen Huang und Donald Trump. Achtung: S&P 500 ist in 15 Min um 0,65 % gestiegen (Grenze: 0,5 %).",
+  "trend": "📈 aufwärts (24 Std: +0,65 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": null,
+    "15 Min": 0.647345868236884,
+    "1 Std": 0.647345868236884,
+    "24 Std": 0.647345868236884,
     "7 Tage": null
   },
   "market_open": false,
   "factors": {
-    "volume_day": 1715427000,
-    "volume_avg_1mo": 5631963333.333333,
-    "day_high": 7304.1,
-    "day_low": 7211.46,
+    "volume_day": 4565890000,
+    "volume_avg_1mo": 5461244736.842105,
+    "day_high": 7372.7,
+    "day_low": 7304.94,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 1.5970170083845114,
-    "change_5d_pct": 1.6954125244112352,
-    "change_1mo_pct": -5.765639652928491,
+    "change_day_pct": 0.6473426357253009,
+    "change_5d_pct": 6.28531609197229,
+    "change_1mo_pct": -2.6078699563807572,
     "market_open": false
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 0,65 % gestiegen (Grenze: 0,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 180,
-    "positiv": 39,
-    "negativ": 19,
-    "neutral": 122,
+    "anzahl": 207,
+    "positiv": 56,
+    "negativ": 18,
+    "neutral": 133,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 8,
-      "schwerer Schaden": 1
+      "schwerer Schaden": 2
     },
     "personen": {
+      "Jensen Huang (Nvidia)": 5,
       "Donald Trump": 4,
-      "Jensen Huang (Nvidia)": 4
+      "Elon Musk": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Korea’s top financial groups move to double stock market rescue fund",
-        "quelle": "Korea JoongAng Daily",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0czdVA3cjF2RVBKYTlxSVBaWXFYNkQ4VC1ITng3SVZCOHBWUWdGa1hLWENncl9YQndjODBmVXpUQTVELTNtRE8xNWZ6TW1SLVdkRDlwQlpmWmw2eHYzT0FIbm1aRFo5SjEzZ1B2T2x1a1ZVeXFJbVpNRnpPUG5qMEZvdmEtbThrelNBbHZRRzhzNzJaVXV2RFNRb2w0MWdrU3JaRWJ6ckRJMkttSjh4MTJhZW54LWM2azFoRw?oc=5"
-      },
-      {
-        "titel": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground — SNDK, TSLA, SPCX i",
-        "quelle": "Benzinga",
+        "titel": "The S&P 500 Rally Faces a Major Test at 7,350",
+        "quelle": "Mott Capital Management",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0ZwV0UwRzFCbzcydEZ6LU5FeFJKYVJ6MjNSRng4MHZPb3owUU1xeW1tdTBrdFRtVUE3bU1hVzRCRF94UUNCUjZCYjQwVkVfSmtwRDFhMWpJTjVvRER4blFrWEZRamFPSy1YR0NYclhYVl9CN3RIczd6LTF0dndaSmJzUHNyVWFvRkRfYzNjZy1jTDN5NVpBZS15TmowWFFaU0t5c1BhdGtSSnFicWc1alh4cTdIbldNZFZHakJ4amF2a2xNQ2tZemhxZWhjal9WTW9DSk56VEh6NDlGOFg1YVp5czkzd3dxckNDdGJmTUozX28?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTZxNGFYZE9mS01odXhEY2NPSVhSaEtuWVU0UTVOVjlDZzFQRmxfcnlwbUVSNTZ6TG9EUUEtQXQzUlk3Wmx0OU1YVWMtWUxpSWIwM3dISXdxd21QUDdzVEZmUWkyNmN0NDA1SzdfRF9mclA5WXlIX1lmVkZDNEs2bG9LOC0?oc=5"
       },
       {
-        "titel": "Prediction: Dec. 1 Will Be a Massive Day for the Stock Market",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFA5Zk5YNDJyQ1NEQ0U2Zm5mODdFRk9kdzBUTzJ2MnRFd0pRN2tnMS0xS1RnTVZVX3ZSNHJOMnh2Q1pHQTJpbWNxZ3JWTnJsclVqeGszXzlzWHh2ZF9Ycl8zY3M3TnZRVkNPd3FjN1YzMEVwWnJUa041ZDM3MVNTMGpUbUVmYjFfNVBoUzdwbE96X1MwbU5nLWozYWY1a2lnVTZJNQ?oc=5"
+        "titel": "Nasdaq Leads Another Day Of Gains As Stock Market Faces Another Key Test",
+        "quelle": "Investor's Business Daily",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa3V5ejdMbHJ0RDFNbThDMXJzcTZmOWpvNGIxekg2OGNrbkNrTzdoMTdabjQ5ZzVrMHBVejFNM0JUM0FTOV8zNEE1RmpDTEFxakZrV0lxVHpudkR4UGUwNDBuUmp1YVRhcXFXbjJueDJNdDRvU1ZsSmNST0FjeGdVTFhWRWxkTEZteEo4QXdQZUVlYXFKT0txNkgtY3pkTEdqcUg0RWhOY3ViMWY3b0ctbkV5bXQ?oc=5"
       },
       {
-        "titel": "Top Wall Street Forecasters Revamp Ooma Expectations Ahead Of Q3 Earnings",
-        "quelle": "Benzinga",
+        "titel": "Tesla And SpaceX: The Most Expensive Dream In Wall Street History (NASDAQ:TSLA)",
+        "quelle": "Seeking Alpha",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMFlPaWhLaFBGcTNDWTR3STExYVdvdGJUTVRKWl94MmQ3aG5ZTE43alcxLW02YUt6V2VOZWZfNXZJSW5yQUYyMFdUbXh6eW81VTEwTy1Ga2dBWXNEMVYyTzZ3c2F2ZlZmcS1PVDBJVHA3OEg3clA4QVVqQ0lUVlk3UDJodElmdlBzaU5jcGxpRVpmX1M2djJpemprd0VxakJCZWdFajlBelBWSy1fZ0hZUDY2aUhtRVNjRjREcVJoQzJmTEM1TnJRVHVFYXFBQXVWOXd0d09LelZHSXJnOFp0VWp2NUE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xmMzNiS1QwWDA4SnNocEYtMEozTFgwYTVjY0Z6Ny1IcnoxVFVyT3paUmdvaS1PS2RaUTdWNkhfbGlVSXVvZzZHZHAxckpmUC1TdTNnbi1IMFJERmgxSU16QUozWWdIU29TcUxkQzUwZXlFd09wcDc0SUdNUXEtNGVFcVBaODR3ZkpWdl85ODdfS2FKTGNxNXgxbl81SjNZVE9NSlZPRjY?oc=5"
       },
       {
-        "titel": "(CG) Stock Market Analysis (CG:CA)",
-        "quelle": "Stock Traders Daily",
+        "titel": "Wall Street’s Biggest Index Labels Are Getting A Tech Rewrite",
+        "quelle": "Finimize",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOF93azhrWnVMajcwSEQyWVpTdlk0b1pFdFF4a2huRXEwZHRSelRoNW01ekVCTFV3Nkt2RmpoQndFU08tWlVaV3gxd1UxU2NKZnFIYlVER29QTjkwcDdoZDY0SWt2QmNSOFBVT0lpajZMaG9YelhjZ0pEam5qQi13cnUzdUgtU0gzalE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmdJUU1qOVpPOFVJYVBnSlhzeUYxNEozaVdfcUdsTl9OZEpqbDlhVFJNSmZYSzB2WlVkdUFpTWZnNWxwWXh4RFpJaWNCWk1sbVd0TzdCbDhkY3pKRWZLeHAzZWJYVWw0Uk9XWm1EM1F0cmFJNG5pNjBXeG14Tnp3YXI2SjZhR19aUjJzTmItUWxMNkk?oc=5"
+      },
+      {
+        "titel": "US economic growth hits 4.3% in Q3: Wall Street forecasts 2.1-2.4% in 2027",
+        "quelle": "Beinsure",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVAxNklYMWNqV3BYODhIRkJyQmdtVEtIZ3hGQTZic2U3c2hUV3RIM3U5cFVVRm41X1RZaHdZRXdzbm1JbElxQnhhY2J5aF93bWdkLXYwekcwdGpXa0dWbWEyZUcwWTJybE1qa3hEZUQ2b0VveGQtYUE0V01PTVBRSzkyejlDQQ?oc=5"
       }
     ]
   },

@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **30.11.2026 11:42 Uhr** (deutsche Zeit)
+Stand: **01.12.2026 00:47 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 54.676,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,59 % und über 7 Tage gefallen um 3,62 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 49,22 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 242 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 54.763,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,12 % und über 7 Tage gefallen um 3,26 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 49,13 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 274 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 54.676,00 €
+## Aktueller Kurs: 54.763,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +2,59 %)
-- **Letzte 24 Std:** Hoch 55.838,00 € · Tief 53.633,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,12 %)
+- **Letzte 24 Std:** Hoch 55.636,00 € · Tief 53.149,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,00 % |
-| 1 Std | 🔴 ▼ -0,00 % |
-| 24 Std | 🟢 ▲ +2,59 % |
-| 7 Tage | 🔴 ▼ -3,62 % |
+| 15 Min | 🟢 ▲ +0,16 % |
+| 1 Std | 🟢 ▲ +0,16 % |
+| 24 Std | 🔴 ▼ -1,12 % |
+| 7 Tage | 🔴 ▼ -3,26 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 23,5 Mrd. €
-- **Volumen ist** etwas höher als üblich (+29,45 % ggü. Schnitt der letzten Tage)
+- **Handelsvolumen 24 Std:** 28,6 Mrd. €
+- **Volumen ist** deutlich höher als üblich (+48,75 % ggü. Schnitt der letzten Tage)
 - **Marktwert:** 1,1 Bio. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -49,22 % davon entfernt
-- **30 Tage:** 🔴 ▼ -23,37 %
+- **Allzeithoch:** 107.662,00 € – aktuell -49,13 % davon entfernt
+- **30 Tage:** 🔴 ▼ -23,66 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
-- **Meldungen 24 Std:** 242 (33 positiv, 55 negativ) – eher negativ
-- **Kategorien:** Regulierung (25), schwerer Schaden (13)
-- **Wichtige Personen:** Michael Saylor (Strategy) (12), Brian Armstrong (Coinbase) (3), Donald Trump (2), Elon Musk (2), Changpeng Zhao (Binance) (1), Jensen Huang (Nvidia) (1)
-  - ⚪ [Is Bitcoin Nearing the Bottom? Binance Founder CZ Makes a Striking Statement After $60,000!](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPM3ZVb0pkRGFtTDBDWlNhSkk4V0pDck5pNW9jbHhFcDFuaTZ6QkhpYy1GTEs1eGhCUU1oSGtNWFFDckprZWNGdEo3RGFwVUhjUlhKUUM4UFY?oc=5) – _Cryptonews.net_
-  - 🟢 [Bitcoin unter 60.000 Dollar: Mehr als die Hälfte unter dem Rekordhoch](https://news.google.com/rss/articles/CBMioAFBVV95cUxONDhlaHd2eU13MnliRzBCRFFUdFVCbmY4QVJBMWItbkV5Q1ItOUdLVUNEVENZZ21kdEl4Zm4xdDl1N1NhWFEwbFdyMnFxNHJGSmQ1c1docEJvR0hSV2puWGZka1NLbzloa0ZUbUV6QUo0M3kwMHhkcFlfamV0cUZuYTJxem9waW45dURNUnN6S2V1S09teEo0Tl9MVDk5VEt4?oc=5) – _AktienCheck.de_
-  - ⚪ [Can Bitcoin Bridges Work Without a Custodian?](https://news.google.com/rss/articles/CBMid0FVX3lxTFBRdkwxREs0elI5X3JUZjIyQUdQWEN6MU9QbUFpWUZWQUVXUTJvSG15ZUYzTDg5ZzlkTjhQMWkxMmR4Vk5DdlRpV2I2MDNDQWZFcUlJN0E3dDRDNWtPd01vQ3FGNU1yOUtxeUJfRW9DZVlSOHVLbjZr?oc=5) – _Securities.io_
+- **Meldungen 24 Std:** 274 (34 positiv, 57 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (14), Regulierung (22)
+- **Wichtige Personen:** Donald Trump (14), Michael Saylor (Strategy) (14), Elon Musk (4), Brian Armstrong (Coinbase) (3), Changpeng Zhao (Binance) (1), Jensen Huang (Nvidia) (1)
+  - ⚪ [Trump Media Borrows Against Bitcoin to Retire 2028 Notes](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5) – _The Defiant_
+  - ⚪ [Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features](https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3BZOHhiaGFOclZHUkhjekp3cVBsaVJGcWIzakdHX2R6a0ZSYXl4RlVWdXhUZEtnVnJIMlJMcG9wMXREZkNObXdoUmJmVmlPcWJHd3FtbUpPMEh1SnJsNnBXdUNXRWI5ZE50cjJTUGRlUUJVblVlWnNpT2JBejRyVHotT2xqcU84SHc?oc=5) – _Decrypt_
+  - ⚪ [Bitcoin Ends Worst Month in Four Years -- WSJ](https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1l4Znc3OVo1UjIzdG5yQUlGSS1GQkJiRl9DZjVzNzBaWkw3RUNqYUg0ZEdYRmRZMGRtYkFtbmNMekE0eG5VWGdYS3ZDcXR4ZW5FaDdqQ21WWHo2UnRBRmFCeWgtUkd2Q1BqVl8yMTlNUlZmZE8tYWVGcVRhSElISHVJcVAycGRXVHU1ckR2aw?oc=5) – _Moomoo_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

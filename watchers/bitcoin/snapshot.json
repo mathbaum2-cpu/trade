@@ -2,81 +2,81 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-11-30T10:42:43+00:00",
-  "price": 54676.0,
+  "timestamp": "2026-11-30T23:47:30+00:00",
+  "price": 54763.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 54.676,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,59 % und über 7 Tage gefallen um 3,62 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 49,22 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 242 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,59 %)",
+  "summary": "Bitcoin steht bei 54.763,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,12 % und über 7 Tage gefallen um 3,26 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 49,13 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 274 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,12 %)",
   "changes_pct": {
-    "15 Min": -0.003657778265481547,
-    "1 Std": -0.003657778265481547,
-    "24 Std": 2.58988,
-    "7 Tage": -3.6224
+    "15 Min": 0.1591191747750384,
+    "1 Std": 0.1591191747750384,
+    "24 Std": -1.1176916687732474,
+    "7 Tage": -3.2595
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 23465623316,
-    "market_cap": 1099963671222,
+    "volume_24h": 28551527234,
+    "market_cap": 1101831308924,
     "market_cap_rank": 1,
-    "high_24h": 55838,
-    "low_24h": 53633,
-    "change_1h_pct": -0.5092,
-    "change_24h_pct": 2.58988,
-    "change_7d_pct": -3.6224,
-    "change_30d_pct": -23.3703,
+    "high_24h": 55636,
+    "low_24h": 53149,
+    "change_1h_pct": 0.6191,
+    "change_24h_pct": -0.01752,
+    "change_7d_pct": -3.2595,
+    "change_30d_pct": -23.6556,
     "ath": 107662,
-    "ath_change_pct": -49.21515
+    "ath_change_pct": -49.13373
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 242,
-    "positiv": 33,
-    "negativ": 55,
-    "neutral": 154,
+    "anzahl": 274,
+    "positiv": 34,
+    "negativ": 57,
+    "neutral": 183,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 25,
-      "schwerer Schaden": 13
+      "schwerer Schaden": 14,
+      "Regulierung": 22
     },
     "personen": {
-      "Michael Saylor (Strategy)": 12,
+      "Donald Trump": 14,
+      "Michael Saylor (Strategy)": 14,
+      "Elon Musk": 4,
       "Brian Armstrong (Coinbase)": 3,
-      "Donald Trump": 2,
-      "Elon Musk": 2,
       "Changpeng Zhao (Binance)": 1,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Is Bitcoin Nearing the Bottom? Binance Founder CZ Makes a Striking Statement After $60,000!",
-        "quelle": "Cryptonews.net",
+        "titel": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes",
+        "quelle": "The Defiant",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPM3ZVb0pkRGFtTDBDWlNhSkk4V0pDck5pNW9jbHhFcDFuaTZ6QkhpYy1GTEs1eGhCUU1oSGtNWFFDckprZWNGdEo3RGFwVUhjUlhKUUM4UFY?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5"
       },
       {
-        "titel": "Bitcoin unter 60.000 Dollar: Mehr als die Hälfte unter dem Rekordhoch",
-        "quelle": "AktienCheck.de",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDhlaHd2eU13MnliRzBCRFFUdFVCbmY4QVJBMWItbkV5Q1ItOUdLVUNEVENZZ21kdEl4Zm4xdDl1N1NhWFEwbFdyMnFxNHJGSmQ1c1docEJvR0hSV2puWGZka1NLbzloa0ZUbUV6QUo0M3kwMHhkcFlfamV0cUZuYTJxem9waW45dURNUnN6S2V1S09teEo0Tl9MVDk5VEt4?oc=5"
+        "titel": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+        "quelle": "Decrypt",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3BZOHhiaGFOclZHUkhjekp3cVBsaVJGcWIzakdHX2R6a0ZSYXl4RlVWdXhUZEtnVnJIMlJMcG9wMXREZkNObXdoUmJmVmlPcWJHd3FtbUpPMEh1SnJsNnBXdUNXRWI5ZE50cjJTUGRlUUJVblVlWnNpT2JBejRyVHotT2xqcU84SHc?oc=5"
       },
       {
-        "titel": "Can Bitcoin Bridges Work Without a Custodian?",
-        "quelle": "Securities.io",
+        "titel": "Bitcoin Ends Worst Month in Four Years -- WSJ",
+        "quelle": "Moomoo",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRdkwxREs0elI5X3JUZjIyQUdQWEN6MU9QbUFpWUZWQUVXUTJvSG15ZUYzTDg5ZzlkTjhQMWkxMmR4Vk5DdlRpV2I2MDNDQWZFcUlJN0E3dDRDNWtPd01vQ3FGNU1yOUtxeUJfRW9DZVlSOHVLbjZr?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1l4Znc3OVo1UjIzdG5yQUlGSS1GQkJiRl9DZjVzNzBaWkw3RUNqYUg0ZEdYRmRZMGRtYkFtbmNMekE0eG5VWGdYS3ZDcXR4ZW5FaDdqQ21WWHo2UnRBRmFCeWgtUkd2Q1BqVl8yMTlNUlZmZE8tYWVGcVRhSElISHVJcVAycGRXVHU1ckR2aw?oc=5"
       },
       {
-        "titel": "Schlechtester November seit 2018: Drei Dinge, die man diese Woche über Bitcoin wissen sollte",
-        "quelle": "TradingView",
+        "titel": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51VGhJV0NzcEo1U3p4UWcyd3RpMzE5QldwNk1vRjR4WUZiRmY5b25RNmxkcjNLUHNfM3lhbUpWM2xvb2MtYXNNZ2Zlb0FlUFZjSlNsUE53TUpqLWRXaWhfR3lZR3FSQW1faE5DcENVWQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM29hYTRhMDNEMVpIRjA0ekZTSmNKUE5Sd01sdmR2QWJKWGo5el94alNnaThWU0ktVDR4dnlKQy1LZjNOSnIzOFBCMUdiYzRnYkM1eTFsd3ZoRG52RWNKZXU1X1RkV0NqVTk1dHZraXN1em85WFRPdTN1eEdIa3d5V1ZOSXhRVjlSRU5DVmhsRk9RWG43ckVQV2owYmZWY1J2dE9mb0lDZ1lFMGVKTmNoRnF4U3JRdWt4NlZFTl9keE8?oc=5"
       },
       {
-        "titel": "Worst November since 2018: Three things to know in Bitcoin this week",
-        "quelle": "TradingView",
+        "titel": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger",
+        "quelle": "Forbes",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXR3U1lURlZ0VkJGOHdHUDNrZ1JxUUItOHZaSHRGdkFaMXpWVEdyU2hyWG5fcXY4UVVzaUpoaGpTM2NHX0pzREhyRjlJU0p3ek1nRTNVREVSNEhvdHQxR0J2X3hTTE0yYm00WVZacFVod2s1TU0xUkJDMDJUb0Npa1NNbzJ0MDFva1lSQUUtekdkbXBzUnJSQ1VJY2M1MVBpNE5wVlVHY0p4MEpZRGFVS0JpbV9mV0NsU2tzSkVCeVhxb2FYYWVqbE16WQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPemFUc19FMTFDQWJDakhCQ0RnaVVvREZCdGVxdC1sNnpxNnVVak8tNDI2ZWZGbXlVc0JKVTF6N0RRd1l2UWx1ci1tbFRTUDk5cDEyeHNQTDBEY0tUcUtNbW93Q1hJVjhxMWktZmgzY0FJQXlFaFpOZkZKVDVlWTRucXlUWnc3amFYT1BVUEdBQVB5di1jeGFQeXJtdFhMQzN6RTVZcVdCLXA4aHdGUkp5RWU1QTF2S3MtVnJ6Nk5jaHJncEhZdzFpUEpSSGZ5TDl3Ml9GREpTWHpyVGNQR3BQRVluMWlZVzlS?oc=5"
       }
     ]
   },
