@@ -2,82 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-11-29T19:14:50+00:00",
-  "price": 55382.0,
+  "timestamp": "2026-11-30T01:42:00+00:00",
+  "price": 54678.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 55.382,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,26 % und über 7 Tage gefallen um 0,29 %. Der Kurs liegt 48,56 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 115 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (11 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,26 %)",
+  "summary": "Bitcoin steht bei 54.678,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,24 % und über 7 Tage gefallen um 1,70 %. Der Kurs liegt 49,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 148 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,24 %)",
   "changes_pct": {
-    "15 Min": 0.009029019267927119,
-    "1 Std": null,
-    "24 Std": 2.26133,
-    "7 Tage": -0.2908
+    "15 Min": -1.2711711386371023,
+    "1 Std": -1.2711711386371023,
+    "24 Std": 1.24183,
+    "7 Tage": -1.7031
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 16877628106,
-    "market_cap": 1114114754618,
+    "volume_24h": 21880317723,
+    "market_cap": 1100168746155,
     "market_cap_rank": 1,
-    "high_24h": 55650,
-    "low_24h": 53318,
-    "change_1h_pct": 0.9345,
-    "change_24h_pct": 2.26133,
-    "change_7d_pct": -0.2908,
-    "change_30d_pct": -21.4229,
+    "high_24h": 55802,
+    "low_24h": 53463,
+    "change_1h_pct": 0.2579,
+    "change_24h_pct": 1.24183,
+    "change_7d_pct": -1.7031,
+    "change_30d_pct": -22.1868,
     "ath": 107662,
-    "ath_change_pct": -48.55884
+    "ath_change_pct": -49.21333
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 115,
-    "positiv": 12,
-    "negativ": 24,
-    "neutral": 79,
+    "anzahl": 148,
+    "positiv": 14,
+    "negativ": 32,
+    "neutral": 102,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 10,
+      "Regulierung": 15,
       "schwerer Schaden": 6
     },
     "personen": {
-      "Donald Trump": 5,
-      "Michael Saylor (Strategy)": 2
+      "Michael Saylor (Strategy)": 7,
+      "Brian Armstrong (Coinbase)": 3
     },
     "schlagzeilen": [
       {
-        "titel": "BTC price range on Nov 29, 2026 at 3pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Bitcoin: Twenty One Capital kauft trotz ETF-Abflüssen",
+        "quelle": "Börse Express",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjkxV3hWZ3lha01ldEM5dWpPalQ0ZWhVTjJVYzBzaTdVVEFSbC1vR1diTGVPUEtQQXV0dURPZXhtMVVETGxULURyRC14SE03ZThGV3E5cVRuWmQ2MjZ3Ry1EaDUzYzZUY3RGRDZsYUZwd3NUbXc0Q1ZYTEwyTXlnamR6R1BYMjVmdHhpcHE3a25rc1N3M28xaXU5WTZaTU1rU0J5QXF6Q1NxU1ROTzY4MXhtalNiQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG1NTFBua1dNSzBoLWpxTjZfUkpmUy03bm9KaFZUMng0c3RVOURoMnVaN082ekotbmo0LXBsMDI2aVY2WUVPcWJQYk5Bdk8zWmpTWVM0ZEw4N0J3UnZJeG5QeWFLLWN3VUpfcUJQY3pvVzRVbGU0d1JaSmpENGVKSlhNbko4ZVYwa2pFSVBSc2UtMFhqbHM0YUNfZW5pLW1kS0NadTdPWF8?oc=5"
       },
       {
-        "titel": "Strategy Faces $1.6B MSCI Sell-Off as Saylor Teases Bitcoin Buy",
-        "quelle": "Coinpedia",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUpuQkswcWx4T21NRjRQUzRLdmVGRzdZZ0JsWnVlU0tjSW5BQVJLVGlBaE1fNk9IenV6TWpOZXY1ZG9PWEZiTV9LWThTQlNubTZHWjg5QlJmNDBENmYyNnBsZ01oWGtsSmh0ZlFnUmFnMXRvOFVMMk10M2tVeTJtLWdVWUhRZElCQzdtd210a3VyaG430gGaAUFVX3lxTE8zaG5rdGlOUE1YSVctNi1oT0poM09sTXhyUEs1WWw5dE1lMzFuZ0h3aUJPQThSdmZMWVJqTUVYelQ5U0ZhVGRqMXRMSDUxMkFOdUNSVEtkVFI4TU5EWE05V1NhZGJhZTlydkFIUm5YVW5fNjBaYW5LNmRlT01RMTRUQWdsYXVpZGNjY2hsOTJCYlljZXFxWG9hVEE?oc=5"
-      },
-      {
-        "titel": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - ABC News",
-        "quelle": "ABC News - Breaking News, Latest News and Videos",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG51TUNTWGRKcXVLWTlLeC1seHVQV2ZDdWtIY2hOZldIQTBNQ1RPanl6VnNaNXhXWWxsbzFYT09RRFF2NmRQNnh1ZTdyRTlKQ0tEeE15UmxfSG1fUk1ITmJCOFFYMDJySFBrdVRTMGRyakNiNXlsS0IyN0hRVkdHd01GOG9vU1RSZ0N1Y0pGNkd1S25JbnlUV0txdXdnWmFkUTdXOEJIa9IBrAFBVV95cUxNYVZ3YXFYbnRaMlJKWEE5MFk1OWVURmlDTjZHOXIwTTA4VHlvVnZOd2lHT2pUTFhkWDFpSGF3M211dEhXc1lydjdSLTRURDJqRjRRd0MxYWQwU0RzVS03UW5KUmJrM2ZQN1EwMk5pTUNwNk5QS3drUUNjNU1aeGFzSHFUSHJNVDZEZnpUUFhrY0JSUGtuOFpucVpNcEVnMHZZaGFFdUthUWYzcTNZ?oc=5"
-      },
-      {
-        "titel": "U.S. spot Bitcoin ETFs post record monthly outflows as tokenized asset push advances",
+        "titel": "Brian Armstrong: Bitcoin case remains strong as money printing and deficits persist",
         "quelle": "Traders Union",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmxucnRNWG1lQVg5c051eVFHVHRiNm9icUNKU1ZaeEZoS2FBcEI5b3VUUVZDS0VSdjBFNWs1MzlBS0tuTERtM0FiRDdmT2VkbVhLVklMRkY5Z3M0ZDBYVDQtdzQtQmF4X0VKZExOWGh2X3VEdjlJTUd4ZDRlMHViV1NQMFk0OV9mYjFIa3h5SVZ6Wk4tM1pJ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObzQ0NlJ2UUJPUUFjcFVlVkx2dUY4aE9ZbVVBakpjYmw4VlJWbHNOUGZGSktWLV8tODk2ek1BSk1IR1dKSTFNeVhzYzdDZ1lncnFPMXFSNHh1OTc2ZkQ1TDF6ZjZGWTd0VFVuS3R3cktaQmoycWx0TVZuWncwNDVHYVN6ZkJzbTRpZU43OXNR?oc=5"
       },
       {
-        "titel": "Michael Saylor Signals Potential New Strategy Bitcoin Purchase as Holdings Reach 851,305 BTC",
-        "quelle": "Hokanews",
+        "titel": "Bitcoin ETFs Suffer Record $5.78 Billion Outflows as BTC Falls Below $60,000",
+        "quelle": "Businesskorea",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GaDY3bmV1ZENLdDk4RktIZV9meDVta3ZVVVBLb1M4bEF6bEgwUjNDLXlWcFlqWFlqbjhRd0RyZXhJZEZ1R3AwTGltaElreUZaS0U4V3RBUUphNUlWMHNvVURzQ1oyTzI2a1hMS0NZV2J3REs1?oc=5"
+      },
+      {
+        "titel": "Gold and Bitcoin Plummet as Rate Hike Fears Cloud Market Outlook",
+        "quelle": "조선일보",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3BSRVdVeDdXNFR4LUdXaDdDaVJ0REtnZUg1LTNsVkxIS0JfQzFoc0toN2stUWh5dE1MQzBPaEE3cDM1R2JUa0YyaXFTVERkYm9EcDZtWWV1WDFwN2N0ZzJ3UFE4d3NVS3p6VjBuUWhtWTNzblVsTllhdjF6Z1RjZFBYazFyU1FmTGw1MjZ3?oc=5"
+      },
+      {
+        "titel": "Michael Saylor says bitcoin competes in savings market, not payments, rebuts critics",
+        "quelle": "디지털투데이",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GWGg0VUx4TWFoZUYyX3NoQmRzdks5RHp1VnVvdWRvNGVIYS1RYXhxLVFsbTZybXdnVWFUMzNncE1obHhONzU3ajEtQ2I0ZWhsLXBRZ1ZRc3M5RlQ2TWVQbktqR2tXQl81NFp0WGdKQnZiUW1uQnl4cGpnYXNJSzg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUllGRnlwOGhncmI1anM2T3VRMm5ZYmtwUWppVkhjZERVbnNrOUpKNWhtN0c0MDRPY0tNZjBxMDg5VjBPbFJnQzlZbndSNUt6NmRKRUlUbFpfLWcxTm1PWU41V29sUXlYUXM4YTlOaHJvY1k1WmZ5WmZibjFvTTFFTC13Uzd5R3VGUHhGMUFuUnVYSHMwYkRXLTNSWWRVS0tCVHpMNlpLNVU3V1BnS050dEowUUx2ZDU1VnZoa0syTjQ?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 11,
+    "wert": 19,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 11
   }

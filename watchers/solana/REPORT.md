@@ -1,40 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **29.11.2026 20:14 Uhr** (deutsche Zeit)
+Stand: **30.11.2026 02:42 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 66,32 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,14 % und über 7 Tage gestiegen um 3,16 %. Der Kurs liegt 76,78 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (11 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 64,89 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,12 % und über 7 Tage gestiegen um 1,15 %. Der Kurs liegt 77,28 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 23 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 66,32 €
+## Aktueller Kurs: 64,89 €
 
-- **Trend:** 📈 aufwärts (24 Std: +3,14 %)
-- **Letzte 24 Std:** Hoch 66,40 € · Tief 63,25 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,12 %)
+- **Letzte 24 Std:** Hoch 66,58 € · Tief 63,42 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,06 % |
-| 1 Std | – |
-| 24 Std | 🟢 ▲ +3,14 % |
-| 7 Tage | 🟢 ▲ +3,16 % |
+| 15 Min | 🔴 ▼ -2,16 % |
+| 1 Std | 🔴 ▼ -2,16 % |
+| 24 Std | 🟢 ▲ +1,12 % |
+| 7 Tage | 🟢 ▲ +1,15 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,7 Mrd. €
-- **Marktwert:** 39,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -76,78 % davon entfernt
-- **30 Tage:** 🔴 ▼ -23,12 %
+- **Handelsvolumen 24 Std:** 2,0 Mrd. €
+- **Marktwert:** 38,5 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -77,28 % davon entfernt
+- **30 Tage:** 🔴 ▼ -25,80 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 11/100 – extreme Angst
-- **Meldungen 24 Std:** 16 (0 positiv, 0 negativ) – gemischt
-- **Wichtige Personen:** Anatoly Yakovenko (Solana) (4)
-  - ⚪ [Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wTkc2dFRHZWpqbWM1UkNvTnpCN0dDcXJjUjRTdllVNWVxZU1KS3R3Wm5TMHFDT0kwOXp1ZExqWUlIWXlZRk9hcGFuTjRSbFU1MEZpcnFSVmU4QQ?oc=5) – _Cryptonews.net_
-  - ⚪ [Solana's Yakovenko Says AI Can Mimic Identities but Not Forge Cryptographic Keys](https://news.google.com/rss/articles/CBMidkFVX3lxTE84UlBhekZfZ2VsaEFIM0ZjQ05QRmtIclRHUy1xN3A5NWt5dGk1SHp6bGVkN05iaDAtYUtnZExkejd4VzBHdkdDOG92ZlltX1g4bExxeWdRdHJIdXpGcmh0eEhwaWM4aHVfN2k5U05qWTBCSXlXVGc?oc=5) – _BigGo Finance_
-  - ⚪ [Samsung Wallet Supports USDC on Solana and Sui](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjN0cndiZHNhbW1kaDRjWFpnRjM4TEx6S1NUS0lVcmpNRmxSR21pZFVyNE83Y0JGQUJEZ1pKY3dHS2dsRjl3cF9GQXNJRG1KR0ZLZHVjekJ1LWt1dDBaM3pYaWJKUDlDU0Jvbmhrb0RSYmRJUklnVl9hMTZ2dTAtMU01dDRIY2lqdS1MVXNMZW03MUNSSGVpWE1oYjQyejk4Zkd3bVh0cmRKZHhqU1E?oc=5) – _TradingView_
+- **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
+- **Meldungen 24 Std:** 23 (1 positiv, 1 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (1), Regulierung (2)
+- **Wichtige Personen:** Anatoly Yakovenko (Solana) (5)
+  - ⚪ [Jake Wujastyk: Bitcoin and Solana weekly closes diverge for first time since September](https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0EyVmd5Mllkam9JRTZnVldDcktwSG5wbkg3YW11NmdkMnhjUjdIMERxdThMTnlQanJSMkI0YWF6RUhJMU5BeWMxdERmcGhBSXVSVnBRZEg3T3QxZUtUaEJ1VnNsMVl0SE5RMkpJZnpzaFhwX2Y2TUNUd0hueTZGNktEeWNUUlc4TTdvczdFTnE4ZWRV?oc=5) – _Traders Union_
+  - ⚪ [Could Solana’s Market Value Pass XRP’s by 2030?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0NBZ1ByclFRVnNsMzZKVHlyZHdpN05YQk9DVEd0SmVvUElQYk1BOVl0UGlKN2xqQ24wTzBLWnpCS2NTa2QzY1ZiYm5vOFdMbFRjM0JaTmljTk9rX2dGUnNZQjhIQ09TTlVtcnU3S3ZoQ0RKaUVCSkRGcWNnVmgxMXpxTEktemJObGh2NmVoY1JxY2RJLTg2SzFqV1E1WVluSnlrM0xB?oc=5) – _24/7 Wall St._
+  - 🔴 [Can AI really hack crypto? Yakovenko reveals Solana's secret weapon](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW9HUnh6cHdWWTg0VXFBN09VMDVHRlBRcGdKVGRXRF9PWGh2QVEycnI0Ql9yVkNWLWF5b3NkM3V4bG40Vl9ZS1BFdzhxbDk5S3Z4VGk2dG9jUnp3WERmTnNpRDYtRXFPUWR1ZmNzd0ZERTNObzB0MmczWFFCek9Pcm5Nc2JoWXR6QXljOTZJeFgzeGY5WXdn?oc=5) – _Cointribune_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

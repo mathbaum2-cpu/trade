@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-11-29T19:14:50+00:00",
+  "timestamp": "2026-11-30T01:42:00+00:00",
   "price": 7297.49,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 89 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,60 %, über einen Monat gefallen um 5,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 114 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
   "trend": "📈 aufwärts (24 Std: +1,60 %)",
   "changes_pct": {
     "15 Min": 0.0,
-    "1 Std": null,
+    "1 Std": 0.0,
     "24 Std": null,
     "7 Tage": null
   },
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 89,
-    "positiv": 14,
-    "negativ": 14,
-    "neutral": 61,
-    "tendenz": "gemischt",
+    "anzahl": 114,
+    "positiv": 23,
+    "negativ": 13,
+    "neutral": 78,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 5,
-      "schwerer Schaden": 1
+      "Regulierung": 7
     },
     "personen": {
-      "Donald Trump": 6,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 3,
+      "Jensen Huang (Nvidia)": 2,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "S&P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold?",
-        "quelle": "Benzinga",
+        "titel": "'I Have Not Felt This Gut Punched Since 2008,' Says 'Big Short' Investor Steve Eisman. He Wants Nvidia's Board to Resign for Rehiring Jensen Huang and Says 60% of the S&P 500 Now Rides on One Trade",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFRQTHBwcG1RMHQwd0VtTWd3bFJEZHlYTmNsVXFrTWlaQWkwNW82ZjZ1S080RGhUYXlzN2tnemluNm9WTEJnaXhya0NtS2psVnVNQUNXa3NNM25acDEtLWh5NjVyRE1TLTFNRm0wMEJlem15NlAtMVhwVHNjeW1sVktOd1RPdy1EQzZEbVZWTTNma09UOHV4eDhYQmxCc2FaczN0b3VENTNIbmdqTmEwOGtRYlptM2Y0NjBn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPOXRodkZWYTNLX2lGaU5JNHpMV21UcVdOTXR1T2xCUTNtR3lZWUk1bEVpWG9hYmMtVGR0RDREdUtfSkMxMFBsMDlrMjZEb0xENkhwaUx5d1A2czZhUVFyTEJEWjdqcnVtOGExNVdVdjU3dWtsNThkVG01cVB2bXdzek0wLWNZZEJ0Tl9ObGYzYXdpLWViYjN3N2ZKRkNUbnVKTnFRTlQxeVNZcU15anNVQnVyOVdJMjQ2YUVpMFJVbkJ1YzA2c2hHMXI4cWhIVTNRWlN2dDYyd2RVZTF5TENIb29WWlY0b2VOck10RHVIZHBMY2YyQm5BeWhEN1NBRDNGSEI0cV94N1dmQ1NEMzFHRFZOR2ZPeTR1YmhiUWFtS2pFeXZKSHZQVXByMUtXeTdYS0wzVmV3NXB5d0NlYWZlVTJ1OWltWmo3S1BrRUtjaUI?oc=5"
       },
       {
-        "titel": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
-        "quelle": "Crypto Briefing",
+        "titel": "Guy Adami: Albert Einstein of Wall Street sees new market environment",
+        "quelle": "Traders Union",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWF4NUs5ZWFKUldXNWk3Zm10YmlEQ2c3bk4wRXV6S3RsNm1RTndTSUZjQmdvbjl0QUZTRjVFa2h0cFZqNlotTEpTZ3p0TFpYVHVWdUpVQWstUGxsVTc5V2NBeXRSTkdVS3hFd3VVdVpxM3lRZFN5RFcxek5kdzVSVFZB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFBPakthcTdOLU9IRTlTWkRKRUdtLUxrUlN4TFZ2Z1BKaGo0TFNaSGw2RlN0V19NdVN5RzBVRVZPWkVOMGJkQnF6UGMxT0xkMTZBNDlhWlk0akNFOExwTG4yMmdGV1JXbXFRYTNwMU8zSW5PcE1NRDQza0VFT05memVoUUx2VmM0Qk1yeXBTQWJsdw?oc=5"
       },
       {
-        "titel": "ASX set to rise as Wall Street bounces higher",
-        "quelle": "شبكة تواصل الإخبارية",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15OFQ0SWlBekRoZExBNkxuLUdhaGQzcHVIaWxPWDktY3JDVjRyUllzMzRnX1YtWVZJS2wxUnY2djZjdG0yaVNlOGMyUXg4ZXVRd1M4?oc=5"
+        "titel": "China puts state cash behind battered stock market",
+        "quelle": "IntelliNews",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR2VBN0JPUWpjN09HazlNS3hiZkd6M1R5MmJDemIwcS1UZlpDMzFaNEh6c29Kb3BGalp6WWVrY3Y3V1hjSlc4N0Z3a19aZFdRdWN5VnA2ZFBSaXlxV2RjUEZDYlJVNDRvMlhlbllERUN3TVMxelJKaXB4Z3BrNHpPb2ZHbTR4MUk2RkdCT0c2ZWdhQi1HdU5WTTV2YjhnVk0?oc=5"
       },
       {
-        "titel": "ASX set to rise as AI trade comes alive on Wall Street",
-        "quelle": "SMH.com.au",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGJDaml1OWtrZXFCUUhHaXFudkNuQU1HNUlXMVhqNTFWZ1FsblJQSUh5bXMzQXQ0SlFQR25UZmx2eF9ybDU0S2sxbllEZ0NNYlV1YmhUMFFwWmt5SFNLZV9aTF8wT2haNnl5dXJIbldTRGl1bmhfMzQzMnVtd1hWNWltTFplbmtNdWlKa1R1TmZ5U0NTeDk4d2w0ZGplcnd5ZktSTV84X0xhUQ?oc=5"
+        "titel": "What is China’s ’national team’ and can it stop the stock market slide? By Reuters",
+        "quelle": "Investing.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWmtTUlF2T0szMTFPRkFHeVk1bVdndzVqaFZZb2o1RHAwdEFyLVZaQUNScVZDZ3dPbGdxTzNIcThkZlBPeFZRUVhuRlZKdEpPV1JvNnlwbkVMOHFiamdBdW03V1ZnTVl1MTZBUXloRGNLZGxBN0NzRzBXSDN5UjNTSDBWU29KTGdQeUJaTlVJWXBqNm10Qmh5Q25jdk5MbmxHN3Rka0gxdTFDVkdueUl6dE9pUnZpZHNBbzVr?oc=5"
       },
       {
-        "titel": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next",
-        "quelle": "BigGo Finance",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5"
+        "titel": "What is China's 'national team' and can it stop the stock market slide?",
+        "quelle": "The Lufkin Daily News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMURwbFkzSnJtS3dqVktBY2Y3a1dUWUNDTTFubERVZnhvYWtuUFJvX2VSMEJETzItczJxYklqSjF1QmRHaDBlQ3NhVWk1a0YyZ2VOMW5DNVVIUE9HUm1SUkpvTk00NXdDV2lGRzlRa2ZBMDBCM0ZpS2JFaHF4NmtvR0ZSc21GbERobTVvOUcycElIUUE5WFM1Z3JhdEVVeGIxek02czRzOUlPLVFsdDYxVURVdmpDOXM0MmJLY0FFS0ZmYk8taE81LTNtdTBIcVhIYmswOHlLaUV0VjdKRURVSy0tSTloMmVBaVU5OE9rTTZZN3kzZk16MVU5NA?oc=5"
       }
     ]
   },
