@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **01.12.2026 00:47 Uhr** (deutsche Zeit)
+Stand: **01.12.2026 13:25 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,65 %, über einen Monat gefallen um 2,61 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,80 %. In den Medien gab es in den letzten 24 Stunden 207 Meldungen, eher positiv. Besonders im Gespräch: Jensen Huang und Donald Trump. Achtung: S&P 500 ist in 15 Min um 0,65 % gestiegen (Grenze: 0,5 %).
+Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,65 %, über einen Monat gefallen um 2,61 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,80 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, eher positiv. Besonders im Gespräch: Jensen Huang und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.344,73 Pkt
 
@@ -16,8 +16,8 @@ Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,65 % |
-| 1 Std | 🟢 ▲ +0,65 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🟢 ▲ +0,65 % |
 | 7 Tage | – |
 
@@ -32,17 +32,17 @@ Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 207 (56 positiv, 18 negativ) – eher positiv
-- **Kategorien:** Regulierung (8), schwerer Schaden (2)
-- **Wichtige Personen:** Jensen Huang (Nvidia) (5), Donald Trump (4), Elon Musk (2)
-  - 🟢 [The S&P 500 Rally Faces a Major Test at 7,350](https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTZxNGFYZE9mS01odXhEY2NPSVhSaEtuWVU0UTVOVjlDZzFQRmxfcnlwbUVSNTZ6TG9EUUEtQXQzUlk3Wmx0OU1YVWMtWUxpSWIwM3dISXdxd21QUDdzVEZmUWkyNmN0NDA1SzdfRF9mclA5WXlIX1lmVkZDNEs2bG9LOC0?oc=5) – _Mott Capital Management_
-  - 🟢 [Nasdaq Leads Another Day Of Gains As Stock Market Faces Another Key Test](https://news.google.com/rss/articles/CBMitAFBVV95cUxPa3V5ejdMbHJ0RDFNbThDMXJzcTZmOWpvNGIxekg2OGNrbkNrTzdoMTdabjQ5ZzVrMHBVejFNM0JUM0FTOV8zNEE1RmpDTEFxakZrV0lxVHpudkR4UGUwNDBuUmp1YVRhcXFXbjJueDJNdDRvU1ZsSmNST0FjeGdVTFhWRWxkTEZteEo4QXdQZUVlYXFKT0txNkgtY3pkTEdqcUg0RWhOY3ViMWY3b0ctbkV5bXQ?oc=5) – _Investor's Business Daily_
-  - ⚪ [Tesla And SpaceX: The Most Expensive Dream In Wall Street History (NASDAQ:TSLA)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xmMzNiS1QwWDA4SnNocEYtMEozTFgwYTVjY0Z6Ny1IcnoxVFVyT3paUmdvaS1PS2RaUTdWNkhfbGlVSXVvZzZHZHAxckpmUC1TdTNnbi1IMFJERmgxSU16QUozWWdIU29TcUxkQzUwZXlFd09wcDc0SUdNUXEtNGVFcVBaODR3ZkpWdl85ODdfS2FKTGNxNXgxbl81SjNZVE9NSlZPRjY?oc=5) – _Seeking Alpha_
+- **Meldungen 24 Std:** 182 (57 positiv, 21 negativ) – eher positiv
+- **Kategorien:** schwerer Schaden (4), Regulierung (13)
+- **Wichtige Personen:** Jensen Huang (Nvidia) (3), Elon Musk (3), Donald Trump (2)
+  - 🔴 [The S&P 500 has fallen in two Decembers in a row. A third would make history.](https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ2tDS3FpVlB1SUhFM0xtUk9fTmltVGJWRXNLcE5mU0lyZ0hYaDhYMVUwcVR0REM2NXR3QzhRSFJZY2pFNVk2M0RtazFZWDJtcXpUVHZIX3ZJODJETTJaQlVrRzQwZTdmeGNkUjMyX2cyRUZCdUVhNzBUMllobF9oaUtna3lHZC1scG12bGZ3WG95UjVmdHhpVEU3M1g2Z3k2OURNa3ZjRUU1SjhrLVE0cnFBc3BaVHlFeGc?oc=5) – _MarketWatch_
+  - ⚪ [D-Wave Quantum Shed Nearly 70% This Year: 280% Returns Await Those Who Get in Now According to This Wall Street Pro](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYVZuSllLWWxyTllsS2pqRW5KYk9DUnVEUHM5bkZJSWJFZmVYal9VTFFnVkpZUkU5OWU3SzZJS29LQmFMOWotcEJHRzBfNnRoNHAzQzc4YXA4MXRHeU5UT1A1MmpuRHpyRm4xcEVwUFJWWnhuMV85SG80TkxmR3FiUXJFRXBQNTVfdzdmLXgzSmhhTVRWM0x5WXlINmE0dHUzWm5tX2puQ2NjVVUwTG9kc01RQWpDYlN6cTFYSjRwR0xhb3JSWUNXWlRTek1WdkNwbm5nNzZra2ZwS21NYzJZd045T2lHRkJ5RjJtRA?oc=5) – _24/7 Wall St._
+  - ⚪ [Wall Street loses ground for third straight month as AI trade unravels](https://news.google.com/rss/articles/CBMingFBVV95cUxNMXV4MHBWeFJ4Q0xLOF93TVRyeFk0cE51VmRmZFpIVVk3NHFkQks3b042TF9YRzBuVXQ4ek44ZFN2d0hQSl9CZzVTUWJRZWRvcTRXQVpUc1VvN3I0NldFTlZMTzBCQnlJQzlYT3J6b2V5S21rUkNRTzdXa1AtVzd6Qi1ZQ1Q5MnpnNXJHSi00WUtWMWZiUTFjQWk4d2ZnZw?oc=5) – _Ruston Daily Leader_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ S&P 500 ist in 15 Min um 0,65 % gestiegen (Grenze: 0,5 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 0,5 %, 1 Std: 1,0 %, 24 Std: 2,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen

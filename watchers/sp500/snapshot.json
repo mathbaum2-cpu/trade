@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-11-30T23:47:30+00:00",
+  "timestamp": "2026-12-01T12:25:35+00:00",
   "price": 7344.73,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,65 %, über einen Monat gefallen um 2,61 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,80 %. In den Medien gab es in den letzten 24 Stunden 207 Meldungen, eher positiv. Besonders im Gespräch: Jensen Huang und Donald Trump. Achtung: S&P 500 ist in 15 Min um 0,65 % gestiegen (Grenze: 0,5 %).",
+  "summary": "Der S&P 500 steht bei 7.345 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,65 %, über einen Monat gefallen um 2,61 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,80 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, eher positiv. Besonders im Gespräch: Jensen Huang und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "📈 aufwärts (24 Std: +0,65 %)",
   "changes_pct": {
-    "15 Min": 0.647345868236884,
-    "1 Std": 0.647345868236884,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": 0.647345868236884,
     "7 Tage": null
   },
@@ -26,55 +26,53 @@
     "change_1mo_pct": -2.6078699563807572,
     "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 0,65 % gestiegen (Grenze: 0,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 207,
-    "positiv": 56,
-    "negativ": 18,
-    "neutral": 133,
+    "anzahl": 182,
+    "positiv": 57,
+    "negativ": 21,
+    "neutral": 104,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 8,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 4,
+      "Regulierung": 13
     },
     "personen": {
-      "Jensen Huang (Nvidia)": 5,
-      "Donald Trump": 4,
-      "Elon Musk": 2
+      "Jensen Huang (Nvidia)": 3,
+      "Elon Musk": 3,
+      "Donald Trump": 2
     },
     "schlagzeilen": [
       {
-        "titel": "The S&P 500 Rally Faces a Major Test at 7,350",
-        "quelle": "Mott Capital Management",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTZxNGFYZE9mS01odXhEY2NPSVhSaEtuWVU0UTVOVjlDZzFQRmxfcnlwbUVSNTZ6TG9EUUEtQXQzUlk3Wmx0OU1YVWMtWUxpSWIwM3dISXdxd21QUDdzVEZmUWkyNmN0NDA1SzdfRF9mclA5WXlIX1lmVkZDNEs2bG9LOC0?oc=5"
+        "titel": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
+        "quelle": "MarketWatch",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ2tDS3FpVlB1SUhFM0xtUk9fTmltVGJWRXNLcE5mU0lyZ0hYaDhYMVUwcVR0REM2NXR3QzhRSFJZY2pFNVk2M0RtazFZWDJtcXpUVHZIX3ZJODJETTJaQlVrRzQwZTdmeGNkUjMyX2cyRUZCdUVhNzBUMllobF9oaUtna3lHZC1scG12bGZ3WG95UjVmdHhpVEU3M1g2Z3k2OURNa3ZjRUU1SjhrLVE0cnFBc3BaVHlFeGc?oc=5"
       },
       {
-        "titel": "Nasdaq Leads Another Day Of Gains As Stock Market Faces Another Key Test",
-        "quelle": "Investor's Business Daily",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa3V5ejdMbHJ0RDFNbThDMXJzcTZmOWpvNGIxekg2OGNrbkNrTzdoMTdabjQ5ZzVrMHBVejFNM0JUM0FTOV8zNEE1RmpDTEFxakZrV0lxVHpudkR4UGUwNDBuUmp1YVRhcXFXbjJueDJNdDRvU1ZsSmNST0FjeGdVTFhWRWxkTEZteEo4QXdQZUVlYXFKT0txNkgtY3pkTEdqcUg0RWhOY3ViMWY3b0ctbkV5bXQ?oc=5"
-      },
-      {
-        "titel": "Tesla And SpaceX: The Most Expensive Dream In Wall Street History (NASDAQ:TSLA)",
-        "quelle": "Seeking Alpha",
+        "titel": "D-Wave Quantum Shed Nearly 70% This Year: 280% Returns Await Those Who Get in Now According to This Wall Street Pro",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2xmMzNiS1QwWDA4SnNocEYtMEozTFgwYTVjY0Z6Ny1IcnoxVFVyT3paUmdvaS1PS2RaUTdWNkhfbGlVSXVvZzZHZHAxckpmUC1TdTNnbi1IMFJERmgxSU16QUozWWdIU29TcUxkQzUwZXlFd09wcDc0SUdNUXEtNGVFcVBaODR3ZkpWdl85ODdfS2FKTGNxNXgxbl81SjNZVE9NSlZPRjY?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYVZuSllLWWxyTllsS2pqRW5KYk9DUnVEUHM5bkZJSWJFZmVYal9VTFFnVkpZUkU5OWU3SzZJS29LQmFMOWotcEJHRzBfNnRoNHAzQzc4YXA4MXRHeU5UT1A1MmpuRHpyRm4xcEVwUFJWWnhuMV85SG80TkxmR3FiUXJFRXBQNTVfdzdmLXgzSmhhTVRWM0x5WXlINmE0dHUzWm5tX2puQ2NjVVUwTG9kc01RQWpDYlN6cTFYSjRwR0xhb3JSWUNXWlRTek1WdkNwbm5nNzZra2ZwS21NYzJZd045T2lHRkJ5RjJtRA?oc=5"
       },
       {
-        "titel": "Wall Street’s Biggest Index Labels Are Getting A Tech Rewrite",
-        "quelle": "Finimize",
+        "titel": "Wall Street loses ground for third straight month as AI trade unravels",
+        "quelle": "Ruston Daily Leader",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmdJUU1qOVpPOFVJYVBnSlhzeUYxNEozaVdfcUdsTl9OZEpqbDlhVFJNSmZYSzB2WlVkdUFpTWZnNWxwWXh4RFpJaWNCWk1sbVd0TzdCbDhkY3pKRWZLeHAzZWJYVWw0Uk9XWm1EM1F0cmFJNG5pNjBXeG14Tnp3YXI2SjZhR19aUjJzTmItUWxMNkk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXV4MHBWeFJ4Q0xLOF93TVRyeFk0cE51VmRmZFpIVVk3NHFkQks3b042TF9YRzBuVXQ4ek44ZFN2d0hQSl9CZzVTUWJRZWRvcTRXQVpUc1VvN3I0NldFTlZMTzBCQnlJQzlYT3J6b2V5S21rUkNRTzdXa1AtVzd6Qi1ZQ1Q5MnpnNXJHSi00WUtWMWZiUTFjQWk4d2ZnZw?oc=5"
       },
       {
-        "titel": "US economic growth hits 4.3% in Q3: Wall Street forecasts 2.1-2.4% in 2027",
-        "quelle": "Beinsure",
+        "titel": "S&P 500 Valuation Gauge Tops 41, a Level Seen Only Four Times Since 2000",
+        "quelle": "BigGo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVAxNklYMWNqV3BYODhIRkJyQmdtVEtIZ3hGQTZic2U3c2hUV3RIM3U5cFVVRm41X1RZaHdZRXdzbm1JbElxQnhhY2J5aF93bWdkLXYwekcwdGpXa0dWbWEyZUcwWTJybE1qa3hEZUQ2b0VveGQtYUE0V01PTVBRSzkyejlDQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VTZ6M1FueGhERDNpUlYzelRKWjFBdmVRdEZRRkFMWWlsc1VMMVEySXJpb2p1YzBFYVJ2NENfM2d5UXVtVlUzSWlDWXA2VFM2a2hwV2dxbUtra2hZV29kQzJfYk03RDFtNHN3Z1dhQ094a2FaNVE?oc=5"
+      },
+      {
+        "titel": "CappThesis’ Frank Cappelleri on key levels for the S&P 500, tech and Nvidia",
+        "quelle": "CNBC",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTk1oLWFQYkRGT3Q3TFlEXzFJaGduUElBTjlKVnZVakRxZUpUWVZ1NlVCM21FY2xTSzIzTUJsWWF0V1lBdUNQV0ZEcVYwWXhXNEhSbmdiSFFPRjF5ZE1wVGFEUnNQRy1DRUZHanRfTksyN1F3MzhsVjg3dk5xRC1CYnVDaUtSVnd4Tm12QWE3Vk5vcDNSblN6czctWkZ1U21ybWxDRnl2ZHdhUDJUSW84eW9CRjVRdw?oc=5"
       }
     ]
   },

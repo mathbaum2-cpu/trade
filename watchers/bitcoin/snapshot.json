@@ -2,86 +2,86 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-11-30T23:47:30+00:00",
-  "price": 54763.0,
+  "timestamp": "2026-12-01T12:25:35+00:00",
+  "price": 56063.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 54.763,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,12 % und über 7 Tage gefallen um 3,26 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 49,13 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 274 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,12 %)",
+  "summary": "Bitcoin steht bei 56.063,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,54 % und über 7 Tage gestiegen um 2,53 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 47,93 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 282 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 15 Min um 2,37 % gestiegen (Grenze: 1,5 %).",
+  "trend": "📈 aufwärts (24 Std: +2,54 %)",
   "changes_pct": {
-    "15 Min": 0.1591191747750384,
-    "1 Std": 0.1591191747750384,
-    "24 Std": -1.1176916687732474,
-    "7 Tage": -3.2595
+    "15 Min": 2.3738655661669377,
+    "1 Std": 2.3738655661669377,
+    "24 Std": 2.5367620162411297,
+    "7 Tage": 2.5254
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 28551527234,
-    "market_cap": 1101831308924,
+    "volume_24h": 32994549846,
+    "market_cap": 1127969759083,
     "market_cap_rank": 1,
-    "high_24h": 55636,
-    "low_24h": 53149,
-    "change_1h_pct": 0.6191,
-    "change_24h_pct": -0.01752,
-    "change_7d_pct": -3.2595,
-    "change_30d_pct": -23.6556,
+    "high_24h": 56265,
+    "low_24h": 53004,
+    "change_1h_pct": -0.0873,
+    "change_24h_pct": 3.20921,
+    "change_7d_pct": 2.5254,
+    "change_30d_pct": -21.5083,
     "ath": 107662,
-    "ath_change_pct": -49.13373
+    "ath_change_pct": -47.92674
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 2,37 % gestiegen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 274,
-    "positiv": 34,
-    "negativ": 57,
-    "neutral": 183,
-    "tendenz": "eher negativ",
+    "anzahl": 282,
+    "positiv": 36,
+    "negativ": 41,
+    "neutral": 205,
+    "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 14,
-      "Regulierung": 22
+      "Regulierung": 31,
+      "schwerer Schaden": 9
     },
     "personen": {
-      "Donald Trump": 14,
-      "Michael Saylor (Strategy)": 14,
-      "Elon Musk": 4,
-      "Brian Armstrong (Coinbase)": 3,
-      "Changpeng Zhao (Binance)": 1,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 41,
+      "Michael Saylor (Strategy)": 11,
+      "Elon Musk": 3,
+      "Brian Armstrong (Coinbase)": 3
     },
     "schlagzeilen": [
       {
-        "titel": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes",
-        "quelle": "The Defiant",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5"
+        "titel": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+        "quelle": "CoinDesk",
+        "stimmung": "positiv",
+        "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
       },
       {
-        "titel": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-        "quelle": "Decrypt",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3BZOHhiaGFOclZHUkhjekp3cVBsaVJGcWIzakdHX2R6a0ZSYXl4RlVWdXhUZEtnVnJIMlJMcG9wMXREZkNObXdoUmJmVmlPcWJHd3FtbUpPMEh1SnJsNnBXdUNXRWI5ZE50cjJTUGRlUUJVblVlWnNpT2JBejRyVHotT2xqcU84SHc?oc=5"
+        "titel": "Bitcoin forecast: Can $57,600 hold after November’s 22.9% slump?",
+        "quelle": "www.ig.com",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS012RkRfc3dweTVscE1SVFJQZWRiZTRvVEtfRGFBTXcxMDJ6ZEVQdWpwTVN4TEF6a0NsWGtpaFlaVVBJV3poVWQtQkhGOWpOVzhHOTJxdEJyQXdYcENFbUpQaHNwSU80VVl2bVJaMTMwbm9IR2JsTzduOWt0SWdHanBfQm5UeUlwMnA4MEZkXzdsZEdVZ0xqMkJ2WWhjd0U?oc=5"
       },
       {
-        "titel": "Bitcoin Ends Worst Month in Four Years -- WSJ",
-        "quelle": "Moomoo",
+        "titel": "Krypto-Haltefrist: CDU-Abgeordneter Florian Oest verteidigt Gleichbehandlung von Bitcoin und Gold",
+        "quelle": "Cryptonews.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1l4Znc3OVo1UjIzdG5yQUlGSS1GQkJiRl9DZjVzNzBaWkw3RUNqYUg0ZEdYRmRZMGRtYkFtbmNMekE0eG5VWGdYS3ZDcXR4ZW5FaDdqQ21WWHo2UnRBRmFCeWgtUkd2Q1BqVl8yMTlNUlZmZE8tYWVGcVRhSElISHVJcVAycGRXVHU1ckR2aw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zSmNYUC1Ebl9wQ0V6US1JZXVTeHdsLVJ2N0V1ZmxXUzJFbzNjdVljUW9KcnA2OFFEU182THFxUlAwVTdna3E3MG5haGRaWWNzMlFhV2otQnBVQQ?oc=5"
       },
       {
-        "titel": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?",
-        "quelle": "24/7 Wall St.",
+        "titel": "BTC price range on Dec 1, 2026 at 8am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM29hYTRhMDNEMVpIRjA0ekZTSmNKUE5Sd01sdmR2QWJKWGo5el94alNnaThWU0ktVDR4dnlKQy1LZjNOSnIzOFBCMUdiYzRnYkM1eTFsd3ZoRG52RWNKZXU1X1RkV0NqVTk1dHZraXN1em85WFRPdTN1eEdIa3d5V1ZOSXhRVjlSRU5DVmhsRk9RWG43ckVQV2owYmZWY1J2dE9mb0lDZ1lFMGVKTmNoRnF4U3JRdWt4NlZFTl9keE8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGJNeGhTMjBtMlhrU2F1S2pETlRnTTZEVlNhSDBpY2RJTUw1cjJXNnZPb3d4QWZFY0t3U20yS1hSaF81QklWLTY2dHRNajYteUNCN05tVWNheDIzSmdncnE0WHFaUXlGU1N5R24wUVk0eXRPS1IyeUVVR3FQbm1sd0EtcmZGOU9tY19namNiYmxJRldIQmdGbVpOQ1JDekVNWmZPRWpUTUJOR2tsVFRRWFl2M1A?oc=5"
       },
       {
-        "titel": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger",
-        "quelle": "Forbes",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPemFUc19FMTFDQWJDakhCQ0RnaVVvREZCdGVxdC1sNnpxNnVVak8tNDI2ZWZGbXlVc0JKVTF6N0RRd1l2UWx1ci1tbFRTUDk5cDEyeHNQTDBEY0tUcUtNbW93Q1hJVjhxMWktZmgzY0FJQXlFaFpOZkZKVDVlWTRucXlUWnc3amFYT1BVUEdBQVB5di1jeGFQeXJtdFhMQzN6RTVZcVdCLXA4aHdGUkp5RWU1QTF2S3MtVnJ6Nk5jaHJncEhZdzFpUEpSSGZ5TDl3Ml9GREpTWHpyVGNQR3BQRVluMWlZVzlS?oc=5"
+        "titel": "Bitcoin long liquidations wipe out more than 9% of open interest in 30 days",
+        "quelle": "Crypto Briefing",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbDFEOEd5clp3bTVYbC1lUFAyV1FXNVFzR3pfYkhNdUdnMjZfcjhNVjA3aGdNYU5xb0FoXzhBckJhOEJldURzNFVUUGlqRDZNQkxBVXl5NTJIbk5PZzJPT2tuTzBWUUcxRTJoc1ZvMnJpT1lXZ1VzYXlPZDBjcXRjUndrSQ?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 19,
+    "wert": 12,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 11
   }
