@@ -2,82 +2,81 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-01T12:25:35+00:00",
-  "price": 67.54,
+  "timestamp": "2026-12-02T11:19:27+00:00",
+  "price": 66.54,
   "currency": "EUR",
-  "summary": "Solana steht bei 67,54 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,96 % und über 7 Tage gestiegen um 4,66 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 76,35 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 13 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,96 %)",
+  "summary": "Solana steht bei 66,54 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,25 % und über 7 Tage gestiegen um 6,84 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 76,70 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,25 %)",
   "changes_pct": {
-    "15 Min": 1.2441912756708329,
-    "1 Std": 1.2441912756708329,
-    "24 Std": 2.95731707317075,
-    "7 Tage": 4.6581
+    "15 Min": -1.4806040864672787,
+    "1 Std": -1.4806040864672787,
+    "24 Std": -0.2548343576674974,
+    "7 Tage": 6.8372
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2325708409,
-    "market_cap": 40022898751,
+    "volume_24h": 2007314746,
+    "market_cap": 39433912230,
     "market_cap_rank": 7,
-    "high_24h": 67.69,
-    "low_24h": 64.33,
-    "change_1h_pct": -0.0002,
-    "change_24h_pct": 3.87021,
-    "change_7d_pct": 4.6581,
-    "change_30d_pct": -22.7567,
+    "high_24h": 68.12,
+    "low_24h": 66.23,
+    "change_1h_pct": -0.1117,
+    "change_24h_pct": -1.41953,
+    "change_7d_pct": 6.8372,
+    "change_30d_pct": -23.3916,
     "ath": 285.6,
-    "ath_change_pct": -76.35217
+    "ath_change_pct": -76.70235
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 13,
-    "positiv": 0,
-    "negativ": 0,
-    "neutral": 13,
-    "tendenz": "gemischt",
+    "anzahl": 11,
+    "positiv": 3,
+    "negativ": 1,
+    "neutral": 7,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 1
+      "Regulierung": 2
     },
     "personen": {
-      "Donald Trump": 2,
-      "Anatoly Yakovenko (Solana)": 1
+      "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments",
-        "quelle": "investingLive",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPV09Kc3hBV29Gb0xxc0hOaDFKcmx1OG5JVHpBaC0tdHFKcGNJSzZsalVORUkxS2VuZWFmeURScWNVMzdhbGtiWFlyRlRfQ1RmNzNlY3h6QldfaXFVemkxRi1TcEhIcWs3VFB2MmNwMURuV3BsejBJWVFlX2RDM2F4bWgzdVZYampORjMzanpCMl9LSHIyOGlPLXYzTjQ2c2NBem5td2Y0WW9uQjVuUDVVYVJuSXVla2VDbWl5QW82NHhOb2haVEE0anBFQWkxRHhENEp6TFRQUWZaNkdvajZQMA?oc=5"
-      },
-      {
-        "titel": "Solana leads blockchains in tokenized equities trading volume at $5.5B",
+        "titel": "GMTrade leads Solana perpetual DEXs with $14.64 billion in November volume",
         "quelle": "Crypto Briefing",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iUE9ab0x0ekVOaTIzX0NNSkRXeW9pbk9TcVE4OC1lYmx0amo0UW5WYzZTSnJETm9oeXZtYkhWTzBXQXRsTTBpNzVsa3Q0ekZDeHpEakF0QnRzblJTZm91U0ZZYXJJeHZkVHJYeHY5eVBDdkFyM1Q1R1pUbw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xVHhHV0pMblR4eXNxSlNuMnRtaE9zR0xnamhFd1BhU1FWQXhFZ1RUMlE2VTZOSTNVeTJobVUxdDVEenJFbmhBbE5MbURkZnF5bWhuWWxnZl9Xb1AyT1c4NVN4SllESW9Cc0NjMFRUeE1yYlhrNDNud250T3d3N0U?oc=5"
       },
       {
-        "titel": "Solana Validator Client Agave 4.5 Deprecates Six Account-Scanning Calls",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhlNGRqbTAydWRqdWh6MXhaNDFXUGlnUk5ZamY5WlZ2MHY2b3ByVmV4b0ZXV0tndXJ4dk0xd0gydFY3dk1UY05oc3plbTgxNDB4ekFMNUpCZkdaVlFFTlQ0RURITXZScWFZcF9iNklVMVRqRlVTLVRIQ3Y0NFFIdzhMbFAzT2s1UHotVWc0T0h3WGhzc2E1ajY3ZFRnYlJGVmZBWV9yYzQtRGdXaUFzWHJUS3RxbUVMdzN4amx3eW01LW9YZE41VXJvaGtCdFE?oc=5"
+        "titel": "Solana-Preis vom Dezember-Fluch bedroht: Könnte SOL unter $50 fallen?",
+        "quelle": "Cryptonews.net",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vNmtqYUdBblRxeFJIZC1JSHcwQ3ZsS1oyR3M4MUNuTHJTbVFnY1AyLXBsb0t4S2hDTzhCdUZmZWI0VzJGSjN3UlhCaXgwVldzbWpybmlmSmNOU01nNWkw?oc=5"
       },
       {
-        "titel": "Solana Kurs: 73 Dollar, ETF-Abflüsse im November bei 64,8 Millionen Dollar, nur 17 Prozent grüne Dezember – hält SOL die 65-Dollar-Marke?",
-        "quelle": "AktienCheck.de",
+        "titel": "Tokenised Stocks Reach Six Solana Apps Through One DFlow API",
+        "quelle": "FinanceX Magazine",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1VxQ1ozbHBkd0tZVGQ3aEprd3VoUEhvTmFoZTJ1U1c3dnBpTVR0dkJpRDNGM2hGN2o2aFl1dmtodkcxWmhlUVNDRTcyWmdOTXNBb1l1VXVSQXcza3haZGZ4LTBtOVRvRmdLbFh1SUF2UFllamZJc3UySlVZMFZEVHBhaExzeHJOX0hwcXRUZ1doNFdmaGYxZGNWdlJpWTBfWnBkRzM0RXZ5RjFVRGlJ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGRKdmJadkI5azgydlA4WDFxdGlWRVdjd0J4NFptRlBwNjA0ZTZnSDdkTEhSR1VQZVdNYmpIWjhIaUFwck1yMjlPeEppN2hkNHM0Y1cxZ3FNa0lUTnd2SHdOUEY4NDhfb0QwdzRock5LeHpxS1JRTE5SVndRTkN5eE9YY0xTdEVia3ZnbFY3TnBOWm9LUWdWSWRGU2U4SDA?oc=5"
       },
       {
-        "titel": "Solana Stablecoin Volume: From Meme Coins to $6T in Payments",
-        "quelle": "Coinpedia",
+        "titel": "Solana Holds Above $72 as Spot ETF Inflows Return, but December Track Record Weighs",
+        "quelle": "BigGo Finance",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KU3VhYVoxVlhwYTZza0s4Y29STWRWVl9sbFNMdk5kX1JkdU8yalpXUk51NVlieHkwMkpYamI0R0JSVm9kWm0xNngzYXV0b2Q5eWJub3B1eF82a3dwekMwN3pfemZBT0lreVVhR1hWSndGcV83SWc?oc=5"
+      },
+      {
+        "titel": "Cryptocurrencies Price Prediction: Cardano, Bitcoin & Solana – Asian Wrap 02 December",
+        "quelle": "FXStreet",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHFLWE1idFluV1pGaFowZ0p4VDN0d1F0a21RRnZSbDVuX2ZSZTAydktaMFBnbXBKd1ZNalYzMk9qZTlrcnVOcnFyZTlGWHNjc29sc1ptdXJLRVR2elJELTZwVzJVSVZtME1VX0E4MmFhd3NwN1B0SUoxcGlaUGlTU2NaYmV3TjFpcHh2a1ROQdIBlAFBVV95cUxPQWVFOUhxcXd0VlZtNHM0aVlYUjBydXBKelg0MG5hYW5mbGs0bENTSGQtcjFuXzFfYXdUV3I0UWJ2b2Y5Q1NBNndaeC1pTU5UZU9rVGtJcGxiSnZPbFRjbXhITWUyVkh4TW5GYk1rR29vQjMzeFVIM0FMMm81ZHIxR1ZyclRlelpfY2FyMkE0cFZPa3BR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1JEQzl3dTI2S3dPYTEzMEJ4Q0xFQzg2Xzhpd2Jka3RhQXNZeTBaWVRWMjBrUm9aSlFJY3BScG1sU2N1MThMb2ZLdmQ2ckhBZVFVQXFqVWZRTzM4M0RpVU9VcnRPTjFtTWxxNlBXNlhKeXFzVTMyenlIaDJ5M25DWDlSVDZRb1ZCN0hGbEotbENOZk1SZzNFN0FxaFdSNmdvRWR4NnNMTGJNYW8yTm1aMlZjekZkbUtGTGR2V2VCbzF6WXM0SUxUZVd5eVl2SFFCSzlhTlJ3?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 12,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 11
+    "vor_einer_woche": 13
   }
 }
