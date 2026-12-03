@@ -1,48 +1,48 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **02.12.2026 12:19 Uhr** (deutsche Zeit)
+Stand: **03.12.2026 14:39 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.404 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,81 %, über einen Monat gefallen um 1,82 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,95 %. In den Medien gab es in den letzten 24 Stunden 131 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 0,81 % gestiegen (Grenze: 0,5 %).
+Der S&P 500 steht bei 7.401 Punkten. Gegenüber dem Vortag ist er fast gleich geblieben, über einen Monat gefallen um 2,22 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,99 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.404,20 Pkt
+## Aktueller Kurs: 7.401,26 Pkt
 
-- **Trend:** 📈 aufwärts (24 Std: +0,81 %)
-- **Heute:** Hoch 7.417,36 Pkt · Tief 7.350,23 Pkt
+- **Trend:** ➡️ seitwärts (24 Std: -0,04 %)
+- **Heute:** Hoch 7.427,36 Pkt · Tief 7.381,75 Pkt
 - **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,81 % |
-| 1 Std | 🟢 ▲ +0,81 % |
-| 24 Std | 🟢 ▲ +0,81 % |
+| 15 Min | 🔴 ▼ -0,04 % |
+| 1 Std | 🔴 ▼ -0,04 % |
+| 24 Std | 🔴 ▼ -0,04 % |
 | 7 Tage | – |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 3,4 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-38,74 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 2,9 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-46,66 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🟢 ▲ +0,81 %
-- **5 Handelstage:** 🟢 ▲ +2,31 %
-- **1 Monat:** 🔴 ▼ -1,82 %
+- **Heute (ggü. Vortag):** 🔴 ▼ -0,04 %
+- **5 Handelstage:** 🟢 ▲ +2,78 %
+- **1 Monat:** 🔴 ▼ -2,22 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 131 (24 positiv, 19 negativ) – gemischt
-- **Kategorien:** Regulierung (11), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (20), Jensen Huang (Nvidia) (2)
-  - ⚪ [Trump-Zölle: „Der Begriff ist großartig“ – was sagen die Fakten zu 22 Billionen Dollar Investitionen, Section 301 und dem S&P 500?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1d6VXdQYnlHbUZxcXFCeEVMNFk5SVN3NTVoblJYWHl4YzlTNUhGOGNmOVBEZjl6aHpuTzU1SnR0MDY0andZZ1hvNTZDZkpHR1pHQlJkSDlnRjhQRDVFcHlqbm9mZVZCbHZ5SUd2ZGdkX0s3LWFndTZCT2pnY1RVLVdYSmRXZkVmYmd1aHVsT3E1UXlkUmlpM1FsWDVJV0ZFZzNQQ1Y1OGRqLW8?oc=5) – _AktienCheck.de_
-  - ⚪ [Trump family’s crypto empire lost $650M in paper value in recent days (DJT:NASDAQ)](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnZIcmwxb0xSNnVfa2NMdmFydTc0cWxpd25uejNHUm9aR29FMk9GSXhHVl9LeWxMcjNJejJOMDZvejBOWGRwSFlSUlVDR2RlN1FsaWMzZE1vZGRmQ1o2eHpERVk2bTF4WEpTSlZXNm54cHE4OW9mSHNJMEVJbWJNYkVPWHF0akoxczZhb2NkSjI1UF9lYnh5ek5PbDE4QjJRMHFPSnFQNWI?oc=5) – _Seeking Alpha_
-  - 🔴 [Could a tech sell-off leave most of the S&P 500 in the green?](https://news.google.com/rss/articles/CBMitgFBVV95cUxORERqTEE5ZDJYSzR6ZlE1RThscUFoUjM1RktiRWpldG5aNnJjak9UMXZwOTRveElrbG4tbk1mUFJPenZpXzVsYTE3Q21sR1RISENXYmtWNTA2TkVLcWhOYkM5Y1dKbmREdFVIX014N29pTlU4cU1rSnpfTHdBSTAybFBLYTV5SG84ZE05WEpTQUtldEMxMUhkWTNvZGcxbXhoaTByaUdxaXhMUi10UVRYNXZMeEE4QQ?oc=5) – _The Armchair Trader_
+- **Meldungen 24 Std:** 109 (9 positiv, 23 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (3), Regulierung (4)
+- **Wichtige Personen:** Donald Trump (7), Jensen Huang (Nvidia) (3)
+  - ⚪ [Stock Market Today: Live Dow, S&P 500 and Nasdaq, Biggest Movers and What's Driving Stocks](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tM3lGWmU3WkQ2M0RQNnJYVkpVU0U3cmFDdk90eXZxYmJvTDZKYXo1WWZuM0NYbWh4QVJqRFN2SUtsNjZSY1c1b0FNckx0dk9qTjJoaDVvTlJTZVJFTHV1VFNucw?oc=5) – _Around Prague_
+  - 🔴 [If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion](https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3p2d1Q3TEQwaVhnMTE5cllJTEVwMmdQSEdTQW5NT2NtaWQyY2hJak5CVGw3Q2tDT1ZOZjNmTzlSODFGcVYyNU1YdENBSEdWN2oxMGFGNndJYk5tam90ZmtncFltbTV1TDhVWEZBUGZXWjhSYjZZWTROWkxlejJ1Y0xHSk5kOVptSGFGd3Qtbzh0R3h4eklBTG1tQXFCZVFBT2pBR2ZqYWdBbDE3XzcyTE51UF9PdjJFV1BtVHRwdWhROWl5VWpKWXlCUTBBOGpnc3VqMzNJaGNpamVyaHpwbUdhZFFvZmlV?oc=5) – _The Motley Fool_
+  - 🔴 [Citi warns of a "tricky" road ahead for the S&P 500 in 2027](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMzNxNkc1dGU1Uk1mX29ZRTNGdnU1aDBJVWxDZkx5UDVGRlk2VkxzaTFKOFY2eVhscjlyZXBoOG4tZHQzbTQxcExFWHpqN0p1U2hrckJ6c3p3OU94aERzVFBIenVndU5HS2NnT250VV9iUkpoNE43YzQtZlpSX0ltZFcybFBwQWxHc2U0eEozU3RaSmN3WU12aDRBSWVuNmxrV0pTX2xLWVhJLU9JdTdwbHVTQQ?oc=5) – _Investing.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ S&P 500 ist in 15 Min um 0,81 % gestiegen (Grenze: 0,5 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 0,5 %, 1 Std: 1,0 %, 24 Std: 2,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
