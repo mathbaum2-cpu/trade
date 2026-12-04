@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **03.12.2026 14:39 Uhr** (deutsche Zeit)
+Stand: **04.12.2026 09:26 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.401 Punkten. Gegenüber dem Vortag ist er fast gleich geblieben, über einen Monat gefallen um 2,22 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,99 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.406 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,06 %, über einen Monat gefallen um 3,68 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,92 %. In den Medien gab es in den letzten 24 Stunden 179 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.401,26 Pkt
+## Aktueller Kurs: 7.405,98 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,04 %)
-- **Heute:** Hoch 7.427,36 Pkt · Tief 7.381,75 Pkt
+- **Trend:** ➡️ seitwärts (24 Std: +0,02 %)
+- **Heute:** Hoch 7.421,78 Pkt · Tief 7.345,47 Pkt
 - **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,04 % |
-| 1 Std | 🔴 ▼ -0,04 % |
-| 24 Std | 🔴 ▼ -0,04 % |
+| 15 Min | 🟢 ▲ +0,06 % |
+| 1 Std | 🟢 ▲ +0,06 % |
+| 24 Std | 🟢 ▲ +0,02 % |
 | 7 Tage | – |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 2,9 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-46,66 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 3,1 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-44,14 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🔴 ▼ -0,04 %
-- **5 Handelstage:** 🟢 ▲ +2,78 %
-- **1 Monat:** 🔴 ▼ -2,22 %
+- **Heute (ggü. Vortag):** 🟢 ▲ +0,06 %
+- **5 Handelstage:** 🟢 ▲ +3,11 %
+- **1 Monat:** 🔴 ▼ -3,68 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 109 (9 positiv, 23 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (3), Regulierung (4)
-- **Wichtige Personen:** Donald Trump (7), Jensen Huang (Nvidia) (3)
-  - ⚪ [Stock Market Today: Live Dow, S&P 500 and Nasdaq, Biggest Movers and What's Driving Stocks](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tM3lGWmU3WkQ2M0RQNnJYVkpVU0U3cmFDdk90eXZxYmJvTDZKYXo1WWZuM0NYbWh4QVJqRFN2SUtsNjZSY1c1b0FNckx0dk9qTjJoaDVvTlJTZVJFTHV1VFNucw?oc=5) – _Around Prague_
-  - 🔴 [If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion](https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3p2d1Q3TEQwaVhnMTE5cllJTEVwMmdQSEdTQW5NT2NtaWQyY2hJak5CVGw3Q2tDT1ZOZjNmTzlSODFGcVYyNU1YdENBSEdWN2oxMGFGNndJYk5tam90ZmtncFltbTV1TDhVWEZBUGZXWjhSYjZZWTROWkxlejJ1Y0xHSk5kOVptSGFGd3Qtbzh0R3h4eklBTG1tQXFCZVFBT2pBR2ZqYWdBbDE3XzcyTE51UF9PdjJFV1BtVHRwdWhROWl5VWpKWXlCUTBBOGpnc3VqMzNJaGNpamVyaHpwbUdhZFFvZmlV?oc=5) – _The Motley Fool_
-  - 🔴 [Citi warns of a "tricky" road ahead for the S&P 500 in 2027](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMzNxNkc1dGU1Uk1mX29ZRTNGdnU1aDBJVWxDZkx5UDVGRlk2VkxzaTFKOFY2eVhscjlyZXBoOG4tZHQzbTQxcExFWHpqN0p1U2hrckJ6c3p3OU94aERzVFBIenVndU5HS2NnT250VV9iUkpoNE43YzQtZlpSX0ltZFcybFBwQWxHc2U0eEozU3RaSmN3WU12aDRBSWVuNmxrV0pTX2xLWVhJLU9JdTdwbHVTQQ?oc=5) – _Investing.com_
+- **Meldungen 24 Std:** 179 (17 positiv, 38 negativ) – eher negativ
+- **Kategorien:** Regulierung (4), schwerer Schaden (4)
+- **Wichtige Personen:** Donald Trump (12), Jensen Huang (Nvidia) (9)
+  - ⚪ [Rund-um-die-Uhr-Handel an US-Börsen startet – Wall Street bleibt skeptisch](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0VxbHNmSlBuTU5pRmd1ek9XS3pfRjFGaWV3bGxpYXFOZ29tMjBkWjZTU3IybFJpT3loeldBaWdxWF9jNUdWajMzMGt3Q3VJeklPYWRtUDRYMEE4UUpKVWhib2o5cHM0UkxrUW13d2x5MjVWNkhGZ0E2T0FSLVBLbWxRMFl2eWtMdTB1blVIRVJmeVlMTVVLSTRXaVI?oc=5) – _aktien.news_
+  - ⚪ [DexCom: Millionen Diabetes-Patienten, doch die Wall Street zweifelt](https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0NsYmVYNXkzcVUwRFNya2JyNVhmX3piaHhOZ0FxT0dmV1pQSFVHVjNvWF9uLUJLd2t4U2tfQk1jdDBmUmcwUFFFQ0tIbnZzUF9Yd0sxZXAwMHRWekVoa2d5UU11eFJrNnRIU0J4MTZxeWlNa3FsTWhvdXZ5ZUR0OEx2REpTUUZva2hmVmN0dEVnUXc?oc=5) – _aktien.news_
+  - 🔴 [S&P 500 Could Plunge 20% to 6,500, Fund Manager Warns — But He’s Buying Nvidia and 5 Other Stocks](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlBPMXRzX2tuVS1ENGhHR3BQeDVxdWtKOEd1X3pqM1gzdjNYSGVnNXBaU0plQUJ4V1BBZ1AyeXZDWVgzdFVydGczQnVqQUFYZEJrVW93X3BoWE5yc1FMNjNtRDFwcncyVE0yM1AyZHZ4ckw5b1pNaklLQ3R3cFFISHhKWmk5VnlMZkNPQmpTOFQ5ZUVrYnJWZGNTbjFZZlQ3ZkN2czJsVzNnV0RkNEhtMzFITTdRanAtYnBOT2VsaFd0ZTFKX3JSeFplXzMxTV9Zelk4c0FoSk5aNTdQdnNCcQ?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -2,88 +2,91 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-03T13:39:07+00:00",
-  "price": 47723.0,
+  "timestamp": "2026-12-04T08:26:06+00:00",
+  "price": 46487.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 47.723,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 13,16 % und über 7 Tage gefallen um 15,41 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 55,67 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 240 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Achtung: Bitcoin ist in 15 Min um 13,16 % gefallen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 13,16 % gefallen (Grenze: 3,0 %); Bitcoin ist in 24 Std um 13,16 % gefallen (Grenze: 5,0 %).",
-  "trend": "📉 abwärts (24 Std: -13,16 %)",
+  "summary": "Bitcoin steht bei 46.487,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 15,41 % und über 7 Tage gefallen um 18,20 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 56,82 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 407 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 15 Min um 2,59 % gefallen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 15,41 % gefallen (Grenze: 5,0 %).",
+  "trend": "📉 abwärts (24 Std: -15,41 %)",
   "changes_pct": {
-    "15 Min": -13.164598420612103,
-    "1 Std": -13.164598420612103,
-    "24 Std": -13.164598420612103,
-    "7 Tage": -15.4112
+    "15 Min": -2.5899461475598766,
+    "1 Std": -2.5899461475598766,
+    "24 Std": -15.41358855853561,
+    "7 Tage": -18.2023
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 65425140757,
-    "market_cap": 960038674023,
+    "volume_24h": 107933638245,
+    "market_cap": 935307816430,
     "market_cap_rank": 1,
-    "high_24h": 55456,
-    "low_24h": 47063,
-    "change_1h_pct": -2.2819,
-    "change_24h_pct": -13.41233,
-    "change_7d_pct": -15.4112,
-    "change_30d_pct": -33.3521,
+    "high_24h": 51653,
+    "low_24h": 46440,
+    "change_1h_pct": -1.8856,
+    "change_24h_pct": -10.67316,
+    "change_7d_pct": -18.2023,
+    "change_30d_pct": -35.2851,
     "ath": 107662,
-    "ath_change_pct": -55.67291
+    "ath_change_pct": -56.82153
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 13,16 % gefallen (Grenze: 1,5 %)",
-    "Bitcoin ist in 1 Std um 13,16 % gefallen (Grenze: 3,0 %)",
-    "Bitcoin ist in 24 Std um 13,16 % gefallen (Grenze: 5,0 %)"
+    "Bitcoin ist in 15 Min um 2,59 % gefallen (Grenze: 1,5 %)",
+    "Bitcoin ist in 24 Std um 15,41 % gefallen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 240,
-    "positiv": 6,
-    "negativ": 121,
-    "neutral": 113,
+    "anzahl": 407,
+    "positiv": 12,
+    "negativ": 194,
+    "neutral": 201,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 28,
-      "Regulierung": 3
+      "Regulierung": 18,
+      "schwerer Schaden": 50,
+      "Social Media": 1
     },
     "personen": {
-      "Elon Musk": 19,
-      "Donald Trump": 18,
-      "Michael Saylor (Strategy)": 2
+      "Elon Musk": 34,
+      "Donald Trump": 32,
+      "Michael Saylor (Strategy)": 12,
+      "Changpeng Zhao (Binance)": 3,
+      "Brian Armstrong (Coinbase)": 2,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Why is Bitcoin crashing today? Could AI and quantum computers hack BTC?",
-        "quelle": "Beinsure",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDRXLWhrVXRxRUdIVkVQNGxzcHJNT01FR05VYXg0dEVxVmIzT2d1LTAwWW1LYmRSVmVkRmNUYWZ6SmpJQ0kzZDVTNUwybk42WGRsakIxNlI5ZXdfa1N4bGlEVEdBM1J5NV85OGtnWDJra3U5VTBkRlVpZDNWc1pMSDZOVjB1QTdaVU5FcWdWLXJsY2c?oc=5"
+        "titel": "(3⁺) BITCOIN - Wie ernst ist die Bedrohung durch KI?",
+        "quelle": "stock3",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV21SeEYyazFPbllYSkt6RTdUMEtiX0JzWC1PbnF2aUpMbnRYRXhQWkZvUDNFZGt1NTZhLWdmTkVCRHpRWk1lYXZJNEs5UXFyZkdEODU3aHZBS0dQTzNJZEZaNmpLUWlHNUl5b3RwRVBTR0VFRjIzelJrTG1HbzBSeUdYQQ?oc=5"
       },
       {
-        "titel": "Bitcoin: Kurssturz auf Zwei-Jahres-Tief",
-        "quelle": "Finanztrends",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TanhVNW5JOThLeXlqZlo5RHBEbXEzR3lRbUEwQ2c3UHZVdWYwVkk5YThBWllHb2U5NVFmekNKSUlfR2QzMTBlaHI0RUxvMGtIYjh0a3doWTI4UXlobnBPd3BPMFJpcVVCLUNCczl5S01hc2ZMY05QU3RPWU0?oc=5"
+        "titel": "Bitcoin in Gefahr: Droht eine Kurslawine unter 50.000 USD?",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82aTNJSmlqYnJGOWpKZWpBOGVraHhHdklwX1JHZWxURkJoTXEzZ3lwRTVnYkt4N3VDZDA2WjRBY2UyMlFwaktsOGdNd2xBVWc2WWdwVEY5bEFoM2Va?oc=5"
       },
       {
-        "titel": "Bitcoin price tumbles to 2-year lows. Is it an investing opportunity?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYjZaSG40eDhONUFIUVpQWUNEU3pFc0RzZjlNLWxPNjliekJvZnBXZ3VGdG4ycHpHdXFCYmNXNUc3b2hoYlhMN0lsM09CUHlHVVpEbGFPZ3VzWkRBd3FTUlg3andhaDN2aUNpWlJwRUJlTHFjSDUwbG1YNGJCNGF5NEc2cl93SWZIaEktVi10blRBRHZ2eGZ2WHZhU2Y5ZkNNaFkwenhCZHhISTZFYmJ0Y3dlX0l5OXlOLUdaYzZIbGM2eVFiZS1VVmdGLVdIRm4xX2lpODlYd21aZk0?oc=5"
+        "titel": "Elon Musk Says Bitcoin Is Safe ‘For Now’ After Security Debate",
+        "quelle": "www.tokenpost.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYmJFT1c2Y1BUYjlvbnYzVmtyb3JmT0p2UG1LckhtaVJwRTJYamhqbXhEMGYyNWtHYXZiUDd0VnBaYXBXX1k3SXdRbnhwS1kwT0dZck10UVdhM1U?oc=5"
       },
       {
-        "titel": "Cybersecurity Stocks Jump as Bitcoin Sinks on Quantum Encryption Fears",
-        "quelle": "Bitcoin Magazine",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTA1N0d0NzBQM0dBSGFEWm5LZllJdU9aejlGOHZjUXBRWDY4SG96UGRPbVlKMFB1RGd1R0dDSmlDbGhZNHN0S3hHV3ZrTk80YmcwTWNmRTRnd0k2ck9xWmVDVFJfbGtwLVF0dTF6em1yUWJzREpxUkZQTDQ4T3VSdXJaVzRPN2djZkNr?oc=5"
+        "titel": "Here’s What Elon Musk Said About Bitcoin’s Security: Should You Be Worried?",
+        "quelle": "CryptoPotato",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYW9TRkZYT1N5ZEJxQjBqbmVNWndvZmJ1cmJOdVVGWU1IOC1Uc2cteXd6ckFhbGpvZ21tbTdpY3NKRDd1cEdkUFRUWDZnMWk1cVdURkI3VW1peXhiSlpCdFFZS3Jja3FhTkRlQmlSYjZRYjRhT0lhZHRGU1hUWGZUeTY2dkVPS0RHaHJNN3pfUXlkMHU5bUt0Slo2SnBrZw?oc=5"
       },
       {
-        "titel": "Bitcoin Falls Toward $56,000 as Crypto Remains Under Pressure",
-        "quelle": "Bloomberg.com",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5"
+        "titel": "Metaplanet May Sell 15% of Its Bitcoin, Scraps 100K BTC Target",
+        "quelle": "Bitbo",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mTHBtRHRDRU14d1oydFRoQ0tSWHRYby1odF9wT0tyVU9OSHJNYXpuTzZMMHpWay1ab1paUnJNdUlYU25vSUFQNU9EVzV5emNzNnJWaW5HTU9DdlJSOGhsOUVDeUVVSVBlaV9Z?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 13,
+    "wert": 6,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 11
+    "vor_einer_woche": 12
   }
 }
