@@ -2,85 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-04T08:26:06+00:00",
-  "price": 46487.0,
+  "timestamp": "2026-12-04T17:26:13+00:00",
+  "price": 46634.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.487,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 15,41 % und über 7 Tage gefallen um 18,20 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 56,82 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 407 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 15 Min um 2,59 % gefallen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 15,41 % gefallen (Grenze: 5,0 %).",
-  "trend": "📉 abwärts (24 Std: -15,41 %)",
+  "summary": "Bitcoin steht bei 46.634,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,28 % und über 7 Tage gefallen um 15,53 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 56,68 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 344 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,28 %)",
   "changes_pct": {
-    "15 Min": -2.5899461475598766,
-    "1 Std": -2.5899461475598766,
-    "24 Std": -15.41358855853561,
-    "7 Tage": -18.2023
+    "15 Min": 0.3162174371329619,
+    "1 Std": 0.3162174371329619,
+    "24 Std": -2.2819185717578527,
+    "7 Tage": -15.5289
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 107933638245,
-    "market_cap": 935307816430,
+    "volume_24h": 78348421269,
+    "market_cap": 938352171948,
     "market_cap_rank": 1,
-    "high_24h": 51653,
-    "low_24h": 46440,
-    "change_1h_pct": -1.8856,
-    "change_24h_pct": -10.67316,
-    "change_7d_pct": -18.2023,
-    "change_30d_pct": -35.2851,
+    "high_24h": 50150,
+    "low_24h": 46214,
+    "change_1h_pct": -0.8163,
+    "change_24h_pct": -5.89383,
+    "change_7d_pct": -15.5289,
+    "change_30d_pct": -36.7484,
     "ath": 107662,
-    "ath_change_pct": -56.82153
+    "ath_change_pct": -56.68445
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 2,59 % gefallen (Grenze: 1,5 %)",
-    "Bitcoin ist in 24 Std um 15,41 % gefallen (Grenze: 5,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 407,
-    "positiv": 12,
-    "negativ": 194,
-    "neutral": 201,
+    "anzahl": 344,
+    "positiv": 13,
+    "negativ": 122,
+    "neutral": 209,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 18,
-      "schwerer Schaden": 50,
+      "schwerer Schaden": 27,
+      "Regulierung": 28,
       "Social Media": 1
     },
     "personen": {
-      "Elon Musk": 34,
-      "Donald Trump": 32,
-      "Michael Saylor (Strategy)": 12,
-      "Changpeng Zhao (Binance)": 3,
-      "Brian Armstrong (Coinbase)": 2,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 34,
+      "Elon Musk": 32,
+      "Michael Saylor (Strategy)": 14,
+      "Brian Armstrong (Coinbase)": 4,
+      "Anatoly Yakovenko (Solana)": 3,
+      "Changpeng Zhao (Binance)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "(3⁺) BITCOIN - Wie ernst ist die Bedrohung durch KI?",
-        "quelle": "stock3",
+        "titel": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k",
+        "quelle": "Bitcoin Magazine",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV21SeEYyazFPbllYSkt6RTdUMEtiX0JzWC1PbnF2aUpMbnRYRXhQWkZvUDNFZGt1NTZhLWdmTkVCRHpRWk1lYXZJNEs5UXFyZkdEODU3aHZBS0dQTzNJZEZaNmpLUWlHNUl5b3RwRVBTR0VFRjIzelJrTG1HbzBSeUdYQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZFZUNkg1MS1BUEVhTmloMV9DTXhuRUdqSEtaaU42bnlFTVJaUTBBd0RsV3p0c3cydVc3LVBoTHJNQ0MtWnB0cktCb3ctLXJLSl9oNVFuaGp4aHVBRTNTN2lVenRPU3Y5TnBhRzg4NkFwR0l2X2FxN1VoOA?oc=5"
       },
       {
-        "titel": "Bitcoin in Gefahr: Droht eine Kurslawine unter 50.000 USD?",
-        "quelle": "Cryptonews.net",
+        "titel": "Trump Media Aktie: 450 Millionen Dollar Kredit gegen Bitcoin, Pfand geht ans Kreditinstitut – wie viel Spielraum lässt der Bitcoin Kurs unter 52.000 Dollar?",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82aTNJSmlqYnJGOWpKZWpBOGVraHhHdklwX1JHZWxURkJoTXEzZ3lwRTVnYkt4N3VDZDA2WjRBY2UyMlFwaktsOGdNd2xBVWc2WWdwVEY5bEFoM2Va?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUI4VnhaZ2lhNkdZenYxMHl4OGxHMUFoaEJRTmhfMDA1U2xaTWJQWTZLLV9TUTRSSV9jbHJ6T09CdE5RT1dWWDhrbS0tOE93VjZjS0ZjMk9hY1gwQ05DdFMwZElsZFIwNGQtOGJQb1hWRVlod1lSZC1BNTYwZEdQVUZDcmM3TWg4dlhKMzVLWG83bTNIM3B5VmVCYXRZQ0VKVWJIVkJzY3A?oc=5"
       },
       {
-        "titel": "Elon Musk Says Bitcoin Is Safe ‘For Now’ After Security Debate",
-        "quelle": "www.tokenpost.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGYmJFT1c2Y1BUYjlvbnYzVmtyb3JmT0p2UG1LckhtaVJwRTJYamhqbXhEMGYyNWtHYXZiUDd0VnBaYXBXX1k3SXdRbnhwS1kwT0dZck10UVdhM1U?oc=5"
+        "titel": "Coinbase Aktie: Tiefster Stand seit November 2023, 250 Millionen Dollar Kredit an Trump Media – wie stark hängt der Krypto-Marktführer am Bitcoin Kurs?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1QwWDJBMVBOTV9teDRRbnJWcmV2MWx0M0tYaHdRTll2SGJYZXRNQWVfRVBONkt6QUxqcmg1SXhKOXdHX3FXa0QtWHJ2ZGJhc0ZZNXk2Y3c0c0oyVmtOMkxzMlVhUTF5eVB2UzFzSHJaVks3X0dtZFIzOFRpeUFBMkFnNkR1MDNlMzZ1YTVxbGJXeEtXMThQT3VyYWhfSEh5SzN4dkdNMnB4Ti1uaXZz?oc=5"
       },
       {
-        "titel": "Here’s What Elon Musk Said About Bitcoin’s Security: Should You Be Worried?",
-        "quelle": "CryptoPotato",
+        "titel": "Digital Assets Thoughts Of The Week: Bitcoin Edition",
+        "quelle": "Crowdfund Insider",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYW9TRkZYT1N5ZEJxQjBqbmVNWndvZmJ1cmJOdVVGWU1IOC1Uc2cteXd6ckFhbGpvZ21tbTdpY3NKRDd1cEdkUFRUWDZnMWk1cVdURkI3VW1peXhiSlpCdFFZS3Jja3FhTkRlQmlSYjZRYjRhT0lhZHRGU1hUWGZUeTY2dkVPS0RHaHJNN3pfUXlkMHU5bUt0Slo2SnBrZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1kxLVRIVWRDRjJKWWt5ZVN5WTI3Y0taZEZRNWVRVG5aQUMwYnl1bnZKUExpUnk4RE5QTm9UNUxBSGdtdGpnUmYtSXdjTHZmcGwyRHRqVmU1eDNNWlJuLXotYlIwdVpqTjh6UDc2UHEzUy1tTUlaSE41T0otOEdfZEdjd0lQaG5rUGU5Z1VUaENqX1M5RV9DUzExaGNUVEpCbHc?oc=5"
       },
       {
-        "titel": "Metaplanet May Sell 15% of Its Bitcoin, Scraps 100K BTC Target",
-        "quelle": "Bitbo",
+        "titel": "Mitten im Krypto-Winter: Kraken verlost Bitcoin im Wert von 500.000 Euro",
+        "quelle": "BTC-ECHO",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mTHBtRHRDRU14d1oydFRoQ0tSWHRYby1odF9wT0tyVU9OSHJNYXpuTzZMMHpWay1ab1paUnJNdUlYU25vSUFQNU9EVzV5emNzNnJWaW5HTU9DdlJSOGhsOUVDeUVVSVBlaV9Z?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXM5TFFmcjdyeTB6b0EwZm1odUEyQmdBeGpCNENHV1FBNEdMVkNaWUgzeENNUmthWS0yd1RhYzFEWFAwelJyR3JYeEh0RlhjVW5xdTlHbTJHNWNpb3J2ZWUyX0xlWG5sank5NXd2ZmhoV1EyX19QWWNNQ2pudUpncjNvSFptYUJXaU9J?oc=5"
       }
     ]
   },

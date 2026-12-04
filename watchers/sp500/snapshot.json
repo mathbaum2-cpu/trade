@@ -2,76 +2,79 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-04T08:26:06+00:00",
-  "price": 7405.98,
+  "timestamp": "2026-12-04T17:26:13+00:00",
+  "price": 7324.6,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.406 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,06 %, über einen Monat gefallen um 3,68 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,92 %. In den Medien gab es in den letzten 24 Stunden 179 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,02 %)",
+  "summary": "Der S&P 500 steht bei 7.325 Punkten. Gegenüber dem Vortag ist er gefallen um 1,10 %, über einen Monat gefallen um 4,73 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,10 %. In den Medien gab es in den letzten 24 Stunden 185 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,10 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,10 % gefallen (Grenze: 1,0 %).",
+  "trend": "📉 abwärts (24 Std: -1,04 %)",
   "changes_pct": {
-    "15 Min": 0.06377292515057362,
-    "1 Std": 0.06377292515057362,
-    "24 Std": 0.024040409497308898,
+    "15 Min": -1.0988417468045983,
+    "1 Std": -1.0988417468045983,
+    "24 Std": -1.0357695851787379,
     "7 Tage": null
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 3076759000,
-    "volume_avg_1mo": 5507552500.0,
-    "day_high": 7421.78,
-    "day_low": 7345.47,
+    "volume_day": 1305132000,
+    "volume_avg_1mo": 5505932857.142858,
+    "day_high": 7372.14,
+    "day_low": 7302.13,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.06377609386070457,
-    "change_5d_pct": 3.1074350254341567,
-    "change_1mo_pct": -3.6760837819997576,
-    "market_open": false
+    "change_day_pct": -1.0988414859798044,
+    "change_5d_pct": 0.3714943734669102,
+    "change_1mo_pct": -4.734531185560229,
+    "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 1,10 % gefallen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 1,10 % gefallen (Grenze: 1,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 179,
-    "positiv": 17,
-    "negativ": 38,
-    "neutral": 124,
-    "tendenz": "eher negativ",
+    "anzahl": 185,
+    "positiv": 29,
+    "negativ": 33,
+    "neutral": 123,
+    "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 4,
-      "schwerer Schaden": 4
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 12,
-      "Jensen Huang (Nvidia)": 9
+      "Donald Trump": 11,
+      "Jensen Huang (Nvidia)": 6
     },
     "schlagzeilen": [
       {
-        "titel": "Rund-um-die-Uhr-Handel an US-Börsen startet – Wall Street bleibt skeptisch",
-        "quelle": "aktien.news",
+        "titel": "S&P 500 and Nasdaq post worst November since 2008: What to watch in December",
+        "quelle": "Chase Bank",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0VxbHNmSlBuTU5pRmd1ek9XS3pfRjFGaWV3bGxpYXFOZ29tMjBkWjZTU3IybFJpT3loeldBaWdxWF9jNUdWajMzMGt3Q3VJeklPYWRtUDRYMEE4UUpKVWhib2o5cHM0UkxrUW13d2x5MjVWNkhGZ0E2T0FSLVBLbWxRMFl2eWtMdTB1blVIRVJmeVlMTVVLSTRXaVI?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXl2Yzc5MWZkUXpITUllcVo3LXZXbVJfUTI3ZVUwN2JlcFVhcW83Q2JEUFZzdFBhNDVRY0tta0k2ckVPRGp6MUlySUE3VmVqZHVpSzNURE5RSzFTbGVXU1BZOV94VThpemd1d0Z0XzA2RHRyank2b1FmbGNMUU1nTjdjSEUwRndLUTZMSlg4ek9aMlFLdUVnOHN5ZVgzSU1UWHRfVW5oTWo?oc=5"
       },
       {
-        "titel": "DexCom: Millionen Diabetes-Patienten, doch die Wall Street zweifelt",
-        "quelle": "aktien.news",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0NsYmVYNXkzcVUwRFNya2JyNVhmX3piaHhOZ0FxT0dmV1pQSFVHVjNvWF9uLUJLd2t4U2tfQk1jdDBmUmcwUFFFQ0tIbnZzUF9Yd0sxZXAwMHRWekVoa2d5UU11eFJrNnRIU0J4MTZxeWlNa3FsTWhvdXZ5ZUR0OEx2REpTUUZva2hmVmN0dEVnUXc?oc=5"
-      },
-      {
-        "titel": "S&P 500 Could Plunge 20% to 6,500, Fund Manager Warns — But He’s Buying Nvidia and 5 Other Stocks",
-        "quelle": "Benzinga",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlBPMXRzX2tuVS1ENGhHR3BQeDVxdWtKOEd1X3pqM1gzdjNYSGVnNXBaU0plQUJ4V1BBZ1AyeXZDWVgzdFVydGczQnVqQUFYZEJrVW93X3BoWE5yc1FMNjNtRDFwcncyVE0yM1AyZHZ4ckw5b1pNaklLQ3R3cFFISHhKWmk5VnlMZkNPQmpTOFQ5ZUVrYnJWZGNTbjFZZlQ3ZkN2czJsVzNnV0RkNEhtMzFITTdRanAtYnBOT2VsaFd0ZTFKX3JSeFplXzMxTV9Zelk4c0FoSk5aNTdQdnNCcQ?oc=5"
-      },
-      {
-        "titel": "Gestern an der Wall Street Street: neue KI-Sorgen am Horizont",
+        "titel": "Wall Street gibt nach, Nvidia und OpenAI schüren neue KI-Bedenken",
         "quelle": "MarketScreener Schweiz",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWVpvZXYxRVpERmY0cGZEZ3NQS2hOcDBUT3U4bGNYM1NuYW5qMUNRTjJpdEI3bVZtaUM3clNsaVJJRHk2b3NJajB4YzNxRGNiMG9IWDJKd1hBWnJZdFA2aVZJVW9EX05wcVhVOFNXaXY0MzFwZGhpdTZaWEJCbTd6QV9NbHBTa3BVX0J3b1QycUI5eS1aWUh4NjdpeDlNbWE0SWpQZU9hc3AtTVJ5dVlyeDBfWjBpQkVMbVE0a09Nb18zb0o2?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbS1qQWl0RGg2bDBsUW5Bcm9oUW93ZlUycjZ4RXFRM2xaTTBFbE5nZjlEXzN4bG93bVFleFBEc3otbzBGeWl3Qko2ZmZaMk5xQ1ZQQmJVeThOSkdIN05VYVJxekIzaDIxcTVvOVI3dWtGRXJZNWNCNlVpNUtYRmdkODNOYUsxVjZSaHlBSENZU0NfRHhBaDBfZUNEY09XMTlsRXBubWRxOWpHRE5NaEF6LW1JR0tJWVV6YWIwcWExRTRaV1Jvamlxbmh3bw?oc=5"
       },
       {
-        "titel": "US-Arbeitsmarktbericht November: Wall Street erwartet 86.000 neue Stellen",
-        "quelle": "aktien.news",
+        "titel": "Wall Street gibt nach, da Nvidia und OpenAI neue Ängste im Zusammenhang mit KI schüren",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1lpUDdzSmRDUFh6ZzNiMVp5eDRQWFNyTVBqZlRtdldEOExJdHpEMmowYjVKQktEbk1lYWh3LVVEekFQcE96ZFZMMzZSd2RJTW1OVzFUWG91NFozQnFRR0JOYWFmbDE3em1pSExjTk5XX3V3b0licFdUNDdkQllzUjh6STRodjkyTE14cFhSQ0I3anR0Z08xOUJ1MA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kMkN1RU1qejlqMUdWck5uQ0REbDJHelVESWQzeDZhNDhmVlpUMXNmYWNIbEM3aEtXZ3VLQkloeTBLSk9VTzgxYWZJajNZanhDQUhTV09DRF9oZDdvM19wSmprcVV5M1NRYmQ2bWpIa0FKSkY0dV9R?oc=5"
+      },
+      {
+        "titel": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong",
+        "quelle": "Investor's Business Daily",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGltbU81OEcyOTNNNkJPZ3l2WEZUYW95aTJYVjBvbXVkNkdNbGVEMUVUYm1TN29LeVJTenE3eUt5bHVJNjllMEFTY3RsUzFBdU5PY0VsNERsWXZfWFowUVhLUmxoaFhSUFdSRlZfYk11a0dFY2lDMEJBSjhMRFNvOUhjYkh4UTFLSHJneVQxbE93dmlXZ01LSk1jenVHOWZqUFkxY3Eyc0t0c3lQMGdWbEp0dV82c211aTBvbXgwU1ZFbEk?oc=5"
+      },
+      {
+        "titel": "S&P 500 changes are coming. These companies are top picks to join the index.",
+        "quelle": "MarketWatch",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTjRaUDZlU3hYb3h6UllaOTkyVGk1dUVIaXAzWFdXcWxZcFcybU1kNHB1ZmNIRVUwT2lDN2JWWU9QMVNLZ2hZak81d2RPM0lmcmxES0JWWm1jYm5PTVJtMzE0TWhDb19LQ3ZiODN6XzkzWk1mZXlRaFd2RGxTZDZKOHVWdS1qNEw4bzV2QTNRT2FUZFMwRUVVM184OFlSNGJHZHpwZVplT3BnREx3ZWFseWdpMlBweGUw?oc=5"
       }
     ]
   },
