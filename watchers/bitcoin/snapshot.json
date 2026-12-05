@@ -2,85 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-05T00:11:23+00:00",
-  "price": 41300.0,
+  "timestamp": "2026-12-05T08:07:51+00:00",
+  "price": 41222.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 41.300,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 13,46 % und über 7 Tage gefallen um 24,14 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 61,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 417 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Bitcoin ist in 15 Min um 11,44 % gefallen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 11,44 % gefallen (Grenze: 3,0 %); Bitcoin ist in 24 Std um 13,46 % gefallen (Grenze: 5,0 %).",
-  "trend": "📉 abwärts (24 Std: -13,46 %)",
+  "summary": "Bitcoin steht bei 41.222,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 13,62 % und über 7 Tage gefallen um 24,96 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 61,71 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 419 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Bitcoin ist in 24 Std um 13,62 % gefallen (Grenze: 5,0 %).",
+  "trend": "📉 abwärts (24 Std: -13,62 %)",
   "changes_pct": {
-    "15 Min": -11.438006604623236,
-    "1 Std": -11.438006604623236,
-    "24 Std": -13.4589191794313,
-    "7 Tage": -24.1445
+    "15 Min": -0.18886198547215496,
+    "1 Std": -0.18886198547215496,
+    "24 Std": -13.62236238291809,
+    "7 Tage": -24.956
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 86198855812,
-    "market_cap": 829678313569,
+    "volume_24h": 94958498028,
+    "market_cap": 829385513453,
     "market_cap_rank": 1,
-    "high_24h": 49417,
+    "high_24h": 48477,
     "low_24h": 39347,
-    "change_1h_pct": -1.2215,
-    "change_24h_pct": -15.43134,
-    "change_7d_pct": -24.1445,
-    "change_30d_pct": -43.8564,
+    "change_1h_pct": -0.2467,
+    "change_24h_pct": -11.93129,
+    "change_7d_pct": -24.956,
+    "change_30d_pct": -44.3896,
     "ath": 107662,
-    "ath_change_pct": -61.63922
+    "ath_change_pct": -61.71143
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 11,44 % gefallen (Grenze: 1,5 %)",
-    "Bitcoin ist in 1 Std um 11,44 % gefallen (Grenze: 3,0 %)",
-    "Bitcoin ist in 24 Std um 13,46 % gefallen (Grenze: 5,0 %)"
+    "Bitcoin ist in 24 Std um 13,62 % gefallen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 417,
-    "positiv": 12,
-    "negativ": 171,
-    "neutral": 234,
+    "anzahl": 419,
+    "positiv": 16,
+    "negativ": 183,
+    "neutral": 220,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 34,
-      "schwerer Schaden": 39
+      "schwerer Schaden": 50,
+      "Regulierung": 22
     },
     "personen": {
-      "Donald Trump": 42,
-      "Elon Musk": 31,
-      "Michael Saylor (Strategy)": 18,
+      "Donald Trump": 56,
+      "Elon Musk": 28,
+      "Michael Saylor (Strategy)": 23,
       "Anatoly Yakovenko (Solana)": 3,
-      "Brian Armstrong (Coinbase)": 3,
-      "Changpeng Zhao (Binance)": 1
+      "Brian Armstrong (Coinbase)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-        "quelle": "Quiver Quantitative",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXhCTWl4VVJXUFVsR0pOd0Q1TU5oSnh2UWtxZUhYOTNaM2MwMzBzVWUxVjJvMHVrcVI1aFhKMWhncjBJbzRaX0xXVGFJRHlqRkVsaVN4Vlh6Y3Z0dnZLV2RxWHhHUnlSV3pPN3JNbVdIUllKMkl5bHdMajZXWHBYNXBtS01jRV9KRnM4ZDlNV0l0c1hIcWNYRUoxbXBaNkhXbUxOTUZpZ2tONEJM?oc=5"
-      },
-      {
-        "titel": "Börse: Bitcoin-Kurs fällt unter 45.000 Dollar",
-        "quelle": "DIE ZEIT",
+        "titel": "NSA-Warnung vor Quantencomputern erschüttert Bitcoin und die Tech-Branche",
+        "quelle": "aktien.news",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXk1bEQ1TE9YWW9DcHMwZlJOYk5VLXE1VUY1eERYMmVuUGEyTjhrTkx2M2N1dnBYLWxfT29oSTBIc09BNGFucF9RSE81NnBsTGw0RDFsU0RlN2hDczhTOGMyTUs0U0RvZFBpdGdtSUVsdDJDeUVSZXBqZ2JtSXI0ckFUUTB0ZFhtVllxN2loNA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMk1Uc0dUOG5aeWZ1dWVSMnplV1hhcEd1UVRuQmdtU0tNVUFCSTVaTUJIaDh6QmdfZ0l1dzl2Z2ZTd2pLS0FyR0FKa0ZUZzk0RC1yOFEtN3o4eERRSDRtR01JWHFhWEV6NmRLRVJGTDY4VHpyNFlPdGYwbkVTRVRtNXl4Z2w3VncyeWNKamlkMnhhMjd5YzlYQXR5c1VLQQ?oc=5"
       },
       {
-        "titel": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-        "quelle": "CoinDesk",
+        "titel": "Trump Media überweist 25 Mio. Dollar, um Margin Call für Bitcoin-besichertes Darlehen zu decken: Bericht",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmJYR1JmRUkxQVoxOGxkVmNrV0J1UDBfejY1Nm9heUI3cUp5WmZWQzZTZmRIVXNEa2FqNlljR1NQcU00V2tUR2g3YUQtZU9XSjFmVEJHNk9lb21SYlJTWTlLOF9iUW44OVgxQmJMMlQ2ZDY2Qml5NS1RanBNZk1ZUDlPcjRHRUVyMEM0UlY3UmYta3MyTnpkZ2NzVnJxVjlFd1FIYVhfb25pb2tLZGtMTTYyOEZOSzJNenpsdkE3LUw3SmxXWWgtTGQ3TDlUdTZMYWc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITkp3UTJ3aUVZdlFZbHlNb3NNUUhYdEFKQVZIWEZ6cHBSakJ3LWE4RU4zZGxTSkMwbXduM3F1a05SczZGbkdxdFhDZ2RSYy1GVkUyQ0I0YXJoLW56d2Rmei0tZ0k2UEhWUHExNkFpVQ?oc=5"
       },
       {
-        "titel": "Krypto heute: Bitcoin, Ethereum und XRP weiten Verluste angesichts anhaltender Sorgen um Quantencomputer aus",
-        "quelle": "www.tmgm.com",
+        "titel": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "quelle": "Cointelegraph",
+        "stimmung": "neutral",
+        "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "titel": "Talfahrt ohne Boden: Bitcoin sackt weiter ab - Kurs zeitweise unter 42.000 US-Dollar",
+        "quelle": "Finanzen.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd1VVaExwRnRpUFVLNk1hUXZZR0lObUczUkgyMXBzMnZ0V0xWUkRVczRaMmVqN0J2a25oWGFia1FqLWc4ZUw0ZnhfQnFlTWZwWkQyenlMeVJsb3NHNXZRUlJzd0V4aGVZTXBsc001S1dZMFcwWnBMalJicC1idjRZMFV5eW1YZTRGaGhULUZhdTBiV3E3TnBQWDhlaFFfWHVnMHhBOUpzYV9Pb29qdkdCdzlEWHh0a2QwZWEtZ1F0RWw1bmtMZUt5Y0t2amtFQ2ZnZlg0UC1ZeTJsX0lwRDg4U2szcw?oc=5"
+      },
+      {
+        "titel": "Krypto-Crash: Diese Termine entscheiden jetzt über Bitcoin, XRP und Co.",
+        "quelle": "Investing.com Deutsch",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWThCcGJlVlY5XzNRS1NmRVJBczVkRUtoV2tFXzhUSjJ6d2JMaENkS2U4OFM0cnBMdUd3Z1h3b2h0MXBIV3lYSF9jVDQ5V3B1Y3VjUkhHRjVNZ0Z6MTFiRnNsYzhCSUNCa0pTUndqX3ZkMmxheE15ZFhsNmFMSlJFSUlHeEFGbkNvSDgzajZaRVRLZHV6NTRKMzZ6bGRodzhwRmdjM3RHQmFJTDZrU0VxTUp0Mi1faVFUdk9vQ3NwS1UyRmZrQzZlXzl1dnk0S3JFbGFNWE51UnNtQQ?oc=5"
-      },
-      {
-        "titel": "Trump Media Wires $25 Million After Blockchain.com Margin Call as Bitcoin Slide Tests $450 Million Crypto Loan",
-        "quelle": "finance.biggo.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4aURnUThlSmYtcmpORm15c1JrUElyTkkxWVN1X0I3UW5yTEJyYjVpUTVRSWNPWUlYd3o2aEVwSHZNVW1zSDViTzFfSmFNdjZxQVhWcDh0X2pRclVFSnBmYXF2ckVXZU9XSWxpdjFFU2E0eWtHX0E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHMyb00yeEpjVVZlbE54d0xyVFlKVEQzV2U1LXJlZDhROV96Mm9QQllLZzVmQkZrY2gwNEFCWnRkc0YtM3pjQ1ZnOTZkM0hscXVJQWVNYXZtbTBkV25MX3FvRFp0NThlR29VVnpISlhPUjltZURpS1FpeW96bWdRTmpYLWZZcDI0dDZ5ODRicWRGNFJQSzV4RnhZSFF5ZmdiMTFlcmNudUswSHdRTzRVTi1KTS1FRl95c0JDRGdCVklJaWs?oc=5"
       }
     ]
   },

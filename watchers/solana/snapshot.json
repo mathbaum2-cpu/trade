@@ -2,42 +2,40 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-05T00:11:23+00:00",
-  "price": 52.3,
+  "timestamp": "2026-12-05T08:07:51+00:00",
+  "price": 52.94,
   "currency": "EUR",
-  "summary": "Solana steht bei 52,30 €. Der Kurs ist in den letzten 24 Stunden gefallen um 11,22 % und über 7 Tage gefallen um 19,39 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 81,69 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %); Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %); Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %).",
-  "trend": "📉 abwärts (24 Std: -11,22 %)",
+  "summary": "Solana steht bei 52,94 €. Der Kurs ist in den letzten 24 Stunden gefallen um 10,13 % und über 7 Tage gefallen um 19,11 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 81,46 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 24 Std um 10,13 % gefallen (Grenze: 8,0 %).",
+  "trend": "📉 abwärts (24 Std: -10,13 %)",
   "changes_pct": {
-    "15 Min": -12.100840336134459,
-    "1 Std": -12.100840336134459,
-    "24 Std": -11.220505856391105,
-    "7 Tage": -19.3905
+    "15 Min": 1.2237093690248577,
+    "1 Std": 1.2237093690248577,
+    "24 Std": -10.134102868782888,
+    "7 Tage": -19.109
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 7292206000,
-    "market_cap": 30966056887,
+    "volume_24h": 9126433743,
+    "market_cap": 31393641338,
     "market_cap_rank": 7,
-    "high_24h": 64.28,
+    "high_24h": 62.88,
     "low_24h": 49.39,
-    "change_1h_pct": 2.3286,
-    "change_24h_pct": -17.88287,
-    "change_7d_pct": -19.3905,
-    "change_30d_pct": -39.9645,
+    "change_1h_pct": 0.2367,
+    "change_24h_pct": -14.39009,
+    "change_7d_pct": -19.109,
+    "change_30d_pct": -39.9193,
     "ath": 285.6,
-    "ath_change_pct": -81.68713
+    "ath_change_pct": -81.46356
   },
   "alerts": [
-    "Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %)",
-    "Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %)",
-    "Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %)"
+    "Solana ist in 24 Std um 10,13 % gefallen (Grenze: 8,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 11,
+    "anzahl": 14,
     "positiv": 1,
-    "negativ": 2,
-    "neutral": 8,
+    "negativ": 3,
+    "neutral": 10,
     "tendenz": "eher negativ",
     "kategorien": {
       "schwerer Schaden": 1
@@ -46,6 +44,24 @@
       "Anatoly Yakovenko (Solana)": 1
     },
     "schlagzeilen": [
+      {
+        "titel": "Solana Prognose: SOL bricht unter 60 Dollar - wie tief noch?",
+        "quelle": "Investing.com Deutsch",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmxyc0dDcnJKZ0ZId0pUOEVlTDhTbkFTYWNCbGhIUVRnNGEyMy04bGpuWkw4dnB6bmZtZXBFNDBtd2Uyb0c5QTRYLTBOMUtmbzFaSFNEZTV5ZHcwY2ZKcEVTSDNqTzRLUGxyVXUxSWFEX0RSMWJUb1J2OUJXZHM3Y2xYZUo2NktSQWwxOXBBQWNBX2RZcjhQUElmY3hPWF9WSU0zOGY4T1U5VXh5QnZLdVpzbXJiZw?oc=5"
+      },
+      {
+        "titel": "Technische Analyse von Solana: Verkaufsdruck bedroht die Unterstützung bei 52,92 $",
+        "quelle": "Traders Union",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMHVpM0FEM1haNEhqd1Q1TVZYLVByT3F6U0V0SjVQbnROamxQQUlWc1NnU3ZES2ZuUzJYX2lEdDA3aGdoYmdrdThqYzljUkxpOVViTEs5Umx6N0dpdllaY1ZRSWt4WUZHQUZrWHBLamNsejg5N0o4X19IYVZyanVqYkMyRTRVUnlUWFluVE5KNmhqZ3g2NnlickpVNllaUmRlZU9URUVn?oc=5"
+      },
+      {
+        "titel": "SOL price on Dec 5, 2026 at 2am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFMU012cHhJdEcweW45OFdpQ0YyQ1kxMlNqV0EyWWt1dUV4WHlMc1BpVXIyZC1NdUIxbGNRcXVyY1ZFUWU3TlZOcUk2MVhvVGllcWxrU1hqekdtVGJPZWFBYkF6ZEMtN0lRWDZMRHpwMWs0NEgxQkI0UEFoUWRMcjkxdkdtSFZkOHNSdWpiU1dqOTBjc09tZVdhY2ZyeDVPTDlobW0ydVduMGZX?oc=5"
+      },
       {
         "titel": "Krypto-Blutbad in der Nacht: BNB minus 17 Prozent, Solana minus 16 Prozent – der Ausverkauf erfasst den gesamten Markt",
         "quelle": "AktienCheck.de",
@@ -57,24 +73,6 @@
         "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHoyNlFJWnFaYTFORmVEZjJzSlBoZnF6N0YxRnRZakhMLXlVYVNHNTd0bmI4aVFUTW5zWDJYTnFUVHpUV1B6MzRrNG4wWXBDcWdIVU9JdXZQSVBrQ04tdmtZcXgzZXVqU2M1SG5tZS1uS0xUY1g1MDlLaldORTFrRkNRbzRJMmtmVTlrcmZuZlQtX00tSVdpR0tsRnI2UVgzdndiQmNCaEl4aEs2eFdmZ0pBb0JJSHhyS2owNmhLNHg4dUhVc1B0anBJOURKVHFlOXltaktn?oc=5"
-      },
-      {
-        "titel": "How Much Demand for SOL Does Solana’s Tokenized Stock Market Create?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVg2b29oVXFuVUpJTDFmdmRBU1VmWWZIaUdIaFlEZDdWbkRqTk1SWEljSGIwTUlTTWdZSFk0T1ozNTY1a054Z1dsZFhLQW92cnNidGJSN29VLVREQmNiV0pfMU84eXhZSUdhUVczTzlQTmtWVkhmeS05V2h4Z3RIdkhaR25FdnlTcWZpcDBCc0FWZ1lHZHFuSkpvem5Ldmt2YkozaGV1THY0VHNIbnRXSUZZQXN2ZW5kc3J3WTA3U3BtU2s?oc=5"
-      },
-      {
-        "titel": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-        "quelle": "Cointelegraph",
-        "stimmung": "neutral",
-        "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "titel": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5"
       }
     ]
   },

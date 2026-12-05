@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-05T00:11:23+00:00",
+  "timestamp": "2026-12-05T08:07:51+00:00",
   "price": 7297.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 215 Meldungen, gemischt. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 196 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
   "trend": "📉 abwärts (24 Std: -1,41 %)",
   "changes_pct": {
-    "15 Min": -0.37585670207247707,
-    "1 Std": -0.37585670207247707,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": -1.4077332778472922,
     "7 Tage": null
   },
@@ -29,50 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 215,
-    "positiv": 28,
-    "negativ": 40,
-    "neutral": 147,
+    "anzahl": 196,
+    "positiv": 26,
+    "negativ": 31,
+    "neutral": 139,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 7,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 4,
+      "Regulierung": 6
     },
     "personen": {
-      "Jensen Huang (Nvidia)": 5,
-      "Donald Trump": 4,
-      "Elon Musk": 1
+      "Donald Trump": 2,
+      "Jensen Huang (Nvidia)": 2,
+      "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Letters: Congress should have skin in the game on Wall Street",
-        "quelle": "The Mercury News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW51bGRTam90ZHg4OE9qcUtyUkR2SUNoeFQwRkZaUVAzcTdjQnpTSURjVnZPTEJobUJ4ZHhacmMzVWdnMDlOVTNudU9sbVU0M0pzNjVxbTN4enFKdUUxT0M5c3BDR0h4V2hmWXhMSVpDYzQzUUEwbFU5MkE0UzZaOHhzZjBIQWUy?oc=5"
-      },
-      {
-        "titel": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-        "quelle": "MarketWatch",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYXNES2xQQ0dLc2t3NUFNYUV1Q2NubFZQSUdhUVI1aWR5eEZBRWZydWtjTy1WSWZzVU40emQ4M0xhNktKTGh1SVF1b0Z1XzVDc2xZNXlwdG5zNkVDTElwY1FIVkZkaXZVOVFlYlM0Y1RDRlRMcmJLVG1xVk5YYlNkVWNqdGxKSUtwbi1sd1kxWE41UjNCLWZIeXNrdkJBSGNBbkJFVU5SQkItQVNLYzRfTDNkbm01T0VydUFmNW1vY2h6REwwczhycmRiNzZvd0VZTzU0?oc=5"
-      },
-      {
-        "titel": "Nasdaq, S&P 500 Slide As Tech Selling Continues; Anthropic, Tutor Perini, JFrog In Focus",
-        "quelle": "Investor's Business Daily",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzYxVXRIeGRrenJkNXg2bW5oX3k4bFBSZzlMT0I2R2hhVnRRVWEzdUNiLW01Zks4REFXbGdzTng1VFFCOGlBOUdNMWd5Yjd5Z1VGXzBsQlQ2NndLQnIxeHdWRDg5S2pEcDBhT1g5RW1uR1hQZmdITmFfQjZnVUxiVE9sNEp1dEF1U2YxcFd2amFUZw?oc=5"
-      },
-      {
-        "titel": "Nvidia 10-Q Delay Sinks Chip Stocks as S&P 500, Nasdaq Retreat; Bitcoin Slumps on Quantum Fears",
-        "quelle": "BigGo Finance",
+        "titel": "Krypto-Crash und Tech-Skepsis: Wall Street vor neuen Herausforderungen",
+        "quelle": "aktien.news",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVNiNnBSSEJmcXVGaFRicF85NnNmS29fLUxpdTItTnFBSUNhMVdITTVNN0NYemh0dmpiOWpkeDM2Y1RjdkJ1OUFwd0pkVURJb1NFQzFBMllBTXB4aENHemR3RmpvV2xfdG9rUXh5YkpOblVxU3ZEWlhPWFhrdXk0Z1EyeGh2d1k4NHBpV2dCdFBnSmdkeFBoRw?oc=5"
       },
       {
-        "titel": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-        "quelle": "Yahoo Finance",
+        "titel": "S&P 500 Down Over 1%; Docusign Shares Spike Higher",
+        "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2h6WnlUMTRNbkktMkdkRXJNN3RUSFpGSGluYUYzVVRSMExNbzJSWEQxSmVuVlpVLXJoQmsyVGtleDlUd21JS2FtdEFuZURyVWxwQkpvdGl6cDdPb3ZCTHVoWmRNZFNGS0JPNVVJVlJsQURSMUJsTVJfNkwxSl9MNnlGU01nUXBTcUtEU1I3LTFzV3VJdzNzR25OX0ZaRHJya09N?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDZFaWNZX3owZUVJNmlpUElYZWZoU3BMd2J3VGRmSXIzOHpUdmdWYVhGUDVfdTdOMWpuMjVxcWNHS2pOd2s3eXRiam1rRDJ6RUJ5UndubU9xS0JmTm9XRS1oUVEydDU1cFVwcTlNVmk5d05EdG03cnpwQVFlZms2ZU4tNkl6Q1BQYW5EUDRCR2ZaLWNtWlBDMQ?oc=5"
+      },
+      {
+        "titel": "December Dogs Of The S&P 500: 8 To Buy Now",
+        "quelle": "Seeking Alpha",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFpma2lRbnh4X1hiNkljX1d1WTZlaE4zaVZwcWVSdHhFTm9oMm0zRThkRUFNMFVUOVprZGtmWTVfbE0yakhXUkgyejNRVlUwai03YkxGWjd6M182bktnRVQwNG93dkFPc2J1Z1hkU3VFa0E0bDlEVXVZZWtfdTBlTGhJNnBUUzdfYjJUOGFwWVhMbWNya0NhZ0FfUk00dk1UQk9pMTltOA?oc=5"
+      },
+      {
+        "titel": "AMD Aktie: Kaufen war gestern, sagt Wall Street Zen",
+        "quelle": "Börse Express",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0tOWXZ3bjVMR3htazZfWndtTVRfYUhrVkRSYkZzYU5LdEtSaXpwNTdacjdiNkVjYmJoazB1bnhrMkhyWlVRLTJKNUtqLWh3alp1WTRtQlRJLTdaRUZMN1NsWmRISjFHWkZqMndPNWhVNkQtQ3BRRlpaWDRvcUhWQUpTejMtMTZRRFlkb3B5ZGJZaUd4SURTSDBHOFRObWU0STc4?oc=5"
+      },
+      {
+        "titel": "S&P 500 Stocks At 52-Week Lows: Friday’s Full List",
+        "quelle": "Trefis",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEp2Um5QRTVNRnNnNmk1a3IweWFOV0ZiNmtIMENYZkJmQjkyclBULTZkRGFmeUJFMWJDekREelRNcWlxWUY4NENfekhjRko0UDY1N1Z6STNfdU9mZU1OQ0ZObFROLURXd0gyUUc3VUdRUlIwWV85SW5NMHIxRUdiUHJsbWEzQXVGZURNejVxb1lvSDYyVXZMLTJwVnV0Yl9lMFVIckljb0dJS3NPR0E?oc=5"
       }
     ]
   },
