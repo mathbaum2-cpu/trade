@@ -2,15 +2,15 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-05T08:07:51+00:00",
+  "timestamp": "2026-12-05T17:11:55+00:00",
   "price": 7297.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 196 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -1,41 %)",
+  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 146 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -1,47 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": -1.4077332778472922,
+    "24 Std": -1.4705683785265402,
     "7 Tage": null
   },
   "market_open": false,
@@ -29,50 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 196,
-    "positiv": 26,
-    "negativ": 31,
-    "neutral": 139,
-    "tendenz": "gemischt",
+    "anzahl": 146,
+    "positiv": 12,
+    "negativ": 23,
+    "neutral": 111,
+    "tendenz": "eher negativ",
     "kategorien": {
       "schwerer Schaden": 4,
-      "Regulierung": 6
+      "Regulierung": 7
     },
     "personen": {
-      "Donald Trump": 2,
-      "Jensen Huang (Nvidia)": 2,
+      "Donald Trump": 3,
+      "Jensen Huang (Nvidia)": 1,
       "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Krypto-Crash und Tech-Skepsis: Wall Street vor neuen Herausforderungen",
-        "quelle": "aktien.news",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVNiNnBSSEJmcXVGaFRicF85NnNmS29fLUxpdTItTnFBSUNhMVdITTVNN0NYemh0dmpiOWpkeDM2Y1RjdkJ1OUFwd0pkVURJb1NFQzFBMllBTXB4aENHemR3RmpvV2xfdG9rUXh5YkpOblVxU3ZEWlhPWFhrdXk0Z1EyeGh2d1k4NHBpV2dCdFBnSmdkeFBoRw?oc=5"
+        "titel": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVBlcC11UzNoN3FaYjZiWjQyZUNHLU1aSll2bkJtOURDckdfUnhFeXFHM1dpT3VPSlE3NWFBa19KQXBjU2RlbVdWaFdFOXpFNFVLQ0FTZ3F4UGdRc1FTeDlLQ054MmF3cW9uQ3FjeDRUZUROS2lNc3c2Q1pKaGtHTGhLMVdZUUVYTHdUb0hwR0xOQkpWNVpTaTNReGNjeEpfSTdvclBDN1dTT2tsLTBQWUZSQ0dQY01iZjdBZWRHcGRoMGJGaGc?oc=5"
       },
       {
-        "titel": "S&P 500 Down Over 1%; Docusign Shares Spike Higher",
-        "quelle": "Benzinga",
+        "titel": "13 Hole-in-Ones und „Wolf of Wall Street“: Alexander Knappe im Kurzporträt",
+        "quelle": "Golf Post",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDZFaWNZX3owZUVJNmlpUElYZWZoU3BMd2J3VGRmSXIzOHpUdmdWYVhGUDVfdTdOMWpuMjVxcWNHS2pOd2s3eXRiam1rRDJ6RUJ5UndubU9xS0JmTm9XRS1oUVEydDU1cFVwcTlNVmk5d05EdG03cnpwQVFlZms2ZU4tNkl6Q1BQYW5EUDRCR2ZaLWNtWlBDMQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzlQZ3BsSng0bmtrVk43RGtzdVpRMlJuUjdtM2FXa2hJZ2lxbTkxQWNhSzdMazA4Q21CSHMwNEtkbXpTTG5LYkNxQ2Z2clo0RFNZM0dOZ2JkTjJnenp0dG44cGJFMGJaVzJFTG9tT29NYzhxT3ZOeHk5UUFaMy1kMXF3eVZwMThDenBpd3N6OTB5YUNGSEYwY1hRcXJjZ29EeGpGVF8xWEhyQi1S?oc=5"
       },
       {
-        "titel": "December Dogs Of The S&P 500: 8 To Buy Now",
-        "quelle": "Seeking Alpha",
+        "titel": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFpma2lRbnh4X1hiNkljX1d1WTZlaE4zaVZwcWVSdHhFTm9oMm0zRThkRUFNMFVUOVprZGtmWTVfbE0yakhXUkgyejNRVlUwai03YkxGWjd6M182bktnRVQwNG93dkFPc2J1Z1hkU3VFa0E0bDlEVXVZZWtfdTBlTGhJNnBUUzdfYjJUOGFwWVhMbWNya0NhZ0FfUk00dk1UQk9pMTltOA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdi1kNG5HZTBZbzQ0RWNKak03QmozSU9WTVpZck1fN3E4SWdGejQtbEdvS1NBYUpaczFBTUw5SGk3UHdUVTBacU5KY3k1V0hBbEtqTjY4dlctRGhkRGxMV280c3BCYUo3X2JGSGlMT3U2YzF3VE9MenJUcTZTUzViOE1DNHh2d0wyU3RnY2NacXZ0VWJwc1lBd1BfVlVTUVFQOGJuR0pKMTBBNDNSWTZWQi1uRVFDRlNMaU11OFVwWTdjZU13SkE?oc=5"
       },
       {
-        "titel": "AMD Aktie: Kaufen war gestern, sagt Wall Street Zen",
-        "quelle": "Börse Express",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU0tOWXZ3bjVMR3htazZfWndtTVRfYUhrVkRSYkZzYU5LdEtSaXpwNTdacjdiNkVjYmJoazB1bnhrMkhyWlVRLTJKNUtqLWh3alp1WTRtQlRJLTdaRUZMN1NsWmRISjFHWkZqMndPNWhVNkQtQ3BRRlpaWDRvcUhWQUpTejMtMTZRRFlkb3B5ZGJZaUd4SURTSDBHOFRObWU0STc4?oc=5"
+        "titel": "Healthcare sector holds up better than S&P 500 in November; IDEXX, Regeneron lead gains",
+        "quelle": "TradingView",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODNsNHN6Tm1SenZpaHdVQUZaUDZ2NnROR1c5MkhkSnhkOG1yOFVfc25BMi0xMnpjZ1RUdDllTnhtcWVpLW9fQ05wOWVtb2ZfbGJ4YWNmNWJEUmJ1MTJ1d0ZvMGk2TmYtMUpBOEpfWkVDbkx4bXJOSWVKNUZUTmZFZHhkT3dwQ3h5VURNenh0NllnRTdfZ3dRcGVQR0tvclgzQ0hjZU5hdEMxY2xxWnViRHFhcWxSZ1NuSGRNeWlTbHhsN1pILV9LT1BZYW04LWN6Y3ZoRG8zTWJJV016T2I1RWlR?oc=5"
       },
       {
-        "titel": "S&P 500 Stocks At 52-Week Lows: Friday’s Full List",
-        "quelle": "Trefis",
+        "titel": "Nebius Aktie: Plus 12 Prozent, dann minus 11 Prozent – die wildeste KI-Aktie der Wall Street und die 45-Milliarden-Frage",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdEp2Um5QRTVNRnNnNmk1a3IweWFOV0ZiNmtIMENYZkJmQjkyclBULTZkRGFmeUJFMWJDekREelRNcWlxWUY4NENfekhjRko0UDY1N1Z6STNfdU9mZU1OQ0ZObFROLURXd0gyUUc3VUdRUlIwWV85SW5NMHIxRUdiUHJsbWEzQXVGZURNejVxb1lvSDYyVXZMLTJwVnV0Yl9lMFVIckljb0dJS3NPR0E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0p4WmNUNVFJQUNDLUc4LTlINExCdzl5NU4wOVo2dG5qeHFtRmFULVRabDlhRWxqNVJQWUtYTXlyUVROSHJqdEVqdUxUSlZLNGpNR0VfeFNKVy1IdWpCbjdoblowMjZBQmZTZmhJbmVGV2pJeU42VzVPWEgwbTdJU3M3c0gtYndwWnM0UFpaVWQtZ21XeEdoWXdMRVlJRXVrSEs4VlEwbGQ2QQ?oc=5"
       }
     ]
   },

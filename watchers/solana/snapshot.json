@@ -2,47 +2,44 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-05T08:07:51+00:00",
-  "price": 52.94,
+  "timestamp": "2026-12-05T17:11:55+00:00",
+  "price": 51.29,
   "currency": "EUR",
-  "summary": "Solana steht bei 52,94 €. Der Kurs ist in den letzten 24 Stunden gefallen um 10,13 % und über 7 Tage gefallen um 19,11 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 81,46 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 24 Std um 10,13 % gefallen (Grenze: 8,0 %).",
-  "trend": "📉 abwärts (24 Std: -10,13 %)",
+  "summary": "Solana steht bei 51,29 €. Der Kurs ist in den letzten 24 Stunden gefallen um 16,49 % und über 7 Tage gefallen um 21,30 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 82,04 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 8 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 15 Min um 3,12 % gefallen (Grenze: 2,5 %); Solana ist in 24 Std um 16,49 % gefallen (Grenze: 8,0 %).",
+  "trend": "📉 abwärts (24 Std: -16,49 %)",
   "changes_pct": {
-    "15 Min": 1.2237093690248577,
-    "1 Std": 1.2237093690248577,
-    "24 Std": -10.134102868782888,
-    "7 Tage": -19.109
+    "15 Min": -3.116735927465052,
+    "1 Std": -3.116735927465052,
+    "24 Std": -16.49299902311951,
+    "7 Tage": -21.2968
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 9126433743,
-    "market_cap": 31393641338,
+    "volume_24h": 10149393759,
+    "market_cap": 30409824454,
     "market_cap_rank": 7,
-    "high_24h": 62.88,
-    "low_24h": 49.39,
-    "change_1h_pct": 0.2367,
-    "change_24h_pct": -14.39009,
-    "change_7d_pct": -19.109,
-    "change_30d_pct": -39.9193,
+    "high_24h": 59.01,
+    "low_24h": 49.14,
+    "change_1h_pct": 2.5903,
+    "change_24h_pct": -13.74472,
+    "change_7d_pct": -21.2968,
+    "change_30d_pct": -38.2542,
     "ath": 285.6,
-    "ath_change_pct": -81.46356
+    "ath_change_pct": -82.04141
   },
   "alerts": [
-    "Solana ist in 24 Std um 10,13 % gefallen (Grenze: 8,0 %)"
+    "Solana ist in 15 Min um 3,12 % gefallen (Grenze: 2,5 %)",
+    "Solana ist in 24 Std um 16,49 % gefallen (Grenze: 8,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 14,
-    "positiv": 1,
-    "negativ": 3,
-    "neutral": 10,
-    "tendenz": "eher negativ",
-    "kategorien": {
-      "schwerer Schaden": 1
-    },
-    "personen": {
-      "Anatoly Yakovenko (Solana)": 1
-    },
+    "anzahl": 8,
+    "positiv": 0,
+    "negativ": 1,
+    "neutral": 7,
+    "tendenz": "gemischt",
+    "kategorien": {},
+    "personen": {},
     "schlagzeilen": [
       {
         "titel": "Solana Prognose: SOL bricht unter 60 Dollar - wie tief noch?",
