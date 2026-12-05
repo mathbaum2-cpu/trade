@@ -2,40 +2,42 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-04T17:26:13+00:00",
-  "price": 59.5,
+  "timestamp": "2026-12-05T00:11:23+00:00",
+  "price": 52.3,
   "currency": "EUR",
-  "summary": "Solana steht bei 59,50 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,00 % und über 7 Tage gefallen um 10,75 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 6 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Solana ist in 15 Min um 3,13 % gefallen (Grenze: 2,5 %).",
-  "trend": "➡️ seitwärts (24 Std: +1,00 %)",
+  "summary": "Solana steht bei 52,30 €. Der Kurs ist in den letzten 24 Stunden gefallen um 11,22 % und über 7 Tage gefallen um 19,39 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 81,69 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %); Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %); Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %).",
+  "trend": "📉 abwärts (24 Std: -11,22 %)",
   "changes_pct": {
-    "15 Min": -3.126017583848912,
-    "1 Std": -3.126017583848912,
-    "24 Std": 1.00152775420133,
-    "7 Tage": -10.7516
+    "15 Min": -12.100840336134459,
+    "1 Std": -12.100840336134459,
+    "24 Std": -11.220505856391105,
+    "7 Tage": -19.3905
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 5613099490,
-    "market_cap": 35288045497,
+    "volume_24h": 7292206000,
+    "market_cap": 30966056887,
     "market_cap_rank": 7,
-    "high_24h": 65.21,
-    "low_24h": 59.1,
-    "change_1h_pct": 0.0474,
-    "change_24h_pct": -5.49319,
-    "change_7d_pct": -10.7516,
-    "change_30d_pct": -33.4045,
+    "high_24h": 64.28,
+    "low_24h": 49.39,
+    "change_1h_pct": 2.3286,
+    "change_24h_pct": -17.88287,
+    "change_7d_pct": -19.3905,
+    "change_30d_pct": -39.9645,
     "ath": 285.6,
-    "ath_change_pct": -79.16732
+    "ath_change_pct": -81.68713
   },
   "alerts": [
-    "Solana ist in 15 Min um 3,13 % gefallen (Grenze: 2,5 %)"
+    "Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %)",
+    "Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %)",
+    "Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 6,
-    "positiv": 0,
+    "anzahl": 11,
+    "positiv": 1,
     "negativ": 2,
-    "neutral": 4,
+    "neutral": 8,
     "tendenz": "eher negativ",
     "kategorien": {
       "schwerer Schaden": 1
@@ -45,40 +47,40 @@
     },
     "schlagzeilen": [
       {
-        "titel": "5 Q’s with Albert Solana, Chief of Staff at Qilimanjaro",
-        "quelle": "Center for Data Innovation",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXlYSWZ1NngzTkEyNVdtNkNDOHBQT2tmMTg2MXJwUXp4a1hZdHBhZEVVTzJfRXhGMTFCV0pZMjZEamw3dUEzaUhsU0RidWV6NkhxOHVidnVBN3ZXMTdIZVRmREFralJ2dEJLaHJHaG0wN3BLNThSU2I2Q3RyUEJTZm5LZFp3Q1VCZE5VYjNmN19aa1k?oc=5"
-      },
-      {
-        "titel": "Large cryptocurrencies fall as Solana declines",
-        "quelle": "MarketWatch",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFk4R2V5WEUwclp2YUJDMGZrdE1JZU9SSUFycF83M3I4SFcyS1BTYktsVFlaMkNZM2lJYjdTUi1aUUdIaXczTWVVOGpfNGtYQXVkcThMdW42c3R5VW5CMC1pVEtlSmR1SDVQdnFrMVNXN1RKOGtCdGZMdlZQYUhETXNWSExPX3B4cVFwdjY5MkZETEdzNnZibk9hUW1BN21hTnMxR0EteGRWdw?oc=5"
-      },
-      {
-        "titel": "Solana Kurs: 68 Dollar nach dem Quanten-Crash – kann die Blockchain bis März 2027 quantensicher werden?",
+        "titel": "Krypto-Blutbad in der Nacht: BNB minus 17 Prozent, Solana minus 16 Prozent – der Ausverkauf erfasst den gesamten Markt",
         "quelle": "AktienCheck.de",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQi15VjFxNzh5WU15OFcySGpwSlpjd3BtMUFOMDhiSnozRHNrazJNSHpWTmVjaWVkTThCaXkzN0ZDUFVISlFuZFF4anhzTTlqM2x1UEVYdm5YMTJVeENNdzdSQ2dZbUk4OW94SkRPek1xOVJJLWJMbVFaMGNVT1FqdUJ2S0ZJNjZaN3h3SG93Q0NvWXVOamlyQ0hqcWQtOHpSOHhLNEdEb1V0ckdDcXJB?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTZzbTY5a2Jrak1CRFltcWNnR2RDanFZREp5TTYyZ3pFOXJMRTVTc21WWnR5OUQ5X0JQNHZuQ3BBaEE1aVpYeHJiNk5fYTYtTkhQMHBtM0FYSGJDVXcta2FrVTFGdG1TUEliMmxxZXpGSnNaU3FqQmRrX0VETFo3MzQ3blZ4LVE5YTFOR21sbE4zTXFvc2daeVpCaGtPVE0?oc=5"
       },
       {
-        "titel": "Grok AI Predicts Solana Reversal to $181 by 2027",
-        "quelle": "Cryptonews",
+        "titel": "Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95MFpuVDlzM1JiX1RQdndCWWo0RDZtbWRucmVnSWNzc29pLUMzV3p2X3oxWUZOQXFKTy1Sbk45eGRHSldRWXFmNTFoeWhPekVvVUdQYmVNUHpoRDY1S09NTmVRRFJSZVpoamRoVmIxT2Vucmw3V0lKMw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHoyNlFJWnFaYTFORmVEZjJzSlBoZnF6N0YxRnRZakhMLXlVYVNHNTd0bmI4aVFUTW5zWDJYTnFUVHpUV1B6MzRrNG4wWXBDcWdIVU9JdXZQSVBrQ04tdmtZcXgzZXVqU2M1SG5tZS1uS0xUY1g1MDlLaldORTFrRkNRbzRJMmtmVTlrcmZuZlQtX00tSVdpR0tsRnI2UVgzdndiQmNCaEl4aEs2eFdmZ0pBb0JJSHhyS2owNmhLNHg4dUhVc1B0anBJOURKVHFlOXltaktn?oc=5"
       },
       {
-        "titel": "Solana co-founder Anatoly Yakovenko says Bitcoin is stalling on quantum security",
-        "quelle": "Crypto Briefing",
+        "titel": "How Much Demand for SOL Does Solana’s Tokenized Stock Market Create?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mWXRDZ1AzRTBnejBOR1Y5NkhXSmJvdE1BN3R5X01vNlhjdzluRjhKZi1tQUlISUY2U2NVcGdncHo5TjRQMWgzOGZpUENES3VsOU5hR3pOX0pod292SUQ4Tk5LLUdUNUlxc3RMQmpGY21remF6VXlxTlBFOFh4QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVg2b29oVXFuVUpJTDFmdmRBU1VmWWZIaUdIaFlEZDdWbkRqTk1SWEljSGIwTUlTTWdZSFk0T1ozNTY1a054Z1dsZFhLQW92cnNidGJSN29VLVREQmNiV0pfMU84eXhZSUdhUVczTzlQTmtWVkhmeS05V2h4Z3RIdkhaR25FdnlTcWZpcDBCc0FWZ1lHZHFuSkpvem5Ldmt2YkozaGV1THY0VHNIbnRXSUZZQXN2ZW5kc3J3WTA3U3BtU2s?oc=5"
+      },
+      {
+        "titel": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+        "quelle": "Cointelegraph",
+        "stimmung": "neutral",
+        "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "titel": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
+        "quelle": "Yahoo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 6,
+    "wert": 9,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 12
+    "vor_einer_woche": 10
   }
 }

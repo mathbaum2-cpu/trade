@@ -1,53 +1,55 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **04.12.2026 18:26 Uhr** (deutsche Zeit)
+Stand: **05.12.2026 01:11 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 59,50 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,00 % und über 7 Tage gefallen um 10,75 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 6 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Solana ist in 15 Min um 3,13 % gefallen (Grenze: 2,5 %).
+Solana steht bei 52,30 €. Der Kurs ist in den letzten 24 Stunden gefallen um 11,22 % und über 7 Tage gefallen um 19,39 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 81,69 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %); Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %); Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %).
 
-## Aktueller Kurs: 59,50 €
+## Aktueller Kurs: 52,30 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +1,00 %)
-- **Letzte 24 Std:** Hoch 65,21 € · Tief 59,10 €
+- **Trend:** 📉 abwärts (24 Std: -11,22 %)
+- **Letzte 24 Std:** Hoch 64,28 € · Tief 49,39 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -3,13 % |
-| 1 Std | 🔴 ▼ -3,13 % |
-| 24 Std | 🟢 ▲ +1,00 % |
-| 7 Tage | 🔴 ▼ -10,75 % |
+| 15 Min | 🔴 ▼ -12,10 % |
+| 1 Std | 🔴 ▼ -12,10 % |
+| 24 Std | 🔴 ▼ -11,22 % |
+| 7 Tage | 🔴 ▼ -19,39 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 5,6 Mrd. €
-- **Volumen ist** deutlich höher als üblich (+95,18 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 35,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -79,17 % davon entfernt
-- **30 Tage:** 🔴 ▼ -33,40 %
+- **Handelsvolumen 24 Std:** 7,3 Mrd. €
+- **Volumen ist** deutlich höher als üblich (+133,37 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 31,0 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,69 % davon entfernt
+- **30 Tage:** 🔴 ▼ -39,96 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 6/100 – extreme Angst
-- **Meldungen 24 Std:** 6 (0 positiv, 2 negativ) – eher negativ
+- **Krypto-Stimmung (Fear & Greed):** 9/100 – extreme Angst
+- **Meldungen 24 Std:** 11 (1 positiv, 2 negativ) – eher negativ
 - **Kategorien:** schwerer Schaden (1)
 - **Wichtige Personen:** Anatoly Yakovenko (Solana) (1)
-  - ⚪ [5 Q’s with Albert Solana, Chief of Staff at Qilimanjaro](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXlYSWZ1NngzTkEyNVdtNkNDOHBQT2tmMTg2MXJwUXp4a1hZdHBhZEVVTzJfRXhGMTFCV0pZMjZEamw3dUEzaUhsU0RidWV6NkhxOHVidnVBN3ZXMTdIZVRmREFralJ2dEJLaHJHaG0wN3BLNThSU2I2Q3RyUEJTZm5LZFp3Q1VCZE5VYjNmN19aa1k?oc=5) – _Center for Data Innovation_
-  - 🔴 [Large cryptocurrencies fall as Solana declines](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFk4R2V5WEUwclp2YUJDMGZrdE1JZU9SSUFycF83M3I4SFcyS1BTYktsVFlaMkNZM2lJYjdTUi1aUUdIaXczTWVVOGpfNGtYQXVkcThMdW42c3R5VW5CMC1pVEtlSmR1SDVQdnFrMVNXN1RKOGtCdGZMdlZQYUhETXNWSExPX3B4cVFwdjY5MkZETEdzNnZibk9hUW1BN21hTnMxR0EteGRWdw?oc=5) – _MarketWatch_
-  - 🔴 [Solana Kurs: 68 Dollar nach dem Quanten-Crash – kann die Blockchain bis März 2027 quantensicher werden?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNQi15VjFxNzh5WU15OFcySGpwSlpjd3BtMUFOMDhiSnozRHNrazJNSHpWTmVjaWVkTThCaXkzN0ZDUFVISlFuZFF4anhzTTlqM2x1UEVYdm5YMTJVeENNdzdSQ2dZbUk4OW94SkRPek1xOVJJLWJMbVFaMGNVT1FqdUJ2S0ZJNjZaN3h3SG93Q0NvWXVOamlyQ0hqcWQtOHpSOHhLNEdEb1V0ckdDcXJB?oc=5) – _AktienCheck.de_
+  - ⚪ [Krypto-Blutbad in der Nacht: BNB minus 17 Prozent, Solana minus 16 Prozent – der Ausverkauf erfasst den gesamten Markt](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWTZzbTY5a2Jrak1CRFltcWNnR2RDanFZREp5TTYyZ3pFOXJMRTVTc21WWnR5OUQ5X0JQNHZuQ3BBaEE1aVpYeHJiNk5fYTYtTkhQMHBtM0FYSGJDVXcta2FrVTFGdG1TUEliMmxxZXpGSnNaU3FqQmRrX0VETFo3MzQ3blZ4LVE5YTFOR21sbE4zTXFvc2daeVpCaGtPVE0?oc=5) – _AktienCheck.de_
+  - ⚪ [Ethereum and Solana Have Formed Death Crosses: What Does History Say Happens Next?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHoyNlFJWnFaYTFORmVEZjJzSlBoZnF6N0YxRnRZakhMLXlVYVNHNTd0bmI4aVFUTW5zWDJYTnFUVHpUV1B6MzRrNG4wWXBDcWdIVU9JdXZQSVBrQ04tdmtZcXgzZXVqU2M1SG5tZS1uS0xUY1g1MDlLaldORTFrRkNRbzRJMmtmVTlrcmZuZlQtX00tSVdpR0tsRnI2UVgzdndiQmNCaEl4aEs2eFdmZ0pBb0JJSHhyS2owNmhLNHg4dUhVc1B0anBJOURKVHFlOXltaktn?oc=5) – _24/7 Wall St._
+  - ⚪ [How Much Demand for SOL Does Solana’s Tokenized Stock Market Create?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVg2b29oVXFuVUpJTDFmdmRBU1VmWWZIaUdIaFlEZDdWbkRqTk1SWEljSGIwTUlTTWdZSFk0T1ozNTY1a054Z1dsZFhLQW92cnNidGJSN29VLVREQmNiV0pfMU84eXhZSUdhUVczTzlQTmtWVkhmeS05V2h4Z3RIdkhaR25FdnlTcWZpcDBCc0FWZ1lHZHFuSkpvem5Ldmt2YkozaGV1THY0VHNIbnRXSUZZQXN2ZW5kc3J3WTA3U3BtU2s?oc=5) – _24/7 Wall St._
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Solana ist in 15 Min um 3,13 % gefallen (Grenze: 2,5 %)
+- ⚠️ Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %)
+- ⚠️ Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %)
+- ⚠️ Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %)
 - _Grenzen (15 Min: 2,5 %, 1 Std: 5,0 %, 24 Std: 8,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
 
+- 05.12.2026 01:11: Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %)
+- 05.12.2026 01:11: Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %)
+- 05.12.2026 01:11: Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %)
 - 04.12.2026 18:26: Solana ist in 15 Min um 3,13 % gefallen (Grenze: 2,5 %)
 - 04.12.2026 09:26: Solana ist in 15 Min um 4,26 % gestiegen (Grenze: 2,5 %)
-- 03.12.2026 14:39: Solana ist in 24 Std um 11,47 % gefallen (Grenze: 8,0 %)
-- 03.12.2026 14:39: Solana ist in 1 Std um 11,47 % gefallen (Grenze: 5,0 %)
-- 03.12.2026 14:39: Solana ist in 15 Min um 11,47 % gefallen (Grenze: 2,5 %)

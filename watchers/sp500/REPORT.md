@@ -1,49 +1,48 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **04.12.2026 18:26 Uhr** (deutsche Zeit)
+Stand: **05.12.2026 01:11 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.325 Punkten. Gegenüber dem Vortag ist er gefallen um 1,10 %, über einen Monat gefallen um 4,73 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,10 %. In den Medien gab es in den letzten 24 Stunden 185 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,10 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,10 % gefallen (Grenze: 1,0 %).
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 215 Meldungen, gemischt. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.324,60 Pkt
+## Aktueller Kurs: 7.297,07 Pkt
 
-- **Trend:** 📉 abwärts (24 Std: -1,04 %)
-- **Heute:** Hoch 7.372,14 Pkt · Tief 7.302,13 Pkt
-- **Börse:** geöffnet
+- **Trend:** 📉 abwärts (24 Std: -1,41 %)
+- **Heute:** Hoch 7.372,14 Pkt · Tief 7.269,20 Pkt
+- **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,10 % |
-| 1 Std | 🔴 ▼ -1,10 % |
-| 24 Std | 🔴 ▼ -1,04 % |
+| 15 Min | 🔴 ▼ -0,38 % |
+| 1 Std | 🔴 ▼ -0,38 % |
+| 24 Std | 🔴 ▼ -1,41 % |
 | 7 Tage | – |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 1,3 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-76,30 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 3,2 Mrd. Stück (Monatsschnitt 5,4 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-41,74 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🔴 ▼ -1,10 %
-- **5 Handelstage:** 🟢 ▲ +0,37 %
-- **1 Monat:** 🔴 ▼ -4,73 %
+- **Heute (ggü. Vortag):** 🔴 ▼ -1,47 %
+- **5 Handelstage:** 🔴 ▼ -0,01 %
+- **1 Monat:** 🔴 ▼ -0,77 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 185 (29 positiv, 33 negativ) – gemischt
-- **Kategorien:** Regulierung (4), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (11), Jensen Huang (Nvidia) (6)
-  - ⚪ [S&P 500 and Nasdaq post worst November since 2008: What to watch in December](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXl2Yzc5MWZkUXpITUllcVo3LXZXbVJfUTI3ZVUwN2JlcFVhcW83Q2JEUFZzdFBhNDVRY0tta0k2ckVPRGp6MUlySUE3VmVqZHVpSzNURE5RSzFTbGVXU1BZOV94VThpemd1d0Z0XzA2RHRyank2b1FmbGNMUU1nTjdjSEUwRndLUTZMSlg4ek9aMlFLdUVnOHN5ZVgzSU1UWHRfVW5oTWo?oc=5) – _Chase Bank_
-  - ⚪ [Wall Street gibt nach, Nvidia und OpenAI schüren neue KI-Bedenken](https://news.google.com/rss/articles/CBMiywFBVV95cUxQbS1qQWl0RGg2bDBsUW5Bcm9oUW93ZlUycjZ4RXFRM2xaTTBFbE5nZjlEXzN4bG93bVFleFBEc3otbzBGeWl3Qko2ZmZaMk5xQ1ZQQmJVeThOSkdIN05VYVJxekIzaDIxcTVvOVI3dWtGRXJZNWNCNlVpNUtYRmdkODNOYUsxVjZSaHlBSENZU0NfRHhBaDBfZUNEY09XMTlsRXBubWRxOWpHRE5NaEF6LW1JR0tJWVV6YWIwcWExRTRaV1Jvamlxbmh3bw?oc=5) – _MarketScreener Schweiz_
-  - ⚪ [Wall Street gibt nach, da Nvidia und OpenAI neue Ängste im Zusammenhang mit KI schüren](https://news.google.com/rss/articles/CBMid0FVX3lxTE1kMkN1RU1qejlqMUdWck5uQ0REbDJHelVESWQzeDZhNDhmVlpUMXNmYWNIbEM3aEtXZ3VLQkloeTBLSk9VTzgxYWZJajNZanhDQUhTV09DRF9oZDdvM19wSmprcVV5M1NRYmQ2bWpIa0FKSkY0dV9R?oc=5) – _TradingView_
+- **Meldungen 24 Std:** 215 (28 positiv, 40 negativ) – gemischt
+- **Kategorien:** Regulierung (7), schwerer Schaden (2)
+- **Wichtige Personen:** Jensen Huang (Nvidia) (5), Donald Trump (4), Elon Musk (1)
+  - ⚪ [Letters: Congress should have skin in the game on Wall Street](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdW51bGRTam90ZHg4OE9qcUtyUkR2SUNoeFQwRkZaUVAzcTdjQnpTSURjVnZPTEJobUJ4ZHhacmMzVWdnMDlOVTNudU9sbVU0M0pzNjVxbTN4enFKdUUxT0M5c3BDR0h4V2hmWXhMSVpDYzQzUUEwbFU5MkE0UzZaOHhzZjBIQWUy?oc=5) – _The Mercury News_
+  - ⚪ [The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYXNES2xQQ0dLc2t3NUFNYUV1Q2NubFZQSUdhUVI1aWR5eEZBRWZydWtjTy1WSWZzVU40emQ4M0xhNktKTGh1SVF1b0Z1XzVDc2xZNXlwdG5zNkVDTElwY1FIVkZkaXZVOVFlYlM0Y1RDRlRMcmJLVG1xVk5YYlNkVWNqdGxKSUtwbi1sd1kxWE41UjNCLWZIeXNrdkJBSGNBbkJFVU5SQkItQVNLYzRfTDNkbm01T0VydUFmNW1vY2h6REwwczhycmRiNzZvd0VZTzU0?oc=5) – _MarketWatch_
+  - ⚪ [Nasdaq, S&P 500 Slide As Tech Selling Continues; Anthropic, Tutor Perini, JFrog In Focus](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzYxVXRIeGRrenJkNXg2bW5oX3k4bFBSZzlMT0I2R2hhVnRRVWEzdUNiLW01Zks4REFXbGdzTng1VFFCOGlBOUdNMWd5Yjd5Z1VGXzBsQlQ2NndLQnIxeHdWRDg5S2pEcDBhT1g5RW1uR1hQZmdITmFfQjZnVUxiVE9sNEp1dEF1U2YxcFd2amFUZw?oc=5) – _Investor's Business Daily_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ S&P 500 ist in 15 Min um 1,10 % gefallen (Grenze: 0,5 %)
-- ⚠️ S&P 500 ist in 1 Std um 1,10 % gefallen (Grenze: 1,0 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 0,5 %, 1 Std: 1,0 %, 24 Std: 2,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen

@@ -2,88 +2,91 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-04T17:26:13+00:00",
-  "price": 46634.0,
+  "timestamp": "2026-12-05T00:11:23+00:00",
+  "price": 41300.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.634,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,28 % und über 7 Tage gefallen um 15,53 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 56,68 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 344 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,28 %)",
+  "summary": "Bitcoin steht bei 41.300,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 13,46 % und über 7 Tage gefallen um 24,14 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 61,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 417 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Bitcoin ist in 15 Min um 11,44 % gefallen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 11,44 % gefallen (Grenze: 3,0 %); Bitcoin ist in 24 Std um 13,46 % gefallen (Grenze: 5,0 %).",
+  "trend": "📉 abwärts (24 Std: -13,46 %)",
   "changes_pct": {
-    "15 Min": 0.3162174371329619,
-    "1 Std": 0.3162174371329619,
-    "24 Std": -2.2819185717578527,
-    "7 Tage": -15.5289
+    "15 Min": -11.438006604623236,
+    "1 Std": -11.438006604623236,
+    "24 Std": -13.4589191794313,
+    "7 Tage": -24.1445
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 78348421269,
-    "market_cap": 938352171948,
+    "volume_24h": 86198855812,
+    "market_cap": 829678313569,
     "market_cap_rank": 1,
-    "high_24h": 50150,
-    "low_24h": 46214,
-    "change_1h_pct": -0.8163,
-    "change_24h_pct": -5.89383,
-    "change_7d_pct": -15.5289,
-    "change_30d_pct": -36.7484,
+    "high_24h": 49417,
+    "low_24h": 39347,
+    "change_1h_pct": -1.2215,
+    "change_24h_pct": -15.43134,
+    "change_7d_pct": -24.1445,
+    "change_30d_pct": -43.8564,
     "ath": 107662,
-    "ath_change_pct": -56.68445
+    "ath_change_pct": -61.63922
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 11,44 % gefallen (Grenze: 1,5 %)",
+    "Bitcoin ist in 1 Std um 11,44 % gefallen (Grenze: 3,0 %)",
+    "Bitcoin ist in 24 Std um 13,46 % gefallen (Grenze: 5,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 344,
-    "positiv": 13,
-    "negativ": 122,
-    "neutral": 209,
+    "anzahl": 417,
+    "positiv": 12,
+    "negativ": 171,
+    "neutral": 234,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 27,
-      "Regulierung": 28,
-      "Social Media": 1
+      "Regulierung": 34,
+      "schwerer Schaden": 39
     },
     "personen": {
-      "Donald Trump": 34,
-      "Elon Musk": 32,
-      "Michael Saylor (Strategy)": 14,
-      "Brian Armstrong (Coinbase)": 4,
+      "Donald Trump": 42,
+      "Elon Musk": 31,
+      "Michael Saylor (Strategy)": 18,
       "Anatoly Yakovenko (Solana)": 3,
-      "Changpeng Zhao (Binance)": 2
+      "Brian Armstrong (Coinbase)": 3,
+      "Changpeng Zhao (Binance)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Strategy And Other Crypto Stocks Slide As Bitcoin Nears $50k",
-        "quelle": "Bitcoin Magazine",
+        "titel": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+        "quelle": "Quiver Quantitative",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FZFZUNkg1MS1BUEVhTmloMV9DTXhuRUdqSEtaaU42bnlFTVJaUTBBd0RsV3p0c3cydVc3LVBoTHJNQ0MtWnB0cktCb3ctLXJLSl9oNVFuaGp4aHVBRTNTN2lVenRPU3Y5TnBhRzg4NkFwR0l2X2FxN1VoOA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXhCTWl4VVJXUFVsR0pOd0Q1TU5oSnh2UWtxZUhYOTNaM2MwMzBzVWUxVjJvMHVrcVI1aFhKMWhncjBJbzRaX0xXVGFJRHlqRkVsaVN4Vlh6Y3Z0dnZLV2RxWHhHUnlSV3pPN3JNbVdIUllKMkl5bHdMajZXWHBYNXBtS01jRV9KRnM4ZDlNV0l0c1hIcWNYRUoxbXBaNkhXbUxOTUZpZ2tONEJM?oc=5"
       },
       {
-        "titel": "Trump Media Aktie: 450 Millionen Dollar Kredit gegen Bitcoin, Pfand geht ans Kreditinstitut – wie viel Spielraum lässt der Bitcoin Kurs unter 52.000 Dollar?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUI4VnhaZ2lhNkdZenYxMHl4OGxHMUFoaEJRTmhfMDA1U2xaTWJQWTZLLV9TUTRSSV9jbHJ6T09CdE5RT1dWWDhrbS0tOE93VjZjS0ZjMk9hY1gwQ05DdFMwZElsZFIwNGQtOGJQb1hWRVlod1lSZC1BNTYwZEdQVUZDcmM3TWg4dlhKMzVLWG83bTNIM3B5VmVCYXRZQ0VKVWJIVkJzY3A?oc=5"
-      },
-      {
-        "titel": "Coinbase Aktie: Tiefster Stand seit November 2023, 250 Millionen Dollar Kredit an Trump Media – wie stark hängt der Krypto-Marktführer am Bitcoin Kurs?",
-        "quelle": "AktienCheck.de",
+        "titel": "Börse: Bitcoin-Kurs fällt unter 45.000 Dollar",
+        "quelle": "DIE ZEIT",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd1QwWDJBMVBOTV9teDRRbnJWcmV2MWx0M0tYaHdRTll2SGJYZXRNQWVfRVBONkt6QUxqcmg1SXhKOXdHX3FXa0QtWHJ2ZGJhc0ZZNXk2Y3c0c0oyVmtOMkxzMlVhUTF5eVB2UzFzSHJaVks3X0dtZFIzOFRpeUFBMkFnNkR1MDNlMzZ1YTVxbGJXeEtXMThQT3VyYWhfSEh5SzN4dkdNMnB4Ti1uaXZz?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXk1bEQ1TE9YWW9DcHMwZlJOYk5VLXE1VUY1eERYMmVuUGEyTjhrTkx2M2N1dnBYLWxfT29oSTBIc09BNGFucF9RSE81NnBsTGw0RDFsU0RlN2hDczhTOGMyTUs0U0RvZFBpdGdtSUVsdDJDeUVSZXBqZ2JtSXI0ckFUUTB0ZFhtVllxN2loNA?oc=5"
       },
       {
-        "titel": "Digital Assets Thoughts Of The Week: Bitcoin Edition",
-        "quelle": "Crowdfund Insider",
+        "titel": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+        "quelle": "CoinDesk",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1kxLVRIVWRDRjJKWWt5ZVN5WTI3Y0taZEZRNWVRVG5aQUMwYnl1bnZKUExpUnk4RE5QTm9UNUxBSGdtdGpnUmYtSXdjTHZmcGwyRHRqVmU1eDNNWlJuLXotYlIwdVpqTjh6UDc2UHEzUy1tTUlaSE41T0otOEdfZEdjd0lQaG5rUGU5Z1VUaENqX1M5RV9DUzExaGNUVEpCbHc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTmJYR1JmRUkxQVoxOGxkVmNrV0J1UDBfejY1Nm9heUI3cUp5WmZWQzZTZmRIVXNEa2FqNlljR1NQcU00V2tUR2g3YUQtZU9XSjFmVEJHNk9lb21SYlJTWTlLOF9iUW44OVgxQmJMMlQ2ZDY2Qml5NS1RanBNZk1ZUDlPcjRHRUVyMEM0UlY3UmYta3MyTnpkZ2NzVnJxVjlFd1FIYVhfb25pb2tLZGtMTTYyOEZOSzJNenpsdkE3LUw3SmxXWWgtTGQ3TDlUdTZMYWc?oc=5"
       },
       {
-        "titel": "Mitten im Krypto-Winter: Kraken verlost Bitcoin im Wert von 500.000 Euro",
-        "quelle": "BTC-ECHO",
+        "titel": "Krypto heute: Bitcoin, Ethereum und XRP weiten Verluste angesichts anhaltender Sorgen um Quantencomputer aus",
+        "quelle": "www.tmgm.com",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWThCcGJlVlY5XzNRS1NmRVJBczVkRUtoV2tFXzhUSjJ6d2JMaENkS2U4OFM0cnBMdUd3Z1h3b2h0MXBIV3lYSF9jVDQ5V3B1Y3VjUkhHRjVNZ0Z6MTFiRnNsYzhCSUNCa0pTUndqX3ZkMmxheE15ZFhsNmFMSlJFSUlHeEFGbkNvSDgzajZaRVRLZHV6NTRKMzZ6bGRodzhwRmdjM3RHQmFJTDZrU0VxTUp0Mi1faVFUdk9vQ3NwS1UyRmZrQzZlXzl1dnk0S3JFbGFNWE51UnNtQQ?oc=5"
+      },
+      {
+        "titel": "Trump Media Wires $25 Million After Blockchain.com Margin Call as Bitcoin Slide Tests $450 Million Crypto Loan",
+        "quelle": "finance.biggo.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXM5TFFmcjdyeTB6b0EwZm1odUEyQmdBeGpCNENHV1FBNEdMVkNaWUgzeENNUmthWS0yd1RhYzFEWFAwelJyR3JYeEh0RlhjVW5xdTlHbTJHNWNpb3J2ZWUyX0xlWG5sank5NXd2ZmhoV1EyX19QWWNNQ2pudUpncjNvSFptYUJXaU9J?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4aURnUThlSmYtcmpORm15c1JrUElyTkkxWVN1X0I3UW5yTEJyYjVpUTVRSWNPWUlYd3o2aEVwSHZNVW1zSDViTzFfSmFNdjZxQVhWcDh0X2pRclVFSnBmYXF2ckVXZU9XSWxpdjFFU2E0eWtHX0E?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 6,
+    "wert": 9,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 12
+    "vor_einer_woche": 10
   }
 }

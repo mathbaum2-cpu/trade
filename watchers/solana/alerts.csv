@@ -4,3 +4,6 @@ timestamp,window,change_pct,price,text
 2026-12-03T13:39:07+00:00,24 Std,-11.467,58.91,"Solana ist in 24 Std um 11,47 % gefallen (Grenze: 8,0 %)"
 2026-12-04T08:26:06+00:00,15 Min,4.261,61.42,"Solana ist in 15 Min um 4,26 % gestiegen (Grenze: 2,5 %)"
 2026-12-04T17:26:13+00:00,15 Min,-3.126,59.5,"Solana ist in 15 Min um 3,13 % gefallen (Grenze: 2,5 %)"
+2026-12-05T00:11:23+00:00,15 Min,-12.101,52.3,"Solana ist in 15 Min um 12,10 % gefallen (Grenze: 2,5 %)"
+2026-12-05T00:11:23+00:00,1 Std,-12.101,52.3,"Solana ist in 1 Std um 12,10 % gefallen (Grenze: 5,0 %)"
+2026-12-05T00:11:23+00:00,24 Std,-11.221,52.3,"Solana ist in 24 Std um 11,22 % gefallen (Grenze: 8,0 %)"
