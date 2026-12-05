@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **05.12.2026 18:11 Uhr** (deutsche Zeit)
+Stand: **06.12.2026 00:22 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 146 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 91 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.297,07 Pkt
 
-- **Trend:** 📉 abwärts (24 Std: -1,47 %)
+- **Trend:** ➡️ seitwärts (24 Std: -0,38 %)
 - **Heute:** Hoch 7.372,14 Pkt · Tief 7.269,20 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🔴 ▼ -1,47 % |
+| 24 Std | 🔴 ▼ -0,38 % |
 | 7 Tage | – |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 
 ## Medien
 
-- **Meldungen 24 Std:** 146 (12 positiv, 23 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (4), Regulierung (7)
-- **Wichtige Personen:** Donald Trump (3), Jensen Huang (Nvidia) (1), Michael Saylor (Strategy) (1)
-  - ⚪ [Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVBlcC11UzNoN3FaYjZiWjQyZUNHLU1aSll2bkJtOURDckdfUnhFeXFHM1dpT3VPSlE3NWFBa19KQXBjU2RlbVdWaFdFOXpFNFVLQ0FTZ3F4UGdRc1FTeDlLQ054MmF3cW9uQ3FjeDRUZUROS2lNc3c2Q1pKaGtHTGhLMVdZUUVYTHdUb0hwR0xOQkpWNVpTaTNReGNjeEpfSTdvclBDN1dTT2tsLTBQWUZSQ0dQY01iZjdBZWRHcGRoMGJGaGc?oc=5) – _The Motley Fool_
-  - ⚪ [13 Hole-in-Ones und „Wolf of Wall Street“: Alexander Knappe im Kurzporträt](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzlQZ3BsSng0bmtrVk43RGtzdVpRMlJuUjdtM2FXa2hJZ2lxbTkxQWNhSzdMazA4Q21CSHMwNEtkbXpTTG5LYkNxQ2Z2clo0RFNZM0dOZ2JkTjJnenp0dG44cGJFMGJaVzJFTG9tT29NYzhxT3ZOeHk5UUFaMy1kMXF3eVZwMThDenBpd3N6OTB5YUNGSEYwY1hRcXJjZ29EeGpGVF8xWEhyQi1S?oc=5) – _Golf Post_
-  - ⚪ [Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdi1kNG5HZTBZbzQ0RWNKak03QmozSU9WTVpZck1fN3E4SWdGejQtbEdvS1NBYUpaczFBTUw5SGk3UHdUVTBacU5KY3k1V0hBbEtqTjY4dlctRGhkRGxMV280c3BCYUo3X2JGSGlMT3U2YzF3VE9MenJUcTZTUzViOE1DNHh2d0wyU3RnY2NacXZ0VWJwc1lBd1BfVlVTUVFQOGJuR0pKMTBBNDNSWTZWQi1uRVFDRlNMaU11OFVwWTdjZU13SkE?oc=5) – _The Motley Fool_
+- **Meldungen 24 Std:** 91 (6 positiv, 12 negativ) – eher negativ
+- **Kategorien:** Regulierung (7), schwerer Schaden (4)
+- **Wichtige Personen:** Jensen Huang (Nvidia) (4), Donald Trump (3), Michael Saylor (Strategy) (1)
+  - ⚪ [FOX Business Rundown - "His Days Are Numbered": What Nvidia's Senate Grilling Means for Wall Street](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMTRpdm5oU2JuZEJXZTB2VThwdzVqcWFWWFJYalNZc0FzekNUSjV2UDJ5Mm9lUWxWTEhNRi1RTlpua2ZDQm11UzNaSUoyVGo1SnpsNm96dmhQOE4wSXk2Z1ZodnkzLWNjU0NWWXp5QTUtY2dNU2x5TzFuWWhGVE1wUHlUOWRibWVDV1VFTTV1NWpOcG1yTkZIZ3JFU0VwclFoUVJQUURwOEd1RjZ1NTdjdEN2RzhTTUg3bEtHZm1hNXFKbVJjdTU0?oc=5) – _FOX One_
+  - ⚪ [Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500](https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0pVRXJXcFBzQ2pkY1JDUFhNT2JBOTktbFBBOFlIUFdsM1JtNjMyeENyQUFpRnotaVIyajdDQUxJLWVBLXVVTFJ6OTNjdjhjdUJ6QU1XTmN3QnlJVF9pZEJNUXhWdUFTd3l1V2pjY0NVOEZZNlRoR3FtREVTME9Hbmo0UjIxeUhVUElXcHp5SQ?oc=5) – _Yahoo Finance_
+  - ⚪ [Technical Analysis of PGIM S&P 500 Max Buffer ETF - December (CBOE:PMDE)](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0c0ZhRFlzWU5aNEE0ZC1hYThTQTA1UEpUMFNuNzdxd0tpa3NsZHVBY25PYlo5SjlMQkpoOEVPN1VVVlV4eWI3N2JxX3pCSUFvR092eWR0QmJVUzdZTUYzY3V4cUh4UFpN?oc=5) – _TradingView_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
