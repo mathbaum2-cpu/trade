@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **06.12.2026 05:09 Uhr** (deutsche Zeit)
+Stand: **06.12.2026 14:45 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 95 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 95 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.297,07 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 
 ## Medien
 
-- **Meldungen 24 Std:** 95 (5 positiv, 15 negativ) – eher negativ
-- **Kategorien:** Regulierung (8), schwerer Schaden (4)
-- **Wichtige Personen:** Jensen Huang (Nvidia) (4), Donald Trump (3), Michael Saylor (Strategy) (1)
-  - 🔴 [Wall Street sinks as Nvidia plunges 7.5% on delayed filing report](https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmtHakktY2F5VG9ZU0dPaDRUd0Y3dndyU3NKWDdKRlp6V3pnbVJNQkk4dFQtTXRKdzlEcmRMX2Q5V0R3dTZJY2FWelU1T0pLRkdjc1V6OGMtXzVnY2Z5aEhGdnVyVmRIbmR4RWt2eFhyNjZBa2ZlbEwxdWlRRFhYSHRITUZwYi1YV3J5Wk1kTjQ2Zzh1QmRQd3BTQm1jaHFIQXN6RVdPZzlBZFRNYm45ZFFuZWNvbi1kWE5uUE5aQ1BPWTRRcENDdU9YONIB0AFBVV95cUxPbURzSlh2WmYtakNWNUJuSHBITlBXcWk0OHJUSGFMY1R3QTNValN1cXpUVHE1ZGJtcUg0aHVlcnR6WjR5NksyOUNsekFlWXR6bmFRUkdwZmFQVWZ6SkFfT3RsaGJ1eTk5Mks3ZGRXU0dYRldkTVk4UDVvempWNkFtZDRqajEyOGhnanREWlJQME4zc1FtVFpKUDI0LTNWQVNqS2E4NzM0Zlpmb2JkeGNwbDFmdWFPX2I3WUU4dDFQRFBrcjNBLUhtaVRwU0dYVjQz?oc=5) – _Business Standard_
-  - ⚪ [Wall Street Week Ahead: A Final Rate Reckoning?](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMExYdVVUNFpNdEhyVU13S2NXVkNJU3h3aFlWTFNaMVBuNVlORnBVNkswTXRuYTBPZjlwRXBEU1U0Yk5ZSEtQTVBfVFE2MmZnaVkyTlJyaFJUcFcySmc3S2xDUnktWE1fSFhkRnJnT2RHTnNRRHR0cGw1M0Z1NDdKS0pfdkgydw?oc=5) – _The Dark Side Of The Boom_
-  - ⚪ [Australian stock market tipped to shine in 2027](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLU9vdlpkLUJza1hjdDBocEhaY3EwQkc1SjZzMEZLSXdBbTJFYUVtVEJ2bUN2LUdOREVlZk5SN3BpNVBGSms2T2JMSXlueUpBVC1pTGprODJuaHhicnVNdHRBTzJPSUp0RkJ0R0txUFdxc2R5bGFLclhhVl9fS2QyVkJRM200algzZWc?oc=5) – _Starts at 60_
+- **Meldungen 24 Std:** 95 (6 positiv, 13 negativ) – eher negativ
+- **Kategorien:** Regulierung (6), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (4), Jensen Huang (Nvidia) (3), Jerome Powell (Fed) (1)
+  - ⚪ [Wall Street's 2027 outlook for the stock market 🔭](https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTk5sWGJXenJIZHFQVHV6TTRwejFCZTZEcVZjeGtmYUY3M2tRaEllMHJwSUc1cWVZb1F2YjUtbExRN3FHQTlyYklHbnZXRzlLdkxYSkRHeDhleDJLZXJNZExFSHpHM2I3dEMw?oc=5) – _TKer by Sam Ro_
+  - ⚪ [What If You "Only" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMGlkNmlMcUo2OWkwaWtxZWw4NDZ0RE9keDZpLTJSeU1tbktHcUcwTWZTY1g2bFNGNUhvZTVOUDBKWjFCUk1rSmFNMGUyTkRRMVNEZHdyWWRvc2ZnRVY2MGNhVnBDZWZ2SVVQdHNXWkFBdWgyMzhKS3pqNG56MXA0ZFI0YXJXYlJyd2RyVTdzQTFIN3hYTldWdmJRSHBwRXJZR1ZELXhxQkg0RG1aekMyRXB3dlNrb2ZGcjU0M3Zja0owVWdMRkJHUXBBYmpfRzN0ZU1ScGNB?oc=5) – _The Motley Fool_
+  - ⚪ [Wall Street gears up for round-the-clock trading](https://news.google.com/rss/articles/CBMifEFVX3lxTE9xR0J2QWpSUWFVSTNNaGxNUjlEeXQ2azVVVW5fOXJPOTdFT0dteTdWcld6V3JDd2dGdURGWmg0bVNfZ3RuYVMyT1RvZ1JNbW44S09YaUVvbnhZdzBEcEY3NEgxTmcwTHVnZS1GUGtldksxOWE5SUVVc2RsZzY?oc=5) – _City AM_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

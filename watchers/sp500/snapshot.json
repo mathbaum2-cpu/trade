@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-06T04:09:28+00:00",
+  "timestamp": "2026-12-06T13:45:58+00:00",
   "price": 7297.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 95 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 95 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -30,49 +30,49 @@
   "rules": [],
   "media": {
     "anzahl": 95,
-    "positiv": 5,
-    "negativ": 15,
-    "neutral": 75,
+    "positiv": 6,
+    "negativ": 13,
+    "neutral": 76,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 8,
-      "schwerer Schaden": 4
+      "Regulierung": 6,
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Jensen Huang (Nvidia)": 4,
-      "Donald Trump": 3,
-      "Michael Saylor (Strategy)": 1
+      "Donald Trump": 4,
+      "Jensen Huang (Nvidia)": 3,
+      "Jerome Powell (Fed)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street sinks as Nvidia plunges 7.5% on delayed filing report",
-        "quelle": "Business Standard",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmtHakktY2F5VG9ZU0dPaDRUd0Y3dndyU3NKWDdKRlp6V3pnbVJNQkk4dFQtTXRKdzlEcmRMX2Q5V0R3dTZJY2FWelU1T0pLRkdjc1V6OGMtXzVnY2Z5aEhGdnVyVmRIbmR4RWt2eFhyNjZBa2ZlbEwxdWlRRFhYSHRITUZwYi1YV3J5Wk1kTjQ2Zzh1QmRQd3BTQm1jaHFIQXN6RVdPZzlBZFRNYm45ZFFuZWNvbi1kWE5uUE5aQ1BPWTRRcENDdU9YONIB0AFBVV95cUxPbURzSlh2WmYtakNWNUJuSHBITlBXcWk0OHJUSGFMY1R3QTNValN1cXpUVHE1ZGJtcUg0aHVlcnR6WjR5NksyOUNsekFlWXR6bmFRUkdwZmFQVWZ6SkFfT3RsaGJ1eTk5Mks3ZGRXU0dYRldkTVk4UDVvempWNkFtZDRqajEyOGhnanREWlJQME4zc1FtVFpKUDI0LTNWQVNqS2E4NzM0Zlpmb2JkeGNwbDFmdWFPX2I3WUU4dDFQRFBrcjNBLUhtaVRwU0dYVjQz?oc=5"
-      },
-      {
-        "titel": "Wall Street Week Ahead: A Final Rate Reckoning?",
-        "quelle": "The Dark Side Of The Boom",
+        "titel": "Wall Street's 2027 outlook for the stock market 🔭",
+        "quelle": "TKer by Sam Ro",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMExYdVVUNFpNdEhyVU13S2NXVkNJU3h3aFlWTFNaMVBuNVlORnBVNkswTXRuYTBPZjlwRXBEU1U0Yk5ZSEtQTVBfVFE2MmZnaVkyTlJyaFJUcFcySmc3S2xDUnktWE1fSFhkRnJnT2RHTnNRRHR0cGw1M0Z1NDdKS0pfdkgydw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTk5sWGJXenJIZHFQVHV6TTRwejFCZTZEcVZjeGtmYUY3M2tRaEllMHJwSUc1cWVZb1F2YjUtbExRN3FHQTlyYklHbnZXRzlLdkxYSkRHeDhleDJLZXJNZExFSHpHM2I3dEMw?oc=5"
       },
       {
-        "titel": "Australian stock market tipped to shine in 2027",
-        "quelle": "Starts at 60",
+        "titel": "What If You \"Only\" Earn the Stock Market's Average Return? You Could Still Get Rich. Here's the Math.",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLU9vdlpkLUJza1hjdDBocEhaY3EwQkc1SjZzMEZLSXdBbTJFYUVtVEJ2bUN2LUdOREVlZk5SN3BpNVBGSms2T2JMSXlueUpBVC1pTGprODJuaHhicnVNdHRBTzJPSUp0RkJ0R0txUFdxc2R5bGFLclhhVl9fS2QyVkJRM200algzZWc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMGlkNmlMcUo2OWkwaWtxZWw4NDZ0RE9keDZpLTJSeU1tbktHcUcwTWZTY1g2bFNGNUhvZTVOUDBKWjFCUk1rSmFNMGUyTkRRMVNEZHdyWWRvc2ZnRVY2MGNhVnBDZWZ2SVVQdHNXWkFBdWgyMzhKS3pqNG56MXA0ZFI0YXJXYlJyd2RyVTdzQTFIN3hYTldWdmJRSHBwRXJZR1ZELXhxQkg0RG1aekMyRXB3dlNrb2ZGcjU0M3Zja0owVWdMRkJHUXBBYmpfRzN0ZU1ScGNB?oc=5"
       },
       {
-        "titel": "S&P 500 Ends Week Lower After Friday’s 1.44% Drop",
-        "quelle": "BusinessToday Malaysia",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUhRTHJXWm9ETWMybGRMOHp5RnFBbFNkY3dwN0RQdEpidngxcjVHTjNiS3ZDczQ4V2xYdi1feUJJcmF0VnJVdVpIbG1pOXNoV3pDVE5FLU95SUY1OE9RNlBCT1NweGlSVnlhc19nNVlnblNDa3M4TE5mNG0xcGdsSDFUNlROQ3FBbkd6ZTJZaUtPMGl5eVE?oc=5"
+        "titel": "Wall Street gears up for round-the-clock trading",
+        "quelle": "City AM",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xR0J2QWpSUWFVSTNNaGxNUjlEeXQ2azVVVW5fOXJPOTdFT0dteTdWcld6V3JDd2dGdURGWmg0bVNfZ3RuYVMyT1RvZ1JNbW44S09YaUVvbnhZdzBEcEY3NEgxTmcwTHVnZS1GUGtldksxOWE5SUVVc2RsZzY?oc=5"
       },
       {
-        "titel": "Warren Buffetts letzte Warnung an die Wall Street: Was sollten Anleger tun?",
-        "quelle": "Vietnam.vn",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmt1a2dRd0x1OTl1aDdyeEY4SUM5dVNaeWlaSG1NYU5YdEZvWkN0WEhfbVU5QW9SU05OM0lORFdNazNrNC1kVVJlVzI2aDlJR3BaMWo4TGxOVzlMNG9qbUV1THI4VEVialkyV2pBNTdES0xOUWFDZmdCYjg3UVlaTTJJNWNUQWNNWEZneGplOFBabGlERXVlUVVfVW9sQQ?oc=5"
+        "titel": "FILE PHOTO: A Wall Street sign is pictured outside the New York Stock Exchange, in New York City",
+        "quelle": "The Daily News | Texas' Oldest Newspaper",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYzJpQUJ4SjZXZjNqaFNBSTh3b0RHV19rcWloQ3hzVVpaRldEQ3F1VXhaT0RpN1JiY25BVFl4b3B5NTFEdjVBSy10OThFbHNWN09tank3RkIycHRJNjBlMjB6alFUNGtGNnlNNUtqd3dFUGhYRFZxQXhQcFloS1FITGRzeTZhSnBzc21LMldTQ3Zud0FrRnVhVFAyclNUUXBFc3BsNzFiWHlWWU9FVy1nZU05dUxCZUpVSThfNUZobENmelNEWnVtS2Y1TlMydk1MdTM2MmVSWnplVFN3bTA0TkR3Y0JBQmY4VTB3bHVNQUM5NE5CSDVSbUgxQUlrTEZVODBNeVF3?oc=5"
+      },
+      {
+        "titel": "US-Börse: NYSE und Nasdaq starten nächtlichen Handel",
+        "quelle": "Manager Magazin",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdElhQjBYaUhUUGFRaFlIaVMxajFHZVB6OFVMMXNkSHpqRjEyZE1SUUE2SE1yR2NBQXJxRXVHb01kbzB6ekdkbEJ0Y3lhREJIQ2E4YmFkOGZBZVExR0JwWXNDV2EzXzJCdFZ0QmJ4VXpWd0ZOWVlWVm9HQzFpY3ZwaGxlMU92OHd3Ykd0eVZJUGpPUEtBUF9vRWtPejI4UW96eV82QUU0bEhEQkhwY1owbmZTRGhtY0xyaHducUpOV1ZQWnFxWjVNbGxpa1VCdw?oc=5"
       }
     ]
   },

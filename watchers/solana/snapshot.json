@@ -2,76 +2,75 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-06T04:09:28+00:00",
-  "price": 54.54,
+  "timestamp": "2026-12-06T13:45:58+00:00",
+  "price": 55.7,
   "currency": "EUR",
-  "summary": "Solana steht bei 54,54 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,28 % und über 7 Tage gefallen um 16,04 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,90 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Solana ist in 15 Min um 5,25 % gestiegen (Grenze: 2,5 %); Solana ist in 1 Std um 5,25 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +4,28 %)",
+  "summary": "Solana steht bei 55,70 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,21 % und über 7 Tage gefallen um 12,65 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,50 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +5,21 %)",
   "changes_pct": {
-    "15 Min": 5.2489386337321475,
-    "1 Std": 5.2489386337321475,
-    "24 Std": 4.282982791587002,
-    "7 Tage": -16.0411
+    "15 Min": 2.1268793546021336,
+    "1 Std": 2.1268793546021336,
+    "24 Std": 5.213449187759738,
+    "7 Tage": -12.655
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 6369040257,
-    "market_cap": 32347640964,
+    "volume_24h": 5066982313,
+    "market_cap": 33031293011,
     "market_cap_rank": 7,
-    "high_24h": 55.13,
-    "low_24h": 49.14,
-    "change_1h_pct": 0.0309,
-    "change_24h_pct": 4.57347,
-    "change_7d_pct": -16.0411,
-    "change_30d_pct": -34.462,
+    "high_24h": 57.26,
+    "low_24h": 49.73,
+    "change_1h_pct": 2.5313,
+    "change_24h_pct": 10.23077,
+    "change_7d_pct": -12.655,
+    "change_30d_pct": -31.8781,
     "ath": 285.6,
-    "ath_change_pct": -80.90242
+    "ath_change_pct": -80.49739
   },
-  "alerts": [
-    "Solana ist in 15 Min um 5,25 % gestiegen (Grenze: 2,5 %)",
-    "Solana ist in 1 Std um 5,25 % gestiegen (Grenze: 5,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 14,
+    "anzahl": 15,
     "positiv": 0,
-    "negativ": 7,
-    "neutral": 7,
+    "negativ": 6,
+    "neutral": 9,
     "tendenz": "eher negativ",
     "kategorien": {
       "schwerer Schaden": 2
     },
-    "personen": {},
+    "personen": {
+      "Anatoly Yakovenko (Solana)": 1
+    },
     "schlagzeilen": [
+      {
+        "titel": "Crypto: Memecoins opened Wall Street doors to Solana",
+        "quelle": "Cointribune",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ1djN18zWGFrSVdFeGltdVk1N2s1akh1N19MS28wNGQzZE5tWDV3MVBCN3pGQ04ySWVJWUlvdzBzaEt5dWl5eVprWFA0b3BwSnBScERNWlUtb1RtSkg1eEhTb2hqT1d5djBrRWM3VFNESmRSUmYtdFlKdG9PZFBUeTIwYkRGU2NPenEteA?oc=5"
+      },
+      {
+        "titel": "Solana-Kurs: Mutiger Einstieg bei SOL oder teurer Fehler?",
+        "quelle": "Bitcoin2Go",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51U0dMY2gxS0NkMlA2OEloZ2N1ODF0WDhkVi1mb0Q5Qi1OYWJEZFQtd040RzlEQU1ia04yNmg5RHF4akJJdTYyVTVRcVVyTDk2UTFPTGFqMk0xOXRpZm56dmRsRHl4X2hvcEJUcWMwRUllRzdqTDNqcHZR?oc=5"
+      },
+      {
+        "titel": "Solana: Tokenisierte Aktien könnten 2027 den Durchbruch bringen",
+        "quelle": "aktien.news",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1l3UTVGaXlud19ESjZZbUx0bXpXeWV6NXFTR3BBSUJqVnBOYWk3RTk5cTM4cnRBMDAtd3BHYU43S0FtZWRCWV9EQTlhclRGYjVxaG9vcE10V2hjbzhoU0N5YnZCZ1pHSEYxYjV4REFhYW9ZOFpMejBwaHdRWUlsWUVwNWFDRmNqZTdWbVpLTQ?oc=5"
+      },
+      {
+        "titel": "Solana Price and Quantum Protection: What Yakovenko's Bunker",
+        "quelle": "openPR.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenZJWVhHZlN6dXNzWmlhSG5OYi1mMUNMUWhFdkdHQWVIYVJNVFNfRWo0Rl81bWZTZEZMMEpBa3p5WlY2ekd3ZGVST1lNMnV6UmNGcV9jZkN2WHJIOGlUNGI5a01nTTQ4ZUFLTW9KdWtMbEduT2g1NGtfWHBoYUpCbHJTRzRKUVJXaGNhLS1UVWZsVW04NFdiblJKVQ?oc=5"
+      },
       {
         "titel": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration",
         "quelle": "Crypto Briefing",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UamFJbFhNTG5Gekt1bm51QVh5S0N5MVpkVUZHSUhibHM1Y2pTUklOcjJnU3VaRkloQmRRVnVocGJqVTB1eF9yRTRuckwyejVLV25BWFhfeERqRG9YWGR3aWhlZkdreEhmZFUyQ3ln?oc=5"
-      },
-      {
-        "titel": "Is Solana the Crypto to Beat in 2027?",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1pGLWNGdFZleTNMUDBOeXpMQzRvd1BQVFV1RjBpeEFVWDBOaGpVWUp0SklINkJHcXV6aTZfTEVqQjRCZHB6RGNUckI0WmxKS1IxbkhXNHRXZWJGU0c5ci1mX1VqcEhDM000QUEyUzg0TEdTb2puZ0M5allfcl9kTTNnOE1LQQ?oc=5"
-      },
-      {
-        "titel": "Celebrate the holidays with Friends of Solana Beach Library Dec. 8",
-        "quelle": "San Diego Union-Tribune",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMlVycW1ocVpVamFmS2RPNjQ5S3VlLWJKTGZJYU5KQk10eFRwdGNCaUdHTDN1V0RwMnJBd01ncmlPLUFraGdzN1V6NlZlRmhnWDVzSDk3b2R2ZTItR0hPTGNtWlhiZGd1UTZZNG1od2pGRVV3MlhaMnM1NGhZUzNTVzlmVGJybmZqZWhkQlRFZHZXamQ4REhRSWU4cmNwbVkwcUF0NHdkSzA2eG9NZVU3LTVSU1Y?oc=5"
-      },
-      {
-        "titel": "Perps roundup: Nvidia delays filing as Oracle, Solana fall to three-year lows",
-        "quelle": "Kalshi News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53MjF5bEd6ZVhlWVBENmpXNTZxbWQ1VjFmZlFsMHROcnNHUVowcFVsRVJydTl4NHByUTFCSWtmZG92WGdlbHRaMmo4SXdveFhQQkF3dUY3Q1ZuYnhZU3VmWWlvVjdJVkg1cTVnSTlldXE?oc=5"
-      },
-      {
-        "titel": "Solana or Ethereum: Which Crypto Could Recover Faster After a 70% Crash?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDZpcVUyUmNxbEdDMWJ0WFJSS29iTHZZUmtld0cyMWRjSkJrQTA0bFRNRmZtV19ZV3JMYmRqMl9sRlRKRmRHRkZRWFBQbXdiOUlDdEJjX2tSTXRQTmF6UG1jWWtwb1NNMUpSX3FlV2RzNXFkcjMzNGRId0hFZkhRenlyVE1MeWdkcjVWUU5SQWtzd1dLLXR4NDZtRm1TanZlVkVBZDdTSkt0a0hzT3JzNzNEblgzMjdOY2p3cHVWM2hEWF9CSEE0?oc=5"
       }
     ]
   },
