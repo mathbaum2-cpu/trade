@@ -2,46 +2,65 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-05T23:22:02+00:00",
-  "price": 51.82,
+  "timestamp": "2026-12-06T04:09:28+00:00",
+  "price": 54.54,
   "currency": "EUR",
-  "summary": "Solana steht bei 51,82 €. Der Kurs ist in den letzten 24 Stunden gefallen um 12,91 % und über 7 Tage gefallen um 19,89 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 81,86 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Solana ist in 24 Std um 12,91 % gefallen (Grenze: 8,0 %).",
-  "trend": "📉 abwärts (24 Std: -12,91 %)",
+  "summary": "Solana steht bei 54,54 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,28 % und über 7 Tage gefallen um 16,04 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,90 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Solana ist in 15 Min um 5,25 % gestiegen (Grenze: 2,5 %); Solana ist in 1 Std um 5,25 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +4,28 %)",
   "changes_pct": {
-    "15 Min": 1.0333398323259917,
-    "1 Std": 1.0333398323259917,
-    "24 Std": -12.907563025210084,
-    "7 Tage": -19.8883
+    "15 Min": 5.2489386337321475,
+    "1 Std": 5.2489386337321475,
+    "24 Std": 4.282982791587002,
+    "7 Tage": -16.0411
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 7364984935,
-    "market_cap": 30741511230,
+    "volume_24h": 6369040257,
+    "market_cap": 32347640964,
     "market_cap_rank": 7,
-    "high_24h": 53.59,
+    "high_24h": 55.13,
     "low_24h": 49.14,
-    "change_1h_pct": -1.4127,
-    "change_24h_pct": -1.36694,
-    "change_7d_pct": -19.8883,
-    "change_30d_pct": -37.3168,
+    "change_1h_pct": 0.0309,
+    "change_24h_pct": 4.57347,
+    "change_7d_pct": -16.0411,
+    "change_30d_pct": -34.462,
     "ath": 285.6,
-    "ath_change_pct": -81.85519
+    "ath_change_pct": -80.90242
   },
   "alerts": [
-    "Solana ist in 24 Std um 12,91 % gefallen (Grenze: 8,0 %)"
+    "Solana ist in 15 Min um 5,25 % gestiegen (Grenze: 2,5 %)",
+    "Solana ist in 1 Std um 5,25 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 11,
+    "anzahl": 14,
     "positiv": 0,
-    "negativ": 5,
-    "neutral": 6,
+    "negativ": 7,
+    "neutral": 7,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 1
+      "schwerer Schaden": 2
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration",
+        "quelle": "Crypto Briefing",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UamFJbFhNTG5Gekt1bm51QVh5S0N5MVpkVUZHSUhibHM1Y2pTUklOcjJnU3VaRkloQmRRVnVocGJqVTB1eF9yRTRuckwyejVLV25BWFhfeERqRG9YWGR3aWhlZkdreEhmZFUyQ3ln?oc=5"
+      },
+      {
+        "titel": "Is Solana the Crypto to Beat in 2027?",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1pGLWNGdFZleTNMUDBOeXpMQzRvd1BQVFV1RjBpeEFVWDBOaGpVWUp0SklINkJHcXV6aTZfTEVqQjRCZHB6RGNUckI0WmxKS1IxbkhXNHRXZWJGU0c5ci1mX1VqcEhDM000QUEyUzg0TEdTb2puZ0M5allfcl9kTTNnOE1LQQ?oc=5"
+      },
+      {
+        "titel": "Celebrate the holidays with Friends of Solana Beach Library Dec. 8",
+        "quelle": "San Diego Union-Tribune",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMlVycW1ocVpVamFmS2RPNjQ5S3VlLWJKTGZJYU5KQk10eFRwdGNCaUdHTDN1V0RwMnJBd01ncmlPLUFraGdzN1V6NlZlRmhnWDVzSDk3b2R2ZTItR0hPTGNtWlhiZGd1UTZZNG1od2pGRVV3MlhaMnM1NGhZUzNTVzlmVGJybmZqZWhkQlRFZHZXamQ4REhRSWU4cmNwbVkwcUF0NHdkSzA2eG9NZVU3LTVSU1Y?oc=5"
+      },
       {
         "titel": "Perps roundup: Nvidia delays filing as Oracle, Solana fall to three-year lows",
         "quelle": "Kalshi News",
@@ -53,30 +72,12 @@
         "quelle": "24/7 Wall St.",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDZpcVUyUmNxbEdDMWJ0WFJSS29iTHZZUmtld0cyMWRjSkJrQTA0bFRNRmZtV19ZV3JMYmRqMl9sRlRKRmRHRkZRWFBQbXdiOUlDdEJjX2tSTXRQTmF6UG1jWWtwb1NNMUpSX3FlV2RzNXFkcjMzNGRId0hFZkhRenlyVE1MeWdkcjVWUU5SQWtzd1dLLXR4NDZtRm1TanZlVkVBZDdTSkt0a0hzT3JzNzNEblgzMjdOY2p3cHVWM2hEWF9CSEE0?oc=5"
-      },
-      {
-        "titel": "Solana Kurs | SOL/BRL Chart",
-        "quelle": "boerse.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yOFZ4LTRScW1RLTNteWFzUTY3YXlNajdTdEI2ZlRodXJRc3hrb2RPd1BTaWxsZzFvWWcwcFpTWVc3WDUwZFdwcm56Q2JhMDFsbW9Xa2xsYjNjUkhibjliRXFRVU5sQ3BpcF9NcVpkVUthUVE?oc=5"
-      },
-      {
-        "titel": "Jupiter accounts for 81% of $117.8 million in Solana perp DEX liquidations",
-        "quelle": "Crypto Briefing",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVeklMdkpHUmk2UnpCemtVUFJ2Q192bHJPMERzV2tnTVNlaUxIVldQQlBzWlJhbm0tX0p4a0NaVE9iMXdrRDloa2lkMHktcGp0NHRjLTAtUXlhd2xXOU82d0pYR2NVMGozbjh2MGFoTWM2bV9TUkI2REJaSQ?oc=5"
-      },
-      {
-        "titel": "XRP vs. Solana: Could 13 Solana Be Worth More Than 1,000 XRP by 2028?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2J2cUs2U2hOeXA5Mi00cW9IN3VlckZtelMtODltRWk0ZGJVRmFieHczZERyNVY4RnBwck80eW5USmtqcGZDMk9JZEVDTmlUTWlZeHdqLVdJX1lYYUo5TkFTWGx0Z3NObmJHQnRESFZBc3VoSUJBN1NtTWxGdHh4RElEQ3VfMkNPdFpEbzBjRV9RaHRiU1dCelFGOW1VX1NrYWRVRkxMc0NmQXl2M3Joel9TY2dXRTctYkdpRVdHU2dyZw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 9,
+    "wert": 8,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 10
+    "vor_einer_woche": 11
   }
 }

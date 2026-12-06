@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **06.12.2026 00:22 Uhr** (deutsche Zeit)
+Stand: **06.12.2026 05:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 91 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 95 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.297,07 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,38 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
 - **Heute:** Hoch 7.372,14 Pkt · Tief 7.269,20 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🔴 ▼ -0,38 % |
+| 24 Std | ⚪ ■ +0,00 % |
 | 7 Tage | – |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 
 ## Medien
 
-- **Meldungen 24 Std:** 91 (6 positiv, 12 negativ) – eher negativ
-- **Kategorien:** Regulierung (7), schwerer Schaden (4)
+- **Meldungen 24 Std:** 95 (5 positiv, 15 negativ) – eher negativ
+- **Kategorien:** Regulierung (8), schwerer Schaden (4)
 - **Wichtige Personen:** Jensen Huang (Nvidia) (4), Donald Trump (3), Michael Saylor (Strategy) (1)
-  - ⚪ [FOX Business Rundown - "His Days Are Numbered": What Nvidia's Senate Grilling Means for Wall Street](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMTRpdm5oU2JuZEJXZTB2VThwdzVqcWFWWFJYalNZc0FzekNUSjV2UDJ5Mm9lUWxWTEhNRi1RTlpua2ZDQm11UzNaSUoyVGo1SnpsNm96dmhQOE4wSXk2Z1ZodnkzLWNjU0NWWXp5QTUtY2dNU2x5TzFuWWhGVE1wUHlUOWRibWVDV1VFTTV1NWpOcG1yTkZIZ3JFU0VwclFoUVJQUURwOEd1RjZ1NTdjdEN2RzhTTUg3bEtHZm1hNXFKbVJjdTU0?oc=5) – _FOX One_
-  - ⚪ [Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500](https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0pVRXJXcFBzQ2pkY1JDUFhNT2JBOTktbFBBOFlIUFdsM1JtNjMyeENyQUFpRnotaVIyajdDQUxJLWVBLXVVTFJ6OTNjdjhjdUJ6QU1XTmN3QnlJVF9pZEJNUXhWdUFTd3l1V2pjY0NVOEZZNlRoR3FtREVTME9Hbmo0UjIxeUhVUElXcHp5SQ?oc=5) – _Yahoo Finance_
-  - ⚪ [Technical Analysis of PGIM S&P 500 Max Buffer ETF - December (CBOE:PMDE)](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0c0ZhRFlzWU5aNEE0ZC1hYThTQTA1UEpUMFNuNzdxd0tpa3NsZHVBY25PYlo5SjlMQkpoOEVPN1VVVlV4eWI3N2JxX3pCSUFvR092eWR0QmJVUzdZTUYzY3V4cUh4UFpN?oc=5) – _TradingView_
+  - 🔴 [Wall Street sinks as Nvidia plunges 7.5% on delayed filing report](https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmtHakktY2F5VG9ZU0dPaDRUd0Y3dndyU3NKWDdKRlp6V3pnbVJNQkk4dFQtTXRKdzlEcmRMX2Q5V0R3dTZJY2FWelU1T0pLRkdjc1V6OGMtXzVnY2Z5aEhGdnVyVmRIbmR4RWt2eFhyNjZBa2ZlbEwxdWlRRFhYSHRITUZwYi1YV3J5Wk1kTjQ2Zzh1QmRQd3BTQm1jaHFIQXN6RVdPZzlBZFRNYm45ZFFuZWNvbi1kWE5uUE5aQ1BPWTRRcENDdU9YONIB0AFBVV95cUxPbURzSlh2WmYtakNWNUJuSHBITlBXcWk0OHJUSGFMY1R3QTNValN1cXpUVHE1ZGJtcUg0aHVlcnR6WjR5NksyOUNsekFlWXR6bmFRUkdwZmFQVWZ6SkFfT3RsaGJ1eTk5Mks3ZGRXU0dYRldkTVk4UDVvempWNkFtZDRqajEyOGhnanREWlJQME4zc1FtVFpKUDI0LTNWQVNqS2E4NzM0Zlpmb2JkeGNwbDFmdWFPX2I3WUU4dDFQRFBrcjNBLUhtaVRwU0dYVjQz?oc=5) – _Business Standard_
+  - ⚪ [Wall Street Week Ahead: A Final Rate Reckoning?](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMExYdVVUNFpNdEhyVU13S2NXVkNJU3h3aFlWTFNaMVBuNVlORnBVNkswTXRuYTBPZjlwRXBEU1U0Yk5ZSEtQTVBfVFE2MmZnaVkyTlJyaFJUcFcySmc3S2xDUnktWE1fSFhkRnJnT2RHTnNRRHR0cGw1M0Z1NDdKS0pfdkgydw?oc=5) – _The Dark Side Of The Boom_
+  - ⚪ [Australian stock market tipped to shine in 2027](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLU9vdlpkLUJza1hjdDBocEhaY3EwQkc1SjZzMEZLSXdBbTJFYUVtVEJ2bUN2LUdOREVlZk5SN3BpNVBGSms2T2JMSXlueUpBVC1pTGprODJuaHhicnVNdHRBTzJPSUp0RkJ0R0txUFdxc2R5bGFLclhhVl9fS2QyVkJRM200algzZWc?oc=5) – _Starts at 60_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

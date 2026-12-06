@@ -1,53 +1,54 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **06.12.2026 00:22 Uhr** (deutsche Zeit)
+Stand: **06.12.2026 05:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 39.507,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 15,28 % und über 7 Tage gefallen um 27,49 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 63,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 282 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Bitcoin ist in 24 Std um 15,28 % gefallen (Grenze: 5,0 %).
+Bitcoin steht bei 40.797,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,22 % und über 7 Tage gefallen um 25,62 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 62,11 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 310 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 15 Min um 3,27 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 3,27 % gestiegen (Grenze: 3,0 %).
 
-## Aktueller Kurs: 39.507,00 €
+## Aktueller Kurs: 40.797,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -15,28 %)
-- **Letzte 24 Std:** Hoch 42.214,00 € · Tief 37.896,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,22 %)
+- **Letzte 24 Std:** Hoch 41.813,00 € · Tief 37.896,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,81 % |
-| 1 Std | 🔴 ▼ -0,81 % |
-| 24 Std | 🔴 ▼ -15,28 % |
-| 7 Tage | 🔴 ▼ -27,49 % |
+| 15 Min | 🟢 ▲ +3,27 % |
+| 1 Std | 🟢 ▲ +3,27 % |
+| 24 Std | 🔴 ▼ -1,22 % |
+| 7 Tage | 🔴 ▼ -25,62 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 85,8 Mrd. €
-- **Volumen ist** deutlich höher als üblich (+65,72 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 795,0 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -63,30 % davon entfernt
-- **30 Tage:** 🔴 ▼ -43,25 %
+- **Handelsvolumen 24 Std:** 70,4 Mrd. €
+- **Volumen ist** deutlich höher als üblich (+30,33 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 820,8 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -62,11 % davon entfernt
+- **30 Tage:** 🔴 ▼ -42,03 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 9/100 – extreme Angst
-- **Meldungen 24 Std:** 282 (16 positiv, 112 negativ) – eher negativ
-- **Kategorien:** Regulierung (8), schwerer Schaden (39)
-- **Wichtige Personen:** Donald Trump (51), Michael Saylor (Strategy) (17), Elon Musk (12), Changpeng Zhao (Binance) (1)
-  - ⚪ [BTC price range on Dec 5, 2026 at 7pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3g3ZVBhSy1aLUtacm9CVmRXczlSWmRYdlhzMlA3WXlILVpYOHRhRE5yTzdqN2JYM1RyS29fNzVRMVFpc2FIdzRxSEV1Tk11bzlGdHJBVnBGUHNVWjFNMk1jSzBXQ2lDWnZrVUY0aTBCMDIxbFJNN3hyTldzLXI1ODFvRlEtcTdLblF4U1dfS2NaREdnV3ZTaVlZbldRbWlMV2hmc1pmeVE5TVVyREpFSmpNYXc?oc=5) – _Robinhood_
-  - 🟢 [Bitcoin Price Could Rebound Quickly Under One Condition, Says Tyler Winklevoss](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3UFdWdldNNVd6LTVPd3JndFFzM0xzaHZDOW1BWUZMY1RKNDNZbWdTRC1tRGprdzI3TUxLM0c2NUR1Z1pWY3JKcGtrRmc3NVVZUXdsS1hxbng?oc=5) – _Cryptonews.net_
-  - 🔴 [Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdEFFNWRGYzluU0tGaV9UNE14MEUwdlJOWFZPUVBYZVUxYTIyYWpWZFhwbHFpMVItUjJRVXczWUZuNE9rTWlUdVNVNFdVakVkTU1acF9mV2w?oc=5) – _Cryptonews.net_
+- **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
+- **Meldungen 24 Std:** 310 (19 positiv, 117 negativ) – eher negativ
+- **Kategorien:** Regulierung (14), schwerer Schaden (34)
+- **Wichtige Personen:** Donald Trump (48), Elon Musk (17), Michael Saylor (Strategy) (14), Changpeng Zhao (Binance) (2), Jensen Huang (Nvidia) (1)
+  - ⚪ [Metaplanet May Sell 15% of Bitcoin Holdings](https://news.google.com/rss/articles/CBMikAFBVV95cUxON3U2THNKWkhHUTFYWGdDSFlOMXNFM1ItejM0V2NVMm9mbHI2ZnAyNWdDaUZ1cnRCLWs1S19vajA1dE9xTnZPcm01ZVFZaU0ybFpZNTRRa29ZQjNkVnlVRXZhVDJra3IxQ1RDT1F3WVMydUtydTZBUDVaT0xoNldoMnlQSnh4ZXdaM0ljTkVDNzE?oc=5) – _Briefs Finance_
+  - ⚪ [Did Satoshi Nakamoto’s Bitcoin Move? CryptoQuant Responds](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkTUNCLVBJUlFZd24tVjR1WkNTUUM1d3MtTy1ZNXhlWGVJQ19JNW5lc3BWWVNjT0RBRnlzaU9SZF9pYmEzdVpEWnBob3BueUFqcEdSeEdYX1Q?oc=5) – _Cryptonews.net_
+  - 🔴 [Bitcoin Sell-Off Hits Newer Buyers, ETFs See Outflows](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWl82T0pFZjZBMTJMdjRENms3Qml0VjJ4aG5aTFctYXBFME5Kckk3cnoxU3FlcHpnSzRLbnVIN3I2RzhROTNxeFZoNnIySG5pcS1NakNGR2l5RG8xTTdoaXZWUnJ3TE84dlRwbnJjSXJEMmtmRFpxNFlvZ0ptbkRpdEpDWk5Dd193NWhDVlR2RTMtQQ?oc=5) – _Briefs Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 24 Std um 15,28 % gefallen (Grenze: 5,0 %)
+- ⚠️ Bitcoin ist in 15 Min um 3,27 % gestiegen (Grenze: 1,5 %)
+- ⚠️ Bitcoin ist in 1 Std um 3,27 % gestiegen (Grenze: 3,0 %)
 - _Grenzen (15 Min: 1,5 %, 1 Std: 3,0 %, 24 Std: 5,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
 
+- 06.12.2026 05:09: Bitcoin ist in 1 Std um 3,27 % gestiegen (Grenze: 3,0 %)
+- 06.12.2026 05:09: Bitcoin ist in 15 Min um 3,27 % gestiegen (Grenze: 1,5 %)
 - 05.12.2026 18:11: Bitcoin ist in 1 Std um 3,37 % gefallen (Grenze: 3,0 %)
 - 05.12.2026 18:11: Bitcoin ist in 15 Min um 3,37 % gefallen (Grenze: 1,5 %)
 - 05.12.2026 01:11: Bitcoin ist in 24 Std um 13,46 % gefallen (Grenze: 5,0 %)
-- 05.12.2026 01:11: Bitcoin ist in 1 Std um 11,44 % gefallen (Grenze: 3,0 %)
-- 05.12.2026 01:11: Bitcoin ist in 15 Min um 11,44 % gefallen (Grenze: 1,5 %)

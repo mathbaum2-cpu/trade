@@ -2,87 +2,89 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-05T23:22:02+00:00",
-  "price": 39507.0,
+  "timestamp": "2026-12-06T04:09:28+00:00",
+  "price": 40797.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 39.507,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 15,28 % und über 7 Tage gefallen um 27,49 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 63,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 282 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (9 von 100). Achtung: Bitcoin ist in 24 Std um 15,28 % gefallen (Grenze: 5,0 %).",
-  "trend": "📉 abwärts (24 Std: -15,28 %)",
+  "summary": "Bitcoin steht bei 40.797,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,22 % und über 7 Tage gefallen um 25,62 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 62,11 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 310 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 15 Min um 3,27 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 3,27 % gestiegen (Grenze: 3,0 %).",
+  "trend": "➡️ seitwärts (24 Std: -1,22 %)",
   "changes_pct": {
-    "15 Min": -0.8134367703547487,
-    "1 Std": -0.8134367703547487,
-    "24 Std": -15.28284084573487,
-    "7 Tage": -27.4864
+    "15 Min": 3.2652441339509455,
+    "1 Std": 3.2652441339509455,
+    "24 Std": -1.2179176755447942,
+    "7 Tage": -25.6242
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 85759275435,
-    "market_cap": 795045073530,
+    "volume_24h": 70401643082,
+    "market_cap": 820760967290,
     "market_cap_rank": 1,
-    "high_24h": 42214,
+    "high_24h": 41813,
     "low_24h": 37896,
-    "change_1h_pct": -1.3295,
-    "change_24h_pct": -4.54035,
-    "change_7d_pct": -27.4864,
-    "change_30d_pct": -43.2525,
+    "change_1h_pct": 0.9425,
+    "change_24h_pct": -0.16712,
+    "change_7d_pct": -25.6242,
+    "change_30d_pct": -42.0304,
     "ath": 107662,
-    "ath_change_pct": -63.30409
+    "ath_change_pct": -62.10614
   },
   "alerts": [
-    "Bitcoin ist in 24 Std um 15,28 % gefallen (Grenze: 5,0 %)"
+    "Bitcoin ist in 15 Min um 3,27 % gestiegen (Grenze: 1,5 %)",
+    "Bitcoin ist in 1 Std um 3,27 % gestiegen (Grenze: 3,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 282,
-    "positiv": 16,
-    "negativ": 112,
-    "neutral": 154,
+    "anzahl": 310,
+    "positiv": 19,
+    "negativ": 117,
+    "neutral": 174,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 8,
-      "schwerer Schaden": 39
+      "Regulierung": 14,
+      "schwerer Schaden": 34
     },
     "personen": {
-      "Donald Trump": 51,
-      "Michael Saylor (Strategy)": 17,
-      "Elon Musk": 12,
-      "Changpeng Zhao (Binance)": 1
+      "Donald Trump": 48,
+      "Elon Musk": 17,
+      "Michael Saylor (Strategy)": 14,
+      "Changpeng Zhao (Binance)": 2,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "BTC price range on Dec 5, 2026 at 7pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Metaplanet May Sell 15% of Bitcoin Holdings",
+        "quelle": "Briefs Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3g3ZVBhSy1aLUtacm9CVmRXczlSWmRYdlhzMlA3WXlILVpYOHRhRE5yTzdqN2JYM1RyS29fNzVRMVFpc2FIdzRxSEV1Tk11bzlGdHJBVnBGUHNVWjFNMk1jSzBXQ2lDWnZrVUY0aTBCMDIxbFJNN3hyTldzLXI1ODFvRlEtcTdLblF4U1dfS2NaREdnV3ZTaVlZbldRbWlMV2hmc1pmeVE5TVVyREpFSmpNYXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3U2THNKWkhHUTFYWGdDSFlOMXNFM1ItejM0V2NVMm9mbHI2ZnAyNWdDaUZ1cnRCLWs1S19vajA1dE9xTnZPcm01ZVFZaU0ybFpZNTRRa29ZQjNkVnlVRXZhVDJra3IxQ1RDT1F3WVMydUtydTZBUDVaT0xoNldoMnlQSnh4ZXdaM0ljTkVDNzE?oc=5"
       },
       {
-        "titel": "Bitcoin Price Could Rebound Quickly Under One Condition, Says Tyler Winklevoss",
+        "titel": "Did Satoshi Nakamoto’s Bitcoin Move? CryptoQuant Responds",
         "quelle": "Cryptonews.net",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3UFdWdldNNVd6LTVPd3JndFFzM0xzaHZDOW1BWUZMY1RKNDNZbWdTRC1tRGprdzI3TUxLM0c2NUR1Z1pWY3JKcGtrRmc3NVVZUXdsS1hxbng?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkTUNCLVBJUlFZd24tVjR1WkNTUUM1d3MtTy1ZNXhlWGVJQ19JNW5lc3BWWVNjT0RBRnlzaU9SZF9pYmEzdVpEWnBob3BueUFqcEdSeEdYX1Q?oc=5"
       },
       {
-        "titel": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
-        "quelle": "Cryptonews.net",
+        "titel": "Bitcoin Sell-Off Hits Newer Buyers, ETFs See Outflows",
+        "quelle": "Briefs Finance",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdEFFNWRGYzluU0tGaV9UNE14MEUwdlJOWFZPUVBYZVUxYTIyYWpWZFhwbHFpMVItUjJRVXczWUZuNE9rTWlUdVNVNFdVakVkTU1acF9mV2w?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWl82T0pFZjZBMTJMdjRENms3Qml0VjJ4aG5aTFctYXBFME5Kckk3cnoxU3FlcHpnSzRLbnVIN3I2RzhROTNxeFZoNnIySG5pcS1NakNGR2l5RG8xTTdoaXZWUnJ3TE84dlRwbnJjSXJEMmtmRFpxNFlvZ0ptbkRpdEpDWk5Dd193NWhDVlR2RTMtQQ?oc=5"
       },
       {
-        "titel": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness",
-        "quelle": "조선일보",
+        "titel": "Trump Media's Bitcoin Loans Teetered on Liquidation",
+        "quelle": "Briefs Finance",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlRVS1BN2hJYnN6SGN0TjlwOUhHdmNzNHJnRVd3UkwxR0YxNHJzdUlGcUNXM3VrLVBWeFZEaThtbFNSSHpCZndXbGF6LXk0ek5yQk4wR2FjcVdqbjE4cEFiWTk1VTJreG9CVTN1a3BPZ2hQeHA5NTZGdDlSam0tZFVhalJLWkNjd0gzeWRn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWZmel9iQ3A5ci11dmlEMlNvVjFQaDBTcjM2ZUl6RzlxeGc0UDVQMEl5MFBfZURNdGhuVWJOeC1KVXNmcndaUXdjUXNRY3QtaFQ5b29lOHctRnpFVlhoMWYzUXoxQkMwcS1aVmNjeXJMZzZaVVl4cExpZ3ZhUXN4Ym5JQ01KYWtMZXEzeWtZd1ZJQQ?oc=5"
       },
       {
-        "titel": "SKY steigt laut CMC-Daten um +7,30 % entgegen der Tagesrichtung von Bitcoin",
-        "quelle": "CoinMarketCap",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VWjc0cVplclg0SUtvYTBZVHBTRzFCclZSOUE5b0l3dXNtektTOTl2T2ZNWTE2Sy1CWjBtMU10TjZuclBGS0hJRkN0bXdhVVQ3c2p0WHhoc256TFgxOTdEenlzVjRwMHZqQV82QTBVWkdDQmZ2?oc=5"
+        "titel": "Trump Media Moves $25M After Margin Call on Bitcoin-backed Loan",
+        "quelle": "Briefs Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWhEU09rdzkxMWFIM2tzMlo2Z0R2Vjg1SHRCTUNuNzBzUGRsNndLTXFjMExVUF9kQmU0QWFhb19oYTJNSUh0ekRFVV83S0JSRWRJbzBqR3RSY1NQeU5TNjQtN0FQYnJ4QVdWNE1vOElNUzZvOVJxSjFERm9ScjByWnl2dllyLUJmNDRUZGZCMW9rZw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 9,
+    "wert": 8,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 10
+    "vor_einer_woche": 11
   }
 }
