@@ -2,75 +2,79 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-06T13:45:58+00:00",
-  "price": 55.7,
+  "timestamp": "2026-12-06T21:34:31+00:00",
+  "price": 57.19,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,70 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,21 % und über 7 Tage gefallen um 12,65 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,50 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +5,21 %)",
+  "summary": "Solana steht bei 57,19 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 11,50 % und über 7 Tage gefallen um 13,77 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 79,98 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Solana ist in 15 Min um 2,68 % gestiegen (Grenze: 2,5 %); Solana ist in 24 Std um 11,50 % gestiegen (Grenze: 8,0 %).",
+  "trend": "📈 aufwärts (24 Std: +11,50 %)",
   "changes_pct": {
-    "15 Min": 2.1268793546021336,
-    "1 Std": 2.1268793546021336,
-    "24 Std": 5.213449187759738,
-    "7 Tage": -12.655
+    "15 Min": 2.675044883303402,
+    "1 Std": 2.675044883303402,
+    "24 Std": 11.503217001364787,
+    "7 Tage": -13.766586248492155
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 5066982313,
-    "market_cap": 33031293011,
+    "volume_24h": 4224093743,
+    "market_cap": 33920675396,
     "market_cap_rank": 7,
-    "high_24h": 57.26,
-    "low_24h": 49.73,
-    "change_1h_pct": 2.5313,
-    "change_24h_pct": 10.23077,
-    "change_7d_pct": -12.655,
-    "change_30d_pct": -31.8781,
+    "high_24h": 58.1,
+    "low_24h": 51.66,
+    "change_1h_pct": 0.5575,
+    "change_24h_pct": 8.43209,
+    "change_7d_pct": -13.8303,
+    "change_30d_pct": -30.9097,
     "ath": 285.6,
-    "ath_change_pct": -80.49739
+    "ath_change_pct": -79.97517
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 2,68 % gestiegen (Grenze: 2,5 %)",
+    "Solana ist in 24 Std um 11,50 % gestiegen (Grenze: 8,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 15,
+    "anzahl": 14,
     "positiv": 0,
-    "negativ": 6,
-    "neutral": 9,
+    "negativ": 2,
+    "neutral": 12,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 2
+      "Regulierung": 1,
+      "schwerer Schaden": 1
     },
     "personen": {
       "Anatoly Yakovenko (Solana)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Crypto: Memecoins opened Wall Street doors to Solana",
-        "quelle": "Cointribune",
+        "titel": "Hyperliquid Revenue Surpasses Ethereum, Solana and BNB Chain Combined",
+        "quelle": "Coinpaper",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ1djN18zWGFrSVdFeGltdVk1N2s1akh1N19MS28wNGQzZE5tWDV3MVBCN3pGQ04ySWVJWUlvdzBzaEt5dWl5eVprWFA0b3BwSnBScERNWlUtb1RtSkg1eEhTb2hqT1d5djBrRWM3VFNESmRSUmYtdFlKdG9PZFBUeTIwYkRGU2NPenEteA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUN0UWNFWXROMThUdUJPbmI4VDNUZzhmWWFhYTVYQ2VWSmNNOGFVUzhLWWQyR3FwOVlRbndnaHRvVS1LT1VDWUNPTS0yaTREQ3Q0NHYwV1hVTGg0bnJQNW5TY3BYWHdBdnFGQTRaYjdBZ2lkc29sZTZGOUgta0Jjd01FaG11OVV6QjVJeTNtN2pBYVVhVFh0QURBVDQ?oc=5"
       },
       {
-        "titel": "Solana-Kurs: Mutiger Einstieg bei SOL oder teurer Fehler?",
-        "quelle": "Bitcoin2Go",
+        "titel": "Solana price forecast as network prepares for quantum security upgrade",
+        "quelle": "CoinGape",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51U0dMY2gxS0NkMlA2OEloZ2N1ODF0WDhkVi1mb0Q5Qi1OYWJEZFQtd040RzlEQU1ia04yNmg5RHF4akJJdTYyVTVRcVVyTDk2UTFPTGFqMk0xOXRpZm56dmRsRHl4X2hvcEJUcWMwRUllRzdqTDNqcHZR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEZha0JrOXVuMnFUVGNadElEZWV2RUZHMlNQMlVsNEw3Q2pUYjNMRElHYnJnVlgzUmN3Smk5UGc3RWxnS2JSVFFCaFZXWUYxRUhwQUVRcXkybERoZUR4eURCal9MNm11d1ExWHMyNUlrT2hsVFZVTWxqdVpiRXhUZ1JQOUMyVWFzbDdDcGRjLUs5N3dvZlFHMjZwQzdPeE16YlE?oc=5"
       },
       {
-        "titel": "Solana: Tokenisierte Aktien könnten 2027 den Durchbruch bringen",
-        "quelle": "aktien.news",
+        "titel": "How Much of Solana’s Staking Rewards Do SOL ETF Investors Actually Keep?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1l3UTVGaXlud19ESjZZbUx0bXpXeWV6NXFTR3BBSUJqVnBOYWk3RTk5cTM4cnRBMDAtd3BHYU43S0FtZWRCWV9EQTlhclRGYjVxaG9vcE10V2hjbzhoU0N5YnZCZ1pHSEYxYjV4REFhYW9ZOFpMejBwaHdRWUlsWUVwNWFDRmNqZTdWbVpLTQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0RHam9IdnAwYTdDeWZYTERDWjIzZ1NnLXdISml3X3pKWkNuYWU2T0NUdUZsMUE5dl9OUk5rS0NkbGdRMTVJVUFLX0dfMUlqWmx3RktRekp6MUNvbW8wblVuendxMzJWWmNSZFNDUXctUGRHNTNHXzBpajU4WEcwM2ZtYVR4RDVmZzlLQndBa3paT2VJbFBkR0ZUNUVOdXFjblNYcTlqNTBYS3JPaEZYdjRkQTRnVUthQnhOdWhSQUQ3ZFJrWmZBXw?oc=5"
       },
       {
-        "titel": "Solana Price and Quantum Protection: What Yakovenko's Bunker",
-        "quelle": "openPR.com",
+        "titel": "SOL price on Dec 6, 2026 at 4pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenZJWVhHZlN6dXNzWmlhSG5OYi1mMUNMUWhFdkdHQWVIYVJNVFNfRWo0Rl81bWZTZEZMMEpBa3p5WlY2ekd3ZGVST1lNMnV6UmNGcV9jZkN2WHJIOGlUNGI5a01nTTQ4ZUFLTW9KdWtMbEduT2g1NGtfWHBoYUpCbHJTRzRKUVJXaGNhLS1UVWZsVW04NFdiblJKVQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1VEN3dNTFpzSjNNWFQ5QW1YeE4wc01aMTFMb0xPQTdrWHJ4ZGsxMnFtWTlfM29IM29qYS1Fc3A1OU9jcDhob0ZvSHp2anFQODZLMFd2WVdvcEFiRnA1VjFoRmdyRXdTQnBqeElVT0FZSUhBcnd6MWprSHk4Szd2OVpPb2hBRjdPUVg1SHI1UXBxTm50bE1NekxESGVQamdmVDVpX3dtUXpkS1Ut?oc=5"
       },
       {
-        "titel": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration",
+        "titel": "Blip launches zero-fee white-label API for Solana crypto cards",
         "quelle": "Crypto Briefing",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UamFJbFhNTG5Gekt1bm51QVh5S0N5MVpkVUZHSUhibHM1Y2pTUklOcjJnU3VaRkloQmRRVnVocGJqVTB1eF9yRTRuckwyejVLV25BWFhfeERqRG9YWGR3aWhlZkdreEhmZFUyQ3ln?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95bTc5MVBnSGtnR3l0bF9WTkRYTVgtNV84Qy02X2NSeXNxeEdDclJZZGk3aXBMS0xEUGVnTzZDaVRYUXJlVmxYMG13amJlQzQ4RmZheUtLQXRzMlY4UDBkbkpPc00xTU92azNiR01aR2tseTlPOEFLNktKMlNSZw?oc=5"
       }
     ]
   },
