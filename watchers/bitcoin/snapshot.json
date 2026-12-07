@@ -2,81 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-07T02:54:45+00:00",
-  "price": 43443.0,
+  "timestamp": "2026-12-07T13:09:02+00:00",
+  "price": 43130.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.443,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 9,96 % und über 7 Tage gefallen um 20,55 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,65 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 333 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 24 Std um 9,96 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +9,96 %)",
+  "summary": "Bitcoin steht bei 43.130,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,72 % und über 7 Tage gefallen um 21,12 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,94 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 354 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 24 Std um 5,72 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +5,72 %)",
   "changes_pct": {
-    "15 Min": 0.7537455355072127,
-    "1 Std": 0.7537455355072127,
-    "24 Std": 9.962791404054977,
-    "7 Tage": -20.547569406342586
+    "15 Min": -0.7204843127776627,
+    "1 Std": -0.7204843127776627,
+    "24 Std": 5.718557737088512,
+    "7 Tage": -21.11712634428268
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 43372651874,
-    "market_cap": 874226299729,
+    "volume_24h": 41830984125,
+    "market_cap": 868128074232,
     "market_cap_rank": 1,
-    "high_24h": 43573,
-    "low_24h": 40140,
-    "change_1h_pct": 0.6621,
-    "change_24h_pct": 7.47122,
-    "change_7d_pct": -22.6064,
-    "change_30d_pct": -38.6447,
+    "high_24h": 44848,
+    "low_24h": 42002,
+    "change_1h_pct": -1.6325,
+    "change_24h_pct": 0.20056,
+    "change_7d_pct": -21.1439,
+    "change_30d_pct": -38.3688,
     "ath": 107662,
-    "ath_change_pct": -59.6485
+    "ath_change_pct": -59.93897
   },
   "alerts": [
-    "Bitcoin ist in 24 Std um 9,96 % gestiegen (Grenze: 5,0 %)"
+    "Bitcoin ist in 24 Std um 5,72 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 333,
-    "positiv": 39,
-    "negativ": 89,
-    "neutral": 205,
+    "anzahl": 354,
+    "positiv": 40,
+    "negativ": 80,
+    "neutral": 234,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 22,
-      "Regulierung": 11
+      "Regulierung": 14,
+      "schwerer Schaden": 29
     },
     "personen": {
-      "Elon Musk": 28,
-      "Michael Saylor (Strategy)": 24,
-      "Donald Trump": 21,
-      "Brian Armstrong (Coinbase)": 1
+      "Michael Saylor (Strategy)": 39,
+      "Elon Musk": 22,
+      "Donald Trump": 20,
+      "Brian Armstrong (Coinbase)": 2,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin: Wie gefährlich ist Anthropics neuer Angriff auf Verschlüsselungsverfahren?",
-        "quelle": "finanzen.at",
+        "titel": "BTC price range on Dec 7, 2026 at 9am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNVdJVTJpZTJ1NkFKUWwxYlBKMlNCczI4NndHd3JSTGowZEloUDJlZ0oydld1ZzN5cjRyWldtdlRoWkR6dmxmYXBnUDJCQkRKbDVkRlpjMHFSa09oYktfX091emJxNGNsSjJqTVM5Tm8wRFN6MXc5Sl9LVnF0ZHNDajk3QzcxYmlneDc2dUd0ajRNaUpfcG43NnNKSVNKd1FnQVB2MGZxZTl4bzRkNy1fRWFYT2VOeGZIM1VnM3RDbFUxNVBzX3JJcnN0T0RnMEhBbnNj?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0JSOGRMcHhuY0xoUUhVXzlGSWxfZmdvMTB3TjhUOXIzdnUtZmFTOWJqQlJ3SmpjbVVhWlM2UmNjOVo3LXN6cnlqLUlhZkc0T2U5SDczNUtkeW11eVRzWlBEajFRendsSGxBV2VLdzk2eFZGV21iOGxYSmtnNHIwTjZoSmZ2YURYLU1mc015dnl0RGlKS2p1a1ZOVmVGQkZpaFhMRld3OW05djJDa3I0ejdLdWU?oc=5"
       },
       {
-        "titel": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
-        "quelle": "Yahoo Finance",
+        "titel": "Bitcoin erholt sich nach Dreijahrestief leicht",
+        "quelle": "Der Standard",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkZBUk1sT3RnU2s5UTlQS01BNDZoYTRYaWR2TUFhOUFPM0VuaW9hTHVrU0daVUQ1OEM2T0FHdnBCMEFQYWRTcHA0LW5UYVc0MzhnTWpCRjREWmlpVDhaZWlZSTE2M2w1TDF4YjN2bjFPZmNrN2lqNGlyZDByS1FEY25tOHZYN2RNYzQwaF9FY0hnWnlRdzNPVjVyc3ltMWlO?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rZkJCZlloRWJNdEc4bUo1UDRJYXRCQ2xhNWI5c3ZMZmJvWjdaU0VyMXd6cV9nUFBJeGxLaVdkMW5lTUNSSVlCcmVKUWdDQ290QXNOcHgwbm5wSnNWdHo0V3NyejAxVHBST2VFWkw4ODkzNUdhTTQyM0lySQ?oc=5"
       },
       {
-        "titel": "Bitcoin-Treasury nach der Kryptokrise: Trägt das Modell von Strategy und Metaplanet noch?",
-        "quelle": "Finanzen.net",
+        "titel": "Elon Musk’s Tesla, SpaceX End Merger Talks, 30,221 BTC Stays Split",
+        "quelle": "The Crypto Times",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPb3F4cXdUdkZoV2drbEItZnU3ZUlOR2RDLUloTGd6T19mSVhiZXlMcElUcm1OZG5YWXZPdFB5NC1FY2ZYc29EMFU0R3NLbFI4akxZcnZlNzFkaXl0ZEFYdXJiNE4yVm5oQ1hSam9HVzdfN3ZuZzZvX1BCSHdPY3Fvcm9XY0pwUkdvZmltZTQxV1FyRTJaYnVMUksxMGsxNnFYZm1obWZNZ0NUcEE0XzQ5MVRKV0VTaF93V0swMWc1TUJDOUJnOXd3dDBSUUlSUFQ5UTlOdWVMVnNIcjRhTTRxbnlOVzhrTFVXMTZXNEQ0WWZaWVhCdEM5aHBwUm9YOFBEMXQ0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXp3VUJQczJuXzQtWHJlT2ZoamtZMTBCYldySEVvMlJfMDdLb1lrUmtDdUloUjJQb1AxdGVESzVOWlgtTnR3NjRnYjhKdUFPVDFaZ3l6VE9OT3R0ejdkR2VBeXNhcGZsMHF2elpGY2ZjSXpfWkJxMHpDSTlUQXZ1VS16QURkeVVFeGlKWXprZGpETW9xa21Qbkx1dVVsdDdKM2c?oc=5"
       },
       {
-        "titel": "Bitcoin security fears spur push for cryptographic overhaul (BTC-USD:Cryptocurrency)",
-        "quelle": "Seeking Alpha",
+        "titel": "Strategy’s (MSTR) 852,500 Bitcoin (BTC) Position Now $26.8 Billion Underwater as MSTR Drops to $64.40",
+        "quelle": "Crowdfund Insider",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSEh4ZmlQcUlXMVREekRXU1lPX0tzUm1UdWxDRVlISHdZYTI0NjhsQWdIZUhKSTZyNC1DRnAxUHFyV0xGSjZXV1F6RzF2Y2FCcVhFTGZ4S0QteXc3b0M3aFB0NGlDdHcwbnNPN0F5Z2F3S0xVWkE5YnRBLTRkd21vcDF6cFBwSHU5NndsLTJKTm5NMlpONmRwbXRBU3M4QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGlpOENWNGdaYlJPaGVBRDJQcG5vVnI1WEpMTkRVOF9JR2JpQnV0QlkzZ245dkhEYzV1RUIxelFia1BYQUREbWJKOWFKODlEd1VJYXJUczlNc3NiN0lvVmE5eTg3MWpwc0tGZDFGZ052M25XRDR3VjdDSVlvcFE1N2Y3R3NLOFh0V3d1LTFXVGtYUXRvSW9wN2tkUFJhaXZGS3JVVmtuXy11SUE1SjFqVWU1cWphOFhWVjdrdF82RGg3VjBOcXdkY3BIQlZEakV4R0R4Nlp5WTVfUQ?oc=5"
       },
       {
-        "titel": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-        "quelle": "CNBC",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkE?oc=5"
+        "titel": "Warum der iShares Bitcoin Trust ETF heute unter Druck steht",
+        "quelle": "Investing.com Deutsch",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYktNbEZ0VEJHcmJiV083WTgzWktfUjRmX1kxY1hvR3dwcVR0VkkxTXR5cHlOMElJYjloeUhTNGtJMGswLXhhN0xDRzQ0emUwTy1wN2JSZHk5cmd0R3JlVWctUUczNEJxUHdtY0c4OTlBWEl3Q05ERFQ1VzFYU09jdDJOYkJVVUVCMDdqUEdIci14RXhfSFBpeFl4QWNhUXNRbUQxTUo2R24wcGdGMHV2S1hCTlNlRTlldHMzZQ?oc=5"
       }
     ]
   },

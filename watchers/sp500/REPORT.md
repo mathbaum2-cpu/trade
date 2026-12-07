@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **07.12.2026 03:54 Uhr** (deutsche Zeit)
+Stand: **07.12.2026 14:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 117 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 169 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.297,07 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 
 ## Medien
 
-- **Meldungen 24 Std:** 117 (6 positiv, 15 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (1), Regulierung (6)
-- **Wichtige Personen:** Jensen Huang (Nvidia) (2), Donald Trump (1)
-  - ⚪ [US-Aktien starten in eine neue Ära des 23-Stunden-Handels an der Wall Street](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZXBmODZEN2pvQ2VkdkZvQ3lhVWhxN1VFZ241cHh0SVFUdFlLUEx1YTBVZk9iTGk0V1FLN0RMU2p6R0NITHZDYUFPd1BENjByM1RSZ1l2UWthY3gxVmN5azNuLV9Vdy10OHZHTXpIc1BRZEpRNzhlU1pTbkdCRVM5R2hfUlJUdXl3MTNjb3ktbEItdVJSLVdnanBEb3ZDcnhITmhlMjlkWVJvcGFyX01fZWJkZ1VpZ0JxUG9oeG90cHZmU19wSWdFeFF2YnVod3ZCbXJ3SDQwN1Vwc00?oc=5) – _MarketScreener Schweiz_
-  - ⚪ [US stocks begin 23-hour trading in new era for Wall Street](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2wtd2EtVTZYcUd0eWhQQ09JXzAwYkJka3FWdlpWZ0tiZkFyT3dvZ0kwN0J1amZOWUZZcHNYWE1zVHFIWjk3cjl0TUxpbmFoUG9TN0tjMVE0S3RaS19hZUUta0pYN0JoMXJIa2pSaVJKaXVXT3VtcXM3OXhZSm00c2E1N3RhYmh1VnRfMVpiX1lHMXM0UEU3bFhnUkFmZERnMjVBVElfbEVUVnlBaG1ZUQ?oc=5) – _marketscreener.com_
-  - ⚪ [US-Aktien starten in eine neue Ära an der Wall Street mit einem 23-stündigen Handelstag](https://news.google.com/rss/articles/CBMid0FVX3lxTFAyR2Z2aXpFd2t4MVJlS2pRWUt1MmxFSnlialBLVkp6eWJSSV9LdnZMZms0dk9LdnhDc25RajRVdVN6Z1B3NTYtRXJvcVlEUm15aHZzb05XNTJ5eFRZZzBPVDFIOGVvenZWcnIwUThOR2JiTElVYXcw?oc=5) – _TradingView_
+- **Meldungen 24 Std:** 169 (11 positiv, 25 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (4), Regulierung (10)
+- **Wichtige Personen:** Donald Trump (6), Jensen Huang (Nvidia) (2)
+  - ⚪ [3 Dividend Stocks Wall Street Wrote Off That Never Missed a Payment](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZThsM1dyb1ZncERDRU5ud2NGSXlSMTJPNnN3OGR5LVliLVR2QjlQSnBrNmxmdTNjR1FkNjMxWHhUZG9SNTZhYk16MjFiRjhRYWRBcThrN0JrQUZTRUowM3FNQkY5R2JIYVhBRU1jX0c0ajhEWV9CWmhBQy0xOGk5eC1EbHFDYXphUnp5bEZLbFM2MzJyTHp0UzJVaHJva182UjA3a0t2U09PbkhTRzNWcQ?oc=5) – _24/7 Wall St._
+  - 🔴 [Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjB4NjVCSXFTQ3pTd0VQajVSN0dBVERLZm1WTDZXRHQ1UHpGXzZIVWdSek13NFJ6OUw3ek03RU84dkFYWVhXX094S2xDakh5Z0RVNE84NV9hTFBSb1ZlOHNSTUxKb2tJVGVETzMtYzJhb0ZJOUdjTEtFZEhQek0wQnVldTBoYlFWSklnSGRVZUc5MzBiMWxjNHBB?oc=5) – _Yahoo Finance_
+  - ⚪ [Wall Street braces for a Fed hike Wednesday as Tesla and Nvidia drag tech lower](https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTWRGclhDNll1ZkhPSjhJNm9qQ2MwbFd6TEt2RVB2S1lIN0dKbUVZSUlKcG02OFgtandXX196dFRpaVVLMC1ZN1ZOMldCQ0VWMVd6ZXZuSEVxV01ZT2lINHU2Zm13MEo3S0pqeg?oc=5) – _Quartz_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

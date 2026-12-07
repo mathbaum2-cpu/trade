@@ -1,47 +1,46 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **07.12.2026 03:54 Uhr** (deutsche Zeit)
+Stand: **07.12.2026 14:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 56,83 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 9,67 % und über 7 Tage gefallen um 12,42 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,10 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Solana ist in 24 Std um 9,67 % gestiegen (Grenze: 8,0 %).
+Solana steht bei 56,70 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,96 % und über 7 Tage gefallen um 13,57 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,15 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 56,83 €
+## Aktueller Kurs: 56,70 €
 
-- **Trend:** 📈 aufwärts (24 Std: +9,67 %)
-- **Letzte 24 Std:** Hoch 58,13 € · Tief 53,93 €
+- **Trend:** 📈 aufwärts (24 Std: +3,96 %)
+- **Letzte 24 Std:** Hoch 57,94 € · Tief 55,58 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,63 % |
-| 1 Std | 🔴 ▼ -0,63 % |
-| 24 Std | 🟢 ▲ +9,67 % |
-| 7 Tage | 🔴 ▼ -12,42 % |
+| 15 Min | 🔴 ▼ -0,23 % |
+| 1 Std | 🔴 ▼ -0,23 % |
+| 24 Std | 🟢 ▲ +3,96 % |
+| 7 Tage | 🔴 ▼ -13,57 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 4,0 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-27,69 % ggü. Schnitt der letzten Tage)
+- **Handelsvolumen 24 Std:** 3,6 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-35,64 % ggü. Schnitt der letzten Tage)
 - **Marktwert:** 33,7 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,10 % davon entfernt
-- **30 Tage:** 🔴 ▼ -32,38 %
+- **Allzeithoch:** 285,60 € – aktuell -80,15 % davon entfernt
+- **30 Tage:** 🔴 ▼ -31,70 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 6/100 – extreme Angst
-- **Meldungen 24 Std:** 14 (0 positiv, 0 negativ) – gemischt
-- **Kategorien:** Regulierung (1)
-- **Wichtige Personen:** Anatoly Yakovenko (Solana) (1)
-  - ⚪ [Longtime Solana Beach gallery owners face unexpected closure](https://news.google.com/rss/articles/CBMipgFBVV95cUxORzgzMWk3LXNBV1ZkWDlDTU9Qd0hXWFFfaVU3MVlmVzlXZ1A5dmNlQ1A5SFlGTUdSMDBSbEVPMmxzU1JCLVBpNzZXdlRGc2xocTZHSkpfZ0xUMWlROGRELTgzcnI5WVdWdjBZU1g4dWdkZTZNTVJPdS1KcVRoZnA5TmJiMUF2QVpBWHBmaXA2anNUQi16azBmazhCYXdlb0ZMY0hrZUV3?oc=5) – _Yahoo_
-  - ⚪ [What Could $1,000 Each in Solana and Ethereum Be Worth by 2035?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnE5NTFVa0s1cEhpckdPSE5mSVV5Q3JXVnJKdVRid2ZQeVRqTGo0b1p4MEU3UXRmTzNxRFdaQ01LNTJwaGkzbm9qbTNUam0tZFhsM0R1TEpKUWw5RUxLeTd6bXJQbk5kN1RnR1VZZE8weXR2WFRjM0hyd1FSQW1oREgza3g4VXliSEVNVjNBbm1RdGFaRlYtU0VvRXhJVl9jRWlGbk8xM1ppcXI5dFk3LXBqeTdzRnpIOEpz?oc=5) – _24/7 Wall St._
-  - ⚪ [Solana: Kurs, Chart & Nachrichten](https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZlhndVdkX0dCaFNmY0prQnJ6UFZtUWxMS0l5NXdRZTlzQWpDcU9qcEdiWnBqcDEwSXJUcEdZa0NwblM1UkJhd1lseGljY0N0N2c?oc=5) – _aktien.news_
+- **Meldungen 24 Std:** 18 (1 positiv, 2 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (3), Regulierung (1)
+  - ⚪ [Solana nach dem Crash: Wie weit kann die Erholung für Anleger gehen?](https://news.google.com/rss/articles/CBMingFBVV95cUxPTzVXbi1hSVdvOTZ0SXV4bndQMVpmbW5SZ1pmejV4WnBxX1U4UlZkcUFPM2JNSi1zbDFQYmdBcDQtWTZ0R0ozUUkzOXBIcndzZDh5MDNlNTFHaFVWSmNROS1uM1VFVmdpZGF3RHZleUt0SjZyanV0UE5fNXlsd0pDQTdNNnRvSFFvaUlOdkxJYTB3S2VHQWxmejRFcVpkZw?oc=5) – _BTC-ECHO_
+  - ⚪ [Solana DEXs log $2.04 billion in foreign token trading volume](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0SVNoQkpoS3l4OEpIcmZfUDhSX3h2RF9YWWNxSVJ3WFdKX1EtUnhxUHh3TEI2cVd5WFVXdktJaFZZa3lTWHZaSHZyWVpFTmo2MU5BUm9aYw?oc=5) – _Cryptonews.net_
+  - ⚪ [Jupiter regains Solana aggregator dominance with 74% weekly volume share](https://news.google.com/rss/articles/CBMif0FVX3lxTE01WF90ZDI3d2JSREMyWEFsT3BmZnkxNG9EWVgtWWFhZDJPUWdmOXB3LVJ3VFhTbmNhVU5KLVFXSXFGNjNxMkJIbmxUcGRhM0ZlLTZFTllVQ19LajV4VWtiVUYyS0FGRE5HanZoT2lPVVBXbWZsclhHR2V6ZjlxQTg?oc=5) – _Crypto Briefing_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Solana ist in 24 Std um 9,67 % gestiegen (Grenze: 8,0 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 2,5 %, 1 Std: 5,0 %, 24 Std: 8,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
