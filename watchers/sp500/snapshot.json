@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-06T21:34:31+00:00",
+  "timestamp": "2026-12-07T02:54:45+00:00",
   "price": 7297.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 104 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 117 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,47 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 104,
-    "positiv": 5,
-    "negativ": 17,
-    "neutral": 82,
+    "anzahl": 117,
+    "positiv": 6,
+    "negativ": 15,
+    "neutral": 96,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 7
+      "schwerer Schaden": 1,
+      "Regulierung": 6
     },
     "personen": {
+      "Jensen Huang (Nvidia)": 2,
       "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Australian shares set to rise despite Wall Street AI selloff",
-        "quelle": "Capital Brief",
+        "titel": "US-Aktien starten in eine neue Ära des 23-Stunden-Handels an der Wall Street",
+        "quelle": "MarketScreener Schweiz",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONE5mNzZvM0dpeTNkRGZxNk1YcjAzX0RKbl9tVUNkVllDVUlGTWtDUW1adjQ2MTZFd3lxNmFRbnlaTUJTcUZiZXNfa3NLeEtiaVpEc2ZKMzkwNmFaMmtMTWxrdnQwUlluU1BlRXBRYlBwZDlOd3RQWGVWUkhRVTU5VWZwNXlGZXpieDl5UXFIOEZXX2NPTURwaUFiemYyTzdVSGFJb2tMMHZ6aU91M0dVbGJoR1p5ekQtTUw5cjJCZEVqWXlFcUZuNFN0QTk3eUVVZGc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZXBmODZEN2pvQ2VkdkZvQ3lhVWhxN1VFZ241cHh0SVFUdFlLUEx1YTBVZk9iTGk0V1FLN0RMU2p6R0NITHZDYUFPd1BENjByM1RSZ1l2UWthY3gxVmN5azNuLV9Vdy10OHZHTXpIc1BRZEpRNzhlU1pTbkdCRVM5R2hfUlJUdXl3MTNjb3ktbEItdVJSLVdnanBEb3ZDcnhITmhlMjlkWVJvcGFyX01fZWJkZ1VpZ0JxUG9oeG90cHZmU19wSWdFeFF2YnVod3ZCbXJ3SDQwN1Vwc00?oc=5"
       },
       {
-        "titel": "What Warren Buffett Ignored That Wall Street Can't Stop Watching",
-        "quelle": "The Motley Fool",
+        "titel": "US stocks begin 23-hour trading in new era for Wall Street",
+        "quelle": "marketscreener.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNm8yeHZ4S080YmhQSFRBMG5pVTFBQmNlTG02STBRS21YUmRzM3BQZTY5b3J4dExSUWUyd3pJcDRFZFBLaWJFYTBkQWZmMXJnY1VIVUxPX0U5YUFZdUJuWkw3NWRvQVB3aS1SRjhrVzIyUnZnbW01RGNUejlJd2l6YzVCV3IzMmdlTzZYc3EzcWZNeEVjcHZCVlFPdVU1QlhZQlpGLXNHVTN2ZzA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2wtd2EtVTZYcUd0eWhQQ09JXzAwYkJka3FWdlpWZ0tiZkFyT3dvZ0kwN0J1amZOWUZZcHNYWE1zVHFIWjk3cjl0TUxpbmFoUG9TN0tjMVE0S3RaS19hZUUta0pYN0JoMXJIa2pSaVJKaXVXT3VtcXM3OXhZSm00c2E1N3RhYmh1VnRfMVpiX1lHMXM0UEU3bFhnUkFmZERnMjVBVElfbEVUVnlBaG1ZUQ?oc=5"
       },
       {
-        "titel": "Wall Street’s New Hours Won’t Keep CFOs Up at Night, Exclusive: Higgsfield AI Hires First CFO",
-        "quelle": "Bloomberg",
+        "titel": "US-Aktien starten in eine neue Ära an der Wall Street mit einem 23-stündigen Handelstag",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1RjcTFZRVl0TnlvTWg3NWFvRWFGU0VOMG40S2lic29jWXZHMm5kV2pNd3BLa0JtSDVoM2gzdDc4WXAtNHh0R1RKb1A2OHNPajlOcVlGR2ZHME1aS1kxN2dGN3lGUDJ2VWd1YWQ1WEE4dmozRHV0YnZncmhvc2NFQW04RDlDMjBaazEwcktnUm90UjlGYzhoWkNMLWVpRmV3eFdNbXdxV2Zrd0lQdF85RTM0NFB5RUJDSkdfTTBR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyR2Z2aXpFd2t4MVJlS2pRWUt1MmxFSnlialBLVkp6eWJSSV9LdnZMZms0dk9LdnhDc25RajRVdVN6Z1B3NTYtRXJvcVlEUm15aHZzb05XNTJ5eFRZZzBPVDFIOGVvenZWcnIwUThOR2JiTElVYXcw?oc=5"
       },
       {
-        "titel": "S&P 500: A Warning From The Nasdaq, And Why A Fed Flush Could Be A Buy (Technical Analysis)",
-        "quelle": "Seeking Alpha",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkxyR2VCZzQwT0FWbHFqOG9hOFo3ckFVNDZmM3JSWHAxSGZUUndFR1pjYzRLRHdLem1IOTJUb3M1RFZKOFZhcUV2Mk5KSXpPTmVzRFBNMUNaVmhHUkJVYzAxdEY4bGpQZmNNTnctSGo4dmdfeG9fSGpsVldGYndfMmVBMzFKdXlLem9XbEdaamJHczhfWmZDMEtwNU5SemFYbDFablpaYXhkbV9FbVRaZGdB?oc=5"
+        "titel": "Wall Street's 23-Hour Trading Kicks Off With Monday Session in Asia",
+        "quelle": "marketscreener.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTE91QjBqRlctamZvUk44UmxPaUF2ODUydVJoLTdPamZ2Sk52ZjFoTFkxTERubXlwRGl5akNFNjdJYmJuVDdtYmpWLUxTR0szbkVSMENpQ25IVFBYVDh3QmR4OWNiVDNoX0VCYkhjOUVFS1RIdVdrczRGdGEtWVVaZ21GaHUwTGZJTDI0azg4b1o3OEhuMEhvVWp5cnhvWkdkdXBCWF9TdTNjUnRUNHF5ZmZTMUlvVmJHMF90eA?oc=5"
       },
       {
-        "titel": "S&P 500 Prognose 2027: Von 7.800 bis 9.000 Punkte – keine Bank sieht den Index tiefer als heute",
-        "quelle": "AktienCheck.de",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGZ0TTl5SVVCYW5IWDhqR1ZIN0F6ZnA2cVhRbkNhbVBIcWczTmgzSUdERDFNMUFtcVlsaTQ5UWhMR2RGUUJJX2E3NERVQlBhZ1RGWnBoOWttY2VPZ1BQM1c5LWg1eFBxelJPRHQ4U2htVU1jcGZjNFlhOWRvUDVTSFRCTlVhUV9VcTFyam13NG9FM0EzcHc?oc=5"
+        "titel": "US-Aktienmarkt startet 23-Stunden-Handel… Wall Street bleibt skeptisch : Sport : JKN",
+        "quelle": "재경일보",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSWlJQX1dYOVMxbVRKZTdsVF9RbmROYmpRQTFVczRrVmpGWlBFUmJLNklnb0lUTUM3bDUyODNFd2hCc1hqcXVIY29qODlTU0M1LWF5Skt5aFptZElja01lNA?oc=5"
       }
     ]
   },

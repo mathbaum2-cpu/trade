@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **06.12.2026 22:34 Uhr** (deutsche Zeit)
+Stand: **07.12.2026 03:54 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 104 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,47 %, über einen Monat gefallen um 0,77 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,50 %. In den Medien gab es in den letzten 24 Stunden 117 Meldungen, eher negativ. Besonders im Gespräch: Jensen Huang und Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.297,07 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.297 Punkten. Gegenüber dem Vortag ist er gefallen um 1,
 
 ## Medien
 
-- **Meldungen 24 Std:** 104 (5 positiv, 17 negativ) – eher negativ
-- **Kategorien:** Regulierung (7)
-- **Wichtige Personen:** Donald Trump (1)
-  - ⚪ [Australian shares set to rise despite Wall Street AI selloff](https://news.google.com/rss/articles/CBMi0gFBVV95cUxONE5mNzZvM0dpeTNkRGZxNk1YcjAzX0RKbl9tVUNkVllDVUlGTWtDUW1adjQ2MTZFd3lxNmFRbnlaTUJTcUZiZXNfa3NLeEtiaVpEc2ZKMzkwNmFaMmtMTWxrdnQwUlluU1BlRXBRYlBwZDlOd3RQWGVWUkhRVTU5VWZwNXlGZXpieDl5UXFIOEZXX2NPTURwaUFiemYyTzdVSGFJb2tMMHZ6aU91M0dVbGJoR1p5ekQtTUw5cjJCZEVqWXlFcUZuNFN0QTk3eUVVZGc?oc=5) – _Capital Brief_
-  - ⚪ [What Warren Buffett Ignored That Wall Street Can't Stop Watching](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNm8yeHZ4S080YmhQSFRBMG5pVTFBQmNlTG02STBRS21YUmRzM3BQZTY5b3J4dExSUWUyd3pJcDRFZFBLaWJFYTBkQWZmMXJnY1VIVUxPX0U5YUFZdUJuWkw3NWRvQVB3aS1SRjhrVzIyUnZnbW01RGNUejlJd2l6YzVCV3IzMmdlTzZYc3EzcWZNeEVjcHZCVlFPdVU1QlhZQlpGLXNHVTN2ZzA?oc=5) – _The Motley Fool_
-  - ⚪ [Wall Street’s New Hours Won’t Keep CFOs Up at Night, Exclusive: Higgsfield AI Hires First CFO](https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1RjcTFZRVl0TnlvTWg3NWFvRWFGU0VOMG40S2lic29jWXZHMm5kV2pNd3BLa0JtSDVoM2gzdDc4WXAtNHh0R1RKb1A2OHNPajlOcVlGR2ZHME1aS1kxN2dGN3lGUDJ2VWd1YWQ1WEE4dmozRHV0YnZncmhvc2NFQW04RDlDMjBaazEwcktnUm90UjlGYzhoWkNMLWVpRmV3eFdNbXdxV2Zrd0lQdF85RTM0NFB5RUJDSkdfTTBR?oc=5) – _Bloomberg_
+- **Meldungen 24 Std:** 117 (6 positiv, 15 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (1), Regulierung (6)
+- **Wichtige Personen:** Jensen Huang (Nvidia) (2), Donald Trump (1)
+  - ⚪ [US-Aktien starten in eine neue Ära des 23-Stunden-Handels an der Wall Street](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZXBmODZEN2pvQ2VkdkZvQ3lhVWhxN1VFZ241cHh0SVFUdFlLUEx1YTBVZk9iTGk0V1FLN0RMU2p6R0NITHZDYUFPd1BENjByM1RSZ1l2UWthY3gxVmN5azNuLV9Vdy10OHZHTXpIc1BRZEpRNzhlU1pTbkdCRVM5R2hfUlJUdXl3MTNjb3ktbEItdVJSLVdnanBEb3ZDcnhITmhlMjlkWVJvcGFyX01fZWJkZ1VpZ0JxUG9oeG90cHZmU19wSWdFeFF2YnVod3ZCbXJ3SDQwN1Vwc00?oc=5) – _MarketScreener Schweiz_
+  - ⚪ [US stocks begin 23-hour trading in new era for Wall Street](https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2wtd2EtVTZYcUd0eWhQQ09JXzAwYkJka3FWdlpWZ0tiZkFyT3dvZ0kwN0J1amZOWUZZcHNYWE1zVHFIWjk3cjl0TUxpbmFoUG9TN0tjMVE0S3RaS19hZUUta0pYN0JoMXJIa2pSaVJKaXVXT3VtcXM3OXhZSm00c2E1N3RhYmh1VnRfMVpiX1lHMXM0UEU3bFhnUkFmZERnMjVBVElfbEVUVnlBaG1ZUQ?oc=5) – _marketscreener.com_
+  - ⚪ [US-Aktien starten in eine neue Ära an der Wall Street mit einem 23-stündigen Handelstag](https://news.google.com/rss/articles/CBMid0FVX3lxTFAyR2Z2aXpFd2t4MVJlS2pRWUt1MmxFSnlialBLVkp6eWJSSV9LdnZMZms0dk9LdnhDc25RajRVdVN6Z1B3NTYtRXJvcVlEUm15aHZzb05XNTJ5eFRZZzBPVDFIOGVvenZWcnIwUThOR2JiTElVYXcw?oc=5) – _TradingView_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

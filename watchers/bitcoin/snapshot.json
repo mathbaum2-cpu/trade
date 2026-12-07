@@ -2,87 +2,87 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-06T21:34:31+00:00",
-  "price": 43118.0,
+  "timestamp": "2026-12-07T02:54:45+00:00",
+  "price": 43443.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.118,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 8,25 % und über 7 Tage gefallen um 22,14 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,95 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 316 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 15 Min um 1,74 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 8,25 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +8,25 %)",
+  "summary": "Bitcoin steht bei 43.443,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 9,96 % und über 7 Tage gefallen um 20,55 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,65 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 333 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 24 Std um 9,96 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +9,96 %)",
   "changes_pct": {
-    "15 Min": 1.736586286631117,
-    "1 Std": 1.736586286631117,
-    "24 Std": 8.252366247395244,
-    "7 Tage": -22.14437904012134
+    "15 Min": 0.7537455355072127,
+    "1 Std": 0.7537455355072127,
+    "24 Std": 9.962791404054977,
+    "7 Tage": -20.547569406342586
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 43166763206,
-    "market_cap": 867531397624,
+    "volume_24h": 43372651874,
+    "market_cap": 874226299729,
     "market_cap_rank": 1,
-    "high_24h": 43555,
-    "low_24h": 39296,
-    "change_1h_pct": 0.3367,
-    "change_24h_pct": 6.598,
-    "change_7d_pct": -22.6073,
-    "change_30d_pct": -38.3189,
+    "high_24h": 43573,
+    "low_24h": 40140,
+    "change_1h_pct": 0.6621,
+    "change_24h_pct": 7.47122,
+    "change_7d_pct": -22.6064,
+    "change_30d_pct": -38.6447,
     "ath": 107662,
-    "ath_change_pct": -59.95043
+    "ath_change_pct": -59.6485
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 1,74 % gestiegen (Grenze: 1,5 %)",
-    "Bitcoin ist in 24 Std um 8,25 % gestiegen (Grenze: 5,0 %)"
+    "Bitcoin ist in 24 Std um 9,96 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 316,
+    "anzahl": 333,
     "positiv": 39,
-    "negativ": 86,
-    "neutral": 191,
+    "negativ": 89,
+    "neutral": 205,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 13,
-      "schwerer Schaden": 20
+      "schwerer Schaden": 22,
+      "Regulierung": 11
     },
     "personen": {
       "Elon Musk": 28,
-      "Donald Trump": 22,
-      "Michael Saylor (Strategy)": 14
+      "Michael Saylor (Strategy)": 24,
+      "Donald Trump": 21,
+      "Brian Armstrong (Coinbase)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Rebounds After 30.5% Slide in Less Than Three Days",
-        "quelle": "The Defiant",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWJmQjdHOHpqNHVUZ0RYOWk5ZlcwOTRMOGQzX0l1NmRrbDBXaVRNWlNtaWxfbG9RRXhkQ25NcjNoOVExdUYwZHl4dDRsZUREWl9ZY1JIa3lQZ3h2bkpwRVJEQU1lc2pDM0RsZmllX09IVnZJaTctRHVMM2hacllNM3FYWlBEZngxR3hOdGptRDJkbS1tVHk0?oc=5"
-      },
-      {
-        "titel": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
-        "quelle": "The Motley Fool",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNl83eGZETmV3eTY1T2xkQUstVlZkOFI2VGE4Zm1abGk0Rk5fczNUZDdkS1lXcUlHa0FNRW5iNzg0UUZ3Smd1X2JhZDVZTHczTzFDcmx1YXZZdE5ON0Q1QkdtMXFCX29NOUl6ZXdLcTI0a19wcWE5aWZ5QW10TE5rd2NwNmVmYm9ncXJsb1FHYkNrQkhzZEVlbUZaWkprNDc5RkNNLVpNWjRmSTRpVG9tQjBDcWlEcVFZbEdsSWZ5THBiMUNHaVNxeTRINA?oc=5"
-      },
-      {
-        "titel": "BITO: Spot Bitcoin ETFs Have Made This Futures Fund Hard To Justify (NYSEARCA:BITO)",
-        "quelle": "Seeking Alpha",
+        "titel": "Bitcoin: Wie gefährlich ist Anthropics neuer Angriff auf Verschlüsselungsverfahren?",
+        "quelle": "finanzen.at",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVkdtTjJGUzF2VTBqT1FzSEgtaFJ4Q0lWVkMtcDVVVkppanlZS0JlTzlDaEdMakhFeVZYb19nQ3ZHUVlSSzFZd2RMaE1MWl9vaTJEb0dQSk5DbzVqR0NLX0lvNFlFMjdqMEtzVldqd1BMREF4MHR0c3M1M0MzRHRiQmhIbmU3VjYwM2xLYmM1dlFhZ2dhc0tKNy1yTFlPM2l2MlhnUnNxdl9jcVk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNVdJVTJpZTJ1NkFKUWwxYlBKMlNCczI4NndHd3JSTGowZEloUDJlZ0oydld1ZzN5cjRyWldtdlRoWkR6dmxmYXBnUDJCQkRKbDVkRlpjMHFSa09oYktfX091emJxNGNsSjJqTVM5Tm8wRFN6MXc5Sl9LVnF0ZHNDajk3QzcxYmlneDc2dUd0ajRNaUpfcG43NnNKSVNKd1FnQVB2MGZxZTl4bzRkNy1fRWFYT2VOeGZIM1VnM3RDbFUxNVBzX3JJcnN0T0RnMEhBbnNj?oc=5"
       },
       {
-        "titel": "Bitcoin Price Prediction: Why $35,000 Is Back on the Table Despite 7% Rally",
-        "quelle": "Cryptonews.net",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tUFA2VjV0YWI2cjRvTVV0MVF5UDBiMzRSbEVqV0NCTk1hOGkzcFlLU3RSSHkwYnVjTFN2VDZNY2RGMWVCTXJJSnFKZ2ZGeXZfYzJ6SGNBZDM?oc=5"
+        "titel": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
+        "quelle": "Yahoo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkZBUk1sT3RnU2s5UTlQS01BNDZoYTRYaWR2TUFhOUFPM0VuaW9hTHVrU0daVUQ1OEM2T0FHdnBCMEFQYWRTcHA0LW5UYVc0MzhnTWpCRjREWmlpVDhaZWlZSTE2M2w1TDF4YjN2bjFPZmNrN2lqNGlyZDByS1FEY25tOHZYN2RNYzQwaF9FY0hnWnlRdzNPVjVyc3ltMWlO?oc=5"
       },
       {
-        "titel": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound",
-        "quelle": "Bitcoin News",
+        "titel": "Bitcoin-Treasury nach der Kryptokrise: Trägt das Modell von Strategy und Metaplanet noch?",
+        "quelle": "Finanzen.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPb3F4cXdUdkZoV2drbEItZnU3ZUlOR2RDLUloTGd6T19mSVhiZXlMcElUcm1OZG5YWXZPdFB5NC1FY2ZYc29EMFU0R3NLbFI4akxZcnZlNzFkaXl0ZEFYdXJiNE4yVm5oQ1hSam9HVzdfN3ZuZzZvX1BCSHdPY3Fvcm9XY0pwUkdvZmltZTQxV1FyRTJaYnVMUksxMGsxNnFYZm1obWZNZ0NUcEE0XzQ5MVRKV0VTaF93V0swMWc1TUJDOUJnOXd3dDBSUUlSUFQ5UTlOdWVMVnNIcjRhTTRxbnlOVzhrTFVXMTZXNEQ0WWZaWVhCdEM5aHBwUm9YOFBEMXQ0?oc=5"
+      },
+      {
+        "titel": "Bitcoin security fears spur push for cryptographic overhaul (BTC-USD:Cryptocurrency)",
+        "quelle": "Seeking Alpha",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSEh4ZmlQcUlXMVREekRXU1lPX0tzUm1UdWxDRVlISHdZYTI0NjhsQWdIZUhKSTZyNC1DRnAxUHFyV0xGSjZXV1F6RzF2Y2FCcVhFTGZ4S0QteXc3b0M3aFB0NGlDdHcwbnNPN0F5Z2F3S0xVWkE5YnRBLTRkd21vcDF6cFBwSHU5NndsLTJKTm5NMlpONmRwbXRBU3M4QQ?oc=5"
+      },
+      {
+        "titel": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+        "quelle": "CNBC",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejhwdU1RLXBJMTZKbF84eUZRblA1ZXlkUXYtMTlRWnJMMzR6N3Y2cnh3YTVMaUNscGtJNWpXVG4xZU5rUVpvZEJTODF3YkV3RHR0dXRlWGNJeF9zSXJlOVhGT0JHYmlNdTE2bEJIS25FQ1RtQWtyRDN6UnpQZ0t2eXpOaXlScW1XRE9KTC1RUzAtWUJ3UzM3Q21aWVRDU2EwaDJ4QUNkakU?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkE?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 8,
+    "wert": 6,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 11
+    "vor_einer_woche": 19
   }
 }
