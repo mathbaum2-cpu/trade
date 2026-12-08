@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-08T03:00:12+00:00",
+  "timestamp": "2026-12-08T14:16:03+00:00",
   "price": 7222.54,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.223 Punkten. Gegenüber dem Vortag ist er gefallen um 1,02 %, über einen Monat gefallen um 4,34 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,61 %. In den Medien gab es in den letzten 24 Stunden 198 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Elon Musk. Achtung: S&P 500 ist in 15 Min um 1,02 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,02 % gefallen (Grenze: 1,0 %).",
+  "summary": "Der S&P 500 steht bei 7.223 Punkten. Gegenüber dem Vortag ist er gefallen um 1,02 %, über einen Monat gefallen um 4,34 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,61 %. In den Medien gab es in den letzten 24 Stunden 191 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "📉 abwärts (24 Std: -1,02 %)",
   "changes_pct": {
-    "15 Min": -1.0213688507853118,
-    "1 Std": -1.0213688507853118,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": -1.0213688507853118,
     "7 Tage": -1.6636418220955653
   },
@@ -26,55 +26,52 @@
     "change_1mo_pct": -4.336457560552046,
     "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 1,02 % gefallen (Grenze: 0,5 %)",
-    "S&P 500 ist in 1 Std um 1,02 % gefallen (Grenze: 1,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 198,
-    "positiv": 10,
-    "negativ": 32,
+    "anzahl": 191,
+    "positiv": 14,
+    "negativ": 21,
     "neutral": 156,
-    "tendenz": "eher negativ",
+    "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 7,
-      "Regulierung": 6
+      "schwerer Schaden": 5,
+      "Regulierung": 8
     },
     "personen": {
-      "Donald Trump": 11,
+      "Donald Trump": 5,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street expands trading hours, 13,000 high chairs recalled, Roscoe's closes all locations",
-        "quelle": "cbs19.tv",
+        "titel": "Kevin O'Leary predicts Wall Street's next big crypto move",
+        "quelle": "TheStreet",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUMzSTI3VnJLVmFFdHlDd0cxb1Y5aFo0VnVwbV9zelFIZ1N4TXBsaDNuVHhCdXRHSlhDQWtTOG5jakNZNjE1cmN1dHVfXzRzNFM2QUlPd0tsR182dlVDaHJJSWZMa0pBWkRBYmozYWQ3Z253VTRLZFQ5bWJ3TFA4ZjVibVNSdWx5aDVtdmprYUpOMGdxdVIwaExKUDJKS0tKSHZkdzFMUk0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVpLaVJjUmZpeFktTWxHb1BvQlJGbDN5UmNzN0J0R3RkMzZIMnZBdG9PTHVNcklaTmhXRUdMcTNlZkltZGRULXFoZ1Q5OE9mN3E4Vm1GOF9YcFhNclVQMDY5Z0FVM1NJUkhRNFpQYTl1dHFJMmEybmpkanNsc3d0czhYMFh3OGE5aHJtX2VqUmhuWkJNYTZEbDBDSnU?oc=5"
       },
       {
-        "titel": "Wall Street Ratings Agency Downgrades Chicago’s Credit, Pointing to ‘Sizable Structural Imbalance’",
-        "quelle": "WTTW News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTl5ejBKWTVsM0JkZGFfSUxXczFVU0VyMUh3R1B5SDY4Mnk4REpvSFI1Nk9uUjZvZjhtcU9wZ21rUmNnLWFJSjdzYzhhcElySnJ0R3ZwV1M2cHNXbG0zbjlBb2VfYlpWUWFpUG93TnI1QkRxQ0d2dXRtU2VzS0R1TW1kZEMzQkhIVHc3R3VMWlc3TTIzc3c1V2JqVzBuWVpEMmdMNEZRdDR6SG1BUWVDN1QtbnFSQQ?oc=5"
+        "titel": "S&P 500 Premarket Gainers on Dec. 8, 2026: Cognizant, Zebra Technologies and Autodesk Lead",
+        "quelle": "ChartMill",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR0lOc1N0RjU4Y211T2RyclhXRVN6ek50ZU5OQmo0THZIUGpLd25xSlM0ZjhxVkViNC1wVTVSc1B4bWozeUhRTDB4WUpLbXp3ZEYzQllWZ09zOUhlVUZ0OHBka25zb2RFMXVQZzQySk8tV0JpMWVSWll6aURYMUd5Vnpmd2V4Um9odVhKN2RVSkN2NTZlZWVrNlNFT0owdDVRQmItUEhUQWw1Q0p3NXhfMFVqYWlyV1pzalBpZ1dkcVFDaUZWZzYxWWF2eUc0R2dhejJrUQ?oc=5"
       },
       {
-        "titel": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-        "quelle": "Reuters",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
+        "titel": "S&P 500 to 10,000 in 2027? James Thorne Says Trump Is Right on Rate Cuts, Calls Bets on Three More Fed Hi",
+        "quelle": "Benzinga",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSTQ2UHhmRUNqbU9RaGRFdzFXdm1wZzd6WkF1Z0RDN1VhWklrc3E1NmtmcFRFSXltaDFfVzVEYnJqdGJOREgwNDZQQWZXbnhJamRoT01Qal9jUkZFRXNkMENPTDF5UjhSWWxTRmgyNW83QkU1UldVQXpkQm54MUN4QVpYaHhzMFhlcUZsdnd1SWZaaFJRbEEwY25wVHJ6U0E3MVlpT01RSE9BQ25UWmw3aW9XeXdsS3Q0d1lyVkpicnZlYWM0SWZrQmx2SmlaRXF5bEZNbjJfTTRLd2VqSmVTRzBYOTM1c2RQZHJEUHJIeTduY2JBaXIzYkphTHB6c2FEOEl0UV9BVQ?oc=5"
       },
       {
-        "titel": "Is Bernstein Wrong to Give Up on Micron? Wall Street Still Sees $1,500",
-        "quelle": "TIKR.com",
+        "titel": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+        "quelle": "CNBC",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjNSOGhyQk9WNERDMk92WlhYbTdsdXRKQUJDeG5TcnEwZEZVSEFwSTJlMGd4YnFueVl1WTJmNDNKVFJoMF8xTEJkSU1xMld6VmpWVS1XQTVwZjAxb1o0VTVHSW9LVDlPVHJxWDEwVjYwcnNBS1o2bUFRMXh4akduMjQ1ZWQ1bWEtendCYm9vYWRMTWNJODJJUg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmpHV3lPeGg0aEU5MkVfcmhpblJCVTRXV21EYWRUTHNsbUFFd3JUbDBJOWtKNC02QjVoYkEzcjFVaW9oR2VLVFVZNnJEY2VGY1VoeW1WYUZ3V1hTQlJQcXhIbUtWWUhwSFEwUEhmamxXUWZ5ZTB0RHZfT0syYU1iWtIBhgFBVV95cUxPSDYyc1NwaHgzdmJOTDlIZ2JPOGdlNWtqVUlCSGNiOTNHX2tDUEhlNDFtR01sSUVUWjJTdDRoM1RVa1B0eEo3dW9tODVxZWJCMVRoTHRVZ3FFYS1iM2c2YTFuaWptZnZyLVNBZXBnWmJUTTEtaFl3YnZOek85M0ttNkNYLXRnUQ?oc=5"
       },
       {
-        "titel": "S&P 500: Chipwerte belasten Wall Street",
-        "quelle": "Börse Global",
+        "titel": "Futures Suggests Wall Street To Bounce Back",
+        "quelle": "finanzen.ch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwVTR5ZVJjS3hXc1R0ZjlxYXZZbjJUbFFkbFFxTVpHTkxVcC0zeGhwX1cwQ1lzRnBUaG9FQU8tRWcycHNWbVl3ZEVDNVBOWGdzeTN1VXRNZG13VzQ2NEMtTUR2UFJZWkNaTjBhcjRhOUZYRmtsbUNFZ21yNkkzZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWZIWXZJRnhxU2poYW0wYWFISG84QzFBZE5fVC1wbkYxSkwxU2ZuVjQwaFNhMjVaSzZkMzZ5RU5DSm9MaXp2Y2ZrX2hkblROUzR1c0pwVUdYNXNYanU2cFJrMVBqMElOZ3ZGOFFkZC1xUTFsR01tcU90TDZGV3B2TXRzbDJrTm9EUHZxU1NINDRMaWJpVjJIdzhsZklOZw?oc=5"
       }
     ]
   },
