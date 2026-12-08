@@ -2,88 +2,87 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-07T13:09:02+00:00",
-  "price": 43130.0,
+  "timestamp": "2026-12-08T03:00:12+00:00",
+  "price": 43128.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.130,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,72 % und über 7 Tage gefallen um 21,12 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,94 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 354 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 24 Std um 5,72 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +5,72 %)",
+  "summary": "Bitcoin steht bei 43.128,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,73 % und über 7 Tage gefallen um 21,25 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,94 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 338 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,73 %)",
   "changes_pct": {
-    "15 Min": -0.7204843127776627,
-    "1 Std": -0.7204843127776627,
-    "24 Std": 5.718557737088512,
-    "7 Tage": -21.11712634428268
+    "15 Min": -0.004637143519591932,
+    "1 Std": -0.004637143519591932,
+    "24 Std": -0.7250880464056351,
+    "7 Tage": -21.24609681719409
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 41830984125,
-    "market_cap": 868128074232,
+    "volume_24h": 44691271528,
+    "market_cap": 867837359587,
     "market_cap_rank": 1,
-    "high_24h": 44848,
-    "low_24h": 42002,
-    "change_1h_pct": -1.6325,
-    "change_24h_pct": 0.20056,
-    "change_7d_pct": -21.1439,
-    "change_30d_pct": -38.3688,
+    "high_24h": 44822,
+    "low_24h": 42480,
+    "change_1h_pct": 0.0412,
+    "change_24h_pct": -1.20039,
+    "change_7d_pct": -21.033,
+    "change_30d_pct": -38.0665,
     "ath": 107662,
-    "ath_change_pct": -59.93897
+    "ath_change_pct": -59.94157
   },
-  "alerts": [
-    "Bitcoin ist in 24 Std um 5,72 % gestiegen (Grenze: 5,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 354,
-    "positiv": 40,
-    "negativ": 80,
-    "neutral": 234,
+    "anzahl": 338,
+    "positiv": 24,
+    "negativ": 92,
+    "neutral": 222,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 14,
-      "schwerer Schaden": 29
+      "schwerer Schaden": 34,
+      "Regulierung": 15
     },
     "personen": {
-      "Michael Saylor (Strategy)": 39,
-      "Elon Musk": 22,
-      "Donald Trump": 20,
+      "Michael Saylor (Strategy)": 35,
+      "Elon Musk": 27,
+      "Donald Trump": 16,
+      "Changpeng Zhao (Binance)": 5,
       "Brian Armstrong (Coinbase)": 2,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "BTC price range on Dec 7, 2026 at 9am EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Trump Media’s tokenized stock rDJT fell over 12% in 24 hours as its Bitcoin-backed borrowing faced scrutiny.",
+        "quelle": "Pluang",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0JSOGRMcHhuY0xoUUhVXzlGSWxfZmdvMTB3TjhUOXIzdnUtZmFTOWJqQlJ3SmpjbVVhWlM2UmNjOVo3LXN6cnlqLUlhZkc0T2U5SDczNUtkeW11eVRzWlBEajFRendsSGxBV2VLdzk2eFZGV21iOGxYSmtnNHIwTjZoSmZ2YURYLU1mc015dnl0RGlKS2p1a1ZOVmVGQkZpaFhMRld3OW05djJDa3I0ejdLdWU?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXBDSkdTdDc5V2c2b0ZRb2U2N1RHT1U5QWUxMmVybUhXRzh6YlBLSk1INm55SlYzSHhrYVEyVFF2WW5wOW1fZWpfeEdBbGFrUDVua1hMeG9Od2NaTGFkcTR5VElnZEdhLW9lMG5ROXA3UVlYNTIzOEVlSTR5dUtpZ2d0cTNqZk9KcldtNktnWHI4MzZtRV9J?oc=5"
       },
       {
-        "titel": "Bitcoin erholt sich nach Dreijahrestief leicht",
-        "quelle": "Der Standard",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rZkJCZlloRWJNdEc4bUo1UDRJYXRCQ2xhNWI5c3ZMZmJvWjdaU0VyMXd6cV9nUFBJeGxLaVdkMW5lTUNSSVlCcmVKUWdDQ290QXNOcHgwbm5wSnNWdHo0V3NyejAxVHBST2VFWkw4ODkzNUdhTTQyM0lySQ?oc=5"
-      },
-      {
-        "titel": "Elon Musk’s Tesla, SpaceX End Merger Talks, 30,221 BTC Stays Split",
-        "quelle": "The Crypto Times",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXp3VUJQczJuXzQtWHJlT2ZoamtZMTBCYldySEVvMlJfMDdLb1lrUmtDdUloUjJQb1AxdGVESzVOWlgtTnR3NjRnYjhKdUFPVDFaZ3l6VE9OT3R0ejdkR2VBeXNhcGZsMHF2elpGY2ZjSXpfWkJxMHpDSTlUQXZ1VS16QURkeVVFeGlKWXprZGpETW9xa21Qbkx1dVVsdDdKM2c?oc=5"
-      },
-      {
-        "titel": "Strategy’s (MSTR) 852,500 Bitcoin (BTC) Position Now $26.8 Billion Underwater as MSTR Drops to $64.40",
-        "quelle": "Crowdfund Insider",
+        "titel": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+        "quelle": "TradingView",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGlpOENWNGdaYlJPaGVBRDJQcG5vVnI1WEpMTkRVOF9JR2JpQnV0QlkzZ245dkhEYzV1RUIxelFia1BYQUREbWJKOWFKODlEd1VJYXJUczlNc3NiN0lvVmE5eTg3MWpwc0tGZDFGZ052M25XRDR3VjdDSVlvcFE1N2Y3R3NLOFh0V3d1LTFXVGtYUXRvSW9wN2tkUFJhaXZGS3JVVmtuXy11SUE1SjFqVWU1cWphOFhWVjdrdF82RGg3VjBOcXdkY3BIQlZEakV4R0R4Nlp5WTVfUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdlp5UVpTb3E2ZXlWcWhES0djZWJ2TjRaaTY4dE9BTTZ5NS1wS19wSGxqRHl6bThSZzdTZjRwNE42NW1qak00UlRRZF9EdzNNU3ZHcEtHRlNzZndfWFBQYVlkTTlmeUlwYzl4T2xKRHZKOVB1VEpNd1ROV2hQMHZTSTlHR0pGYkpSelg0aXQ0eDlUQTRpRFVaOGJORlBsam5Rd2l0ZzRXZV9SMVlaNGVoVnFYUF8xUE5YTFNQUTdNMEMzbkFPWHlfVHRVVnd4NEttWG8ydDktZWtNSlJTQzJNeFNWbXFvcW1kWHNZbjYtcFBmUGFrNVVN?oc=5"
       },
       {
-        "titel": "Warum der iShares Bitcoin Trust ETF heute unter Druck steht",
+        "titel": "Insiderkauf: Justin Mateen erwirbt Aktien von American Bitcoin für 2,1 Millionen US-Dollar",
         "quelle": "Investing.com Deutsch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYktNbEZ0VEJHcmJiV083WTgzWktfUjRmX1kxY1hvR3dwcVR0VkkxTXR5cHlOMElJYjloeUhTNGtJMGswLXhhN0xDRzQ0emUwTy1wN2JSZHk5cmd0R3JlVWctUUczNEJxUHdtY0c4OTlBWEl3Q05ERFQ1VzFYU09jdDJOYkJVVUVCMDdqUEdIci14RXhfSFBpeFl4QWNhUXNRbUQxTUo2R24wcGdGMHV2S1hCTlNlRTlldHMzZQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlVMcXVQQVJJaWd2X0ZOZHVWRnNrVERhd2sxYzd6VTJKWFo5bXltcXppRi1YQ0Y1QlFtZGQ1M2RaY0FrQXFRNEdTNEsySWdGR3JkOFN0RzRlQ24teFlKWElqZ0xsdmxIZWhQdmE3NGo4UXNKMVdMc1RoQ0tqMzZ4NVpIMERHc1JPTU9makNza05vM09RMDJ1azBDNmVDTjN6eF9zRnY2MlZHclFoa3NTT1BaeGlMQXVqekY4cDRublMyclBDWFR0UjZpSDF5X1E4ejd1VWRfMlVDSkN2MHViVU05VERSUQ?oc=5"
+      },
+      {
+        "titel": "Strategy Inc Aktie: Weitere 500 Bitcoin eingesackt",
+        "quelle": "Börse Express",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdHFNaUxCNkJUX01MSFMwQ2h1UzJUbGRzNFJqdDZya3JBc29NdTBKZVlMNVU0a2ZLY2gxOERaUWxocHVkN3paTy1ZaUF4VVhpS3kxdWw0d0xTSzhaamQweFN4dV9GVFpJQVdRSXZoUGJEaFUtM1RDdnZ0QU1lN05QRUNPN2pUUU9qSnBmQUc5am94Z3JRNEcxeFVtNllISXRsR3Fz?oc=5"
+      },
+      {
+        "titel": "Bitcoin-Quantenupgrade: Stand der Entwürfe 2027",
+        "quelle": "NeoTeo",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZXoxWDhMbEFaYU9qWDlseVlBQnROZ2hrc1Z1RTZqekt5Nm1CQmh5WnRmaTlubktmMngwcElFTEFmME80WFZwQWhZc3ZKWk96R3hSeHpyeFZLdWNuWG1WSUdsdUJHWm1LSVNsWmF4QzFsbGo2X1dzamticmMxbTdDZUpmRU05ZUlTajljdkdNMDNkSWJReDhmdERXV081LXJ3MkltR1dvSjR5V1cwc21Z?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 6,
+    "wert": 7,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 19
+    "vor_einer_woche": 12
   }
 }

@@ -2,80 +2,81 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-07T13:09:02+00:00",
-  "price": 56.7,
+  "timestamp": "2026-12-08T03:00:12+00:00",
+  "price": 54.47,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,70 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,96 % und über 7 Tage gefallen um 13,57 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,15 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +3,96 %)",
+  "summary": "Solana steht bei 54,47 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,15 % und über 7 Tage gefallen um 18,35 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,93 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Achtung: Solana ist in 15 Min um 3,93 % gefallen (Grenze: 2,5 %).",
+  "trend": "📉 abwärts (24 Std: -4,15 %)",
   "changes_pct": {
-    "15 Min": -0.2287524194967367,
-    "1 Std": -0.2287524194967367,
-    "24 Std": 3.9603960396039675,
-    "7 Tage": -13.567073170731694
+    "15 Min": -3.9329805996472733,
+    "1 Std": -3.9329805996472733,
+    "24 Std": -4.1527362308639795,
+    "7 Tage": -18.348073752061154
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 3621375978,
-    "market_cap": 33668149705,
+    "volume_24h": 3729085599,
+    "market_cap": 32343006376,
     "market_cap_rank": 7,
-    "high_24h": 57.94,
-    "low_24h": 55.58,
-    "change_1h_pct": -1.3259,
-    "change_24h_pct": -0.38665,
-    "change_7d_pct": -13.4768,
-    "change_30d_pct": -31.6952,
+    "high_24h": 57.9,
+    "low_24h": 54.04,
+    "change_1h_pct": 0.1405,
+    "change_24h_pct": -4.51256,
+    "change_7d_pct": -17.8982,
+    "change_30d_pct": -33.5242,
     "ath": 285.6,
-    "ath_change_pct": -80.14629
+    "ath_change_pct": -80.92903
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 3,93 % gefallen (Grenze: 2,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 18,
+    "anzahl": 14,
     "positiv": 1,
     "negativ": 2,
-    "neutral": 15,
+    "neutral": 11,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 3,
-      "Regulierung": 1
+      "schwerer Schaden": 3
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5"
+      },
+      {
+        "titel": "RoboStrategy investment principal says Solana opens his robotics fund to global investors",
+        "quelle": "Yahoo Finance Singapore",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjlMUzZWekVPTTN4bzFxWG1SaS1iZi1RZ3hNNXVCdk9uLTZCR2Vrd21peVlJT0tWZGhOWExPd3lBeU11RmtZc3lzbWxTT1QtMjBOUWxmMTJYcTg2b3YyTnJuNlQyUkpIUlF4MjgyLVRMYzkzczdMckszMUZxMWpQc2RXS3dkY3VJMkZGdk9pMndFMFMzazNsTExn?oc=5"
+      },
+      {
+        "titel": "Solana Kurs: Von 52 auf 61 Dollar in drei Tagen, doch der RSI klebt an der Überverkauft-Marke – wer hält den Kurs bis zum Fed-Entscheid?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUZJcjJRdGd5NnFLQ2tfWnRZQlBoUGNWOHIybkZQaHRIVFVqaVBEZGpKZUdQSlkwUEtkSm4tV25MN3BlV3NwNWEwUFo2WVdBZVlqUmZBZjVKTmhTMU5oMUxOOWNPYThGWTZjemhBODhFcHc2WUxxQXVfVUs1Z2ZUSUVwT0hORWFSZmZIaWxTVzNfRF80RFlXRGw2MU9TZDFpT3B2d19R?oc=5"
+      },
+      {
+        "titel": "Solana: Wall Street kommt on-chain",
+        "quelle": "Börse Express",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDM3U1VMclluWXhRcUFEZW1DQk1xcUN5dWk0eTh4SC1LWmJ6emFuU3VSU1pWNEgtUFIzTXJrRFhQVTJaT1dYNGVFV0V0TWJ0bHl1ZnliZEoybWhfeVZMS0s1bFpIT2VLbmg0S0FJZlVKcWdCQmttZ3lGVm1yMGpjZFU3bVdueDdxNlEtUktn?oc=5"
+      },
       {
         "titel": "Solana nach dem Crash: Wie weit kann die Erholung für Anleger gehen?",
         "quelle": "BTC-ECHO",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzVXbi1hSVdvOTZ0SXV4bndQMVpmbW5SZ1pmejV4WnBxX1U4UlZkcUFPM2JNSi1zbDFQYmdBcDQtWTZ0R0ozUUkzOXBIcndzZDh5MDNlNTFHaFVWSmNROS1uM1VFVmdpZGF3RHZleUt0SjZyanV0UE5fNXlsd0pDQTdNNnRvSFFvaUlOdkxJYTB3S2VHQWxmejRFcVpkZw?oc=5"
-      },
-      {
-        "titel": "Solana DEXs log $2.04 billion in foreign token trading volume",
-        "quelle": "Cryptonews.net",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0SVNoQkpoS3l4OEpIcmZfUDhSX3h2RF9YWWNxSVJ3WFdKX1EtUnhxUHh3TEI2cVd5WFVXdktJaFZZa3lTWHZaSHZyWVpFTmo2MU5BUm9aYw?oc=5"
-      },
-      {
-        "titel": "Jupiter regains Solana aggregator dominance with 74% weekly volume share",
-        "quelle": "Crypto Briefing",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01WF90ZDI3d2JSREMyWEFsT3BmZnkxNG9EWVgtWWFhZDJPUWdmOXB3LVJ3VFhTbmNhVU5KLVFXSXFGNjNxMkJIbmxUcGRhM0ZlLTZFTllVQ19LajV4VWtiVUYyS0FGRE5HanZoT2lPVVBXbWZsclhHR2V6ZjlxQTg?oc=5"
-      },
-      {
-        "titel": "Solana regains ground as oversold conditions fuel rebound. What's needed for a lasting recovery?",
-        "quelle": "investingLive",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOFRQaEVBLTE4N3dad1VsTUhZanFiMVFaZXkwLW5VblNKYXJOU3NDT0dXblBQdEYzMHdNUW5kZGtQV2xuVGNGSmFTeHRQeVMzWEpXM01uaEE0RDVDV2gtS0VUazA4azhYZmdnRnVVTWNJYnhzUS11OHRfTjA5c2U4UmNYZFRCM1BLUnJETVJ3enRqNlRvd1hjZFpoTksyZU5qQkVscF9NNnV1UzZfMEF5S0k1TnRHZ2hkN3NNVEtuMV9pTUg4TGVQOEZ6ZnJQQ3BCZ1E?oc=5"
-      },
-      {
-        "titel": "Akash: Prop 346 and the Solana Migration",
-        "quelle": "Blockworks",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BSVBVdHdlSTBXakJQSFc2WlRIbFJOaVU0TXdKdWxVdFJSRElKSHZZOWVDSUx2QktRU1A1OFdQUUZlMWpValJqZ0dtSlEtVnkzblJvVklfdUJEVWFlWGZrLUdhWHNYMWlSR0ExQ2lscnZNdHpTNnltcHVSakt6UQ?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 6,
+    "wert": 7,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 19
+    "vor_einer_woche": 12
   }
 }

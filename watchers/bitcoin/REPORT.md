@@ -1,47 +1,47 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **07.12.2026 14:09 Uhr** (deutsche Zeit)
+Stand: **08.12.2026 04:00 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 43.130,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,72 % und über 7 Tage gefallen um 21,12 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,94 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 354 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 24 Std um 5,72 % gestiegen (Grenze: 5,0 %).
+Bitcoin steht bei 43.128,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,73 % und über 7 Tage gefallen um 21,25 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,94 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 338 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 43.130,00 €
+## Aktueller Kurs: 43.128,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +5,72 %)
-- **Letzte 24 Std:** Hoch 44.848,00 € · Tief 42.002,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,73 %)
+- **Letzte 24 Std:** Hoch 44.822,00 € · Tief 42.480,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,72 % |
-| 1 Std | 🔴 ▼ -0,72 % |
-| 24 Std | 🟢 ▲ +5,72 % |
-| 7 Tage | 🔴 ▼ -21,12 % |
+| 15 Min | 🔴 ▼ -0,00 % |
+| 1 Std | 🔴 ▼ -0,00 % |
+| 24 Std | 🔴 ▼ -0,73 % |
+| 7 Tage | 🔴 ▼ -21,25 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 41,8 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-36,52 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 868,1 Mrd. € (Platz 1)
+- **Handelsvolumen 24 Std:** 44,7 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-33,14 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 867,8 Mrd. € (Platz 1)
 - **Allzeithoch:** 107.662,00 € – aktuell -59,94 % davon entfernt
-- **30 Tage:** 🔴 ▼ -38,37 %
+- **30 Tage:** 🔴 ▼ -38,07 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 6/100 – extreme Angst
-- **Meldungen 24 Std:** 354 (40 positiv, 80 negativ) – eher negativ
-- **Kategorien:** Regulierung (14), schwerer Schaden (29)
-- **Wichtige Personen:** Michael Saylor (Strategy) (39), Elon Musk (22), Donald Trump (20), Brian Armstrong (Coinbase) (2), Jensen Huang (Nvidia) (1)
-  - ⚪ [BTC price range on Dec 7, 2026 at 9am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0JSOGRMcHhuY0xoUUhVXzlGSWxfZmdvMTB3TjhUOXIzdnUtZmFTOWJqQlJ3SmpjbVVhWlM2UmNjOVo3LXN6cnlqLUlhZkc0T2U5SDczNUtkeW11eVRzWlBEajFRendsSGxBV2VLdzk2eFZGV21iOGxYSmtnNHIwTjZoSmZ2YURYLU1mc015dnl0RGlKS2p1a1ZOVmVGQkZpaFhMRld3OW05djJDa3I0ejdLdWU?oc=5) – _Robinhood_
-  - ⚪ [Bitcoin erholt sich nach Dreijahrestief leicht](https://news.google.com/rss/articles/CBMie0FVX3lxTE1rZkJCZlloRWJNdEc4bUo1UDRJYXRCQ2xhNWI5c3ZMZmJvWjdaU0VyMXd6cV9nUFBJeGxLaVdkMW5lTUNSSVlCcmVKUWdDQ290QXNOcHgwbm5wSnNWdHo0V3NyejAxVHBST2VFWkw4ODkzNUdhTTQyM0lySQ?oc=5) – _Der Standard_
-  - ⚪ [Elon Musk’s Tesla, SpaceX End Merger Talks, 30,221 BTC Stays Split](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXp3VUJQczJuXzQtWHJlT2ZoamtZMTBCYldySEVvMlJfMDdLb1lrUmtDdUloUjJQb1AxdGVESzVOWlgtTnR3NjRnYjhKdUFPVDFaZ3l6VE9OT3R0ejdkR2VBeXNhcGZsMHF2elpGY2ZjSXpfWkJxMHpDSTlUQXZ1VS16QURkeVVFeGlKWXprZGpETW9xa21Qbkx1dVVsdDdKM2c?oc=5) – _The Crypto Times_
+- **Krypto-Stimmung (Fear & Greed):** 7/100 – extreme Angst
+- **Meldungen 24 Std:** 338 (24 positiv, 92 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (34), Regulierung (15)
+- **Wichtige Personen:** Michael Saylor (Strategy) (35), Elon Musk (27), Donald Trump (16), Changpeng Zhao (Binance) (5), Brian Armstrong (Coinbase) (2), Jensen Huang (Nvidia) (1)
+  - ⚪ [Trump Media’s tokenized stock rDJT fell over 12% in 24 hours as its Bitcoin-backed borrowing faced scrutiny.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXBDSkdTdDc5V2c2b0ZRb2U2N1RHT1U5QWUxMmVybUhXRzh6YlBLSk1INm55SlYzSHhrYVEyVFF2WW5wOW1fZWpfeEdBbGFrUDVua1hMeG9Od2NaTGFkcTR5VElnZEdhLW9lMG5ROXA3UVlYNTIzOEVlSTR5dUtpZ2d0cTNqZk9KcldtNktnWHI4MzZtRV9J?oc=5) – _Pluang_
+  - 🔴 [Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdlp5UVpTb3E2ZXlWcWhES0djZWJ2TjRaaTY4dE9BTTZ5NS1wS19wSGxqRHl6bThSZzdTZjRwNE42NW1qak00UlRRZF9EdzNNU3ZHcEtHRlNzZndfWFBQYVlkTTlmeUlwYzl4T2xKRHZKOVB1VEpNd1ROV2hQMHZTSTlHR0pGYkpSelg0aXQ0eDlUQTRpRFVaOGJORlBsam5Rd2l0ZzRXZV9SMVlaNGVoVnFYUF8xUE5YTFNQUTdNMEMzbkFPWHlfVHRVVnd4NEttWG8ydDktZWtNSlJTQzJNeFNWbXFvcW1kWHNZbjYtcFBmUGFrNVVN?oc=5) – _TradingView_
+  - ⚪ [Insiderkauf: Justin Mateen erwirbt Aktien von American Bitcoin für 2,1 Millionen US-Dollar](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlVMcXVQQVJJaWd2X0ZOZHVWRnNrVERhd2sxYzd6VTJKWFo5bXltcXppRi1YQ0Y1QlFtZGQ1M2RaY0FrQXFRNEdTNEsySWdGR3JkOFN0RzRlQ24teFlKWElqZ0xsdmxIZWhQdmE3NGo4UXNKMVdMc1RoQ0tqMzZ4NVpIMERHc1JPTU9makNza05vM09RMDJ1azBDNmVDTjN6eF9zRnY2MlZHclFoa3NTT1BaeGlMQXVqekY4cDRublMyclBDWFR0UjZpSDF5X1E4ejd1VWRfMlVDSkN2MHViVU05VERSUQ?oc=5) – _Investing.com Deutsch_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 24 Std um 5,72 % gestiegen (Grenze: 5,0 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 1,5 %, 1 Std: 3,0 %, 24 Std: 5,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
