@@ -2,88 +2,86 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-08T14:16:03+00:00",
-  "price": 43857.0,
+  "timestamp": "2026-12-09T00:53:59+00:00",
+  "price": 43749.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.857,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,69 % und über 7 Tage gefallen um 21,77 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,26 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 301 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Achtung: Bitcoin ist in 15 Min um 1,69 % gestiegen (Grenze: 1,5 %).",
-  "trend": "📈 aufwärts (24 Std: +1,69 %)",
+  "summary": "Bitcoin steht bei 43.749,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,44 % und über 7 Tage gefallen um 21,96 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 297 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +1,44 %)",
   "changes_pct": {
-    "15 Min": 1.6903171953255425,
-    "1 Std": 1.6903171953255425,
-    "24 Std": 1.6856016693716669,
-    "7 Tage": -21.77193514439113
+    "15 Min": -0.2462548737943772,
+    "1 Std": -0.2462548737943772,
+    "24 Std": 1.4351959193137027,
+    "7 Tage": -21.964575566773096
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 32752851680,
-    "market_cap": 882530054026,
+    "volume_24h": 28156118276,
+    "market_cap": 880549339960,
     "market_cap_rank": 1,
-    "high_24h": 44420,
-    "low_24h": 42850,
-    "change_1h_pct": -0.0493,
-    "change_24h_pct": 2.25744,
-    "change_7d_pct": -22.1332,
-    "change_30d_pct": -37.2481,
+    "high_24h": 44294,
+    "low_24h": 42548,
+    "change_1h_pct": -0.5392,
+    "change_24h_pct": 1.33472,
+    "change_7d_pct": -20.9689,
+    "change_30d_pct": -36.4769,
     "ath": 107662,
-    "ath_change_pct": -59.2637
+    "ath_change_pct": -59.36461
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 1,69 % gestiegen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 301,
+    "anzahl": 297,
     "positiv": 17,
-    "negativ": 84,
-    "neutral": 200,
+    "negativ": 79,
+    "neutral": 201,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 26,
-      "Regulierung": 27
+      "Regulierung": 30,
+      "schwerer Schaden": 27,
+      "Social Media": 1
     },
     "personen": {
-      "Elon Musk": 19,
-      "Michael Saylor (Strategy)": 16,
-      "Donald Trump": 10,
-      "Changpeng Zhao (Binance)": 6,
-      "Jensen Huang (Nvidia)": 1,
-      "Brian Armstrong (Coinbase)": 1
+      "Michael Saylor (Strategy)": 18,
+      "Elon Musk": 13,
+      "Donald Trump": 12,
+      "Changpeng Zhao (Binance)": 2,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Musk beruhigt bei Bitcoin und rät zu mehr Bits gegen Krypto-Risiken",
-        "quelle": "Pasquale Pillitteri",
+        "titel": "Peter Schiff Says Bitcoin Is Still Overpriced at $47K",
+        "quelle": "Cryptonews.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQV3VvLTlsZHYyRXRISm5MQ0kxVFFyMV9YODhlVVNFTWk5bllLN2d1cFdZbXhsQ2laa0QyOUpXVTMwZktJTWpRYXhOaDhycEZySnJXazlhd2RNT3lWeUJaWklxVEczbG1VMU5iNlNEZXJyWjFoUmpaeVhPMkhNck1PeVVR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYTDBnZUtBMGM2Z2IzeG9Rb0NXMl9neWE1Vm8tSnREYXMxUDhpUHAyQUpmZFZvTnBKcFpoeU1aVzhiemdJX2lyMTRGZVpwT3RqbDdvY0J2bVY?oc=5"
       },
       {
-        "titel": "BITCOIN & ALTCOINS: Crash ändert nichts am positiven Langfristbild",
-        "quelle": "Der Aktionär",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWHg1bExMUGRVeThaSnBwdUN2bmhMTnlYRFo3Z1N1Q012YnVodUFtcnhLOGxpVXo5cGlPWTE1d2ttbkxCMGVsMnpvbDhfLVhqNXdiR2NVRGNKMWc2WmZvZ0JrdGFjckkzS2VSR2E0WXZwMnBzX3k2UmlLc2ZrOGFGcVF2eURzTjBiUDJzTkg5NU5aLW9qT2syYzRseDZ4R05UZUYwUjZndFAwVkZVUzd5QlduXzdaSXNWcHhyWlJoWGh3ZHp2a3VLODkwUkJ3aVdBcVJN?oc=5"
-      },
-      {
-        "titel": "Zehn Entwickler schlagen für Bitcoin Signaturen ohne secp256k1 vor",
-        "quelle": "Pasquale Pillitteri",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbHZCaEpPT3IteHRIdXdDTjRxamVWRFBuS09NZXNnYnR4SGx2RnZsNjB4M0QtblNnMDZUd0ZEdzJPOHQ4YWZaTldlRU9BY20xT0p2Z3pXbk5URFZUVERnMEJleEZOOTFGZUowcTRUV2JxWlFucC15OFJ0REFEczVBNy1yd3RJMWc?oc=5"
-      },
-      {
-        "titel": "Musk reassures on Bitcoin and floats more bits against crypto risks",
-        "quelle": "Pasquale Pillitteri",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLVBqMmhoZVY3aGdXSXF6RzRQRkdsRXlNQ2VuNnBseEVITFVPVnZENDFlTHhuMmFpVWpWcWxEcXNjQ2VESlZMQnEydjNZcWZVUjNuTmxHSE1FSDFTRjFQUW9ZTlNHb1lWaXZvVXlVY3RyazRpRERBaHM0bkI1LXh2eFpMRHhsQlo3ZUhYQ2I2RGI?oc=5"
-      },
-      {
-        "titel": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
+        "titel": "Bitcoin: The Whales Have Arrived",
         "quelle": "Bitcoin Magazine",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ04taUdoMkozSzNHV3czMlJIVml3MjQyd1hUTlpmSTR0T3l1QmxjckVTY211V1RHUzI0WHdJQWZZSTBTNnNLaHRIWVk1T0NlUzZMekp4R0QxbHhtUWRqUi1FdHV1S0lxQWNEbjNlTThEQ21oTmw0dl9PLWF6ak84Yg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TemNLVzhVVFl0a0N2RkpzQko0ZFAySWd4QVRId1lXWS1FUjBTYzY3cnRsdUZQdHY5dHU0Rm9sMEFGVTRVSU9BUzI2MTlGYVRRWTBNeWVvVFJYMkFidmx3UUtOY3NaMEtNbFI0YnBYMDQ1N2dI?oc=5"
+      },
+      {
+        "titel": "Bitcoin was bearish coming into this year, still bullish long term: VanEck CEO",
+        "quelle": "Fox Business",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETm1vUnl4Slc1TTFsRE9BdnZadjlVbWxNcnU0bjFEbWxDallYMTNIX0QwMW9GVlpGY2JQYWF0aEtlM1laNERha0ZTZVloUmo3RnZYLTBQZFI4bWs?oc=5"
+      },
+      {
+        "titel": "The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years.",
+        "quelle": "Nasdaq",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2ktZDc4TU9mTFNWcFRsREUxM09YQVFxcTJNQkFsVE5GN0NIVWFWX09hc3lYRlpieHNvbi04WmRtcjRYVFhlZXpyV29Ya0ZMeEg4MWlTLS01RmxDOUUwX3hqeGF0RTRiTXdPeHFDcVdHOTIzZjBOYi01MHpVTDJPUTZWVDJQdzhweTJ1LVc2NElzcjBMdUdOanhwWHptMmVUMGllcE55UkNKaWVYNDUyU19pOXdRbG1pZUphN2liQQ?oc=5"
+      },
+      {
+        "titel": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+        "quelle": "Yahoo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2pRTnh6bXBFVG9pWlFxVFBOZ0JrUWNzRjVVTUYxUXU3QkF1ckM0MlpOTUxnSThnMGs0NXlnUUNXRWotanpjWTAybWJRdmxDVnlpc0pQOFh0TXU1Mjg5dXU1aDEtaTlfamx0dV92dE1EcVI3TjVmSjZXSVRTZGZPMkpQUTBhbGE2YXBFOVRnV1R3RWtkdWVjdV81VEZfdEtuaV9xVFJFaDBDdlh0a3hn?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 7,
+    "wert": 5,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 12
   }

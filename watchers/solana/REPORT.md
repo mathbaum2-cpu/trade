@@ -1,40 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **08.12.2026 15:16 Uhr** (deutsche Zeit)
+Stand: **09.12.2026 01:53 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,16 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,72 % und über 7 Tage gefallen um 18,33 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,69 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 5 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,29 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,49 % und über 7 Tage gefallen um 18,14 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 5 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,16 €
+## Aktueller Kurs: 55,29 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,72 %)
-- **Letzte 24 Std:** Hoch 57,24 € · Tief 54,10 €
+- **Trend:** 📉 abwärts (24 Std: -2,49 %)
+- **Letzte 24 Std:** Hoch 56,26 € · Tief 53,99 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,27 % |
-| 1 Std | 🟢 ▲ +1,27 % |
-| 24 Std | 🔴 ▼ -2,72 % |
-| 7 Tage | 🔴 ▼ -18,33 % |
+| 15 Min | 🟢 ▲ +0,24 % |
+| 1 Std | 🟢 ▲ +0,24 % |
+| 24 Std | 🔴 ▼ -2,49 % |
+| 7 Tage | 🔴 ▼ -18,14 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 3,0 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-48,98 % ggü. Schnitt der letzten Tage)
+- **Handelsvolumen 24 Std:** 2,5 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-56,43 % ggü. Schnitt der letzten Tage)
 - **Marktwert:** 32,8 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,69 % davon entfernt
-- **30 Tage:** 🔴 ▼ -33,12 %
+- **Allzeithoch:** 285,60 € – aktuell -80,64 % davon entfernt
+- **30 Tage:** 🔴 ▼ -30,79 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 7/100 – extreme Angst
-- **Meldungen 24 Std:** 5 (0 positiv, 0 negativ) – gemischt
-  - ⚪ [United Bitcoin Fund (UBF) Has a Solana Launch and a Separate Base Listing](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU1MdFpRcDJPMU4zRWRfVnlaUzloTDdENVAtei1WSk1fek9vcUFZV1c2WENYY1pfQzA1UHZjZlM2Mk9NUlM2OFMzOFRXaWw0NnhCdnR1T09mNXZVRU1YUF8tQmxKbk1ubEoxTFM1Ym05bEZOOXRod1lKTF82LVRpLVZfTDRmOHl5LWRTMnlsREhHN2owV1VPdy1QMFo0TDVGbkRVajRTX2VGOU1LaEdybURzWXZRMVk?oc=5) – _Bitcoin Foundation_
-  - ⚪ [What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030?](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5) – _24/7 Wall St._
-  - ⚪ [RoboStrategy investment principal says Solana opens his robotics fund to global investors](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjlMUzZWekVPTTN4bzFxWG1SaS1iZi1RZ3hNNXVCdk9uLTZCR2Vrd21peVlJT0tWZGhOWExPd3lBeU11RmtZc3lzbWxTT1QtMjBOUWxmMTJYcTg2b3YyTnJuNlQyUkpIUlF4MjgyLVRMYzkzczdMckszMUZxMWpQc2RXS3dkY3VJMkZGdk9pMndFMFMzazNsTExn?oc=5) – _Yahoo Finance Singapore_
+- **Krypto-Stimmung (Fear & Greed):** 5/100 – extreme Angst
+- **Meldungen 24 Std:** 5 (0 positiv, 1 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (1)
+  - ⚪ [Solana-Preisprognose: Kann SOL nach seinem niedrigsten Stand seit 2023 65 Dollar überwinden?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTURzWXVmUXh4OC1mZU1LSjdXYlRVZC1LOEItY1V3QkhEbDE4WHEwRGJxSlNhTUUyTmJmLXEtelZVOUNrT1U4RGFSeVJFQmdIMVZIWUhGN0ROdlBWVTdr?oc=5) – _Cryptonews.net_
+  - ⚪ [XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1BqWUlpVFUtd2ZwbGhDUTctNTEzM1Z2OGpLbUYxVUFuQnhIQlE2MmliZm9jMmM5eXdoMWVNVHVfYnQwSDFuam1LN0RCR19hZ3RCTWVmaFo4WlhhdGc0blJNeTBDRmxjSzUxWjlwc3ZNYWRZYU9sYUV6ME9UYmdZM0FOYjNNRkQ1NFpfcEdRTXpRVnZQ?oc=5) – _Yahoo Finance_
+  - ⚪ [Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWNVenlIYnE3YnMyNmxNSWZIeUpzNGVYeDBILS00enBtZzdVUk8ycGRJRWFtSGMzRC1uVjlTV1Rmd203OEZmMThfR0JvQlc2N0trMnBJQmUzRTFsUVhHaFVFWVI0MUR3d0tVblhWd1B2SmdZSFUyQWxWdUQySHhVWWkzUVhHY1QwYVJYMXA4OTRkcFRPRFNRc0sySmxET29EQk1NY21mZmpwWEliQVdDVWZhU1h6TlJNUEVocHlRbw?oc=5) – _The Block_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

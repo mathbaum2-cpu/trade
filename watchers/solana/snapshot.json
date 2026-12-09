@@ -2,76 +2,78 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-08T14:16:03+00:00",
-  "price": 55.16,
+  "timestamp": "2026-12-09T00:53:59+00:00",
+  "price": 55.29,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,16 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,72 % und über 7 Tage gefallen um 18,33 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,69 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 5 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,72 %)",
+  "summary": "Solana steht bei 55,29 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,49 % und über 7 Tage gefallen um 18,14 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 5 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,49 %)",
   "changes_pct": {
-    "15 Min": 1.2667523407380168,
-    "1 Std": 1.2667523407380168,
-    "24 Std": -2.71604938271606,
-    "7 Tage": -18.329878590464922
+    "15 Min": 0.23567802755620482,
+    "1 Std": 0.23567802755620482,
+    "24 Std": -2.486772486772493,
+    "7 Tage": -18.137400059224174
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2978775931,
-    "market_cap": 32754570049,
+    "volume_24h": 2460540626,
+    "market_cap": 32841106512,
     "market_cap_rank": 7,
-    "high_24h": 57.24,
-    "low_24h": 54.1,
-    "change_1h_pct": -0.0946,
-    "change_24h_pct": -1.75381,
-    "change_7d_pct": -19.0026,
-    "change_30d_pct": -33.1166,
+    "high_24h": 56.26,
+    "low_24h": 53.99,
+    "change_1h_pct": -0.4925,
+    "change_24h_pct": 1.81718,
+    "change_7d_pct": -17.595,
+    "change_30d_pct": -30.793,
     "ath": 285.6,
-    "ath_change_pct": -80.68635
+    "ath_change_pct": -80.63937
   },
   "alerts": [],
   "rules": [],
   "media": {
     "anzahl": 5,
     "positiv": 0,
-    "negativ": 0,
-    "neutral": 5,
+    "negativ": 1,
+    "neutral": 4,
     "tendenz": "gemischt",
-    "kategorien": {},
+    "kategorien": {
+      "schwerer Schaden": 1
+    },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana-Preisprognose: Kann SOL nach seinem niedrigsten Stand seit 2023 65 Dollar überwinden?",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTURzWXVmUXh4OC1mZU1LSjdXYlRVZC1LOEItY1V3QkhEbDE4WHEwRGJxSlNhTUUyTmJmLXEtelZVOUNrT1U4RGFSeVJFQmdIMVZIWUhGN0ROdlBWVTdr?oc=5"
+      },
+      {
+        "titel": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?",
+        "quelle": "Yahoo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1BqWUlpVFUtd2ZwbGhDUTctNTEzM1Z2OGpLbUYxVUFuQnhIQlE2MmliZm9jMmM5eXdoMWVNVHVfYnQwSDFuam1LN0RCR19hZ3RCTWVmaFo4WlhhdGc0blJNeTBDRmxjSzUxWjlwc3ZNYWRZYU9sYUV6ME9UYmdZM0FOYjNNRkQ1NFpfcEdRTXpRVnZQ?oc=5"
+      },
+      {
+        "titel": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says",
+        "quelle": "The Block",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWNVenlIYnE3YnMyNmxNSWZIeUpzNGVYeDBILS00enBtZzdVUk8ycGRJRWFtSGMzRC1uVjlTV1Rmd203OEZmMThfR0JvQlc2N0trMnBJQmUzRTFsUVhHaFVFWVI0MUR3d0tVblhWd1B2SmdZSFUyQWxWdUQySHhVWWkzUVhHY1QwYVJYMXA4OTRkcFRPRFNRc0sySmxET29EQk1NY21mZmpwWEliQVdDVWZhU1h6TlJNUEVocHlRbw?oc=5"
+      },
+      {
+        "titel": "Krypto-Kurse im Überblick: Ether bei 1.405 Dollar, XRP, Solana und BNB nach dem Crash-Freitag – wer holt am meisten auf?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnNES0stWVFEVnNjRVF5enVIX3I0T2p4bWlqcFEtbkJKVGozQlBTSEdLOUtSSjE4NlRNRG9DZnIxcjVnLXl6QmJtaDgzN19JTDZkSWFnSzUwa2t3c185bkJGb256VVF3eGs2Tl9MRHVfR1FjS0R5c0JGRWxiU0ZTcm5Cb2REZkNFNlh2bjRGVW81MEpuY2JUbXFCcnBUb2FSQ0tXVVdxZ3YxcHM?oc=5"
+      },
       {
         "titel": "United Bitcoin Fund (UBF) Has a Solana Launch and a Separate Base Listing",
         "quelle": "Bitcoin Foundation",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU1MdFpRcDJPMU4zRWRfVnlaUzloTDdENVAtei1WSk1fek9vcUFZV1c2WENYY1pfQzA1UHZjZlM2Mk9NUlM2OFMzOFRXaWw0NnhCdnR1T09mNXZVRU1YUF8tQmxKbk1ubEoxTFM1Ym05bEZOOXRod1lKTF82LVRpLVZfTDRmOHl5LWRTMnlsREhHN2owV1VPdy1QMFo0TDVGbkRVajRTX2VGOU1LaEdybURzWXZRMVk?oc=5"
-      },
-      {
-        "titel": "What Could $100 a Month in Stellar, Ethereum, and Solana Be Worth by 2030?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1NZa2p1VUJYbGo3Q1BEMm5paUNvd0tULWhJNkhqQUhua2Ribk0tTUhhYkM4VDc2eUVZQXFRUEtZbzRDOS1iOXNvcGUtQ3plZm9scUlTeW5rbEIzWWE4MGdJdWE3LW9teTRkSFo5RGpBdWVZX3RkZ0xVODBSVEtydVZLWWhLdE5YcTFVU0lLTzlldGxobjI0UFNXdTlleHhXWEk5UlpmWklzSmNXbXNVWmJyQklsOHRLV0RxVnBPbTNaV0NPYk90Ng?oc=5"
-      },
-      {
-        "titel": "RoboStrategy investment principal says Solana opens his robotics fund to global investors",
-        "quelle": "Yahoo Finance Singapore",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdjlMUzZWekVPTTN4bzFxWG1SaS1iZi1RZ3hNNXVCdk9uLTZCR2Vrd21peVlJT0tWZGhOWExPd3lBeU11RmtZc3lzbWxTT1QtMjBOUWxmMTJYcTg2b3YyTnJuNlQyUkpIUlF4MjgyLVRMYzkzczdMckszMUZxMWpQc2RXS3dkY3VJMkZGdk9pMndFMFMzazNsTExn?oc=5"
-      },
-      {
-        "titel": "Solana Kurs: Von 52 auf 61 Dollar in drei Tagen, doch der RSI klebt an der Überverkauft-Marke – wer hält den Kurs bis zum Fed-Entscheid?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUZJcjJRdGd5NnFLQ2tfWnRZQlBoUGNWOHIybkZQaHRIVFVqaVBEZGpKZUdQSlkwUEtkSm4tV25MN3BlV3NwNWEwUFo2WVdBZVlqUmZBZjVKTmhTMU5oMUxOOWNPYThGWTZjemhBODhFcHc2WUxxQXVfVUs1Z2ZUSUVwT0hORWFSZmZIaWxTVzNfRF80RFlXRGw2MU9TZDFpT3B2d19R?oc=5"
-      },
-      {
-        "titel": "Solana: Wall Street kommt on-chain",
-        "quelle": "Börse Express",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDM3U1VMclluWXhRcUFEZW1DQk1xcUN5dWk0eTh4SC1LWmJ6emFuU3VSU1pWNEgtUFIzTXJrRFhQVTJaT1dYNGVFV0V0TWJ0bHl1ZnliZEoybWhfeVZMS0s1bFpIT2VLbmg0S0FJZlVKcWdCQmttZ3lGVm1yMGpjZFU3bVdueDdxNlEtUktn?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 7,
+    "wert": 5,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 12
   }

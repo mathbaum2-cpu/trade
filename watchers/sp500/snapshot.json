@@ -2,76 +2,76 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-08T14:16:03+00:00",
-  "price": 7222.54,
+  "timestamp": "2026-12-09T00:53:59+00:00",
+  "price": 7257.08,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.223 Punkten. Gegenüber dem Vortag ist er gefallen um 1,02 %, über einen Monat gefallen um 4,34 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,61 %. In den Medien gab es in den letzten 24 Stunden 191 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -1,02 %)",
+  "summary": "Der S&P 500 steht bei 7.257 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,48 %, über einen Monat gefallen um 3,88 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,09 %. In den Medien gab es in den letzten 24 Stunden 188 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -0,55 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": -1.0213688507853118,
-    "7 Tage": -1.6636418220955653
+    "15 Min": 0.4782251119412279,
+    "1 Std": 0.4782251119412279,
+    "24 Std": -0.5480281811740847,
+    "7 Tage": -1.1933726631203547
   },
   "market_open": false,
   "factors": {
-    "volume_day": 3197399000,
-    "volume_avg_1mo": 5255265263.157895,
-    "day_high": 7265.63,
-    "day_low": 7200.67,
+    "volume_day": 3050025000,
+    "volume_avg_1mo": 5248817500.0,
+    "day_high": 7270.1,
+    "day_low": 7204.89,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -1.0213664664601103,
-    "change_5d_pct": -1.663641560597599,
-    "change_1mo_pct": -4.336457560552046,
+    "change_day_pct": 0.4782245685132025,
+    "change_5d_pct": -1.9869829479440586,
+    "change_1mo_pct": -3.878970477634052,
     "market_open": false
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 191,
-    "positiv": 14,
-    "negativ": 21,
-    "neutral": 156,
-    "tendenz": "gemischt",
+    "anzahl": 188,
+    "positiv": 31,
+    "negativ": 16,
+    "neutral": 141,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "schwerer Schaden": 5,
-      "Regulierung": 8
+      "Regulierung": 12,
+      "schwerer Schaden": 5
     },
     "personen": {
-      "Donald Trump": 5,
-      "Elon Musk": 1
+      "Donald Trump": 3,
+      "Jerome Powell (Fed)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Kevin O'Leary predicts Wall Street's next big crypto move",
-        "quelle": "TheStreet",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRVpLaVJjUmZpeFktTWxHb1BvQlJGbDN5UmNzN0J0R3RkMzZIMnZBdG9PTHVNcklaTmhXRUdMcTNlZkltZGRULXFoZ1Q5OE9mN3E4Vm1GOF9YcFhNclVQMDY5Z0FVM1NJUkhRNFpQYTl1dHFJMmEybmpkanNsc3d0czhYMFh3OGE5aHJtX2VqUmhuWkJNYTZEbDBDSnU?oc=5"
-      },
-      {
-        "titel": "S&P 500 Premarket Gainers on Dec. 8, 2026: Cognizant, Zebra Technologies and Autodesk Lead",
-        "quelle": "ChartMill",
+        "titel": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+        "quelle": "Reuters",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR0lOc1N0RjU4Y211T2RyclhXRVN6ek50ZU5OQmo0THZIUGpLd25xSlM0ZjhxVkViNC1wVTVSc1B4bWozeUhRTDB4WUpLbXp3ZEYzQllWZ09zOUhlVUZ0OHBka25zb2RFMXVQZzQySk8tV0JpMWVSWll6aURYMUd5Vnpmd2V4Um9odVhKN2RVSkN2NTZlZWVrNlNFT0owdDVRQmItUEhUQWw1Q0p3NXhfMFVqYWlyV1pzalBpZ1dkcVFDaUZWZzYxWWF2eUc0R2dhejJrUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5"
       },
       {
-        "titel": "S&P 500 to 10,000 in 2027? James Thorne Says Trump Is Right on Rate Cuts, Calls Bets on Three More Fed Hi",
-        "quelle": "Benzinga",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSTQ2UHhmRUNqbU9RaGRFdzFXdm1wZzd6WkF1Z0RDN1VhWklrc3E1NmtmcFRFSXltaDFfVzVEYnJqdGJOREgwNDZQQWZXbnhJamRoT01Qal9jUkZFRXNkMENPTDF5UjhSWWxTRmgyNW83QkU1UldVQXpkQm54MUN4QVpYaHhzMFhlcUZsdnd1SWZaaFJRbEEwY25wVHJ6U0E3MVlpT01RSE9BQ25UWmw3aW9XeXdsS3Q0d1lyVkpicnZlYWM0SWZrQmx2SmlaRXF5bEZNbjJfTTRLd2VqSmVTRzBYOTM1c2RQZHJEUHJIeTduY2JBaXIzYkphTHB6c2FEOEl0UV9BVQ?oc=5"
+        "titel": "S&P 500 Forecast: AI Stock Selling Caps Rebound Ahead of Fed Decision",
+        "quelle": "FXEmpire",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1dISVRHYk94OGFWOUM4QXk5a24zUUJBWTRMTHpLODVVMXozS2RzVnNGZXNUaXpiTmFOVmNxektVN1pqWEUxM2NOWXFFZzhUbkxqcnNfNVdfYUs4Q1N6YmFfNXdnSG1yVm5vSFlXQU00OFZ4Z2xmVmJzbUhqaHRlRUhndVJNZUM4WGoxSVpnRGdlM2VRYmo0N2twN3RXcFJuWmZ0RW9KSmpwR0xOSW5GSzhIbUgwMWNSUmc?oc=5"
       },
       {
-        "titel": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-        "quelle": "CNBC",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZmpHV3lPeGg0aEU5MkVfcmhpblJCVTRXV21EYWRUTHNsbUFFd3JUbDBJOWtKNC02QjVoYkEzcjFVaW9oR2VLVFVZNnJEY2VGY1VoeW1WYUZ3V1hTQlJQcXhIbUtWWUhwSFEwUEhmamxXUWZ5ZTB0RHZfT0syYU1iWtIBhgFBVV95cUxPSDYyc1NwaHgzdmJOTDlIZ2JPOGdlNWtqVUlCSGNiOTNHX2tDUEhlNDFtR01sSUVUWjJTdDRoM1RVa1B0eEo3dW9tODVxZWJCMVRoTHRVZ3FFYS1iM2c2YTFuaWptZnZyLVNBZXBnWmJUTTEtaFl3YnZOek85M0ttNkNYLXRnUQ?oc=5"
+        "titel": "Wall Street gains as tech rebounds, investors await Fed decision",
+        "quelle": "Reuters",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91SUl3dWpkekUyUVE0YWM1b3lFcklVRnFWdElGZHB0ZHdKX0p2ZzZWTFlRd0loM3pRTElET1ZTT3R4Q0x4Um1hRWc1Z01jZVRkMGpBVzd2RGZXQTJPVnNIQllyQ3NoOW9xM3VFZGhQbFZrSjU4bVlKQzZXUUtoQQ?oc=5"
       },
       {
-        "titel": "Futures Suggests Wall Street To Bounce Back",
-        "quelle": "finanzen.ch",
+        "titel": "Wall Street im Aufwind dank Technologie- und Sicherheitswerten vor FOMC-Entscheidung",
+        "quelle": "재경일보",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWZIWXZJRnhxU2poYW0wYWFISG84QzFBZE5fVC1wbkYxSkwxU2ZuVjQwaFNhMjVaSzZkMzZ5RU5DSm9MaXp2Y2ZrX2hkblROUzR1c0pwVUdYNXNYanU2cFJrMVBqMElOZ3ZGOFFkZC1xUTFsR01tcU90TDZGV3B2TXRzbDJrTm9EUHZxU1NINDRMaWJpVjJIdzhsZklOZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DY2FGVXF4RGRWT0NsNkc1VWZDUHlzVjBxSEo2RFBwNmJ2czk0STA0Q1UwUmR1LWdjbEl1ZWV6YnFjeV9DYjFfNUJjNVZWbDY5X0Z3Z2ppRUh5YWozdDAxUA?oc=5"
+      },
+      {
+        "titel": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+        "quelle": "WSJ",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5"
       }
     ]
   },
