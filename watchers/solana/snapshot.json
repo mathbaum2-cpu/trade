@@ -2,73 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-09T00:53:59+00:00",
-  "price": 55.29,
+  "timestamp": "2026-12-09T12:19:28+00:00",
+  "price": 56.09,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,29 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,49 % und über 7 Tage gefallen um 18,14 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 5 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,49 %)",
+  "summary": "Solana steht bei 56,09 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,97 % und über 7 Tage gefallen um 15,70 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 8 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,97 %)",
   "changes_pct": {
-    "15 Min": 0.23567802755620482,
-    "1 Std": 0.23567802755620482,
-    "24 Std": -2.486772486772493,
-    "7 Tage": -18.137400059224174
+    "15 Min": 1.4469162597214762,
+    "1 Std": 1.4469162597214762,
+    "24 Std": 2.9741141912979705,
+    "7 Tage": -15.704839194469495
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2460540626,
-    "market_cap": 32841106512,
+    "volume_24h": 2588330892,
+    "market_cap": 33307592559,
     "market_cap_rank": 7,
-    "high_24h": 56.26,
-    "low_24h": 53.99,
-    "change_1h_pct": -0.4925,
-    "change_24h_pct": 1.81718,
-    "change_7d_pct": -17.595,
-    "change_30d_pct": -30.793,
+    "high_24h": 56.2,
+    "low_24h": 53.94,
+    "change_1h_pct": 0.3681,
+    "change_24h_pct": 0.41822,
+    "change_7d_pct": -15.893,
+    "change_30d_pct": -29.253,
     "ath": 285.6,
-    "ath_change_pct": -80.63937
+    "ath_change_pct": -80.36125
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 5,
+    "anzahl": 8,
     "positiv": 0,
-    "negativ": 1,
-    "neutral": 4,
-    "tendenz": "gemischt",
+    "negativ": 2,
+    "neutral": 6,
+    "tendenz": "eher negativ",
     "kategorien": {
+      "Regulierung": 1,
       "schwerer Schaden": 1
     },
     "personen": {},
     "schlagzeilen": [
       {
+        "titel": "SOL Strategies Aktie: Halbe Rückzahlung, Solana verkauft, Kredit aufgenommen – wie eng wird es?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0JBM1lEZUNqUWFBd1JPdGhQWFJaLTRvdVJUN3duQ1FyOFYzY3BsSnZ3ZXFQUTZ3cm9fSnMxMHBGRm1ScFV1YnhuVmloZzZGcjJUamozQ1l6TVU1UUpBSXF6R3VlUFlCNmltd0djYms1dXZWbW1XUmF6VHJqZFgzRUJTRThXNVBlaVFnSDFZQTI3NHdSQl9FTDJQS0llUzhNb2RQQldNZlVYSW1PbFE?oc=5"
+      },
+      {
+        "titel": "Solana points to Blockchain adaptability amid Crypto security concerns",
+        "quelle": "CNBC",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQklMM1JYQ0FfWllWLU9RaXhteFBsbk1rWFg3ZEpXb2lfbDlVRFdINFBRYW05Wl94bFV2WDloaUV2QURNQmtzOUliRjZ5ZXlJNFFrd1JpdGFXeFpnV2VZc2w5OFVxeDZOZS1pN3ItRERQeURuSVU4YXpyM2FFTjRIVTdjMU1FQjVBSTdzTW5MN1RROExTX0VhY2dyQmVTVG1zUlo0WlhYUXJBY2RvRzFtWDh2VQ?oc=5"
+      },
+      {
+        "titel": "Solana Price Forecast: SOL struggles as ETF outflows return",
+        "quelle": "tmgm.com",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnkzZjhmZmh0c3kzOW9SWlp5RWUwdDNIRER2VGcwclFxdU9CMG1pUEdVV19hOTJ4Y0RVVTdsTEZsNlVGb004THpMajc4Qm01bTlVUEpJZ3M5aHVWVFRKcGRwMmtkZXVCemdQbE05ZnBqTVlmemNRQ0loYzQtSU1IQ2JJbUF5ZzBLOXUxQmhwM004aHFFMTItUVo1RnFHTGF5VGk1TGZVa1pmcUt4SmlwVTZmUlZxNHd5R25JZ1h2Z1Jxdw?oc=5"
+      },
+      {
+        "titel": "Solana verdient jährlich 1 Mrd. $, aber niemand weiß davon — Kyle Samani",
+        "quelle": "CoinMarketCap",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTZSUTlzci1xMDhBNXRuTWZDUG9tOVZLal84VkNGRUh3WkdLaFlPbVpqNms2cWZpR193eGV4Ykd1T2dLMUxoc0pqQUlRcTNTQjZMZ3FpUVM3T01yR3Q0U1JGTTJUVHlsZXRnYjQ5UDhZdXRnemVjNm1laWhPR3ljYWlLMk9FYlA2R2R2ZGxR?oc=5"
+      },
+      {
         "titel": "Solana-Preisprognose: Kann SOL nach seinem niedrigsten Stand seit 2023 65 Dollar überwinden?",
         "quelle": "Cryptonews.net",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTURzWXVmUXh4OC1mZU1LSjdXYlRVZC1LOEItY1V3QkhEbDE4WHEwRGJxSlNhTUUyTmJmLXEtelZVOUNrT1U4RGFSeVJFQmdIMVZIWUhGN0ROdlBWVTdr?oc=5"
-      },
-      {
-        "titel": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1BqWUlpVFUtd2ZwbGhDUTctNTEzM1Z2OGpLbUYxVUFuQnhIQlE2MmliZm9jMmM5eXdoMWVNVHVfYnQwSDFuam1LN0RCR19hZ3RCTWVmaFo4WlhhdGc0blJNeTBDRmxjSzUxWjlwc3ZNYWRZYU9sYUV6ME9UYmdZM0FOYjNNRkQ1NFpfcEdRTXpRVnZQ?oc=5"
-      },
-      {
-        "titel": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says",
-        "quelle": "The Block",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWNVenlIYnE3YnMyNmxNSWZIeUpzNGVYeDBILS00enBtZzdVUk8ycGRJRWFtSGMzRC1uVjlTV1Rmd203OEZmMThfR0JvQlc2N0trMnBJQmUzRTFsUVhHaFVFWVI0MUR3d0tVblhWd1B2SmdZSFUyQWxWdUQySHhVWWkzUVhHY1QwYVJYMXA4OTRkcFRPRFNRc0sySmxET29EQk1NY21mZmpwWEliQVdDVWZhU1h6TlJNUEVocHlRbw?oc=5"
-      },
-      {
-        "titel": "Krypto-Kurse im Überblick: Ether bei 1.405 Dollar, XRP, Solana und BNB nach dem Crash-Freitag – wer holt am meisten auf?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnNES0stWVFEVnNjRVF5enVIX3I0T2p4bWlqcFEtbkJKVGozQlBTSEdLOUtSSjE4NlRNRG9DZnIxcjVnLXl6QmJtaDgzN19JTDZkSWFnSzUwa2t3c185bkJGb256VVF3eGs2Tl9MRHVfR1FjS0R5c0JGRWxiU0ZTcm5Cb2REZkNFNlh2bjRGVW81MEpuY2JUbXFCcnBUb2FSQ0tXVVdxZ3YxcHM?oc=5"
-      },
-      {
-        "titel": "United Bitcoin Fund (UBF) Has a Solana Launch and a Separate Base Listing",
-        "quelle": "Bitcoin Foundation",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU1MdFpRcDJPMU4zRWRfVnlaUzloTDdENVAtei1WSk1fek9vcUFZV1c2WENYY1pfQzA1UHZjZlM2Mk9NUlM2OFMzOFRXaWw0NnhCdnR1T09mNXZVRU1YUF8tQmxKbk1ubEoxTFM1Ym05bEZOOXRod1lKTF82LVRpLVZfTDRmOHl5LWRTMnlsREhHN2owV1VPdy1QMFo0TDVGbkRVajRTX2VGOU1LaEdybURzWXZRMVk?oc=5"
       }
     ]
   },

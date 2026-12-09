@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **09.12.2026 01:53 Uhr** (deutsche Zeit)
+Stand: **09.12.2026 13:19 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.257 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,48 %, über einen Monat gefallen um 3,88 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,09 %. In den Medien gab es in den letzten 24 Stunden 188 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.257 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,48 %, über einen Monat gefallen um 3,88 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,09 %. In den Medien gab es in den letzten 24 Stunden 192 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.257,08 Pkt
 
-- **Trend:** 📉 abwärts (24 Std: -0,55 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,48 %)
 - **Heute:** Hoch 7.270,10 Pkt · Tief 7.204,89 Pkt
 - **Börse:** geschlossen
 
@@ -16,10 +16,10 @@ Der S&P 500 steht bei 7.257 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,48 % |
-| 1 Std | 🟢 ▲ +0,48 % |
-| 24 Std | 🔴 ▼ -0,55 % |
-| 7 Tage | 🔴 ▼ -1,19 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
+| 24 Std | 🟢 ▲ +0,48 % |
+| 7 Tage | 🔴 ▼ -1,99 % |
 
 ## Markt & Faktoren
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.257 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 188 (31 positiv, 16 negativ) – eher positiv
-- **Kategorien:** Regulierung (12), schwerer Schaden (5)
-- **Wichtige Personen:** Donald Trump (3), Jerome Powell (Fed) (1)
-  - 🟢 [Wall Street indexes advance as tech rebounds, investors await Fed decision](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5) – _Reuters_
-  - 🟢 [S&P 500 Forecast: AI Stock Selling Caps Rebound Ahead of Fed Decision](https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1dISVRHYk94OGFWOUM4QXk5a24zUUJBWTRMTHpLODVVMXozS2RzVnNGZXNUaXpiTmFOVmNxektVN1pqWEUxM2NOWXFFZzhUbkxqcnNfNVdfYUs4Q1N6YmFfNXdnSG1yVm5vSFlXQU00OFZ4Z2xmVmJzbUhqaHRlRUhndVJNZUM4WGoxSVpnRGdlM2VRYmo0N2twN3RXcFJuWmZ0RW9KSmpwR0xOSW5GSzhIbUgwMWNSUmc?oc=5) – _FXEmpire_
-  - 🟢 [Wall Street gains as tech rebounds, investors await Fed decision](https://news.google.com/rss/articles/CBMifkFVX3lxTE91SUl3dWpkekUyUVE0YWM1b3lFcklVRnFWdElGZHB0ZHdKX0p2ZzZWTFlRd0loM3pRTElET1ZTT3R4Q0x4Um1hRWc1Z01jZVRkMGpBVzd2RGZXQTJPVnNIQllyQ3NoOW9xM3VFZGhQbFZrSjU4bVlKQzZXUUtoQQ?oc=5) – _Reuters_
+- **Meldungen 24 Std:** 192 (36 positiv, 16 negativ) – eher positiv
+- **Kategorien:** Regulierung (11), Social Media (1), schwerer Schaden (5)
+- **Wichtige Personen:** Donald Trump (9), Jerome Powell (Fed) (1)
+  - 🟢 [Wall Street gains as tech stocks rebound ahead of Fed decision](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iaUxsRWtORHBPOVMtWnVWNlRrOUxJUGxvNmtyMFFiLVVRLUIzcGlYN2piZkJpMWIyLWtXNzA2N1NTNWc3ZXdZb1VDZG4?oc=5) – _سانا_
+  - 🟢 [Wall Street futures slip after tech rebound; Fed in focus](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmdNZDRvc2VUTG43dmFJS1IwNUx3RmNndi11eGdmaDY5R05kelE0djF1cDBGZk1ZWFZqRm5naFlYazZvZUxadTVUNXhtZ1BzZFR2Rkp1d1VoT2pXNTkweC1PV3NfVXhFR3dmNHpvWWd0STBpTmxZdDBPUDZRRzFTZElYZm9paHpKbi1WME9uZlEtSHdBSWJMSHU3Vnc3WXIyZEtfZlgtVm5lVDVaaGx5Vi1ITGRoV2U2emNRenVXMXpHYk5r?oc=5) – _TradingView_
+  - ⚪ [Prediction: This Is How the S&P 500 Will Do in 2027](https://news.google.com/rss/articles/CBMingFBVV95cUxQdFR2VUJVcmtPLTlpZ19zZUFVQnFBVGpvaFJhRllSMnJRbVBCdldPNVdwY2Q2ZG9fNUVUaTZpQldpRWstaXZMTlI3eThlMVNxZTlKZDNleHk3dVdjNDcyUFdrVFhDa2FTbmd4alh1NkR4V19zR3dydnVtU2g1Ri1SUFlRUkpIQXhuZ0JfeDFvLW1jNXdlaE1wcUNic3I0UQ?oc=5) – _The Motley Fool_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

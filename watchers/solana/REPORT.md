@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **09.12.2026 01:53 Uhr** (deutsche Zeit)
+Stand: **09.12.2026 13:19 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,29 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,49 % und über 7 Tage gefallen um 18,14 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 5 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 56,09 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,97 % und über 7 Tage gefallen um 15,70 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 8 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,29 €
+## Aktueller Kurs: 56,09 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,49 %)
-- **Letzte 24 Std:** Hoch 56,26 € · Tief 53,99 €
+- **Trend:** 📈 aufwärts (24 Std: +2,97 %)
+- **Letzte 24 Std:** Hoch 56,20 € · Tief 53,94 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,24 % |
-| 1 Std | 🟢 ▲ +0,24 % |
-| 24 Std | 🔴 ▼ -2,49 % |
-| 7 Tage | 🔴 ▼ -18,14 % |
+| 15 Min | 🟢 ▲ +1,45 % |
+| 1 Std | 🟢 ▲ +1,45 % |
+| 24 Std | 🟢 ▲ +2,97 % |
+| 7 Tage | 🔴 ▼ -15,70 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,5 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-56,43 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 32,8 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,64 % davon entfernt
-- **30 Tage:** 🔴 ▼ -30,79 %
+- **Handelsvolumen 24 Std:** 2,6 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-54,41 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,3 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,36 % davon entfernt
+- **30 Tage:** 🔴 ▼ -29,25 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 5/100 – extreme Angst
-- **Meldungen 24 Std:** 5 (0 positiv, 1 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (1)
-  - ⚪ [Solana-Preisprognose: Kann SOL nach seinem niedrigsten Stand seit 2023 65 Dollar überwinden?](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTURzWXVmUXh4OC1mZU1LSjdXYlRVZC1LOEItY1V3QkhEbDE4WHEwRGJxSlNhTUUyTmJmLXEtelZVOUNrT1U4RGFSeVJFQmdIMVZIWUhGN0ROdlBWVTdr?oc=5) – _Cryptonews.net_
-  - ⚪ [XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1BqWUlpVFUtd2ZwbGhDUTctNTEzM1Z2OGpLbUYxVUFuQnhIQlE2MmliZm9jMmM5eXdoMWVNVHVfYnQwSDFuam1LN0RCR19hZ3RCTWVmaFo4WlhhdGc0blJNeTBDRmxjSzUxWjlwc3ZNYWRZYU9sYUV6ME9UYmdZM0FOYjNNRkQ1NFpfcEdRTXpRVnZQ?oc=5) – _Yahoo Finance_
-  - ⚪ [Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWNVenlIYnE3YnMyNmxNSWZIeUpzNGVYeDBILS00enBtZzdVUk8ycGRJRWFtSGMzRC1uVjlTV1Rmd203OEZmMThfR0JvQlc2N0trMnBJQmUzRTFsUVhHaFVFWVI0MUR3d0tVblhWd1B2SmdZSFUyQWxWdUQySHhVWWkzUVhHY1QwYVJYMXA4OTRkcFRPRFNRc0sySmxET29EQk1NY21mZmpwWEliQVdDVWZhU1h6TlJNUEVocHlRbw?oc=5) – _The Block_
+- **Meldungen 24 Std:** 8 (0 positiv, 2 negativ) – eher negativ
+- **Kategorien:** Regulierung (1), schwerer Schaden (1)
+  - ⚪ [SOL Strategies Aktie: Halbe Rückzahlung, Solana verkauft, Kredit aufgenommen – wie eng wird es?](https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0JBM1lEZUNqUWFBd1JPdGhQWFJaLTRvdVJUN3duQ1FyOFYzY3BsSnZ3ZXFQUTZ3cm9fSnMxMHBGRm1ScFV1YnhuVmloZzZGcjJUamozQ1l6TVU1UUpBSXF6R3VlUFlCNmltd0djYms1dXZWbW1XUmF6VHJqZFgzRUJTRThXNVBlaVFnSDFZQTI3NHdSQl9FTDJQS0llUzhNb2RQQldNZlVYSW1PbFE?oc=5) – _AktienCheck.de_
+  - ⚪ [Solana points to Blockchain adaptability amid Crypto security concerns](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQklMM1JYQ0FfWllWLU9RaXhteFBsbk1rWFg3ZEpXb2lfbDlVRFdINFBRYW05Wl94bFV2WDloaUV2QURNQmtzOUliRjZ5ZXlJNFFrd1JpdGFXeFpnV2VZc2w5OFVxeDZOZS1pN3ItRERQeURuSVU4YXpyM2FFTjRIVTdjMU1FQjVBSTdzTW5MN1RROExTX0VhY2dyQmVTVG1zUlo0WlhYUXJBY2RvRzFtWDh2VQ?oc=5) – _CNBC_
+  - 🔴 [Solana Price Forecast: SOL struggles as ETF outflows return](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnkzZjhmZmh0c3kzOW9SWlp5RWUwdDNIRER2VGcwclFxdU9CMG1pUEdVV19hOTJ4Y0RVVTdsTEZsNlVGb004THpMajc4Qm01bTlVUEpJZ3M5aHVWVFRKcGRwMmtkZXVCemdQbE05ZnBqTVlmemNRQ0loYzQtSU1IQ2JJbUF5ZzBLOXUxQmhwM004aHFFMTItUVo1RnFHTGF5VGk1TGZVa1pmcUt4SmlwVTZmUlZxNHd5R25JZ1h2Z1Jxdw?oc=5) – _tmgm.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
