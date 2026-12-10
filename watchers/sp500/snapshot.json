@@ -2,76 +2,82 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-10T03:25:27+00:00",
-  "price": 7258.07,
+  "timestamp": "2026-12-10T18:55:39+00:00",
+  "price": 7077.81,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.258 Punkten. Gegenüber dem Vortag ist er fast gleich geblieben, über einen Monat gefallen um 3,50 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,08 %. In den Medien gab es in den letzten 24 Stunden 180 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,01 %)",
+  "summary": "Der S&P 500 steht bei 7.078 Punkten. Gegenüber dem Vortag ist er gefallen um 2,48 %, über einen Monat gefallen um 5,89 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 10,83 %. In den Medien gab es in den letzten 24 Stunden 202 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 2,48 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 2,48 % gefallen (Grenze: 1,0 %); S&P 500 ist in 24 Std um 2,47 % gefallen (Grenze: 2,0 %).",
+  "trend": "📉 abwärts (24 Std: -2,47 %)",
   "changes_pct": {
-    "15 Min": 0.013641850441221286,
-    "1 Std": 0.013641850441221286,
-    "24 Std": 0.013641850441221286,
-    "7 Tage": -1.9736095729450867
+    "15 Min": -2.483580345739285,
+    "1 Std": -2.483580345739285,
+    "24 Std": -2.470277301614417,
+    "7 Tage": -4.370201830499129
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 3087131000,
-    "volume_avg_1mo": 5207589000.0,
-    "day_high": 7287.51,
-    "day_low": 7157.31,
+    "volume_day": 1633866000,
+    "volume_avg_1mo": 5217325238.095238,
+    "day_high": 7266.13,
+    "day_low": 7059.77,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.013640773759457723,
-    "change_5d_pct": -1.9346674776913282,
-    "change_1mo_pct": -3.4950487458015154,
-    "market_open": false
+    "change_day_pct": -2.4835779840152274,
+    "change_5d_pct": -4.431148630352881,
+    "change_1mo_pct": -5.891826747816067,
+    "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 2,48 % gefallen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 2,48 % gefallen (Grenze: 1,0 %)",
+    "S&P 500 ist in 24 Std um 2,47 % gefallen (Grenze: 2,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 180,
+    "anzahl": 202,
     "positiv": 28,
-    "negativ": 18,
-    "neutral": 134,
-    "tendenz": "eher positiv",
+    "negativ": 34,
+    "neutral": 140,
+    "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 3,
-      "Regulierung": 10
+      "Regulierung": 12,
+      "schwerer Schaden": 3
     },
     "personen": {
-      "Donald Trump": 12,
-      "Michael Saylor (Strategy)": 1
+      "Donald Trump": 9,
+      "Jensen Huang (Nvidia)": 4,
+      "Jerome Powell (Fed)": 2,
+      "Michael Saylor (Strategy)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Fed Raises Rates as Warsh Rejects Pressure From Trump and Wall Street",
-        "quelle": "cwibc.co.id",
+        "titel": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+        "quelle": "Yahoo Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+      },
+      {
+        "titel": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET",
+        "quelle": "The Defiant",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SZWlzNVFlU3lXNU1sWmhWVG83dVllQ0o1MDFjZ1ZlYWtfSGJKRnhwZ05MUHpBUG5xRzltWnB6UWlWZG9oZjlQMGpoV2FwLXkzUVVfT3BCX25ST25heUk4WVpR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5"
       },
       {
-        "titel": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
-        "quelle": "Nasdaq",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRibFAwMWQtMWRHdFhvX21iUDBaZktKSDh1OF9hbkNhTEtUSEZieWFIRUdqTjhZODlPOTM3TW1oTmM4SmJ6UEhodVpGVFMtZjFKQlB4WDVXTXJhM0ZiZHFzZ1VPX2x4QzdDYzUyd3hITzV6NHEtSExvdVJoMTV3YkQxTkRmOHNJT2JkbjhLMA?oc=5"
-      },
-      {
-        "titel": "Margin Calls Hammer Trump Media (NASDAQ: DJT) As Bitcoin Collapse Wipes $4Bn From Its Market Cap",
-        "quelle": "Foreign Policy Journal",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYXB5OUw5bjZ4NkxqeGd0aFAwYTVjOGI1MFdITjdyQk1UTkdHVUxsMWJ2Z1ZxTlhyYjF1TzdkQm56WWZHWDJqNkZGYW9DVlo4Ull2bTRQV19kTjVHbkJQalJBWjR6VFlYeVlic2FMTjRNekNOV2NlMV9fV2dZRy11anlaTlRSZUM5enI3R3pKam5OYzdSX1NLT21lejV0Q2g1Q2gxN0Vpcl9vMWRDZTMxR1VnYWxLQm5ha2hOZzlfZnBUdmhLQ0pDdkx1bV9lNFpiU2pKeEVCT2U?oc=5"
-      },
-      {
-        "titel": "Chinesische Aktien eröffnen dank Tech-Rally an der Wall Street fester",
+        "titel": "Nvidia-Chef Jensen Huang will dem Kongress laut Wall Street Journal mitteilen, dass das Unternehmen seine Lieferungen ins Ausland ändert, um Bedenken wegen des Chip-Schmuggels auszuräumen",
         "quelle": "MarketScreener Deutschland",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlBRTGdMc0ZJMkQtRDNRR09FcWFXa19jU3hXeW9rSkprbW5pdFA2Mlg5V1ZvUEo1d2FuX28wWTd3d2N1alh5RHZoRzZjSjNWekc4NmZWck9USmxsSU8xMWNsbUw0dnJTQ3hiVFpiMk1yMzNmdmVTVHVIYUhUT3R0UnhEYjN6d3dtZVd3dThvRFFHQXZiX25Qdl9lYTRuOVNOZXlZazhDaXJ6RFRCWnhiVlg5aUd5bnROTElnWmZkdmVuZTkydGZvZUE0Zl8yOXhQUWc?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc0ZkOEVqUEF2OXBNb3BvLXV0czUzcEpIaG1fM2tTYlFmb2xpdEhrbGt6RU9wakxnekhnQ1l5OHU4Z2JaWkFRMHV2NEJ6b2FKQ000enZJa1B1WHVPbnpUV19ESnB4cVlUampPSVJpVkNyVElNb3N0SzIwUTFKbEVOUUV2T1ZEanV4VXVMZkZfU1Y3bXlKdFVaWl94OWhUb3BBOXNhQU9YeEM0Q2hwUmR5SGItcHhYdG56T0xVUDRISWkwbU52SloxR2xSM1NNWkdac2p3NkpNM2tTYmRzVWRCWFk3bnJ6YkFmdXRtTWFKR2pzX1hZdWFj?oc=5"
       },
       {
-        "titel": "Dow Jones schwächer, S&P 500 und Nasdaq im Plus nach der Entscheidung der Fed",
-        "quelle": "IDNFinancials",
+        "titel": "Wall Street im Ausverkauf: Dow Jones verliert 1.400 Punkte – Inflation, Zinsangst und KI-Zweifel treffen an einem Tag zusammen",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVlFZGpDajFlYmgyNnI3SllOZnNwRXFia2t5SDJHYlg0TVU1YmFYd05ZYm1ILTY4S3dEUUJ2cUlTZHRlSDFIeVZza05kS1NPV3ZoR0FnWmU4THNONXcyc2RPbnZUeEZuYmQwSFdZMXNReXNoT1NnQkNkYU5uSC1VUVRnRTY2WlRxXzJYMnlWRnVpc2RzUV95d3V2SXFiMWZNaWR0OEYxVFZVcEQ4eEFyQnJKanZtV0lwbnI1THBsVlBRZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmUzSzRBS3hpbElVcEd2QkJOQ0hlbUFuRmlvenNaNkQ0cGJTMVNJMFdDMzdSM2VFRzFweURBLURBOGpiVThmYm4wakllUHQtYXBNODMtUWJhbUJiWWJUeHlYMnVPR3VvRDlsaVZraWZhX2pkN0J2VGtXdDg0YnJkRlB2VWM5Q3UzQ2J5cU51SHRCVU5kM3FuTzM5T3VPdFBlM0ZmVEREOGxaeWN3?oc=5"
+      },
+      {
+        "titel": "Sweetgreen Crushed the S&P 500 in 2026. Is It a Buy Before the End of the Year?",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORlFhMF85WVpUZDJHZWhENi1UbzZfTUNTWXJCT1FBQUtOU3BFN01KMzQ0MUU0SFdhQmlvanlvUGdkVWpKOGtia3BKenFrb3pta0psbElxNmJjUEl2TVRZT2EtWDJYSzluNzVwQU95UWpLNDlaU05IRTlKWUx5X2kwWGRkREpsNXNKaUVfRHE5bTdYdy1LYWwyQlFXaVZfLW5pX1JFcFJpU0hmRDh3aXJxVUFBczAzU2w3MHRJVndTd1phUQ?oc=5"
       }
     ]
   },

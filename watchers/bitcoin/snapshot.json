@@ -2,80 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-10T03:25:27+00:00",
-  "price": 45101.0,
+  "timestamp": "2026-12-10T18:55:39+00:00",
+  "price": 43956.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.101,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,09 % und über 7 Tage gefallen um 17,94 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,11 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 268 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +3,09 %)",
+  "summary": "Bitcoin steht bei 43.956,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,88 % und über 7 Tage gefallen um 7,89 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 242 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Bitcoin ist in 15 Min um 2,54 % gefallen (Grenze: 1,5 %).",
+  "trend": "📉 abwärts (24 Std: -1,88 %)",
   "changes_pct": {
-    "15 Min": 0.6808643628895437,
-    "1 Std": 0.6808643628895437,
-    "24 Std": 3.0903563510023084,
-    "7 Tage": -17.935514392809054
+    "15 Min": -2.5387463692601053,
+    "1 Std": -2.5387463692601053,
+    "24 Std": -1.8751674256630058,
+    "7 Tage": -7.893468558137585
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 39618480247,
-    "market_cap": 907568023291,
+    "volume_24h": 35077868033,
+    "market_cap": 884534796690,
     "market_cap_rank": 1,
-    "high_24h": 46857,
-    "low_24h": 43496,
-    "change_1h_pct": -0.005,
-    "change_24h_pct": 4.31385,
-    "change_7d_pct": -17.7319,
-    "change_30d_pct": -34.7749,
+    "high_24h": 47182,
+    "low_24h": 43764,
+    "change_1h_pct": -0.0494,
+    "change_24h_pct": -6.11928,
+    "change_7d_pct": -12.0209,
+    "change_30d_pct": -34.7371,
     "ath": 107662,
-    "ath_change_pct": -58.10871
+    "ath_change_pct": -59.17187
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 2,54 % gefallen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 268,
-    "positiv": 33,
-    "negativ": 58,
-    "neutral": 177,
-    "tendenz": "eher negativ",
+    "anzahl": 242,
+    "positiv": 34,
+    "negativ": 50,
+    "neutral": 158,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 20,
-      "schwerer Schaden": 23,
+      "Regulierung": 26,
+      "schwerer Schaden": 15,
       "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 26,
+      "Donald Trump": 16,
       "Michael Saylor (Strategy)": 6,
-      "Changpeng Zhao (Binance)": 2,
+      "Brian Armstrong (Coinbase)": 1,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Lummis Bill Would Force Bitcoin ETFs to Hold Forked Coins for 180 Days",
-        "quelle": "BigGo Finance",
+        "titel": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+        "quelle": "Decrypt",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCRW1STWVIUUZySmdtOHhnTDhUVEoza2tHcEVpN3NSdVB4dnB4V0FCNGc4bF80SFVlczF2MHdyajNSREZQdElLS1I0RTFXOVRTU3JYNGtLRG01bk82ME83RHE1WFJrdmJuMWEwYVpMQTh4ZENQYlE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQakdIbzRJMkltelJBbWQyeFo5S2xSak4tY005cnBXVkdpcElmSVNrQ3dEME1tN2pMLXlrU0NQcF9rR3lFQnUza2xNRmRITXVHU2ZaUURFOS0yclhvdHdGSVc2M2VPeWhvTWVDYVN2blcxR2JLcVhBcDl4R3FhN3R3NURGVTg0QQ?oc=5"
       },
       {
-        "titel": "Kevin Warsh Says Fed Monitoring Cyber, Quantum Threats as Crypto Punters Bet on Bitcoin Encryption Failin",
-        "quelle": "Benzinga",
+        "titel": "Coinbase Sets Crucial January Deadline for Bitcoin Security",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT2c4MVlRU2owa1oyaTJHVkxfcTdYSWpZZi1ZdmdvT1V2cDRGMEJDcVNuREtJOHdVbFMyRlowTzVWc2F2c0x3YVRnMjEwVktlZ2hGQkNydExFZ21fSHZ2MWJaTVA0QXpmTkxwRGpBS3AtX1liSnZfNGJJYUs2QUVfdFNQWGVCSXRaTFZzdXYySDB0Vnp1ZWF0d2pWaVNkeF9hbEpwQTJrMzJOa3JidW1WdWZ3NzEzSnV5eFptMlRGTmcwYThFMjdLQU9venhjaElnVHlabw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnlWUDFCX0FRUzZFRU1FX3BJcEJhUlM3bG1obTdRcTJ1UmhmaWNMU1BnU1RrMUlDRG84QktqNnhVUWZra0E4NWlQdWVwNEltcVNJWGtJR09NZkg5ZWMzclUyTUFfYnlnaVVnNTBhMld2ZnR2LU1GQW8wUmNiczJhbHdfTE1rblp6V3o4Nw?oc=5"
       },
       {
-        "titel": "Bitcoin durchbricht die 50.000-USD-Marke: Long-Positionen erreichen Rekordniveau",
-        "quelle": "Yahoo! Finanzen Deutschland",
+        "titel": "Could you stomach a bitcoin-funded retirement right now?",
+        "quelle": "MarketWatch",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5"
+      },
+      {
+        "titel": "Bitcoin Falls Even With Net Inflows Into ETFs -- Market Talk",
+        "quelle": "Moomoo",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenc5eml4TTA1ckdIQng4WV9HUWFNY0RYUmxpcXFzZHAzZkswS0pwNnBnanAtU3owNHdGQlJNQUVDTER4a2I0MkJJOUo3bWVfSUUwSWZiSjBQVno3TlFuUkx5MFFLQmlISXJhMzJSaV9fVENNZVhtb2hneWxXT1ZfMmZjMGM5c1hmYWJlUWxPSGZwSjBjRzdlVDMwR0tPTDZVWVh3?oc=5"
+      },
+      {
+        "titel": "Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
+        "quelle": "Yahoo Finance",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUFRQTl0SHlka2lWeHgyam45UlVjdzFoclZfLUwtS1dseGt6Y2xnZUkwcE5nanhCX1RsbC1MdjV4T0pXa080eFdOeTA1MEZUQUpVRDZ1eFNxd0dsd2xBM3FCejFiZlJfMTV3Smp4U2FMTEdsMVZhMHF1VnlKQ3FMR3B1dm40QmMyVlViUDFvWQ?oc=5"
-      },
-      {
-        "titel": "As Bitcoin Cracks $50,000 Long Positions Approach Record Highs",
-        "quelle": "BeInCrypto",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aNUVzY2ZKTlA1VW9FZm41cTlQT0syeDV1NXZnV2RHc1J5VmFCQWlCRmJzMWYzTHctNG9oWXlHNnFFcUxNZ0pRVUVGd0t3OHNMcjJlSlhqd0tKYy03TnR6WElOV3FKRGpNWGJEamxxcFJLdnEx?oc=5"
-      },
-      {
-        "titel": "Coinbase Expands Card Rewards to Stocks, ETFs and Cash — Bitcoin No Longer the Only Option, US-Only",
-        "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VWG1zNGVraVJUWU52bTRiODNCWVMyVVpPR3A3VXdpcXBUUV8xZnVnZ1lSWi1SZG1Bdm1LLXRpRktDZkpzNHNZQllVaWRXQmt2RFgxY0Q5bVdRUW02NVpoTTY4ZFNXMDJwRE9hMC04T3BOd1pHTXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlMwU0ZFcld3cGJjdk9ndWZDNmpMWEpHTDlhY3pma3FvU2tQOHRIaV83UWNUSm5EU3BZRC1mZDl2dW42RURUMEJWMVMxNVpiTnA2c3M3NmNRU3NaTU9rMzllRTlQejR0UTd5eFFGV2VPUEtyaVdrZHR3cF83WDVYdzdmT0pOQlUxamJlX2pLeUNMcWdlUGNsUUdVc2Iydy1RdXc?oc=5"
       }
     ]
   },

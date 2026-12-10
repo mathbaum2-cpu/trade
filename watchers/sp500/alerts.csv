@@ -5,3 +5,6 @@ timestamp,window,change_pct,price,text
 2026-12-04T17:26:13+00:00,1 Std,-1.099,7324.6,"S&P 500 ist in 1 Std um 1,10 % gefallen (Grenze: 1,0 %)"
 2026-12-08T03:00:12+00:00,15 Min,-1.021,7222.54,"S&P 500 ist in 15 Min um 1,02 % gefallen (Grenze: 0,5 %)"
 2026-12-08T03:00:12+00:00,1 Std,-1.021,7222.54,"S&P 500 ist in 1 Std um 1,02 % gefallen (Grenze: 1,0 %)"
+2026-12-10T18:55:39+00:00,15 Min,-2.484,7077.81,"S&P 500 ist in 15 Min um 2,48 % gefallen (Grenze: 0,5 %)"
+2026-12-10T18:55:39+00:00,1 Std,-2.484,7077.81,"S&P 500 ist in 1 Std um 2,48 % gefallen (Grenze: 1,0 %)"
+2026-12-10T18:55:39+00:00,24 Std,-2.47,7077.81,"S&P 500 ist in 24 Std um 2,47 % gefallen (Grenze: 2,0 %)"

@@ -2,74 +2,75 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-10T03:25:27+00:00",
-  "price": 56.14,
+  "timestamp": "2026-12-10T18:55:39+00:00",
+  "price": 54.7,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,14 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,54 % und über 7 Tage gefallen um 15,63 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,34 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 13 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,54 %)",
+  "summary": "Solana steht bei 54,70 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,48 % und über 7 Tage gefallen um 7,15 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,85 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 9 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Solana ist in 15 Min um 2,57 % gefallen (Grenze: 2,5 %).",
+  "trend": "📉 abwärts (24 Std: -2,48 %)",
   "changes_pct": {
-    "15 Min": 0.08914244963451089,
-    "1 Std": 0.08914244963451089,
-    "24 Std": 1.537348525954063,
-    "7 Tage": -15.629696423204095
+    "15 Min": -2.5650160313501917,
+    "1 Std": -2.5650160313501917,
+    "24 Std": -2.4781600998395446,
+    "7 Tage": -7.1464946528602855
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 3602918672,
-    "market_cap": 33342848568,
+    "volume_24h": 3122651080,
+    "market_cap": 32489939531,
     "market_cap_rank": 7,
-    "high_24h": 58.04,
-    "low_24h": 54.54,
-    "change_1h_pct": 1.124,
-    "change_24h_pct": 3.34891,
-    "change_7d_pct": -14.2309,
-    "change_30d_pct": -29.1103,
+    "high_24h": 57.93,
+    "low_24h": 54.72,
+    "change_1h_pct": -0.1978,
+    "change_24h_pct": -4.75049,
+    "change_7d_pct": -13.5567,
+    "change_30d_pct": -27.7465,
     "ath": 285.6,
-    "ath_change_pct": -80.3431
+    "ath_change_pct": -80.84591
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 2,57 % gefallen (Grenze: 2,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 13,
-    "positiv": 0,
-    "negativ": 2,
-    "neutral": 11,
+    "anzahl": 9,
+    "positiv": 1,
+    "negativ": 4,
+    "neutral": 4,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 1,
-      "Regulierung": 2
+      "Regulierung": 1
     },
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security",
-        "quelle": "PYMNTS.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzctblFjTUZmM0V0NG5xc0xHU2pRb3E5SzlPRVJSVXBwWVNUYmFwd1NfemRHMmZnLWtoWUlBVXhRb25xWTRKNXNveFd4VmFCMU90UHpvajFLT3pubk5RY3REdFRiRkdfS0dOWlB1Q0lFTHFuQ0tNRy1YVGlqT1ZKMFVRWUR2ZHVUa3VKZWMwOW83azVGR3gyR1RRd2ZGRnNNZUlSbzVhclFPblRoSXRsYXJPNkE1OEcy?oc=5"
+        "titel": "Wie viel Verlust ein Investment in Solana von vor 5 Jahren eingefahren hätte",
+        "quelle": "finanzen.ch",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1l6MXY1ZVE0VG9tMlpJMUlkaTJJeFA1LXBMMmFqX3VKTThXbVZPRnp1NlJpRDFwMm8wUXE3Ni1aT3gxOE9sdkFrWWxLOW5qaUlOeERVLUQwU0lzb2E3MUF6SHVUOHJ4eTRfRmI5UXpqb05INW5qSTlzelNXRlBCZDZuSFJKVTM3QlhvRjBFVDdYblV5RmU3RHNvLWV6WUpWVHA2Zm9UR1pOaHZjVDRJZE9jMjdJT284Q3IxMUN1d1l5cC1vVTE5OWxOa1g?oc=5"
       },
       {
-        "titel": "Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXJoSG9GaHhiNHp1R25OWGlGcE1SQWY3OFNFN3R4LWdXQ2gyTUtSQ21SMm1RcDF3V1p6ZmV4aXhvNUgzOWhkdmJjY3lCbm1KVnY4dGh2b3YyRTR4Wi1XVFgzVFJOMXpfNGNISHRzWVpHV25ZclZWQVR6cmwySmw4cnlqSnRBZjFVTG5yejJBcmh2V2ZrRUpNa0htUXlINXQtOEdxUTFSbUJDeGZSMUZjTXhmSVFxN2tNVDVqYmtsOHhtazRoa3YxUlRQOG5mbmh0SVlJ?oc=5"
+        "titel": "Wie viel Verlust ein Solana-Investment von vor 5 Jahren eingefahren hätte",
+        "quelle": "Finanzen.net",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGM2SUdYUF9fUjlhWmw1Wm53Z0J6d0hsRVcxOVlRS2hoclB6VjRKem16RmtUT212bVZHUHh2TnVVXzhFZlBfRGNwU3RwQ2xrTXVsRTJoNU9YVkVzNDlkQTVCSGNfMUUtQ2FpNEJ2NWZ6NXdYcW5Xc3hhcnhQek1GbVd6eE1UTVljZjlIb09abjBMcjNSLTN2S0JBalk4ZjRFUEIwRUVCc0hDVERYSUg0WUFkZFFFSHEzcEVSUDI0QlRhQ1p6?oc=5"
       },
       {
-        "titel": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHFZRHpIOW5EcUk3M2hZQ1NpMDVUSHh1cDlOMGF4UWZGMEQzSjdiOFQ5a252LW82YllxZ21EZ29GZUNic2JMZXgzX2RseDNqblJtLUpzTktJNkNMUFdEaXgtaFdEd2ExcXNxQnI3dUV1YkZLN3lJN0hESUtkR043UU9NTkxYWDNmcWpGUXV6aEdzcWprOGt0eWx5TjJ1bHowQmxveXFma2VhRzg?oc=5"
+        "titel": "Solana Price Prediction: SOL Could Drop by 12% as Rate Hike Triggers Another Sell-Off",
+        "quelle": "FXEmpire",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVhIS3d3dEFnRkVidHVGQXlDWkk3MHV1OEpuVk92LVJQallCVy1nRzV1Sk81Z3dSVEVNZTVPQjFCTTEyTmJtR2NKVTdIWWxVVUo2bUJwcHl1R0pGeFdkZ3JQSElTSjBQbFVjenk3c3BNRld1ZEdvN2JYd3Q1SmNNRUZGcUxLeVcyRVM1elExUDVnazJOeEptMml0bU5FUzhnbzZNRG9NTnk5SnYxSzlsWjRvVGYwVnRQRW8wSzlWSkxDbEE3THZ0OUdRaTNWQzA?oc=5"
       },
       {
-        "titel": "Administrative Services Director – City of Solana Beach",
-        "quelle": "PublicCEO",
+        "titel": "The Fed Just Hiked Rates Again. Here's the Potential Impact of Higher Interest Rates on Bitcoin, Ethereum, and Solana",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWZJQjBUNEZtNlFzWE54cWxDeHg1blNzOUkyUzhoRzVZc1JfR3FBZ19SQzVVVUtncllScHVEMkxURWFyQ2Z1YUIzbmlVdGdoemhwTDFGUGxILTNLamYwYkNnZnNSMmZqM1ZuZ0Y1cThZejNJVnNtWWdxUEx2X3MzNDEyMERnNW9LaUJCMQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb3BJUndvX1ROUURienF0ODNhdEhWaExYX0pyYXRoQ2otY0RqM2N0SlR6d2dGLXA4bndrRlBYdm10bGhYbDZHV1BkNkNVdGVGRnpRcDU2Nkc4RjJyOVFaOHZka3k0anhrNXVVakc1ZWplZDhLMDBQQ3ZRaHVlQlpKMzRPTzhBbjh2MHNpTkQtVllFaWMzclhhb1NoaEpPZzhUTl9xZ3g0SlRRcVZLSXVXdkpSblVkMEFlT2pMd2RyQXdpQXRWUmlzNlM0YjdoUzVtNTQtWHZCSENMU1lRa2YtaFlhVTlwR2xmNjJNT1dn?oc=5"
       },
       {
-        "titel": "Solana taps Mastercard, Stripe and Coinbase to prepare for quantum computing threats",
-        "quelle": "CoinDesk",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3ZyRFNSb2p6R191R0xjcnpOd0FSaG9iaFhjdmZrUDB3VVBvOWFLS3NOdTF3bWQ3UHAwWnpqZ3d1ME9QSVZEZnFCcUh3NFZ5Y0pjMlZNTW5qanM4Y1Qyd3llWmNpcWRmbTdGa04zc3MyM2NYSENPMHJtNXd6UFVIdTRyMWtXbnBLRkttYURRM2NzcGRvcUJuWkhtSk9haVpZeUI2NmE2SlZkaVJRVFFhaDF5cFlaTFlQSXdGYWJNTWFnbzdlR1NtTw?oc=5"
+        "titel": "Solana falls 30% in a month as ETF outflows, quantum fears and a Fed hike weigh",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWVhLTEZURW5rbk0xLXhiYmJZMG5ObmcyWWlobHE4RFpnRTZnTFFFUEtNTU92V2ptcXprTWFDTU1MUFN1RHV4TlpqSTdZNU5YbUZxZlNDeXgtYlRVS1c1eTJtYmE5bmkzYlRIMnNiQ05MSG03blFuV3NEU2l0bDBGWDF2TlN4THdVX0VPa2xGem1UV25zVFlUMm56UXJwWnBSNUt2akxRNA?oc=5"
       }
     ]
   },
