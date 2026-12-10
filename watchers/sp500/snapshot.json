@@ -2,77 +2,76 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-09T12:19:28+00:00",
-  "price": 7257.08,
+  "timestamp": "2026-12-10T03:25:27+00:00",
+  "price": 7258.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.257 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,48 %, über einen Monat gefallen um 3,88 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,09 %. In den Medien gab es in den letzten 24 Stunden 192 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,48 %)",
+  "summary": "Der S&P 500 steht bei 7.258 Punkten. Gegenüber dem Vortag ist er fast gleich geblieben, über einen Monat gefallen um 3,50 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,08 %. In den Medien gab es in den letzten 24 Stunden 180 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,01 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 0.4782251119412279,
-    "7 Tage": -1.98698036249696
+    "15 Min": 0.013641850441221286,
+    "1 Std": 0.013641850441221286,
+    "24 Std": 0.013641850441221286,
+    "7 Tage": -1.9736095729450867
   },
   "market_open": false,
   "factors": {
-    "volume_day": 3050025000,
-    "volume_avg_1mo": 5248817500.0,
-    "day_high": 7270.1,
-    "day_low": 7204.89,
+    "volume_day": 3087131000,
+    "volume_avg_1mo": 5207589000.0,
+    "day_high": 7287.51,
+    "day_low": 7157.31,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.4782245685132025,
-    "change_5d_pct": -1.9869829479440586,
-    "change_1mo_pct": -3.878970477634052,
+    "change_day_pct": 0.013640773759457723,
+    "change_5d_pct": -1.9346674776913282,
+    "change_1mo_pct": -3.4950487458015154,
     "market_open": false
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 192,
-    "positiv": 36,
-    "negativ": 16,
-    "neutral": 140,
+    "anzahl": 180,
+    "positiv": 28,
+    "negativ": 18,
+    "neutral": 134,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 11,
-      "Social Media": 1,
-      "schwerer Schaden": 5
+      "schwerer Schaden": 3,
+      "Regulierung": 10
     },
     "personen": {
-      "Donald Trump": 9,
-      "Jerome Powell (Fed)": 1
+      "Donald Trump": 12,
+      "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street gains as tech stocks rebound ahead of Fed decision",
-        "quelle": "سانا",
+        "titel": "Fed Raises Rates as Warsh Rejects Pressure From Trump and Wall Street",
+        "quelle": "cwibc.co.id",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SZWlzNVFlU3lXNU1sWmhWVG83dVllQ0o1MDFjZ1ZlYWtfSGJKRnhwZ05MUHpBUG5xRzltWnB6UWlWZG9oZjlQMGpoV2FwLXkzUVVfT3BCX25ST25heUk4WVpR?oc=5"
+      },
+      {
+        "titel": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
+        "quelle": "Nasdaq",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmRibFAwMWQtMWRHdFhvX21iUDBaZktKSDh1OF9hbkNhTEtUSEZieWFIRUdqTjhZODlPOTM3TW1oTmM4SmJ6UEhodVpGVFMtZjFKQlB4WDVXTXJhM0ZiZHFzZ1VPX2x4QzdDYzUyd3hITzV6NHEtSExvdVJoMTV3YkQxTkRmOHNJT2JkbjhLMA?oc=5"
+      },
+      {
+        "titel": "Margin Calls Hammer Trump Media (NASDAQ: DJT) As Bitcoin Collapse Wipes $4Bn From Its Market Cap",
+        "quelle": "Foreign Policy Journal",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYXB5OUw5bjZ4NkxqeGd0aFAwYTVjOGI1MFdITjdyQk1UTkdHVUxsMWJ2Z1ZxTlhyYjF1TzdkQm56WWZHWDJqNkZGYW9DVlo4Ull2bTRQV19kTjVHbkJQalJBWjR6VFlYeVlic2FMTjRNekNOV2NlMV9fV2dZRy11anlaTlRSZUM5enI3R3pKam5OYzdSX1NLT21lejV0Q2g1Q2gxN0Vpcl9vMWRDZTMxR1VnYWxLQm5ha2hOZzlfZnBUdmhLQ0pDdkx1bV9lNFpiU2pKeEVCT2U?oc=5"
+      },
+      {
+        "titel": "Chinesische Aktien eröffnen dank Tech-Rally an der Wall Street fester",
+        "quelle": "MarketScreener Deutschland",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iaUxsRWtORHBPOVMtWnVWNlRrOUxJUGxvNmtyMFFiLVVRLUIzcGlYN2piZkJpMWIyLWtXNzA2N1NTNWc3ZXdZb1VDZG4?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlBRTGdMc0ZJMkQtRDNRR09FcWFXa19jU3hXeW9rSkprbW5pdFA2Mlg5V1ZvUEo1d2FuX28wWTd3d2N1alh5RHZoRzZjSjNWekc4NmZWck9USmxsSU8xMWNsbUw0dnJTQ3hiVFpiMk1yMzNmdmVTVHVIYUhUT3R0UnhEYjN6d3dtZVd3dThvRFFHQXZiX25Qdl9lYTRuOVNOZXlZazhDaXJ6RFRCWnhiVlg5aUd5bnROTElnWmZkdmVuZTkydGZvZUE0Zl8yOXhQUWc?oc=5"
       },
       {
-        "titel": "Wall Street futures slip after tech rebound; Fed in focus",
-        "quelle": "TradingView",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmdNZDRvc2VUTG43dmFJS1IwNUx3RmNndi11eGdmaDY5R05kelE0djF1cDBGZk1ZWFZqRm5naFlYazZvZUxadTVUNXhtZ1BzZFR2Rkp1d1VoT2pXNTkweC1PV3NfVXhFR3dmNHpvWWd0STBpTmxZdDBPUDZRRzFTZElYZm9paHpKbi1WME9uZlEtSHdBSWJMSHU3Vnc3WXIyZEtfZlgtVm5lVDVaaGx5Vi1ITGRoV2U2emNRenVXMXpHYk5r?oc=5"
-      },
-      {
-        "titel": "Prediction: This Is How the S&P 500 Will Do in 2027",
-        "quelle": "The Motley Fool",
+        "titel": "Dow Jones schwächer, S&P 500 und Nasdaq im Plus nach der Entscheidung der Fed",
+        "quelle": "IDNFinancials",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFR2VUJVcmtPLTlpZ19zZUFVQnFBVGpvaFJhRllSMnJRbVBCdldPNVdwY2Q2ZG9fNUVUaTZpQldpRWstaXZMTlI3eThlMVNxZTlKZDNleHk3dVdjNDcyUFdrVFhDa2FTbmd4alh1NkR4V19zR3dydnVtU2g1Ri1SUFlRUkpIQXhuZ0JfeDFvLW1jNXdlaE1wcUNic3I0UQ?oc=5"
-      },
-      {
-        "titel": "\"From Wall Street to Main Street\": Trump media amps up on \"retail side\" with AI agents and news outlets for fast access, reveals CEO",
-        "quelle": "Soap Central",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdDRCNzhCY3RIVU1lY1N4TTFsT3h0ak9lMFFRTkh4ZFI1Z2R2V1J2R0R4VnpRa2FCVG52YzNqcy1CNElCbzhwbVJxOGV2azZyaEV2YUZBWjFnQjRmc0x6MlFNZXdmNXlfdV9tUGRENnFDNVV4X18zZFF1YUlQYl9MYnRYb0MwMGljYnk1elhPdXYyMExScnk4SFhqYTQ0dWc0MlFuY0RucUhQVENiTmxKN19oSHNqeHp6dXJmUG9naGt4TnBBUjVORnE0X0RGcDBGTF9qMnNCZXVSVHByVXhj?oc=5"
-      },
-      {
-        "titel": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaU9ZUTBXakJNbktUTDc1TjB6NDNrcU40RWIwRm5hWjFqUXJEVDNkX21nY1BXX2lCSEttNHRmdXNoSGtyMWlrNVRFYzhaZk00OTNLeU5NVGxuUmFOM3dEanJZaXVncHB1MUQ5Um9IXzFUaF9xQW1NeExINzQwcXpOUTE0LWlQa1dsMDNiMmluMnRNQXFEeEZMUlBNXzhGSUo2d3VsR1BTcnVwYzhkdlRuMG1SN1BFMWZaVjFGcGNiU2dUdGdBbTQyeEtPY01UT0hWMGxOeUpnVUNIcG1TYzVqUXJDVDZaN0V3R2IzT0d4Y29ZWW5JYmc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVlFZGpDajFlYmgyNnI3SllOZnNwRXFia2t5SDJHYlg0TVU1YmFYd05ZYm1ILTY4S3dEUUJ2cUlTZHRlSDFIeVZza05kS1NPV3ZoR0FnWmU4THNONXcyc2RPbnZUeEZuYmQwSFdZMXNReXNoT1NnQkNkYU5uSC1VUVRnRTY2WlRxXzJYMnlWRnVpc2RzUV95d3V2SXFiMWZNaWR0OEYxVFZVcEQ4eEFyQnJKanZtV0lwbnI1THBsVlBRZw?oc=5"
       }
     ]
   },

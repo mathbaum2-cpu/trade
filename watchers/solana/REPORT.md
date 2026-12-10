@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **09.12.2026 13:19 Uhr** (deutsche Zeit)
+Stand: **10.12.2026 04:25 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 56,09 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,97 % und über 7 Tage gefallen um 15,70 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 8 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 56,14 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,54 % und über 7 Tage gefallen um 15,63 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,34 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 13 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 56,09 €
+## Aktueller Kurs: 56,14 €
 
-- **Trend:** 📈 aufwärts (24 Std: +2,97 %)
-- **Letzte 24 Std:** Hoch 56,20 € · Tief 53,94 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,54 %)
+- **Letzte 24 Std:** Hoch 58,04 € · Tief 54,54 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,45 % |
-| 1 Std | 🟢 ▲ +1,45 % |
-| 24 Std | 🟢 ▲ +2,97 % |
-| 7 Tage | 🔴 ▼ -15,70 % |
+| 15 Min | 🟢 ▲ +0,09 % |
+| 1 Std | 🟢 ▲ +0,09 % |
+| 24 Std | 🟢 ▲ +1,54 % |
+| 7 Tage | 🔴 ▼ -15,63 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,6 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-54,41 % ggü. Schnitt der letzten Tage)
+- **Handelsvolumen 24 Std:** 3,6 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-34,31 % ggü. Schnitt der letzten Tage)
 - **Marktwert:** 33,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,36 % davon entfernt
-- **30 Tage:** 🔴 ▼ -29,25 %
+- **Allzeithoch:** 285,60 € – aktuell -80,34 % davon entfernt
+- **30 Tage:** 🔴 ▼ -29,11 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 5/100 – extreme Angst
-- **Meldungen 24 Std:** 8 (0 positiv, 2 negativ) – eher negativ
-- **Kategorien:** Regulierung (1), schwerer Schaden (1)
-  - ⚪ [SOL Strategies Aktie: Halbe Rückzahlung, Solana verkauft, Kredit aufgenommen – wie eng wird es?](https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0JBM1lEZUNqUWFBd1JPdGhQWFJaLTRvdVJUN3duQ1FyOFYzY3BsSnZ3ZXFQUTZ3cm9fSnMxMHBGRm1ScFV1YnhuVmloZzZGcjJUamozQ1l6TVU1UUpBSXF6R3VlUFlCNmltd0djYms1dXZWbW1XUmF6VHJqZFgzRUJTRThXNVBlaVFnSDFZQTI3NHdSQl9FTDJQS0llUzhNb2RQQldNZlVYSW1PbFE?oc=5) – _AktienCheck.de_
-  - ⚪ [Solana points to Blockchain adaptability amid Crypto security concerns](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQklMM1JYQ0FfWllWLU9RaXhteFBsbk1rWFg3ZEpXb2lfbDlVRFdINFBRYW05Wl94bFV2WDloaUV2QURNQmtzOUliRjZ5ZXlJNFFrd1JpdGFXeFpnV2VZc2w5OFVxeDZOZS1pN3ItRERQeURuSVU4YXpyM2FFTjRIVTdjMU1FQjVBSTdzTW5MN1RROExTX0VhY2dyQmVTVG1zUlo0WlhYUXJBY2RvRzFtWDh2VQ?oc=5) – _CNBC_
-  - 🔴 [Solana Price Forecast: SOL struggles as ETF outflows return](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnkzZjhmZmh0c3kzOW9SWlp5RWUwdDNIRER2VGcwclFxdU9CMG1pUEdVV19hOTJ4Y0RVVTdsTEZsNlVGb004THpMajc4Qm01bTlVUEpJZ3M5aHVWVFRKcGRwMmtkZXVCemdQbE05ZnBqTVlmemNRQ0loYzQtSU1IQ2JJbUF5ZzBLOXUxQmhwM004aHFFMTItUVo1RnFHTGF5VGk1TGZVa1pmcUt4SmlwVTZmUlZxNHd5R25JZ1h2Z1Jxdw?oc=5) – _tmgm.com_
+- **Meldungen 24 Std:** 13 (0 positiv, 2 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (1), Regulierung (2)
+  - ⚪ [Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzctblFjTUZmM0V0NG5xc0xHU2pRb3E5SzlPRVJSVXBwWVNUYmFwd1NfemRHMmZnLWtoWUlBVXhRb25xWTRKNXNveFd4VmFCMU90UHpvajFLT3pubk5RY3REdFRiRkdfS0dOWlB1Q0lFTHFuQ0tNRy1YVGlqT1ZKMFVRWUR2ZHVUa3VKZWMwOW83azVGR3gyR1RRd2ZGRnNNZUlSbzVhclFPblRoSXRsYXJPNkE1OEcy?oc=5) – _PYMNTS.com_
+  - ⚪ [Solana Price Prediction: Grok AI Predicts SOL’s Price if Bitcoin Reclaims $100,000](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXJoSG9GaHhiNHp1R25OWGlGcE1SQWY3OFNFN3R4LWdXQ2gyTUtSQ21SMm1RcDF3V1p6ZmV4aXhvNUgzOWhkdmJjY3lCbm1KVnY4dGh2b3YyRTR4Wi1XVFgzVFJOMXpfNGNISHRzWVpHV25ZclZWQVR6cmwySmw4cnlqSnRBZjFVTG5yejJBcmh2V2ZrRUpNa0htUXlINXQtOEdxUTFSbUJDeGZSMUZjTXhmSVFxN2tNVDVqYmtsOHhtazRoa3YxUlRQOG5mbmh0SVlJ?oc=5) – _24/7 Wall St._
+  - ⚪ [Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHFZRHpIOW5EcUk3M2hZQ1NpMDVUSHh1cDlOMGF4UWZGMEQzSjdiOFQ5a252LW82YllxZ21EZ29GZUNic2JMZXgzX2RseDNqblJtLUpzTktJNkNMUFdEaXgtaFdEd2ExcXNxQnI3dUV1YkZLN3lJN0hESUtkR043UU9NTkxYWDNmcWpGUXV6aEdzcWprOGt0eWx5TjJ1bHowQmxveXFma2VhRzg?oc=5) – _Yahoo Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
