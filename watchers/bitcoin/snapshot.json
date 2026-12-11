@@ -2,88 +2,88 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-10T18:55:39+00:00",
-  "price": 43956.0,
+  "timestamp": "2026-12-11T09:44:18+00:00",
+  "price": 43043.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.956,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,88 % und über 7 Tage gefallen um 7,89 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 242 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Bitcoin ist in 15 Min um 2,54 % gefallen (Grenze: 1,5 %).",
-  "trend": "📉 abwärts (24 Std: -1,88 %)",
+  "summary": "Bitcoin steht bei 43.043,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,56 % und über 7 Tage gefallen um 7,41 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 60,02 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 255 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Bitcoin ist in 15 Min um 2,08 % gefallen (Grenze: 1,5 %).",
+  "trend": "📉 abwärts (24 Std: -4,56 %)",
   "changes_pct": {
-    "15 Min": -2.5387463692601053,
-    "1 Std": -2.5387463692601053,
-    "24 Std": -1.8751674256630058,
-    "7 Tage": -7.893468558137585
+    "15 Min": -2.0770770770770772,
+    "1 Std": -2.0770770770770772,
+    "24 Std": -4.563091727456154,
+    "7 Tage": -7.408522812829394
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 35077868033,
-    "market_cap": 884534796690,
+    "volume_24h": 27854883574,
+    "market_cap": 866153929831,
     "market_cap_rank": 1,
-    "high_24h": 47182,
-    "low_24h": 43764,
-    "change_1h_pct": -0.0494,
-    "change_24h_pct": -6.11928,
-    "change_7d_pct": -12.0209,
-    "change_30d_pct": -34.7371,
+    "high_24h": 44893,
+    "low_24h": 42698,
+    "change_1h_pct": 0.4961,
+    "change_24h_pct": -2.41721,
+    "change_7d_pct": -7.9937,
+    "change_30d_pct": -37.2023,
     "ath": 107662,
-    "ath_change_pct": -59.17187
+    "ath_change_pct": -60.02029
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 2,54 % gefallen (Grenze: 1,5 %)"
+    "Bitcoin ist in 15 Min um 2,08 % gefallen (Grenze: 1,5 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 242,
-    "positiv": 34,
-    "negativ": 50,
-    "neutral": 158,
-    "tendenz": "gemischt",
+    "anzahl": 255,
+    "positiv": 21,
+    "negativ": 68,
+    "neutral": 166,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 26,
-      "schwerer Schaden": 15,
+      "Regulierung": 28,
+      "schwerer Schaden": 12,
       "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 16,
-      "Michael Saylor (Strategy)": 6,
-      "Brian Armstrong (Coinbase)": 1,
-      "Elon Musk": 1
+      "Donald Trump": 13,
+      "Michael Saylor (Strategy)": 4,
+      "Elon Musk": 2,
+      "Brian Armstrong (Coinbase)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-        "quelle": "Decrypt",
+        "titel": "Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?",
+        "quelle": "TIKR.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQakdIbzRJMkltelJBbWQyeFo5S2xSak4tY005cnBXVkdpcElmSVNrQ3dEME1tN2pMLXlrU0NQcF9rR3lFQnUza2xNRmRITXVHU2ZaUURFOS0yclhvdHdGSVc2M2VPeWhvTWVDYVN2blcxR2JLcVhBcDl4R3FhN3R3NURGVTg0QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWlRVNnQ5RUJGMTE3ZkVPWmRENlVtRlpPZHU2UlZiTHRWaWlqQUpyVi1RNFlFQTRYanhLeG1qQmpvU0d1U1dKQkRmai1SZG5iMDJHQ2I5RTAxdmlIRy1hNmJpanNzTjVGdVBwZUJoOUtSWmxLMlB4RXV0OEVPNENQU3pIUEtmZHZxTDZOVnZhaTMwZ2hmSFVqMTVoZFhpVEQtMlZqbmV5X1VFdGh6czBhbjdVWlJBSXVOTGpPMXBjcHZsUm5kOEJXWm9jYWpmazBTYkhRcHVOM0ZhYXEwa3RWM3F6RmhKY1g1TFE?oc=5"
       },
       {
-        "titel": "Coinbase Sets Crucial January Deadline for Bitcoin Security",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnlWUDFCX0FRUzZFRU1FX3BJcEJhUlM3bG1obTdRcTJ1UmhmaWNMU1BnU1RrMUlDRG84QktqNnhVUWZra0E4NWlQdWVwNEltcVNJWGtJR09NZkg5ZWMzclUyTUFfYnlnaVVnNTBhMld2ZnR2LU1GQW8wUmNiczJhbHdfTE1rblp6V3o4Nw?oc=5"
-      },
-      {
-        "titel": "Could you stomach a bitcoin-funded retirement right now?",
-        "quelle": "MarketWatch",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5"
-      },
-      {
-        "titel": "Bitcoin Falls Even With Net Inflows Into ETFs -- Market Talk",
-        "quelle": "Moomoo",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenc5eml4TTA1ckdIQng4WV9HUWFNY0RYUmxpcXFzZHAzZkswS0pwNnBnanAtU3owNHdGQlJNQUVDTER4a2I0MkJJOUo3bWVfSUUwSWZiSjBQVno3TlFuUkx5MFFLQmlISXJhMzJSaV9fVENNZVhtb2hneWxXT1ZfMmZjMGM5c1hmYWJlUWxPSGZwSjBjRzdlVDMwR0tPTDZVWVh3?oc=5"
-      },
-      {
-        "titel": "Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
-        "quelle": "Yahoo Finance",
+        "titel": "Bitcoin-Erholung wackelt: Die Fed macht Anlegern einen Strich durch die Rechnung",
+        "quelle": "Finanzen.net",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlMwU0ZFcld3cGJjdk9ndWZDNmpMWEpHTDlhY3pma3FvU2tQOHRIaV83UWNUSm5EU3BZRC1mZDl2dW42RURUMEJWMVMxNVpiTnA2c3M3NmNRU3NaTU9rMzllRTlQejR0UTd5eFFGV2VPUEtyaVdrZHR3cF83WDVYdzdmT0pOQlUxamJlX2pLeUNMcWdlUGNsUUdVc2Iydy1RdXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY2JGS3dsd2IwYnpRTnlSWk9WZ09fY2JLbzJhTlU3bWRWM01YbFhwa0lPNW9UaG9Vem16czRLZ0RmMTRrQmxDY0xQbGxkZkF1U2tYdzFyT0NycDRQYlUzdkZzSUMwdGVWSjktVmJlRnliSzN2V0YzU0QzRnN6bjNuanYwbFhvX2dCTTZtVVdXVW5LWW5IajdaSFVTMVJIckZFcUpWUzY5NVFYem5WeHBKLVMtMkxjOXNiay13RTRBVUpWc29HT1ZIaW5fTVFjbG0tX3FFWGZ0d0t5by1MQjlEMWVGT0VkcGc?oc=5"
+      },
+      {
+        "titel": "Red Ink for Dogecoin and Bitcoin, Green for This Memecoin: Up 10% in a Brutal Week",
+        "quelle": "Benzinga",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWldsVm5ITVZ5MWtfT3Fab0VIdm1nNHlUa0xycGRqUDJRVmFfTzV3UXllRnM2ZVBLLVNIX0hEUG11YW11aHhSdEFPY1FaZEZBSUNzMjFpSVNxSUJHdnFlbVBCSUdwSWk2VFd4UlgyT0d2UWxsc25kNjlLRl9MNElKaFQxOVU3SlgtVW4wQkE3dEo0TjBZYjQ0cmF6QnBkNGwwTnRLY2xib1VvaTlQYlNDbVRURVdmRVdsbFNIVk9aYzQtT0NRMHp6d2RqYlRMMkhrdUpxZHlxZm8?oc=5"
+      },
+      {
+        "titel": "Nach 1 Mrd. Dollar: Uralte Bitcoin im Wert von 72 Mio. Dollar in Bewegung",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NbUw4dGN5dHpEYS1qNDVWRkFCZUVXWDEyNVFuYjM2UFdRQU5MSHAyR3hkdEJ5bHYwcTdteHRxSGNQM1kxQnhQdklhXy1VcnRaZlpkZFdQZ0xiZHBZ?oc=5"
+      },
+      {
+        "titel": "BlackRock Blames Hedge Fund Unwinds for Bitcoin ETF Outflows",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZWxFQVJILVQzV1VoZkFIdlViTHYzUTZweUVlTzJFdm1ETjhhOXdmWWlic3VDVk9aVzlMd3lqMkpJTnBnQnZ6ejNGZzJkQWRYUGxITlR5eDFheEF1ektJMk9TV3ZvY1ZjeDNuTWZ0bW4tTEhtXzhSaHZQU0wwSjMwUUczaHgtM3RMcmJqLWs0WjI?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 5,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 13
+    "vor_einer_woche": 6
   }
 }

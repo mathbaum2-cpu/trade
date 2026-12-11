@@ -2,82 +2,82 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-10T18:55:39+00:00",
-  "price": 7077.81,
+  "timestamp": "2026-12-11T09:44:18+00:00",
+  "price": 7046.57,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.078 Punkten. Gegenüber dem Vortag ist er gefallen um 2,48 %, über einen Monat gefallen um 5,89 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 10,83 %. In den Medien gab es in den letzten 24 Stunden 202 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 2,48 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 2,48 % gefallen (Grenze: 1,0 %); S&P 500 ist in 24 Std um 2,47 % gefallen (Grenze: 2,0 %).",
-  "trend": "📉 abwärts (24 Std: -2,47 %)",
+  "summary": "Der S&P 500 steht bei 7.047 Punkten. Gegenüber dem Vortag ist er gefallen um 2,91 %, über einen Monat gefallen um 7,52 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,32 %. In den Medien gab es in den letzten 24 Stunden 243 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 24 Std um 2,91 % gefallen (Grenze: 2,0 %).",
+  "trend": "📉 abwärts (24 Std: -2,91 %)",
   "changes_pct": {
-    "15 Min": -2.483580345739285,
-    "1 Std": -2.483580345739285,
-    "24 Std": -2.470277301614417,
-    "7 Tage": -4.370201830499129
+    "15 Min": -0.4413794662473377,
+    "1 Std": -0.4413794662473377,
+    "24 Std": -2.9139977983127747,
+    "7 Tage": -4.852970167351247
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 1633866000,
-    "volume_avg_1mo": 5217325238.095238,
+    "volume_day": 3282371000,
+    "volume_avg_1mo": 5225374000.0,
     "day_high": 7266.13,
-    "day_low": 7059.77,
+    "day_low": 7038.67,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -2.4835779840152274,
-    "change_5d_pct": -4.431148630352881,
-    "change_1mo_pct": -5.891826747816067,
-    "market_open": true
+    "change_day_pct": -2.9139954470128826,
+    "change_5d_pct": -4.852969916426941,
+    "change_1mo_pct": -7.517801863438027,
+    "market_open": false
   },
   "alerts": [
-    "S&P 500 ist in 15 Min um 2,48 % gefallen (Grenze: 0,5 %)",
-    "S&P 500 ist in 1 Std um 2,48 % gefallen (Grenze: 1,0 %)",
-    "S&P 500 ist in 24 Std um 2,47 % gefallen (Grenze: 2,0 %)"
+    "S&P 500 ist in 24 Std um 2,91 % gefallen (Grenze: 2,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 202,
-    "positiv": 28,
-    "negativ": 34,
-    "neutral": 140,
-    "tendenz": "gemischt",
+    "anzahl": 243,
+    "positiv": 16,
+    "negativ": 69,
+    "neutral": 158,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 12,
-      "schwerer Schaden": 3
+      "schwerer Schaden": 5,
+      "Regulierung": 10,
+      "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 9,
+      "Donald Trump": 25,
       "Jensen Huang (Nvidia)": 4,
       "Jerome Powell (Fed)": 2,
-      "Michael Saylor (Strategy)": 2
+      "Elon Musk": 1,
+      "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+        "titel": "Krypto trifft Wall Street: Nasdaq baut Handelsplatz für Token-Aktien",
+        "quelle": "Bitcoin News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkRsZThRdjMyNkdpb0d0TFZfSzhCekgwM3BidElOYmpBaDBaVXdNemI5RWRVNGEyYmZWb0x2dFNHc3loREZ0WVEzTktHSkw1Ni1ZSWt3d0NfZ0FEYVN4WDZBSllZakJmOC1ubGk3Y0JOQU1FaXUxa2F1YWVuZlpyNHpoOEdKMThESzZLcVJaQ0ZkQnhGOFd0QzhVOHh6eWZ5VkRJXzNJVQ?oc=5"
+      },
+      {
+        "titel": "Top Wall Street Forecasters Revamp Electrovaya Expectations Ahead Of Q4 Earnings",
+        "quelle": "Benzinga",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdG4tOTFGejZjMzhyZTYxYVNKa29zaXJvdUpmamdTSkx0TWpHMGVVa1dtdWdzYVlwRTFpbGhqS0VEeC1rcGN1dko1VU1LZzZPT2FBcVJ2cktNT3ZGYTA4em4tZFpwNjllZ0NtQVFzSmtBckllbkFEQWk0ZmVleHNFMmFoWjRzZmdtVjFpNDZMakdZekZkbWtmeUtCRW84RUFoUFVfOHVieW9YOXhwazNfU2c5ejNjREZuRnFYdzI1Q3ZWQ25EQ0d4LUs0UVloOFpFSngtbHBPcWg4d3NoUHZ3aXdiVGdoaGxIZjhj?oc=5"
+      },
+      {
+        "titel": "KI-Aktien brechen ein: Warum Anleger an der Wall Street plötzlich in Sorge geraten",
+        "quelle": "Business Insider Deutschland",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ1lXZjd4VHpCR2VKZWJNbGJOUGtKY2dqMFVNc20zTkZ0RnRKcEpoZ0VfY0NjaE04cHdnNy0zemZaSW1HRnBEOVhOUXZzRHRGeS1CUWpVN3YyeG01QW1kakxHalN3dmx6NWZhOGFmcnI3aFJaRHg5SFNnY3JILWhGWVJ4MGozTDExVnJMQ2tfZFFwS3JBY1NBRGMzajlMa2xrbEVDVlJ5cXFpeEN1YVQxT0RVUkVjRF9UMjdaUlMxWi04Y3NjQjR5Z0E3QXJaUQ?oc=5"
+      },
+      {
+        "titel": "Wall Street – Aktienhandel rund um die Uhr wird Realität",
+        "quelle": "Nau",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXpoQTVzS2ZKMGNWWUEtSHBNRTRScW9SNzFWUVI0THJmQVBNUWt3NDlFQTZSVjdxSVZYelJBazlIaFJWaWRDdDZJN2E0VHRMcmNFeGJDUnR6ZDNPakxDX3praVdrZmVUX2QxeG5yelRlZ3JJZjVydUR6ejh2bERBREV6YUZaeUZpYlc0OXB1a0tyVVN0RWx6c1VjSXNqU3M?oc=5"
+      },
+      {
+        "titel": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
         "quelle": "Yahoo Finance",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
-      },
-      {
-        "titel": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET",
-        "quelle": "The Defiant",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5"
-      },
-      {
-        "titel": "Nvidia-Chef Jensen Huang will dem Kongress laut Wall Street Journal mitteilen, dass das Unternehmen seine Lieferungen ins Ausland ändert, um Bedenken wegen des Chip-Schmuggels auszuräumen",
-        "quelle": "MarketScreener Deutschland",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPc0ZkOEVqUEF2OXBNb3BvLXV0czUzcEpIaG1fM2tTYlFmb2xpdEhrbGt6RU9wakxnekhnQ1l5OHU4Z2JaWkFRMHV2NEJ6b2FKQ000enZJa1B1WHVPbnpUV19ESnB4cVlUampPSVJpVkNyVElNb3N0SzIwUTFKbEVOUUV2T1ZEanV4VXVMZkZfU1Y3bXlKdFVaWl94OWhUb3BBOXNhQU9YeEM0Q2hwUmR5SGItcHhYdG56T0xVUDRISWkwbU52SloxR2xSM1NNWkdac2p3NkpNM2tTYmRzVWRCWFk3bnJ6YkFmdXRtTWFKR2pzX1hZdWFj?oc=5"
-      },
-      {
-        "titel": "Wall Street im Ausverkauf: Dow Jones verliert 1.400 Punkte – Inflation, Zinsangst und KI-Zweifel treffen an einem Tag zusammen",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmUzSzRBS3hpbElVcEd2QkJOQ0hlbUFuRmlvenNaNkQ0cGJTMVNJMFdDMzdSM2VFRzFweURBLURBOGpiVThmYm4wakllUHQtYXBNODMtUWJhbUJiWWJUeHlYMnVPR3VvRDlsaVZraWZhX2pkN0J2VGtXdDg0YnJkRlB2VWM5Q3UzQ2J5cU51SHRCVU5kM3FuTzM5T3VPdFBlM0ZmVEREOGxaeWN3?oc=5"
-      },
-      {
-        "titel": "Sweetgreen Crushed the S&P 500 in 2026. Is It a Buy Before the End of the Year?",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORlFhMF85WVpUZDJHZWhENi1UbzZfTUNTWXJCT1FBQUtOU3BFN01KMzQ0MUU0SFdhQmlvanlvUGdkVWpKOGtia3BKenFrb3pta0psbElxNmJjUEl2TVRZT2EtWDJYSzluNzVwQU95UWpLNDlaU05IRTlKWUx5X2kwWGRkREpsNXNKaUVfRHE5bTdYdy1LYWwyQlFXaVZfLW5pX1JFcFJpU0hmRDh3aXJxVUFBczAzU2w3MHRJVndTd1phUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk91M3VmVEhGQU5NdEVGSm5HMi11V1lDNkdHMEMwbVItUFpobjRGTjZOZUJvTEh5cXN2bzZGMnE5UVFMdktzek9sdGdBa0FfS2FHaEJRTVhSdUtDejRNT2dYMU41azlWTnk1OUwtbFBwblZBZ1ViVDFiaEM3dnFWU29McE5rdGh1R004dXNWa21pWDExZ0NPZw?oc=5"
       }
     ]
   },
