@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **12.12.2026 03:57 Uhr** (deutsche Zeit)
+Stand: **12.12.2026 19:01 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 135 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.066,17 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,16 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,28 %)
 - **Heute:** Hoch 7.124,74 Pkt · Tief 7.029,13 Pkt
 - **Börse:** geschlossen
 
@@ -16,9 +16,9 @@ Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,28 % |
-| 1 Std | 🟢 ▲ +0,28 % |
-| 24 Std | 🔴 ▼ -0,16 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
+| 24 Std | 🟢 ▲ +0,28 % |
 | 7 Tage | 🔴 ▼ -3,16 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 182 (28 positiv, 39 negativ) – gemischt
-- **Kategorien:** Regulierung (5), schwerer Schaden (6)
-- **Wichtige Personen:** Donald Trump (13), Michael Saylor (Strategy) (1), Jensen Huang (Nvidia) (1), Elon Musk (1)
-  - ⚪ [Wall Street’s ‘Less Hire, More Fire’ AI Strategy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmh6MEZqcEVzX1p3MGFoVjdpX1c4YXNkZWhoekdNRmtDMWFFQ1prZGRpX2JKWHZGUkxQQTdJSXJlNk9yaUVSTUNhOW4ybzRma1F2VEgyai1MaXhVZ3d3dFRCUjlmUU91Qm5RRm1CWG5NOWZxN2JiMTJZOWxpZVNQWVVNU1dQMjNNUlRGT3g4N2ZMVC1KQnk2VDhyb09jZkRlZXVyS1VmR2pSVXB2b2o0M1l2VVFBTVJz?oc=5) – _Bloomberg_
-  - ⚪ [Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5) – _Reuters_
-  - ⚪ [When Wall Street Trades on Singapore Time](https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2dTODBjOHJCRVd1Q3VVWE5RcThUbXRHT3R3TUtha3I3dElab3ZuOVI2cGlyY1d4ZXQ5ZWc2SXlNMmd2U3dfdlRqWThzV25sdFpZOF9zQTd5eXEzWWlkanV1bXJBLU5qTUtHbkNVUFlSZmdRNWpWR2Z3SnZWU1llSUZVNW1IcW13TXBRbldGbVVPUE1LdkxpVGl0STZmdnEwbVNaNVQ0OUdsaTJBUzR4Y3VhMHRYUXRmMXdxSFVrRQ?oc=5) – _Bloomberg_
+- **Meldungen 24 Std:** 135 (25 positiv, 18 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (5), Regulierung (12)
+- **Wichtige Personen:** Donald Trump (9), Jensen Huang (Nvidia) (1)
+  - ⚪ [Eric Trump loses 80% of his fortune as his $13 billion Wall Street darling craters: Forbes](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5SkdPbmZhVWVabURwczVLZFRZNUVKOWpSQ0V6ejJlYS1oR3gzS1ZEbkZ3R19Hb0M3dnRCbGljUVlzR3lRemVHSnF4d3BjRXhqLUVJeEdwSnY4X2PSAW5BVV95cUxOVGNfeEdPNlRIbE9IS1I4N3VvSDNNRERVUUJ2eHlPdC1yRHRSS0NMRk44WjlxUG5mTHlHQjFFRTFSeE1mOGwxaUNQRmV1VWhkbzMxWnNneFhsYTVKRnZMdEJJLWFvOVI5SWljcDZkdw?oc=5) – _Raw Story_
+  - 🟢 [AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSGJIRWpYZ2NfSjZfODNPT3c4WVZNd1RHdkpuNWVZY0Q1QTdkanVUNnh1aTN0WmtsZ29kbDRWck1DdTZFbHhqb3ZETnp3OVJpWWFJLTg1a0EzN295eEJneFVHNEpSSUk2akdEMHpBelM5ZFhYSDQxU18yYlhZM3VsU3FRVWFmck1XSnRTMHJDdVl1ckFkdEtxWW5aeUo4dzFYbG9DVHpvdS01VkNXUWJmY0t2T3hITDJ0RzVHOUlqYzdEak43Y1NaTVNyeEV0X21aWC0zaDc3eVduOUl1WUxBU2RQQmM1b2VyMm1Na3hxMms5WlVOWUxDeXJjOXl2UQ?oc=5) – _TIKR.com_
+  - ⚪ [Planet Labs Is Putting More Into Orbit Than Wall Street Is Pricing In](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanVGdnE2dk44ZlBmekdudjNvRDczZHF0UDk0OTZaanhnQmxmZ0c2Q01nTzlsUTZmSE9oSW15bXlPa1dfcFVIRXloRUNSOUd3XzhpNlpEc3JfbmxpYWh4T3ZJcll2VzBvNGdFbEpFLUtxbWhsRmlwd2I2SDhSemh1WENkZG95b1NUcENVa3ZXTEVBVk9QZUFRc2RWaw?oc=5) – _Yahoo Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

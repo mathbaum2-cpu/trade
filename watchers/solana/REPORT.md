@@ -1,41 +1,42 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **12.12.2026 03:57 Uhr** (deutsche Zeit)
+Stand: **12.12.2026 19:01 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 53,30 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,56 % und über 7 Tage gestiegen um 1,91 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,34 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 12 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 53,59 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,73 % und über 7 Tage gestiegen um 4,48 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 53,30 €
+## Aktueller Kurs: 53,59 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,56 %)
-- **Letzte 24 Std:** Hoch 54,05 € · Tief 51,90 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,73 %)
+- **Letzte 24 Std:** Hoch 54,06 € · Tief 51,92 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,18 % |
-| 1 Std | 🟢 ▲ +1,18 % |
-| 24 Std | 🔴 ▼ -2,56 % |
-| 7 Tage | 🟢 ▲ +1,91 % |
+| 15 Min | 🟢 ▲ +0,54 % |
+| 1 Std | 🟢 ▲ +0,54 % |
+| 24 Std | 🟢 ▲ +1,73 % |
+| 7 Tage | 🟢 ▲ +4,48 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 3,1 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-35,02 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 31,7 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,34 % davon entfernt
-- **30 Tage:** 🔴 ▼ -31,04 %
+- **Handelsvolumen 24 Std:** 2,4 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-39,42 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 31,8 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,24 % davon entfernt
+- **30 Tage:** 🔴 ▼ -28,97 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 7/100 – extreme Angst
-- **Meldungen 24 Std:** 12 (0 positiv, 4 negativ) – eher negativ
-- **Kategorien:** Regulierung (3)
-  - ⚪ [SOL price on Dec 18, 2026 at 5pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0ZOVXpOWUFwclVCX3ZUYzRGbUJUaTRiZk1sMEFjbU5nd3FNMWRaTk5aNmRNU1RfR0J4RC1DMDdVRWN2ZGNTMnIwSVBUUzd2bUttS2RpdnVpbGlQTEZqYjN6YWs1RUt5X1NiMUNjSXJyd2NJNFVYRHVrX1hjTHk0XzYtNkc1VnpxMGlOa3Q2cGlPV3NIYmdyNjVFdXhqblR5WjdWQUNJSVJuOHVmcFE?oc=5) – _Robinhood_
-  - ⚪ [Ethereum, Solana or Avalanche: Which Could Benefit Most From Asset Tokenization in 2027?](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUURPazNrOUhWNGdOQzhoQ1E2Z1hzY2ltbmltaFhUbExhZWNjS1MzemF1QVJxNG1pZXJ1RVkzdjU4dl9kaGNMczlLelJtT3R6aGZGRmRZSmE5eFo4bThZSzFDRmJmS29tX1ZQX3llN3hHX3VaZUZKUzZVYzZEWjVfMFJWQlhCd3lWemd5RzhVRUxhelJNQTk2VEFnVjlOUEZiM01FNTc0M2NXcUg3SjQ3YkoxS0d5azBMdGJ3aFM0dVNYZ1JpZmsySnZzTjNMc3R5LVFaOWhyb2JlYTBU?oc=5) – _24/7 Wall St._
-  - ⚪ [Hyperliquid or Solana: Which Could Benefit More From a Recovery in Crypto Trading?](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHktZEZqNkhmZ0hFNEZmTGNWNVRNQVJMTTdqVEJEY3lxY2lTeEswNUp2WnVLWTlGTnJwU0hSZlFuNDR5bDZfT1ZJcE02SEk5NFhHNW9rUHhpbWIyZE5WR0EtSlNUTURXRGVEY1FuQjlpbHQ2YXFnUDhNN3FBUlNZYjlvaEhMZjl5ZE01WmxoSzFzRkxURXBmdmttQ0FUS1A1WHdqdEs2QjVjbjQ5Mk1kcWVYM2VITlpycllrcG1jNldSMWM1aXlaT3g2Zkk4ajdkSnEySk9B?oc=5) – _24/7 Wall St._
+- **Meldungen 24 Std:** 11 (0 positiv, 2 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (1)
+  - 🔴 [Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit](https://news.google.com/rss/articles/CBMickFVX3lxTE9RZ3NSV1FBZ25lRjdqUURIQVFSQldpbWhaS0lPaldMX0pmZXp4SXkzbkpXX2ZqZ3hFTURjcmlHemR1ZllxUHJCRG1Qejh0YUFHaWJ5WHRLS0Fxbk5UZDZkZEIwRnduNlZycXBuS28zekpLZw?oc=5) – _Crypto Briefing_
+  - 🔴 ['gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWS1kV1NFYWFCY0l2dVhZTmJPZmViOWNZN1g4em84NWxGY3ZPVlBTa0dJUmxRNEk0djhaa2MzUEs3bDY0a2ZMU0dEbURxYzM4S3N3eTh1NDFSTm5Jc240c3cxbGc2U0xybHRZQnZtTEdCajVvV3M3bVBGT3BGM0tvN0ZpOEpuU1JCcEF4bGRQQTRjdTRBV09uaTB4aWNFYTNhSjhyYkJZeVlBSS1kTXRFTEZUcEltMHRnVXFZMjY2V0N6QQ?oc=5) – _The Block_
+  - ⚪ [Phoenix Overtakes Jupiter in Solana Perps Open Interest](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVRKLTZIUThYS24wdWxRM0Y5ZXk5V0FZLVpsaWxIcVhuQUdFM2pzZXlxdERkODdlSjg3T0tSbnplQ0dfelJaWElLV2hodmVUbnlJVUtuWDBidlZyekhzWXppMk5ubVpPYVlQRkh6VUIzcGlsSWd0SnNQMk9ZSjBoeEg4RDdUdWJ4bTZTQTQyM0U?oc=5) – _The Defiant_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -1,47 +1,47 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **12.12.2026 03:57 Uhr** (deutsche Zeit)
+Stand: **12.12.2026 19:01 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 43.917,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,09 % und über 7 Tage gestiegen um 6,34 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 221 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Achtung: Bitcoin ist in 15 Min um 2,03 % gestiegen (Grenze: 1,5 %).
+Bitcoin steht bei 44.417,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,19 % und über 7 Tage gestiegen um 11,51 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,74 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 43.917,00 €
+## Aktueller Kurs: 44.417,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,09 %)
-- **Letzte 24 Std:** Hoch 44.103,00 € · Tief 42.353,00 €
+- **Trend:** 📈 aufwärts (24 Std: +3,19 %)
+- **Letzte 24 Std:** Hoch 44.721,00 € · Tief 43.065,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +2,03 % |
-| 1 Std | 🟢 ▲ +2,03 % |
-| 24 Std | 🔴 ▼ -0,09 % |
-| 7 Tage | 🟢 ▲ +6,34 % |
+| 15 Min | 🟢 ▲ +1,14 % |
+| 1 Std | 🟢 ▲ +1,14 % |
+| 24 Std | 🟢 ▲ +3,19 % |
+| 7 Tage | 🟢 ▲ +11,51 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 25,8 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-50,17 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 883,8 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -59,21 % davon entfernt
-- **30 Tage:** 🔴 ▼ -35,95 %
+- **Handelsvolumen 24 Std:** 18,1 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-57,75 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 894,0 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -58,74 % davon entfernt
+- **30 Tage:** 🔴 ▼ -33,19 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 7/100 – extreme Angst
-- **Meldungen 24 Std:** 221 (13 positiv, 57 negativ) – eher negativ
-- **Kategorien:** Regulierung (31), schwerer Schaden (12)
-- **Wichtige Personen:** Donald Trump (6), Michael Saylor (Strategy) (6), Elon Musk (3), Brian Armstrong (Coinbase) (1)
-  - ⚪ [Smarter Web raises £21,500 to buy back Bitcoin days after a £27.5M sale](https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWt6NkhWbEN1bThHWFZUVHRaS2huODV3WGREakQ0YXhmM3FvbjN2bWZUdG95Nl9fRDg1OE5EdjVGenRkWnlHaHFwbUsxUGVITG9sOG8tVDJ3Z0N0Qmo1cXVCZ3pUUENnZ2RzbmtkZk1wT0xwM3o3dXhzS3JuMWlzclZhTEM2eGtQRW5TdFBDN3VUaTFXa1RGZk5WS3ZJTzJ5MkFOMzhn?oc=5) – _Dealroom_
-  - ⚪ [Bitcoin im Visier: Wie gross ist die Gefahr durch KI und Quantencomputer 2027?](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXBmRWRPWFdQNVZxVHVBUXRnX1FfdmNqa2huMnVVaGlhQnNsRFE1UUljSU55VXkzMjFKc21HYmhucU1TVVNLSnE3UGMzYU5ZS1pJWXZiTVNuNmVVMlZPZUJOVWhUZUNxN0lBS1FfM2tvVmV2Nk1KVmppRnpwQnlHYVNrZnhDRjlQb1VaSWZKbE5YMlg0T2d2ajMxRDF6bWxtWTdEaGdUdUNaV3M0cmpqSHdpRTlWa0tqWGQ3cFV1WThIY3I4eHhDSzBHdw?oc=5) – _Finanzen.ch_
-  - ⚪ [Breaking Bitcoin requires computing power that doesn’t exist yet](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0w2WGJkaTZ6c2JnOVVzX0xRT3V4TkI2NkpSQ3ZqdzZEX2J4VzhldmxaYU55UGtDSmE3cklOTTRqWmp0QjJkcVZhelVYa2V5V05ibzhRX1JfVnJsTGRIWmZodWs3WEFYa3NwajV5X1BMa2syZ0h4cUtxbnJOaDJWdVNRWHZ6aWJReEhtWTE3VWZMNXlCOFIteDRkeVdwMExqbnE5cThyYWI1QQ?oc=5) – _Yahoo Finance_
+- **Meldungen 24 Std:** 199 (16 positiv, 39 negativ) – eher negativ
+- **Kategorien:** Regulierung (24), schwerer Schaden (10)
+- **Wichtige Personen:** Donald Trump (12), Brian Armstrong (Coinbase) (8), Elon Musk (6), Michael Saylor (Strategy) (2)
+  - ⚪ [Coinbase plans post-quantum upgrade for Bitcoin cold wallets by January 19](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhzckRrYkJmMmpzZnVhTGhYQWpmWnNMUklrc25uQVpkVjVjaEZ0QzhwTERQSHpYYmV6SUtCQm1JbTFMajd0Skp4c1piZXZPSnZndlhaNTFDdGxyeEJwdVpINUxpeGpjWDRTU1lRU1NNZV9iRDI5YkFjQkh2bEdZaTFIMEhIeHBJTzhNQWp4b0xWQ09adjZGNl81V0V5bDFwYjl5Ug?oc=5) – _Crypto Briefing_
+  - ⚪ [Is Your Bitcoin Still Safe on Ledger? How to Know if Your Wallet Is at Risk](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENKek1yeTdYZUZBS2Rac3ZyQjkyY2NucUdtMXlnM1c5cmpLN1paZVhXeGtDV2xaZ0Z6UWVCQXgzLWEtamdLdzNmRXAxRjJ3ZTJDWUx2UkdYQUtNeXlSd18xUmMwY1R5OTktTXA4VDd5cU1WdUp1MDZqcTJWSllPMzUzZ1dyZDI2azhYR01ZdVM5OHJxQlYwaU9waG5hVW9ldHllRTZHcERQb2lUV01POXBwUEZRT3l2OGlYenp5M0tGblBqemVVWEZtMW1KZw?oc=5) – _24/7 Wall St._
+  - 🔴 [Quantum Fears Hit Bitcoin Amid Fed Rate Pressure](https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFpkNHFRNWR6bGREM1Q5cTFlbUhRSXdSZFNZMkp6LTdsSzlvM1BOZGRPUHNvclU3QXhBajZNLVExeGpITDd0blRrcy16elFuQ0NpS2ZWb2JsT0V0TnJZMVhJcEdlR0g2RGhBcy1Ybkhqd2tTNWZMTUxqbWhZMmNpX2pVcGIwbU9kVzVnOUFfcFB0dw?oc=5) – _Briefs Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 15 Min um 2,03 % gestiegen (Grenze: 1,5 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 1,5 %, 1 Std: 3,0 %, 24 Std: 5,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen

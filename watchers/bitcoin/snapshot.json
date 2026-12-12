@@ -2,81 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-12T02:57:41+00:00",
-  "price": 43917.0,
+  "timestamp": "2026-12-12T18:01:36+00:00",
+  "price": 44417.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.917,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,09 % und über 7 Tage gestiegen um 6,34 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 221 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Achtung: Bitcoin ist in 15 Min um 2,03 % gestiegen (Grenze: 1,5 %).",
-  "trend": "➡️ seitwärts (24 Std: -0,09 %)",
+  "summary": "Bitcoin steht bei 44.417,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,19 % und über 7 Tage gestiegen um 11,51 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,74 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +3,19 %)",
   "changes_pct": {
-    "15 Min": 2.0305276119229605,
-    "1 Std": 2.0305276119229605,
-    "24 Std": -0.08872508872508872,
-    "7 Tage": 6.336561743341404
+    "15 Min": 1.1385112826468111,
+    "1 Std": 1.1385112826468111,
+    "24 Std": 3.1921566805287735,
+    "7 Tage": 11.51364515076197
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 25799117118,
-    "market_cap": 883802740653,
+    "volume_24h": 18061539269,
+    "market_cap": 894033010467,
     "market_cap_rank": 1,
-    "high_24h": 44103,
-    "low_24h": 42353,
-    "change_1h_pct": 0.493,
-    "change_24h_pct": 1.21566,
-    "change_7d_pct": 7.6539,
-    "change_30d_pct": -35.949,
+    "high_24h": 44721,
+    "low_24h": 43065,
+    "change_1h_pct": -0.1155,
+    "change_24h_pct": 1.85914,
+    "change_7d_pct": 10.6304,
+    "change_30d_pct": -33.1908,
     "ath": 107662,
-    "ath_change_pct": -59.20786
+    "ath_change_pct": -58.74433
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 2,03 % gestiegen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 221,
-    "positiv": 13,
-    "negativ": 57,
-    "neutral": 151,
+    "anzahl": 199,
+    "positiv": 16,
+    "negativ": 39,
+    "neutral": 144,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 31,
-      "schwerer Schaden": 12
+      "Regulierung": 24,
+      "schwerer Schaden": 10
     },
     "personen": {
-      "Donald Trump": 6,
-      "Michael Saylor (Strategy)": 6,
-      "Elon Musk": 3,
-      "Brian Armstrong (Coinbase)": 1
+      "Donald Trump": 12,
+      "Brian Armstrong (Coinbase)": 8,
+      "Elon Musk": 6,
+      "Michael Saylor (Strategy)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Smarter Web raises £21,500 to buy back Bitcoin days after a £27.5M sale",
-        "quelle": "Dealroom",
+        "titel": "Coinbase plans post-quantum upgrade for Bitcoin cold wallets by January 19",
+        "quelle": "Crypto Briefing",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWt6NkhWbEN1bThHWFZUVHRaS2huODV3WGREakQ0YXhmM3FvbjN2bWZUdG95Nl9fRDg1OE5EdjVGenRkWnlHaHFwbUsxUGVITG9sOG8tVDJ3Z0N0Qmo1cXVCZ3pUUENnZ2RzbmtkZk1wT0xwM3o3dXhzS3JuMWlzclZhTEM2eGtQRW5TdFBDN3VUaTFXa1RGZk5WS3ZJTzJ5MkFOMzhn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhzckRrYkJmMmpzZnVhTGhYQWpmWnNMUklrc25uQVpkVjVjaEZ0QzhwTERQSHpYYmV6SUtCQm1JbTFMajd0Skp4c1piZXZPSnZndlhaNTFDdGxyeEJwdVpINUxpeGpjWDRTU1lRU1NNZV9iRDI5YkFjQkh2bEdZaTFIMEhIeHBJTzhNQWp4b0xWQ09adjZGNl81V0V5bDFwYjl5Ug?oc=5"
       },
       {
-        "titel": "Bitcoin im Visier: Wie gross ist die Gefahr durch KI und Quantencomputer 2027?",
-        "quelle": "Finanzen.ch",
+        "titel": "Is Your Bitcoin Still Safe on Ledger? How to Know if Your Wallet Is at Risk",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcXBmRWRPWFdQNVZxVHVBUXRnX1FfdmNqa2huMnVVaGlhQnNsRFE1UUljSU55VXkzMjFKc21HYmhucU1TVVNLSnE3UGMzYU5ZS1pJWXZiTVNuNmVVMlZPZUJOVWhUZUNxN0lBS1FfM2tvVmV2Nk1KVmppRnpwQnlHYVNrZnhDRjlQb1VaSWZKbE5YMlg0T2d2ajMxRDF6bWxtWTdEaGdUdUNaV3M0cmpqSHdpRTlWa0tqWGQ3cFV1WThIY3I4eHhDSzBHdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENKek1yeTdYZUZBS2Rac3ZyQjkyY2NucUdtMXlnM1c5cmpLN1paZVhXeGtDV2xaZ0Z6UWVCQXgzLWEtamdLdzNmRXAxRjJ3ZTJDWUx2UkdYQUtNeXlSd18xUmMwY1R5OTktTXA4VDd5cU1WdUp1MDZqcTJWSllPMzUzZ1dyZDI2azhYR01ZdVM5OHJxQlYwaU9waG5hVW9ldHllRTZHcERQb2lUV01POXBwUEZRT3l2OGlYenp5M0tGblBqemVVWEZtMW1KZw?oc=5"
       },
       {
-        "titel": "Breaking Bitcoin requires computing power that doesn’t exist yet",
+        "titel": "Quantum Fears Hit Bitcoin Amid Fed Rate Pressure",
+        "quelle": "Briefs Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFpkNHFRNWR6bGREM1Q5cTFlbUhRSXdSZFNZMkp6LTdsSzlvM1BOZGRPUHNvclU3QXhBajZNLVExeGpITDd0blRrcy16elFuQ0NpS2ZWb2JsT0V0TnJZMVhJcEdlR0g2RGhBcy1Ybkhqd2tTNWZMTUxqbWhZMmNpX2pVcGIwbU9kVzVnOUFfcFB0dw?oc=5"
+      },
+      {
+        "titel": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+        "quelle": "CoinDesk",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5"
+      },
+      {
+        "titel": "Elon Musk Sounds Alarm on Looming Debt Crisis That Could Trigger a Bitcoin Boom",
         "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0w2WGJkaTZ6c2JnOVVzX0xRT3V4TkI2NkpSQ3ZqdzZEX2J4VzhldmxaYU55UGtDSmE3cklOTTRqWmp0QjJkcVZhelVYa2V5V05ibzhRX1JfVnJsTGRIWmZodWs3WEFYa3NwajV5X1BMa2syZ0h4cUtxbnJOaDJWdVNRWHZ6aWJReEhtWTE3VWZMNXlCOFIteDRkeVdwMExqbnE5cThyYWI1QQ?oc=5"
-      },
-      {
-        "titel": "Lender Can Sell Trump Media Bitcoin at 87% LTV",
-        "quelle": "BlockTelegraph",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14b2FabkJ2elhOdDhkZExGR2I0UHZtOGpJZzNZNGNBaXVBaTRlZGZycGtlUHA4bFVZWnhHaWNkajVkWF9sNXBOSUwwRU1DY1AzRllGbEl5RWNsSF9LZmZXdkFrdVV0Ti00eFFBTFFsZlFZN3FENmNjQjJEM2ZQZw?oc=5"
-      },
-      {
-        "titel": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
-        "quelle": "CryptoSlate",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzEwb3pOX0lyQXpIVFc5R3l1eDMwdUlleV9ZT21vOTRQdkZVdmNDalJrTDhuWXVjNGxpbEJjRHJ1S1ZuVjY1UmlxY1AtUnpaNzF1aUVrYy1EYXBWSEVGbEVrWkZoRTBjeFdvZi1RXzVTX0pmU3VhUnB3YnpHUTFWSlZFdjZ3dUpCMUswWThydFU4YTRoeWtXOElvbFpLRDlZYlB0cUpnN1ZKbXVHZkdlUkFHblBFdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDlsZDJZbC1QdDRWNzZ0NS1VanVLVmt2VzlJcDZXQ2N5TlZCUUJ6bFNlcFh1XzNjTG1VYktnbGNwc2NxLXJVWDNaVE9KNV8zQWRaWlRmcmx0U2VxNFRNSGxVZVRpRUpob0lrRVVhOGwyX21CS0Y0TDdPUzNBSEhSSVFCb2N1T3F4VGRKRk50VHdOX28zZ054Yll3RQ?oc=5"
       }
     ]
   },
