@@ -1,28 +1,26 @@
 # 📈 Kurs-Übersicht
 
-Stand: **11.12.2026 10:44 Uhr** (deutsche Zeit)
+Stand: **12.12.2026 03:57 Uhr** (deutsche Zeit)
 
 | Watcher | Kurs | 15 Min | 1 Std | 24 Std | 7 Tage | Trend |
 |---|---:|---:|---:|---:|---:|---|
-| [Bitcoin](watchers/bitcoin/REPORT.md) | 43.043,00 € | 🔴 ▼ -2,08 % | 🔴 ▼ -2,08 % | 🔴 ▼ -4,56 % | 🔴 ▼ -7,41 % | 📉 abwärts (24 Std: -4,56 %) |
-| [Solana](watchers/solana/REPORT.md) | 52,68 € | 🔴 ▼ -3,69 % | 🔴 ▼ -3,69 % | 🔴 ▼ -6,16 % | 🔴 ▼ -14,23 % | 📉 abwärts (24 Std: -6,16 %) |
-| [S&P 500](watchers/sp500/REPORT.md) | 7.046,57 Pkt | 🔴 ▼ -0,44 % | 🔴 ▼ -0,44 % | 🔴 ▼ -2,91 % | 🔴 ▼ -4,85 % | 📉 abwärts (24 Std: -2,91 %) |
+| [Bitcoin](watchers/bitcoin/REPORT.md) | 43.917,00 € | 🟢 ▲ +2,03 % | 🟢 ▲ +2,03 % | 🔴 ▼ -0,09 % | 🟢 ▲ +6,34 % | ➡️ seitwärts (24 Std: -0,09 %) |
+| [Solana](watchers/solana/REPORT.md) | 53,30 € | 🟢 ▲ +1,18 % | 🟢 ▲ +1,18 % | 🔴 ▼ -2,56 % | 🟢 ▲ +1,91 % | 📉 abwärts (24 Std: -2,56 %) |
+| [S&P 500](watchers/sp500/REPORT.md) | 7.066,17 Pkt | 🟢 ▲ +0,28 % | 🟢 ▲ +0,28 % | 🔴 ▼ -0,16 % | 🔴 ▼ -3,16 % | ➡️ seitwärts (24 Std: -0,16 %) |
 
-**Seit dem letzten Lauf:** am stärksten gefallen: Solana (-3,69 %).
+**Seit dem letzten Lauf:** am stärksten gestiegen: Bitcoin (+2,03 %).
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 15 Min um 2,08 % gefallen (Grenze: 1,5 %)
-- ⚠️ Solana ist in 15 Min um 3,69 % gefallen (Grenze: 2,5 %)
-- ⚠️ S&P 500 ist in 24 Std um 2,91 % gefallen (Grenze: 2,0 %)
+- ⚠️ Bitcoin ist in 15 Min um 2,03 % gestiegen (Grenze: 1,5 %)
 
 ## [Medien](media/REPORT.md)
 
-- Krypto-Stimmung (Fear & Greed): **5/100 – extreme Angst**
-- Bitcoin: 255 Meldungen in 24 Std, eher negativ
-- Solana: 16 Meldungen in 24 Std, eher negativ
-- S&P 500: 243 Meldungen in 24 Std, eher negativ
-- Allgemeiner Markt: 378 Meldungen in 24 Std, eher negativ
+- Krypto-Stimmung (Fear & Greed): **7/100 – extreme Angst**
+- Bitcoin: 221 Meldungen in 24 Std, eher negativ
+- Solana: 12 Meldungen in 24 Std, eher negativ
+- S&P 500: 182 Meldungen in 24 Std, gemischt
+- Allgemeiner Markt: 286 Meldungen in 24 Std, eher negativ
 
 _Details zu jedem Asset: auf den Namen in der Tabelle klicken._  
 _– bedeutet: noch nicht genug Verlauf für diesen Zeitraum._
