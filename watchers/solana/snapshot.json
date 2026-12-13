@@ -2,81 +2,82 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-12T18:01:36+00:00",
-  "price": 53.59,
+  "timestamp": "2026-12-13T07:32:54+00:00",
+  "price": 53.87,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,59 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,73 % und über 7 Tage gestiegen um 4,48 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,73 %)",
+  "summary": "Solana steht bei 53,87 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,07 % und über 7 Tage gefallen um 1,23 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,14 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,07 %)",
   "changes_pct": {
-    "15 Min": 0.54409005628519,
-    "1 Std": 0.54409005628519,
-    "24 Std": 1.7274107820804931,
-    "7 Tage": 4.4843049327354345
+    "15 Min": 0.5224855383466953,
+    "1 Std": 0.5224855383466953,
+    "24 Std": 1.0694183864915578,
+    "7 Tage": -1.2284561789512316
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2354683108,
-    "market_cap": 31849191400,
+    "volume_24h": 1619827455,
+    "market_cap": 32016833586,
     "market_cap_rank": 7,
-    "high_24h": 54.06,
-    "low_24h": 51.92,
-    "change_1h_pct": -0.1993,
-    "change_24h_pct": 1.38306,
-    "change_7d_pct": 3.803,
-    "change_30d_pct": -28.9672,
+    "high_24h": 54.23,
+    "low_24h": 52.79,
+    "change_1h_pct": -0.1013,
+    "change_24h_pct": 0.52224,
+    "change_7d_pct": -1.1773,
+    "change_30d_pct": -26.0677,
     "ath": 285.6,
-    "ath_change_pct": -81.23644
+    "ath_change_pct": -81.13773
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 11,
+    "anzahl": 15,
     "positiv": 0,
-    "negativ": 2,
-    "neutral": 9,
+    "negativ": 3,
+    "neutral": 12,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 2
+      "schwerer Schaden": 3,
+      "Regulierung": 1
     },
     "personen": {
-      "Donald Trump": 1
+      "Donald Trump": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
-        "quelle": "Crypto Briefing",
+        "titel": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "quelle": "TradingView",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZ3NSV1FBZ25lRjdqUURIQVFSQldpbWhaS0lPaldMX0pmZXp4SXkzbkpXX2ZqZ3hFTURjcmlHemR1ZllxUHJCRG1Qejh0YUFHaWJ5WHRLS0Fxbk5UZDZkZEIwRnduNlZycXBuS28zekpLZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUl4Nmo1YVp6NkI0V1RwQlI0NWFtZjBub3ZFSGl0N3pxcGI0V1RPMzlfZ1NKMG1wZGdCVkdTN3dVbGpUcUx1UE1tWGJrclZkRlJZX2d5WWRUZDg4NGNMc0lERURsb3NRRjFTd2tnWm1JQlRyR3hidTh1V2pqN3pPTElEMTJrckNWZzA3UjYydTVqaE5lSU9jUUhFS3ROTFZTTGZQUmJPaFAtRHNPblMzSm1nVVdrelY4Zl9Zd1VlUTItcUYwbVpEeg?oc=5"
       },
       {
-        "titel": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-        "quelle": "The Block",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWS1kV1NFYWFCY0l2dVhZTmJPZmViOWNZN1g4em84NWxGY3ZPVlBTa0dJUmxRNEk0djhaa2MzUEs3bDY0a2ZMU0dEbURxYzM4S3N3eTh1NDFSTm5Jc240c3cxbGc2U0xybHRZQnZtTEdCajVvV3M3bVBGT3BGM0tvN0ZpOEpuU1JCcEF4bGRQQTRjdTRBV09uaTB4aWNFYTNhSjhyYkJZeVlBSS1kTXRFTEZUcEltMHRnVXFZMjY2V0N6QQ?oc=5"
-      },
-      {
-        "titel": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
-        "quelle": "The Defiant",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVRKLTZIUThYS24wdWxRM0Y5ZXk5V0FZLVpsaWxIcVhuQUdFM2pzZXlxdERkODdlSjg3T0tSbnplQ0dfelJaWElLV2hodmVUbnlJVUtuWDBidlZyekhzWXppMk5ubVpPYVlQRkh6VUIzcGlsSWd0SnNQMk9ZSjBoeEg4RDdUdWJ4bTZTQTQyM0U?oc=5"
-      },
-      {
-        "titel": "1 2026 to SOL - Trump 2026 Coin to Solana Live Exchange Rate",
+        "titel": "1 TRUMP to SOL - Trump Coin to Solana Live Exchange Rate",
         "quelle": "Bleap",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMMFJyRjdxc1dWQmNVU3hpVUNTN3hReVBYNFhxa1gtUHp6Unl4YUtVa2NIaU14QWZ5Mm00TkxRbVhJUkc4VFk1eUdyQnlIQnQxekppUHhWR0R0d1hWSGFmS2hPZFRSckhXQWc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Yb2JKTkszZ1ZNdndhVDBGcTU5Y2pDWHdRcmRQZmFFZXJzZUlsQi1kal9GN3V1WmlTcUk4SkJJaHE3ZERTTjd0dGROQ2poRm5xcWd2ejJGZng5MVY5UFBaQWtocmR6dF9nT0VESGJJRExKQQ?oc=5"
       },
       {
-        "titel": "Solana activates SIMD-0433, letting programs resize automatically during upgrades",
-        "quelle": "PrimeXBT",
+        "titel": "Solana: Spot-ETFs verzeichnen Wochenabfluss",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcnlhVW05a1lhSFlqR2FqRlhTOGxCNExLZ2ViUHJQTGNaWmF6aXhtWC0wWU5SbFBWazduNDRFMDByWXNjOUFid18xbE9lMktyMlpzdzB0d25wNmNEbXJ3UEFaWllxSzhaMEUtelZCNk5hYWx1UEhqVEU3NFFZc1czZlYtMERvQmRzX0pzWFBtOEw5TmtmMjNQYkVtYWxRMTgxeFdpS1lSMnlJSVE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93ZThDYVE1S29BUm8xR2tOYjJ4ZmhucjBublN6emRCZUdEUHh0RXNaMGtmak44QVZJZGVHdWhFQmRyd3JYbGdSdVg5T21DUW1qYVhEWW9CZVVvczR1TUdTanFvYURxSXZOWFEyX3h0WFQ1M3BmN2NRT204bmVyUQ?oc=5"
+      },
+      {
+        "titel": "Solana (SOL) 5-Jahres-Kursprognose: Kann der Kurs bis 2030 die 1.000 US-Dollar erreichen?",
+        "quelle": "TradingKey",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQy1SckVET2dnNDBTeWZDOElPTm10TW1WbWY2bnd4YmxOQ3Q5bTVXMGVMS25VNXVpS2wzaHdRS2lmRm5TN3k5YjJjRjF0SEREMmZWZ3JkbllfampSdXlTWTByVE9ZWmxncHRqTmVFUUdoOGJzcXE1T1cydnNWTnRILXBFRjdyc0Y2b3Z4WmRXVTlKUmhGMTNUalBWTTFCQTJaZEt5RkhwbGNiOFk2UVVaa0NUQ29wNnRRV3RaMWctN2QzNXN1TkhoTkNBSkV5aXJzWDVwUWhsMzRuYjgzUThadXVxTm9XcjAtMnkxUGVEZjh1aUhMcXdGOA?oc=5"
+      },
+      {
+        "titel": "Solana Foundation Sets March 31 Deadline for Quantum Protections",
+        "quelle": "Briefs Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZElfWm9lcXp5bDRuSE03RzluYlN3ZFBiOXc1LVQ1b2JyNVpVMjJLbEZHazNJV29TdlJJc0F0MWk1N1BEU2ZvWHdNODVqZkI4MDRrcnZkZllvWWo4UWhyTHVEN2FqbjJJb2k5MHFURzlmdWl0TGV0RklGWnBoMTNDYnR0SWFJbWd1ai1OdndUeUZHQQ?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 7,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 9
+    "vor_einer_woche": 8
   }
 }

@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **12.12.2026 19:01 Uhr** (deutsche Zeit)
+Stand: **13.12.2026 08:32 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 135 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 96 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.066,17 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,28 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
 - **Heute:** Hoch 7.124,74 Pkt · Tief 7.029,13 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +0,28 % |
+| 24 Std | ⚪ ■ +0,00 % |
 | 7 Tage | 🔴 ▼ -3,16 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 135 (25 positiv, 18 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (5), Regulierung (12)
-- **Wichtige Personen:** Donald Trump (9), Jensen Huang (Nvidia) (1)
-  - ⚪ [Eric Trump loses 80% of his fortune as his $13 billion Wall Street darling craters: Forbes](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5SkdPbmZhVWVabURwczVLZFRZNUVKOWpSQ0V6ejJlYS1oR3gzS1ZEbkZ3R19Hb0M3dnRCbGljUVlzR3lRemVHSnF4d3BjRXhqLUVJeEdwSnY4X2PSAW5BVV95cUxOVGNfeEdPNlRIbE9IS1I4N3VvSDNNRERVUUJ2eHlPdC1yRHRSS0NMRk44WjlxUG5mTHlHQjFFRTFSeE1mOGwxaUNQRmV1VWhkbzMxWnNneFhsYTVKRnZMdEJJLWFvOVI5SWljcDZkdw?oc=5) – _Raw Story_
-  - 🟢 [AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSGJIRWpYZ2NfSjZfODNPT3c4WVZNd1RHdkpuNWVZY0Q1QTdkanVUNnh1aTN0WmtsZ29kbDRWck1DdTZFbHhqb3ZETnp3OVJpWWFJLTg1a0EzN295eEJneFVHNEpSSUk2akdEMHpBelM5ZFhYSDQxU18yYlhZM3VsU3FRVWFmck1XSnRTMHJDdVl1ckFkdEtxWW5aeUo4dzFYbG9DVHpvdS01VkNXUWJmY0t2T3hITDJ0RzVHOUlqYzdEak43Y1NaTVNyeEV0X21aWC0zaDc3eVduOUl1WUxBU2RQQmM1b2VyMm1Na3hxMms5WlVOWUxDeXJjOXl2UQ?oc=5) – _TIKR.com_
-  - ⚪ [Planet Labs Is Putting More Into Orbit Than Wall Street Is Pricing In](https://news.google.com/rss/articles/CBMimwFBVV95cUxOanVGdnE2dk44ZlBmekdudjNvRDczZHF0UDk0OTZaanhnQmxmZ0c2Q01nTzlsUTZmSE9oSW15bXlPa1dfcFVIRXloRUNSOUd3XzhpNlpEc3JfbmxpYWh4T3ZJcll2VzBvNGdFbEpFLUtxbWhsRmlwd2I2SDhSemh1WENkZG95b1NUcENVa3ZXTEVBVk9QZUFRc2RWaw?oc=5) – _Yahoo Finance_
+- **Meldungen 24 Std:** 96 (10 positiv, 11 negativ) – gemischt
+- **Kategorien:** Regulierung (10), schwerer Schaden (5)
+- **Wichtige Personen:** Donald Trump (10), Jensen Huang (Nvidia) (1)
+  - ⚪ [Form 4 SPDR® S&P 500® ETF Trust For: 13 December By Investing.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHBzb2EwS2lLTmliMEhaZE55LUJsaGt1cE5lOW1VUGcxR0pUalNPN2dDQ3hOcTQxc0ZkQURCaWlJTHBrOFZVSkFNS1ZBVEI5bTNmNDlrRTFsTU43ZWRHZFhXeXBZbXc1cDkzYVVPUkR6M0JYek1EZkg1QmRNa0N4OXBzYzhLQTZyLUZfcnh3bEd3bll2WjUxVTh1S25CZVRaUjNlNGU0Yk0?oc=5) – _Investing.com Canada_
+  - ⚪ [Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUHl4MW5zalBzbzhvcmxISi16TkJkWW1iVzhHek1JYXdla2hvSUx1aUxtTkxnc3RmSFlHNTJXdnNYQ25OdjNhQzhYemF2LVFfdnNVQkdyc3lxY19JdmlNNFg4eXRONUlwUFpkRk1YU2M4dlFiUWVOTGJJUzBpLVVjNVE4T3VVNEs2ZVU2QzhjbHRGUmZweFdzRDNMTFpfNHdFUW00anJzQ3pyYWJtWHY2SnZhV3NHN1lyNUZqUW9tVFg1djBxeXRtY0cyMmR2dzZudmUtQUNnWWhJLVA0?oc=5) – _Stocktwits_
+  - 🟢 [S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNemJucGNNUGZGZFpzQnlkcDBQX3F5ZVA3VTJQbm0wZldGdGNuXzJUZWdHS2k1anJpNzlZMTFWYWxHZ0tKRDVxVk9fT0VXRlZIcy1jTGpzQ0ctOVJNOTMydGg0SXBMd2Q5dmlmajRFYklfQkpTWjJrWUt4cVFNRk5mOC0tYW1aZWlSbWxUMXFna1A3MEdZSGxWN1hhZ285c2JFQXdya2M4ZllNREotel93TjF4ZENMb242THhwY2FaM0dyWmlOOHJsc3dGSVUxclVIYm1IVGRqbGE0akxG?oc=5) – _FOREX.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

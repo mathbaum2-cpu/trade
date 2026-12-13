@@ -2,85 +2,86 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-12T18:01:36+00:00",
-  "price": 44417.0,
+  "timestamp": "2026-12-13T07:32:54+00:00",
+  "price": 44963.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.417,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,19 % und über 7 Tage gestiegen um 11,51 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,74 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +3,19 %)",
+  "summary": "Bitcoin steht bei 44.963,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,38 % und über 7 Tage gestiegen um 10,21 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 222 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,38 %)",
   "changes_pct": {
-    "15 Min": 1.1385112826468111,
-    "1 Std": 1.1385112826468111,
-    "24 Std": 3.1921566805287735,
-    "7 Tage": 11.51364515076197
+    "15 Min": 1.2292590674741652,
+    "1 Std": 1.2292590674741652,
+    "24 Std": 2.381765603297129,
+    "7 Tage": 10.211535161899159
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 18061539269,
-    "market_cap": 894033010467,
+    "volume_24h": 15617201948,
+    "market_cap": 904861161327,
     "market_cap_rank": 1,
-    "high_24h": 44721,
-    "low_24h": 43065,
-    "change_1h_pct": -0.1155,
-    "change_24h_pct": 1.85914,
-    "change_7d_pct": 10.6304,
-    "change_30d_pct": -33.1908,
+    "high_24h": 45084,
+    "low_24h": 43945,
+    "change_1h_pct": -0.1411,
+    "change_24h_pct": 2.14827,
+    "change_7d_pct": 10.0944,
+    "change_30d_pct": -28.9563,
     "ath": 107662,
-    "ath_change_pct": -58.74433
+    "ath_change_pct": -58.23637
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 199,
+    "anzahl": 222,
     "positiv": 16,
-    "negativ": 39,
-    "neutral": 144,
+    "negativ": 44,
+    "neutral": 162,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 24,
-      "schwerer Schaden": 10
+      "Regulierung": 27,
+      "schwerer Schaden": 6,
+      "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 12,
-      "Brian Armstrong (Coinbase)": 8,
-      "Elon Musk": 6,
-      "Michael Saylor (Strategy)": 2
+      "Donald Trump": 23,
+      "Brian Armstrong (Coinbase)": 7,
+      "Michael Saylor (Strategy)": 6,
+      "Elon Musk": 3
     },
     "schlagzeilen": [
       {
-        "titel": "Coinbase plans post-quantum upgrade for Bitcoin cold wallets by January 19",
-        "quelle": "Crypto Briefing",
+        "titel": "Bitcoin Mining Profitability Hits Record Low as Difficulty Drops 7.18%",
+        "quelle": "bloomingbit",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzhzckRrYkJmMmpzZnVhTGhYQWpmWnNMUklrc25uQVpkVjVjaEZ0QzhwTERQSHpYYmV6SUtCQm1JbTFMajd0Skp4c1piZXZPSnZndlhaNTFDdGxyeEJwdVpINUxpeGpjWDRTU1lRU1NNZV9iRDI5YkFjQkh2bEdZaTFIMEhIeHBJTzhNQWp4b0xWQ09adjZGNl81V0V5bDFwYjl5Ug?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0MUZJcWZnT2FVekFnb2I3ZC1OLXlRdzU1OU12VE9CVHQ3ZFZuS19zMHdhUlh1NTQtNEVLMVdCUGljVmxHeXgwLUlfNVlwU1AzTUZoYw?oc=5"
       },
       {
-        "titel": "Is Your Bitcoin Still Safe on Ledger? How to Know if Your Wallet Is at Risk",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENKek1yeTdYZUZBS2Rac3ZyQjkyY2NucUdtMXlnM1c5cmpLN1paZVhXeGtDV2xaZ0Z6UWVCQXgzLWEtamdLdzNmRXAxRjJ3ZTJDWUx2UkdYQUtNeXlSd18xUmMwY1R5OTktTXA4VDd5cU1WdUp1MDZqcTJWSllPMzUzZ1dyZDI2azhYR01ZdVM5OHJxQlYwaU9waG5hVW9ldHllRTZHcERQb2lUV01POXBwUEZRT3l2OGlYenp5M0tGblBqemVVWEZtMW1KZw?oc=5"
-      },
-      {
-        "titel": "Quantum Fears Hit Bitcoin Amid Fed Rate Pressure",
-        "quelle": "Briefs Finance",
+        "titel": "After Six Weeks of Outflows, Bitcoin ETFs Make Their Return to Green",
+        "quelle": "Cointribune",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFpkNHFRNWR6bGREM1Q5cTFlbUhRSXdSZFNZMkp6LTdsSzlvM1BOZGRPUHNvclU3QXhBajZNLVExeGpITDd0blRrcy16elFuQ0NpS2ZWb2JsT0V0TnJZMVhJcEdlR0g2RGhBcy1Ybkhqd2tTNWZMTUxqbWhZMmNpX2pVcGIwbU9kVzVnOUFfcFB0dw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTEzWUZyQnpGNkJEU0FhZnZORm9GRF8wckJZTm9GLVl2UXlMNmZiemtYN0RfSjhmYVNIR1VtSEFWakRuX0dOQmZrM0FJZTVTZVVKUExVZ3hTV21qWjVHT0szRDJxSnhuczBMTTNiVDdjZEpPXzkyaTlJX2RNZW5NdGdnclNoRTFBcjVKaGh5QUQ1NmJlckVTb3JJaW5lSVdm?oc=5"
       },
       {
-        "titel": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-        "quelle": "CoinDesk",
+        "titel": "\"Bitcoin ist letztendlich Rattengift\"",
+        "quelle": "BTC-ECHO",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZ1FZaWZaRjh6aUtVeHg1RVpRNUZzR3pVNDI0OS1zTVd4X05UcUhyRVpuVk9qdUZtUXMyR1daemtaMkhaR2k0Zjlfa0xrd2N4ekV6eS1VSmR2ZGU4WjZVT2ZLY3dmc0lqOVg3X05nN3diV1RzVDJhRzYyVEI?oc=5"
       },
       {
-        "titel": "Elon Musk Sounds Alarm on Looming Debt Crisis That Could Trigger a Bitcoin Boom",
-        "quelle": "Yahoo Finance",
+        "titel": "Bitcoin's slide into $40,000 range fuels Korean appetite for leveraged bets",
+        "quelle": "The Korea Times",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbDlsZDJZbC1QdDRWNzZ0NS1VanVLVmt2VzlJcDZXQ2N5TlZCUUJ6bFNlcFh1XzNjTG1VYktnbGNwc2NxLXJVWDNaVE9KNV8zQWRaWlRmcmx0U2VxNFRNSGxVZVRpRUpob0lrRVVhOGwyX21CS0Y0TDdPUzNBSEhSSVFCb2N1T3F4VGRKRk50VHdOX28zZ054Yll3RQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkVBT2g5WWtwLWwyRVQ4UGdGV2V5SWN6NGJ6MlB4UzBzVjZRRktkUjB4QU5IRVVzc0d1RkViVVVhZFpoWnVJbmRhcXlmQUh5OTNuS3lTYmJqTnREVm1kTGhDUlhfelJuNjRhWWYteU9xeTAtSVk5bmk5MGZKalNGZFRwNmJnNUpnMlRoeU5TM01zdVNiMERlQ0xUTjJpQlVGYmdDR09DRTdxM0Ruak9teFNqSmo3ZjdxWXVZeVlPdzV6TkhjNXZldUk4VW8zUdIB0wFBVV95cUxNMkZXOTlyUUdDZUJCRHVYcnE3aUx3bW9Qa1dJX0hEaE1nWWxRWl9lNVZsN2pmelBQcnFudzlIZ3hoRzFtd2VoV25tR2JuVTFZN0tyaUVfYkxxVnd1VWhVTUpUZlJuekFwd0NYRU04Y0Q0Vk5ZY250ckVPV2ZxTzlKTVRnbzFXakl2blVjeDZTYW1COUIxZlhnTjRER3NaMThpenNfYmFBdDhoTEd5LXI0R3hRQU85MlV0T0k2ek9raUJnRUUtMGVncWVCTHJHVllva2Y4?oc=5"
+      },
+      {
+        "titel": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+        "quelle": "Investing.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTI3c2dZT3h0WEc4aDZjdDVkWU1iM0lmUzZpREdSMTFtQXFaaE9OUnZqbEI0V2tvWmVKSmxWaHhGbDV0RlVkMm1EdUxTMmV4THRtSDFneGFZRFU1LWgzRUt0S2RELTB0WjZWQWNhS1ZrZlpWMURlcU9vSFh0NU9teXJMd3RJVXFYY3ZvTFo1eHhfeG1uTVV4ZmJmcnc1eE1hc25XRnpwbElfZFBqYUtKS1l3TTlNbzIwNjBZVkJMLUJtay0tZTV6dVlYbmhidw?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 7,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 9
+    "vor_einer_woche": 8
   }
 }
