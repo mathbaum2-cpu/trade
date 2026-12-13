@@ -2,80 +2,78 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-13T07:32:54+00:00",
-  "price": 44963.0,
+  "timestamp": "2026-12-13T23:08:09+00:00",
+  "price": 44392.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.963,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,38 % und über 7 Tage gestiegen um 10,21 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 222 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,38 %)",
+  "summary": "Bitcoin steht bei 44.392,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,06 % und über 7 Tage gestiegen um 2,95 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,77 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 166 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,06 %)",
   "changes_pct": {
-    "15 Min": 1.2292590674741652,
-    "1 Std": 1.2292590674741652,
-    "24 Std": 2.381765603297129,
-    "7 Tage": 10.211535161899159
+    "15 Min": -1.2699330560683229,
+    "1 Std": -1.2699330560683229,
+    "24 Std": -0.056284755836729185,
+    "7 Tage": 2.9546824991882743
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 15617201948,
-    "market_cap": 904861161327,
+    "volume_24h": 16080675485,
+    "market_cap": 893357190997,
     "market_cap_rank": 1,
-    "high_24h": 45084,
-    "low_24h": 43945,
-    "change_1h_pct": -0.1411,
-    "change_24h_pct": 2.14827,
-    "change_7d_pct": 10.0944,
-    "change_30d_pct": -28.9563,
+    "high_24h": 45101,
+    "low_24h": 44003,
+    "change_1h_pct": -0.0968,
+    "change_24h_pct": -0.01832,
+    "change_7d_pct": 2.8404,
+    "change_30d_pct": -30.0268,
     "ath": 107662,
-    "ath_change_pct": -58.23637
+    "ath_change_pct": -58.76733
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 222,
-    "positiv": 16,
-    "negativ": 44,
-    "neutral": 162,
+    "anzahl": 166,
+    "positiv": 10,
+    "negativ": 36,
+    "neutral": 120,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 27,
-      "schwerer Schaden": 6,
-      "Social Media": 1
+      "Regulierung": 19,
+      "schwerer Schaden": 7
     },
     "personen": {
-      "Donald Trump": 23,
-      "Brian Armstrong (Coinbase)": 7,
-      "Michael Saylor (Strategy)": 6,
+      "Donald Trump": 26,
+      "Michael Saylor (Strategy)": 14,
       "Elon Musk": 3
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Mining Profitability Hits Record Low as Difficulty Drops 7.18%",
-        "quelle": "bloomingbit",
+        "titel": "Large Bitcoin Transfer of 3,900 BTC Sparks Market Curiosity",
+        "quelle": "Coinfomania",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0MUZJcWZnT2FVekFnb2I3ZC1OLXlRdzU1OU12VE9CVHQ3ZFZuS19zMHdhUlh1NTQtNEVLMVdCUGljVmxHeXgwLUlfNVlwU1AzTUZoYw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYml0LTdNYkt0a3dBSHRpZGUwNUVNMm1UekFxN2JESThaNi1oVHl3d29ZU2tQekxZcHY5Q0ZXMUNNdUNVVUVkMkN4NW90WEtVci1QUkZKU0xSaEp5NVVyQmtSNDBMUjk0eWh3ejRfTXJ4MjJwOGltQlNWWk54MTdoQnV0enNLWmQ4b3Y0?oc=5"
       },
       {
-        "titel": "After Six Weeks of Outflows, Bitcoin ETFs Make Their Return to Green",
-        "quelle": "Cointribune",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTEzWUZyQnpGNkJEU0FhZnZORm9GRF8wckJZTm9GLVl2UXlMNmZiemtYN0RfSjhmYVNIR1VtSEFWakRuX0dOQmZrM0FJZTVTZVVKUExVZ3hTV21qWjVHT0szRDJxSnhuczBMTTNiVDdjZEpPXzkyaTlJX2RNZW5NdGdnclNoRTFBcjVKaGh5QUQ1NmJlckVTb3JJaW5lSVdm?oc=5"
+        "titel": "Even With Bitcoin Down 74%, Strategy Says It Can Weather the Storm on Reserves; $2.02 Billion for Preferred Stock Buybacks",
+        "quelle": "BigGo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNlk4akZsMGRVSEJrVjhXN0tYT3hTdmJGVm9FZnFLNF9TTnRQUnM2MlZwQ3dfaWdUSVZXSDZseG5BR18xREtNaXN6SUJZb1ZCNGxkdG5VMW10NFFuRzNGRW96ck5VUUdxWEU2ck9SbUM4Z3pvSmc?oc=5"
       },
       {
-        "titel": "\"Bitcoin ist letztendlich Rattengift\"",
-        "quelle": "BTC-ECHO",
+        "titel": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZ1FZaWZaRjh6aUtVeHg1RVpRNUZzR3pVNDI0OS1zTVd4X05UcUhyRVpuVk9qdUZtUXMyR1daemtaMkhaR2k0Zjlfa0xrd2N4ekV6eS1VSmR2ZGU4WjZVT2ZLY3dmc0lqOVg3X05nN3diV1RzVDJhRzYyVEI?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9WZ1hYcUNId0VFTTZSMUhCVFpMY1hkWGktZkNPOXVZVUt1aXFBWnpLdUVuYXBKMkthMUtIQm5rMVE4QS1mVzk4a0RuQzA5VXpZQUFoeWtHcXRjYWpZVkc2dDVQM3VxdGUtVklyclJUOEY4LUplOG9JbHV2ejVlSndPTjJ0Sy1LbUIwWDJwU0RCcTh6cFU4ZnlCVnVfYXhmT2o5dVpobFdodVVodmZGUm5NU2ZUUzJXUHYzTHhNMjN3dmRzZ1NZUHVB?oc=5"
       },
       {
-        "titel": "Bitcoin's slide into $40,000 range fuels Korean appetite for leveraged bets",
-        "quelle": "The Korea Times",
+        "titel": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion",
+        "quelle": "BigGo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkVBT2g5WWtwLWwyRVQ4UGdGV2V5SWN6NGJ6MlB4UzBzVjZRRktkUjB4QU5IRVVzc0d1RkViVVVhZFpoWnVJbmRhcXlmQUh5OTNuS3lTYmJqTnREVm1kTGhDUlhfelJuNjRhWWYteU9xeTAtSVk5bmk5MGZKalNGZFRwNmJnNUpnMlRoeU5TM01zdVNiMERlQ0xUTjJpQlVGYmdDR09DRTdxM0Ruak9teFNqSmo3ZjdxWXVZeVlPdzV6TkhjNXZldUk4VW8zUdIB0wFBVV95cUxNMkZXOTlyUUdDZUJCRHVYcnE3aUx3bW9Qa1dJX0hEaE1nWWxRWl9lNVZsN2pmelBQcnFudzlIZ3hoRzFtd2VoV25tR2JuVTFZN0tyaUVfYkxxVnd1VWhVTUpUZlJuekFwd0NYRU04Y0Q0Vk5ZY250ckVPV2ZxTzlKTVRnbzFXakl2blVjeDZTYW1COUIxZlhnTjRER3NaMThpenNfYmFBdDhoTEd5LXI0R3hRQU85MlV0T0k2ek9raUJnRUUtMGVncWVCTHJHVllva2Y4?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMnR3OFlyWjV0ZVFibmI0NU9oVzNyTFpwOXRianViMVJDVk03eHRETFpIbU5VN2JVYlBPVlZPQjVYMWRwR1VRYTlBNVZpQnIwYS15ZHI1SWhYdHk2M0FPYVpic3R2bjlkYjA4NDd3YXpvc2VEY0E?oc=5"
       },
       {
-        "titel": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
-        "quelle": "Investing.com",
+        "titel": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTI3c2dZT3h0WEc4aDZjdDVkWU1iM0lmUzZpREdSMTFtQXFaaE9OUnZqbEI0V2tvWmVKSmxWaHhGbDV0RlVkMm1EdUxTMmV4THRtSDFneGFZRFU1LWgzRUt0S2RELTB0WjZWQWNhS1ZrZlpWMURlcU9vSFh0NU9teXJMd3RJVXFYY3ZvTFo1eHhfeG1uTVV4ZmJmcnc1eE1hc25XRnpwbElfZFBqYUtKS1l3TTlNbzIwNjBZVkJMLUJtay0tZTV6dVlYbmhidw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTBsXzNlSGJLellVcWhZXzlFMURlalZrcFB2dlRVdk1JbVdESFNZaXBhXzlTM01veGVFWkJrN2t1bldXb0F0aXVPRXQzbmtpT3QxdUNuUFNnSWVoRXg3aWpXMDUtWnZfUjF3V0t5c3ltQVphN2VPN2s4VWp4YjZMNmJUVGU2MlUtV3Z1Umlhdm83a3lLVkF0Q0VCdGVTeXBKT2s5a1F2VFJhYXNjVEdFSThZaXFoUnFOUnVtMHoxRVF6MVlzdzdoWnNzRVRMSDRqVzUteGxDY0pKaTVMV2FqbFE3U0VCMVQzSXR4UWp3?oc=5"
       }
     ]
   },

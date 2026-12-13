@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-13T07:32:54+00:00",
+  "timestamp": "2026-12-13T23:08:09+00:00",
   "price": 7066.17,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 96 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 94 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 96,
-    "positiv": 10,
-    "negativ": 11,
-    "neutral": 75,
-    "tendenz": "gemischt",
+    "anzahl": 94,
+    "positiv": 6,
+    "negativ": 15,
+    "neutral": 73,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 10,
-      "schwerer Schaden": 5
+      "Regulierung": 7,
+      "schwerer Schaden": 1
     },
     "personen": {
-      "Donald Trump": 10,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 3,
+      "Jerome Powell (Fed)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Form 4 SPDR® S&P 500® ETF Trust For: 13 December By Investing.com",
-        "quelle": "Investing.com Canada",
+        "titel": "Stock Market vs. the Economy: Why They’re So Disconnected, According to Mark Zandi",
+        "quelle": "HerMoney",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHBzb2EwS2lLTmliMEhaZE55LUJsaGt1cE5lOW1VUGcxR0pUalNPN2dDQ3hOcTQxc0ZkQURCaWlJTHBrOFZVSkFNS1ZBVEI5bTNmNDlrRTFsTU43ZWRHZFhXeXBZbXc1cDkzYVVPUkR6M0JYek1EZkg1QmRNa0N4OXBzYzhLQTZyLUZfcnh3bEd3bll2WjUxVTh1S25CZVRaUjNlNGU0Yk0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0VJeEdrbWRGZGl4WnVoRlU3UTRDbkhJSkVSVWJzeTBxazkzQnRzbWNjQlJWRFRYb25QYzNHZHpHeFZkNW1ZNGFTenczWi1nWWtnWnIxbkxXN1JKbC03UkpGSjRVR2p5dlF2MHNQR0VoelRySkgtaHBSREhJeEh0TGdzWm1KNHJmV1pQa2ZqU2pkWDZWcUlPdmswcUdFeWFXdU53YlNXUFkyRHc?oc=5"
       },
       {
-        "titel": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
-        "quelle": "Stocktwits",
+        "titel": "Fed's Hawkish Hike and AI Setbacks Push S&P 500 Toward Correction Territory; Oracle and Micron Earnings Loom as Key Test",
+        "quelle": "BigGo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUHl4MW5zalBzbzhvcmxISi16TkJkWW1iVzhHek1JYXdla2hvSUx1aUxtTkxnc3RmSFlHNTJXdnNYQ25OdjNhQzhYemF2LVFfdnNVQkdyc3lxY19JdmlNNFg4eXRONUlwUFpkRk1YU2M4dlFiUWVOTGJJUzBpLVVjNVE4T3VVNEs2ZVU2QzhjbHRGUmZweFdzRDNMTFpfNHdFUW00anJzQ3pyYWJtWHY2SnZhV3NHN1lyNUZqUW9tVFg1djBxeXRtY0cyMmR2dzZudmUtQUNnWWhJLVA0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yUEVWTXVpbV8zdy01MktRdnN5MU5lYlo5VmUxSE9sMGdocUprRmszR202U0xxU3BKeDZLMjRzSWFMZ0VCcndBNTNaXzR6OW9EM2o0UDBQY3Y2S0JFb2Y3eWk5LTUxNFdUWDh5OUMzb0RHMF9GZnc?oc=5"
       },
       {
-        "titel": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead",
-        "quelle": "FOREX.com",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNemJucGNNUGZGZFpzQnlkcDBQX3F5ZVA3VTJQbm0wZldGdGNuXzJUZWdHS2k1anJpNzlZMTFWYWxHZ0tKRDVxVk9fT0VXRlZIcy1jTGpzQ0ctOVJNOTMydGg0SXBMd2Q5dmlmajRFYklfQkpTWjJrWUt4cVFNRk5mOC0tYW1aZWlSbWxUMXFna1A3MEdZSGxWN1hhZ285c2JFQXdya2M4ZllNREotel93TjF4ZENMb242THhwY2FaM0dyWmlOOHJsc3dGSVUxclVIYm1IVGRqbGE0akxG?oc=5"
-      },
-      {
-        "titel": "Die Wall Street blickt mit Vorsicht auf die Goldpreise in der nächsten Woche.",
-        "quelle": "Vietnam.vn",
+        "titel": "Forget the magnificent seven. This is Wall Street’s new obsession",
+        "quelle": "AFR",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUakw0RTVZN3dzVmt5SlFSbHVJMHdMbEV4aFhKLWFqMWR3TkY4TF9nSVZ0YTFSQWVJOHRBM2oyNEtYdEs1OFFPcUZ3RnVwcFZBYVdRY3JvWlhtZ05CbDFSRUc2UzZTcUFmeU93ZVdtQkxpX0N0ekE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0NjYWFXaVMzZlZiZUFOYkc5N2RDT3pTYVhlelBOaXdZbllsMzJDUEgxQjkya29nYjhCcDByOGxJNTRPWnczUEdhbDh0MXh1TmlxUC03MWRyTDJUbENuSDNhQ2d6bHN4UTNZbWpTR3liSnhhMXZNRzM5RDNlQlViRVVUNC0zM1l1djBvSlgxeU82VnlVbXlRa0hSeVJNbHBsNzNZZ0RpTzR1UzFnT2wwNGt3?oc=5"
       },
       {
-        "titel": "India’s $814 billion stock market rebound faces major tests in 2027",
-        "quelle": "Yahoo Finance",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzB1WXNoQ0NONVo5dVZWY1JadG5lbU5WZGM1OXAyc3gxRWFVcktUbTlIak96eEd4QnVrU015NDU0M21kbENtZ0hWMmRHbGlKT1hQQ2NTZ2Z4aGhGRTlESW93a2xXVEk3RElBVG5RcXM0Z3NFTjhGS3FENk0zSjhoZ19KcDFUOXhJNUZVck52T09QTS0wb2dDSlViTQ?oc=5"
+        "titel": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore",
+        "quelle": "TIKR.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0gtaER2OTRQSjZsaTl5alQ3VTduZ0VXVG0tOHlzOGNEM0hnazdJT3UwTmVDTGwyaUdSYlVUVEVoeFU1U3gzN1RPY0k4TWxmbV9acnBJM2dnMFZFRU1wdl9leWFCVjFVN0U5R0tDSE9vZXAyUTBvU1o4aEZCOFVxS21JOVVLWWNKS01Ed0UzY3o1OVlsQUVsNGJSOFVOczd3VklSSlV5cjJxNVJfcElmYTA2SWE1c1k5SmlZalJ4R1BKbjA?oc=5"
+      },
+      {
+        "titel": "What Can Save The S&P 500? The Answer May Surprise You (Technical Analysis) (SP500)",
+        "quelle": "Seeking Alpha",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVp0Q0ZPOFg2Q1pZQjgtNEFXcXV1UWZkcWoxSFpkUUo5OEVMR29WeVNIWmtCMUpYVG53WnZodGtjbEtZaEM3cndIR2xicTlzZkRlR2NqRmlBaFpLWWFlWmdWVklENTEzWXZFaGNyUUdacEV3VUkyLUZRcnZqSUJwTzhjZ2ZLSVlGMWNlOWloV2RJeEpmTXY4aW1xZ1g1d29VYzlvNTlUTTZWU1p6a0h6eV9FejhBcjQ?oc=5"
       }
     ]
   },

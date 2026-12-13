@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **13.12.2026 08:32 Uhr** (deutsche Zeit)
+Stand: **14.12.2026 00:08 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 96 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 94 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.066,17 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 96 (10 positiv, 11 negativ) – gemischt
-- **Kategorien:** Regulierung (10), schwerer Schaden (5)
-- **Wichtige Personen:** Donald Trump (10), Jensen Huang (Nvidia) (1)
-  - ⚪ [Form 4 SPDR® S&P 500® ETF Trust For: 13 December By Investing.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHBzb2EwS2lLTmliMEhaZE55LUJsaGt1cE5lOW1VUGcxR0pUalNPN2dDQ3hOcTQxc0ZkQURCaWlJTHBrOFZVSkFNS1ZBVEI5bTNmNDlrRTFsTU43ZWRHZFhXeXBZbXc1cDkzYVVPUkR6M0JYek1EZkg1QmRNa0N4OXBzYzhLQTZyLUZfcnh3bEd3bll2WjUxVTh1S25CZVRaUjNlNGU0Yk0?oc=5) – _Investing.com Canada_
-  - ⚪ [Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUHl4MW5zalBzbzhvcmxISi16TkJkWW1iVzhHek1JYXdla2hvSUx1aUxtTkxnc3RmSFlHNTJXdnNYQ25OdjNhQzhYemF2LVFfdnNVQkdyc3lxY19JdmlNNFg4eXRONUlwUFpkRk1YU2M4dlFiUWVOTGJJUzBpLVVjNVE4T3VVNEs2ZVU2QzhjbHRGUmZweFdzRDNMTFpfNHdFUW00anJzQ3pyYWJtWHY2SnZhV3NHN1lyNUZqUW9tVFg1djBxeXRtY0cyMmR2dzZudmUtQUNnWWhJLVA0?oc=5) – _Stocktwits_
-  - 🟢 [S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNemJucGNNUGZGZFpzQnlkcDBQX3F5ZVA3VTJQbm0wZldGdGNuXzJUZWdHS2k1anJpNzlZMTFWYWxHZ0tKRDVxVk9fT0VXRlZIcy1jTGpzQ0ctOVJNOTMydGg0SXBMd2Q5dmlmajRFYklfQkpTWjJrWUt4cVFNRk5mOC0tYW1aZWlSbWxUMXFna1A3MEdZSGxWN1hhZ285c2JFQXdya2M4ZllNREotel93TjF4ZENMb242THhwY2FaM0dyWmlOOHJsc3dGSVUxclVIYm1IVGRqbGE0akxG?oc=5) – _FOREX.com_
+- **Meldungen 24 Std:** 94 (6 positiv, 15 negativ) – eher negativ
+- **Kategorien:** Regulierung (7), schwerer Schaden (1)
+- **Wichtige Personen:** Donald Trump (3), Jerome Powell (Fed) (1)
+  - ⚪ [Stock Market vs. the Economy: Why They’re So Disconnected, According to Mark Zandi](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0VJeEdrbWRGZGl4WnVoRlU3UTRDbkhJSkVSVWJzeTBxazkzQnRzbWNjQlJWRFRYb25QYzNHZHpHeFZkNW1ZNGFTenczWi1nWWtnWnIxbkxXN1JKbC03UkpGSjRVR2p5dlF2MHNQR0VoelRySkgtaHBSREhJeEh0TGdzWm1KNHJmV1pQa2ZqU2pkWDZWcUlPdmswcUdFeWFXdU53YlNXUFkyRHc?oc=5) – _HerMoney_
+  - ⚪ [Fed's Hawkish Hike and AI Setbacks Push S&P 500 Toward Correction Territory; Oracle and Micron Earnings Loom as Key Test](https://news.google.com/rss/articles/CBMidkFVX3lxTE8yUEVWTXVpbV8zdy01MktRdnN5MU5lYlo5VmUxSE9sMGdocUprRmszR202U0xxU3BKeDZLMjRzSWFMZ0VCcndBNTNaXzR6OW9EM2o0UDBQY3Y2S0JFb2Y3eWk5LTUxNFdUWDh5OUMzb0RHMF9GZnc?oc=5) – _BigGo Finance_
+  - ⚪ [Forget the magnificent seven. This is Wall Street’s new obsession](https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0NjYWFXaVMzZlZiZUFOYkc5N2RDT3pTYVhlelBOaXdZbllsMzJDUEgxQjkya29nYjhCcDByOGxJNTRPWnczUEdhbDh0MXh1TmlxUC03MWRyTDJUbENuSDNhQ2d6bHN4UTNZbWpTR3liSnhhMXZNRzM5RDNlQlViRVVUNC0zM1l1djBvSlgxeU82VnlVbXlRa0hSeVJNbHBsNzNZZ0RpTzR1UzFnT2wwNGt3?oc=5) – _AFR_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
