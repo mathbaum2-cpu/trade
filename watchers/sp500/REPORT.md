@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **14.12.2026 00:08 Uhr** (deutsche Zeit)
+Stand: **14.12.2026 11:44 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 94 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 137 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.066,17 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 94 (6 positiv, 15 negativ) – eher negativ
-- **Kategorien:** Regulierung (7), schwerer Schaden (1)
-- **Wichtige Personen:** Donald Trump (3), Jerome Powell (Fed) (1)
-  - ⚪ [Stock Market vs. the Economy: Why They’re So Disconnected, According to Mark Zandi](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0VJeEdrbWRGZGl4WnVoRlU3UTRDbkhJSkVSVWJzeTBxazkzQnRzbWNjQlJWRFRYb25QYzNHZHpHeFZkNW1ZNGFTenczWi1nWWtnWnIxbkxXN1JKbC03UkpGSjRVR2p5dlF2MHNQR0VoelRySkgtaHBSREhJeEh0TGdzWm1KNHJmV1pQa2ZqU2pkWDZWcUlPdmswcUdFeWFXdU53YlNXUFkyRHc?oc=5) – _HerMoney_
-  - ⚪ [Fed's Hawkish Hike and AI Setbacks Push S&P 500 Toward Correction Territory; Oracle and Micron Earnings Loom as Key Test](https://news.google.com/rss/articles/CBMidkFVX3lxTE8yUEVWTXVpbV8zdy01MktRdnN5MU5lYlo5VmUxSE9sMGdocUprRmszR202U0xxU3BKeDZLMjRzSWFMZ0VCcndBNTNaXzR6OW9EM2o0UDBQY3Y2S0JFb2Y3eWk5LTUxNFdUWDh5OUMzb0RHMF9GZnc?oc=5) – _BigGo Finance_
-  - ⚪ [Forget the magnificent seven. This is Wall Street’s new obsession](https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0NjYWFXaVMzZlZiZUFOYkc5N2RDT3pTYVhlelBOaXdZbllsMzJDUEgxQjkya29nYjhCcDByOGxJNTRPWnczUEdhbDh0MXh1TmlxUC03MWRyTDJUbENuSDNhQ2d6bHN4UTNZbWpTR3liSnhhMXZNRzM5RDNlQlViRVVUNC0zM1l1djBvSlgxeU82VnlVbXlRa0hSeVJNbHBsNzNZZ0RpTzR1UzFnT2wwNGt3?oc=5) – _AFR_
+- **Meldungen 24 Std:** 137 (18 positiv, 22 negativ) – gemischt
+- **Kategorien:** Regulierung (10), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (6), Elon Musk (1), Jerome Powell (Fed) (1)
+  - 🔴 [A rare Wall Street bear predicts negative stock returns in 2027. Here's his advice on how to invest.](https://news.google.com/rss/articles/CBMilAFBVV95cUxONGMtb3JFWm52aXk5T29NSmh1TnJrRXNhY3hCS056SzBtLUxncERYQzhJV0pwcVdmUWhFWEQzMWVWMDJsUEFRYURoT3VvaTdnY0R6djE0X0ZSeHRYQ0dKMWZ5WmVqMTZnb255eXhqNVFvbWR5MXNkLXJnVmFrc3Y1cW1VRzRrT0RpZnc1aEtUaDFrNHNa?oc=5) – _Business Insider_
+  - 🔴 [How Gen Z and Millennials Can Win From a Stock Market Selloff](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHVFMGlVTVI1NE83VnhpaExoRmhBeWhsNkZZdElaWXFrcE1ZTW04Q1FLMlB2NEdkQzdaZllTeER5d1VXSm44X20tYVlGRUdOS1U0ZjYzSDlXUHEtUHVBQWdCWkthTFNOZ3JWNnlKUGwxVW5fMFphZzNScnpURFpqa2Fsc01XT3dXVEE?oc=5) – _Barron's_
+  - ⚪ [Is Edison International Stock Outperforming the S&P 500?](https://news.google.com/rss/articles/CBMioAFBVV95cUxOZXRSQWJuMzlsT2pUS1lBaEU3bThKbVlnYm52VGpzVjN1OFJXWEJmWTFybmxTQno3UUJmZEtWLXZhTGdMTmVMNTJmMGFrSnd5QVNBSmRQODBvaEhhbm1EanAxMGVDb2pfeG95OU5DS1FYanJKWFc4aE5XTDJ6aHVQSFhOVkZId0tlckFhdlNfTGlNTlUzNkV1Y0R4SWdSZnhl?oc=5) – _Barchart.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

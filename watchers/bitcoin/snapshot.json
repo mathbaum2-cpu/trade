@@ -2,84 +2,87 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-13T23:08:09+00:00",
-  "price": 44392.0,
+  "timestamp": "2026-12-14T10:44:32+00:00",
+  "price": 43593.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.392,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,06 % und über 7 Tage gestiegen um 2,95 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 58,77 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 166 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,06 %)",
+  "summary": "Bitcoin steht bei 43.593,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,05 % und über 7 Tage gestiegen um 0,35 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,51 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 15 Min um 1,80 % gefallen (Grenze: 1,5 %).",
+  "trend": "📉 abwärts (24 Std: -3,05 %)",
   "changes_pct": {
-    "15 Min": -1.2699330560683229,
-    "1 Std": -1.2699330560683229,
-    "24 Std": -0.056284755836729185,
-    "7 Tage": 2.9546824991882743
+    "15 Min": -1.7998738511443502,
+    "1 Std": -1.7998738511443502,
+    "24 Std": -3.046949714209461,
+    "7 Tage": 0.3452800220979214
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 16080675485,
-    "market_cap": 893357190997,
+    "volume_24h": 17461724451,
+    "market_cap": 877287189326,
     "market_cap_rank": 1,
-    "high_24h": 45101,
-    "low_24h": 44003,
-    "change_1h_pct": -0.0968,
-    "change_24h_pct": -0.01832,
-    "change_7d_pct": 2.8404,
-    "change_30d_pct": -30.0268,
+    "high_24h": 44699,
+    "low_24h": 43467,
+    "change_1h_pct": -0.4868,
+    "change_24h_pct": -1.34315,
+    "change_7d_pct": -3.6209,
+    "change_30d_pct": -30.0817,
     "ath": 107662,
-    "ath_change_pct": -58.76733
+    "ath_change_pct": -59.50904
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 1,80 % gefallen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 166,
-    "positiv": 10,
-    "negativ": 36,
-    "neutral": 120,
+    "anzahl": 186,
+    "positiv": 17,
+    "negativ": 41,
+    "neutral": 128,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 19,
-      "schwerer Schaden": 7
+      "Regulierung": 27,
+      "schwerer Schaden": 10
     },
     "personen": {
-      "Donald Trump": 26,
-      "Michael Saylor (Strategy)": 14,
-      "Elon Musk": 3
+      "Donald Trump": 18,
+      "Michael Saylor (Strategy)": 11,
+      "Elon Musk": 3,
+      "Brian Armstrong (Coinbase)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Large Bitcoin Transfer of 3,900 BTC Sparks Market Curiosity",
-        "quelle": "Coinfomania",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYml0LTdNYkt0a3dBSHRpZGUwNUVNMm1UekFxN2JESThaNi1oVHl3d29ZU2tQekxZcHY5Q0ZXMUNNdUNVVUVkMkN4NW90WEtVci1QUkZKU0xSaEp5NVVyQmtSNDBMUjk0eWh3ejRfTXJ4MjJwOGltQlNWWk54MTdoQnV0enNLWmQ4b3Y0?oc=5"
+        "titel": "Ecash Inventor David Chaum Drops a Quantum Shield for Bitcoin, No Fork Needed",
+        "quelle": "Bitcoin News",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkdyN01lUGhUR0YwU0VzdkhJZ2xSOHJFZm9KSWx6dUtTYno4N1R6YjZpNktKNkpVZUcyVkNrMHdXWjlIMERhbnhzaDdDNXhNbThZb0JSZmpKYlZyQWJTdTB2dnlsQjRnOWFqY01tMnRJQWphOTNTbG9TVHlnZUdpaG9mdS12VEFGUXYtZTRQZEdRRjNjc25xS1o4V0hSS00zQ29JNkV6YWotMGhiNEY1Yg?oc=5"
       },
       {
-        "titel": "Even With Bitcoin Down 74%, Strategy Says It Can Weather the Storm on Reserves; $2.02 Billion for Preferred Stock Buybacks",
-        "quelle": "BigGo Finance",
+        "titel": "Bitcoin Snaps 9-Week Losing Streak as ETFs Pull In $571M",
+        "quelle": "CCN.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNlk4akZsMGRVSEJrVjhXN0tYT3hTdmJGVm9FZnFLNF9TTnRQUnM2MlZwQ3dfaWdUSVZXSDZseG5BR18xREtNaXN6SUJZb1ZCNGxkdG5VMW10NFFuRzNGRW96ck5VUUdxWEU2ck9SbUM4Z3pvSmc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU0JZY2xabmFtTXFIUVBLVndVOF9aMEY4MVJZeXJoaF9CaTlReGIxbXBWUFpYM3hiLXB3REkzTUpVejhZQ1UtVU51YnZza2RsUldSeTJBc2JLcTdBS094Z3dRX3VDTjZCbmd3cW5VXzV5dElYVklKN2pUNzhZTy1lRE5Sc0VKUQ?oc=5"
       },
       {
-        "titel": "Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Remixpoint buys 4 Bitcoin for about $186,000, lifting holdings to roughly 1,645 BTC",
+        "quelle": "Cryptonews.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTE9WZ1hYcUNId0VFTTZSMUhCVFpMY1hkWGktZkNPOXVZVUt1aXFBWnpLdUVuYXBKMkthMUtIQm5rMVE4QS1mVzk4a0RuQzA5VXpZQUFoeWtHcXRjYWpZVkc2dDVQM3VxdGUtVklyclJUOEY4LUplOG9JbHV2ejVlSndPTjJ0Sy1LbUIwWDJwU0RCcTh6cFU4ZnlCVnVfYXhmT2o5dVpobFdodVVodmZGUm5NU2ZUUzJXUHYzTHhNMjN3dmRzZ1NZUHVB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QUVFuOGhrVkVtV3pVQ09OT0JrTlZKYWRlTmxTUnJyWG5YVl9qVHFQSjAxRHdWdmxYaDMyQzVQZklCRzdiRm1XZnhibWdyakduMDAzc1pCUnc?oc=5"
       },
       {
-        "titel": "Bitcoin Clings to $48,000 as ETF Buying Returns, Whales Unload $2 Billion",
-        "quelle": "BigGo Finance",
+        "titel": "BTC price range on Dec 14, 2026 at 6am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTMnR3OFlyWjV0ZVFibmI0NU9oVzNyTFpwOXRianViMVJDVk03eHRETFpIbU5VN2JVYlBPVlZPQjVYMWRwR1VRYTlBNVZpQnIwYS15ZHI1SWhYdHk2M0FPYVpic3R2bjlkYjA4NDd3YXpvc2VEY0E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcThtS2FJZ3NCeW5OVkRXQWgtVWhWY1EwMkduWG1DQVdxbDR0YlJlOExqZFFGNldpWVY1dGhSTkZ6UVNfakpxWEVZeml5clJGSWRpMHFGdjNJR3R4T0JpSUwzTWJQSklFNWpnVTg1RE8zWGY3bnluZ0drQVVQQkN3UFdCeFpwQjF3Z0ZMUzFQejlOdHJlS0dRY3FuUkNud0gzYW9UTDN1U3NxbXRfc1h3QnFJbHRhdw?oc=5"
       },
       {
-        "titel": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms",
-        "quelle": "The Motley Fool",
+        "titel": "Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside",
+        "quelle": "investingLive",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTBsXzNlSGJLellVcWhZXzlFMURlalZrcFB2dlRVdk1JbVdESFNZaXBhXzlTM01veGVFWkJrN2t1bldXb0F0aXVPRXQzbmtpT3QxdUNuUFNnSWVoRXg3aWpXMDUtWnZfUjF3V0t5c3ltQVphN2VPN2s4VWp4YjZMNmJUVGU2MlUtV3Z1Umlhdm83a3lLVkF0Q0VCdGVTeXBKT2s5a1F2VFJhYXNjVEdFSThZaXFoUnFOUnVtMHoxRVF6MVlzdzdoWnNzRVRMSDRqVzUteGxDY0pKaTVMV2FqbFE3U0VCMVQzSXR4UWp3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFduaDRnOExORHVyOU5qaktuTHVqWG5KaF9BSHV1UXQzSUQ4SEE4ZDBkeUx4OUdwYllNdmZYTDN4WXBNOE1zUlVhdjBYUlJnR05WNUNWZ0ltSW1Wd3dBeTFoVUU1VjQ3WE5HRXRvUTZnYWx5YzZhdENFR3J2V0xxSUpfekh4Yjh0bGc0RTdyRng3dkU4dWRPYzdlWmhyNTllN0pGM1lxdGpMQ1pkSVQwbU51LVkxb0E1ZXZVY1lFMjY2ZTdmS0Jv?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 7,
+    "wert": 6,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 8
+    "vor_einer_woche": 6
   }
 }

@@ -2,47 +2,56 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-13T23:08:09+00:00",
-  "price": 53.5,
+  "timestamp": "2026-12-14T10:44:32+00:00",
+  "price": 53.27,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,50 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,17 % und über 7 Tage gefallen um 6,45 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,27 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 17 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (7 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,17 %)",
+  "summary": "Solana steht bei 53,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,11 % und über 7 Tage gefallen um 6,26 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,35 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,11 %)",
   "changes_pct": {
-    "15 Min": -0.6868386857248885,
-    "1 Std": -0.6868386857248885,
-    "24 Std": -0.1679417801828763,
-    "7 Tage": -6.452176954012935
+    "15 Min": -0.42990654205606893,
+    "1 Std": -0.42990654205606893,
+    "24 Std": -1.1137924633376544,
+    "7 Tage": -6.264297026218538
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1578790178,
-    "market_cap": 31794900290,
+    "volume_24h": 1587848656,
+    "market_cap": 31664097925,
     "market_cap_rank": 7,
-    "high_24h": 54.2,
-    "low_24h": 52.9,
-    "change_1h_pct": -0.0489,
-    "change_24h_pct": 0.43093,
-    "change_7d_pct": -6.2625,
-    "change_30d_pct": -26.6369,
+    "high_24h": 54.1,
+    "low_24h": 52.87,
+    "change_1h_pct": -0.3276,
+    "change_24h_pct": -0.18215,
+    "change_7d_pct": -8.6811,
+    "change_30d_pct": -23.9223,
     "ath": 285.6,
-    "ath_change_pct": -81.26847
+    "ath_change_pct": -81.34727
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 17,
+    "anzahl": 11,
     "positiv": 0,
-    "negativ": 5,
-    "neutral": 12,
+    "negativ": 4,
+    "neutral": 7,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 5,
-      "schwerer Schaden": 1
+      "Regulierung": 4
     },
-    "personen": {
-      "Donald Trump": 1
-    },
+    "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Best Solana Crypto Presale 2026: The Whale Bought at 3 A.M. Orluna Was Already Watching.",
+        "quelle": "TechBullion",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHEtclBZRHZ1TTdCSVFfN2ZOT2tTMVlhT3VLYVMtam5zSXN4SGwtTnhwc0VYRThSeFR4eFk2eEZSbERDOERxWU5jZGRuQlUtNndtOTZnOHdHb1NrQXhDOXQtamJ1QmF5emUxclRzeGNPdlJLa21lNnNVcGRRZVhpNi1MZEJuYzdWNHhjZVJZLUdTZC04UlI3eHlkV2RWRE9GV2hzQWVUNzNleGMyTGU0?oc=5"
+      },
+      {
+        "titel": "Advent, Advent, das Portfolio brennt! Wall Street gibt auf – Bitcoin, Ethereum, Solana",
+        "quelle": "Investing.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZHItZzVjTzdITy1haEU4a1lTQUxNSjVPSUgyOTR4UFlmTy1nMkxJZnpzSnNOYWpxeGhVMkFHUlh3ejlJQVM1YmNpN0F2WllKcXpVZnpieU41eWdKbmgyVDJIejJhcFVlaVJIM0pxUkRZdWFqd2xJb0lnSm9GOE5lLWtDUkVoVVhCbWFaTWFMNVo4Y2wwa09wRHoyejBtU0QwNFVyOGd2aDYzdk9CT0pJZmZwY3BIc3FoZWFaeDlaQlJsZw?oc=5"
+      },
       {
         "titel": "Where Could XRP, Solana, Cardano and Stellar End 2026?",
         "quelle": "24/7 Wall St.",
@@ -60,24 +69,12 @@
         "quelle": "Bitcoin Foundation",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY2FZX0drVGlPaE9jZ3lSbzJOYXpZd3dwWTNqUGFPTXdYUWhXenBob1lPQjY1SllndXI3RG9GV1BENHQ1b2JyMnNrZEQzckVWUWpKbnhwTXpOTGJtalpUQmc0U2xsdmZCSEtlbXdHb0lxWjRkX2JfMk5GTmhPY1QzUTFNSEU0c3JyT3NYQlcwV1Ita0pHSDBBSUhwSFR4Z0E?oc=5"
-      },
-      {
-        "titel": "Do Banks Need to Own Solana to Trade Tokenized Assets on Its Network?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0VHa2s1YU1JYXNRNnpuQU1KeDIzSzAyazVjaFNBOUktX3NYVXlQSHpWRUFjLVNfN2pUb25pVkZMTzZDeVhJblJ2LS1XcWZYV2lBdS1sSDlFb2xzeDlZQWt1WFQ4aHAyNFVXV0FTTlpJNURtX090RU5CTkt3NHJSRHluWlBFMDl5VXVpU2NaUFg0cy1WMDl1b2xINGlWWmJKd2hqbUhEZV83NXhFc2hMSkNoNC0zb0xXUHh0a3k1MVRQTHpyTWc?oc=5"
-      },
-      {
-        "titel": "Forward Industries nimmt zinslose Collar-Kredite über 141,4 Mio. Dollar gegen 2,89 Mio. SOL auf",
-        "quelle": "Coinspeaker",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc1p6bEpjVlFrUUd0bzlMaU9EOWYzWlVabkY3QU9GaTJ1ZlNpb0pPMHJQM3hYVmZNajRCenlNMjlLemRweE94N2NRWnlNa1VpTkVxbkRCcUdYMk1pTDgyNTF6Wm5rRlRvZnBvVnc5dlY3R0x1X3FMLUFWWkhWdTJkcS00ay1tY04yenhubTBHaW1ZM2JYWkwyRkpmYlYtcE9KYlhSUldR0gGuAUFVX3lxTE11dzhOX0x4SENwSTc4OXlkSGJxRW1vNUV1QTBVdUE5WmxQbWlpU1Riek5RRjVLRjhzaXBxTzFOaW03cThkNzM3bHR5eDNCUXp4NjNoVGUyMFlESER1R09YdTJmWFpsTmtQOXJNQjBoQ0lhU2o2cmVyTW01Y1VRYzIweEhTR0lGcnNSV2JKR096ZlppY3ZEUXNUaTFwWVZyVEFhWVBNUXR6MFBINE5jdw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 7,
+    "wert": 6,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 8
+    "vor_einer_woche": 6
   }
 }
