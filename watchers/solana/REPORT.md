@@ -1,52 +1,53 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **14.12.2026 11:44 Uhr** (deutsche Zeit)
+Stand: **15.12.2026 09:06 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 53,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,11 % und über 7 Tage gefallen um 6,26 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 81,35 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 51,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,17 % und über 7 Tage gefallen um 5,87 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 82,05 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Solana ist in 15 Min um 3,75 % gefallen (Grenze: 2,5 %).
 
-## Aktueller Kurs: 53,27 €
+## Aktueller Kurs: 51,27 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -1,11 %)
-- **Letzte 24 Std:** Hoch 54,10 € · Tief 52,87 €
+- **Trend:** 📉 abwärts (24 Std: -4,17 %)
+- **Letzte 24 Std:** Hoch 54,09 € · Tief 51,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,43 % |
-| 1 Std | 🔴 ▼ -0,43 % |
-| 24 Std | 🔴 ▼ -1,11 % |
-| 7 Tage | 🔴 ▼ -6,26 % |
+| 15 Min | 🔴 ▼ -3,75 % |
+| 1 Std | 🔴 ▼ -3,75 % |
+| 24 Std | 🔴 ▼ -4,17 % |
+| 7 Tage | 🔴 ▼ -5,87 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,6 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-42,22 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 31,7 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,35 % davon entfernt
-- **30 Tage:** 🔴 ▼ -23,92 %
+- **Handelsvolumen 24 Std:** 2,5 Mrd. €
+- **Volumen ist** im üblichen Bereich (-0,04 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 30,5 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -82,05 % davon entfernt
+- **30 Tage:** 🔴 ▼ -21,82 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 6/100 – extreme Angst
-- **Meldungen 24 Std:** 11 (0 positiv, 4 negativ) – eher negativ
-- **Kategorien:** Regulierung (4)
-  - ⚪ [Best Solana Crypto Presale 2026: The Whale Bought at 3 A.M. Orluna Was Already Watching.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMHEtclBZRHZ1TTdCSVFfN2ZOT2tTMVlhT3VLYVMtam5zSXN4SGwtTnhwc0VYRThSeFR4eFk2eEZSbERDOERxWU5jZGRuQlUtNndtOTZnOHdHb1NrQXhDOXQtamJ1QmF5emUxclRzeGNPdlJLa21lNnNVcGRRZVhpNi1MZEJuYzdWNHhjZVJZLUdTZC04UlI3eHlkV2RWRE9GV2hzQWVUNzNleGMyTGU0?oc=5) – _TechBullion_
-  - ⚪ [Advent, Advent, das Portfolio brennt! Wall Street gibt auf – Bitcoin, Ethereum, Solana](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZHItZzVjTzdITy1haEU4a1lTQUxNSjVPSUgyOTR4UFlmTy1nMkxJZnpzSnNOYWpxeGhVMkFHUlh3ejlJQVM1YmNpN0F2WllKcXpVZnpieU41eWdKbmgyVDJIejJhcFVlaVJIM0pxUkRZdWFqd2xJb0lnSm9GOE5lLWtDUkVoVVhCbWFaTWFMNVo4Y2wwa09wRHoyejBtU0QwNFVyOGd2aDYzdk9CT0pJZmZwY3BIc3FoZWFaeDlaQlJsZw?oc=5) – _Investing.com_
-  - ⚪ [Where Could XRP, Solana, Cardano and Stellar End 2026?](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjd1M1Izbk11dkxTY0lnQXVzTHNIYkg5YUNXdXc3RXBkTksxbUhZU2FzbUkwdURvUlFLcHpLV0F3bnFyaWs3dDJTaE5PS2NmM19oOGo5N0owemY3MV81a1VjV0pBMkJ5UmNHSU5uMUZaMHdCbUJzRUZkLTB0R2JoX1hvVXNtT0dzVDhmdUM0S1d6T2RnbWFYT1VCTTN2Wk5SdFJpU2FZWWpydjM1WEE0?oc=5) – _24/7 Wall St._
+- **Krypto-Stimmung (Fear & Greed):** 5/100 – extreme Angst
+- **Meldungen 24 Std:** 11 (1 positiv, 1 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (1), Regulierung (1)
+- **Wichtige Personen:** Donald Trump (2)
+  - ⚪ [Solana Tests Quantum-Resistant Signatures at 18,000 TPS, Sets 2027 Targets](https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbWpJQUptSVBydTNzZkpYdGRjaURIWmRRY09GbE5mQTBMMnI4a0g1bVZDcFNoaDNCMUtDYThYemhMbmh6cWVDWUNEckh1VkxldHBVU1NKX0xpT0lPYkd6MDNlOG1kUVJvSTdDcHBaTnM5ajRVT3c?oc=5) – _BigGo Finance_
+  - ⚪ [Der nächste große Move steht bevor? | Bitcoin, Ethereum, Solana, XRP, Nasdaq, Gold](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2NTZms1RUdEQ2pndVc0Q1FrbUlOSlZrM09SOWJwNkMwYlFhbXNvcFM4TUpoemdfeGJrRl93RWV2enljWmpfMzhkYWZmN1RzdXdUdGd4NTNlNFlaOXJ4SVRXZkZjY0hpal9iRUxMeTZNcl9yWlV5STJNeXZUZnd5QXpDYWI5aHB3M183Y1ZET0hsenp0aG1rTFhITEE4MTQ0M0tzRDhKeFYwUzlWTnlnS3VMSjNkekowaG9F?oc=5) – _Investing.com_
+  - ⚪ [SOL price on Dec 15, 2026 at 2am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUzlya055V1NZdE9QRnhKajA3WVo1dGJTLXVDSGUwa0NkdGtJZUJOeGFFa3BrSEJhZlN0bXFFSDJIcXBFc29MMFZHcHp1MnFPN0trNUktanVwYjc1Y291YkNFbTdrejFHaC1LemhIVUlHeUs3Uk5OOVlMaENLelFENXJvbmNWWHlOVGxtRTBkX2pJQ1hfWjhuanZNTHNsWUxWWFVrSFYxY3BzT2NsZ0E?oc=5) – _Robinhood_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ✅ Keine auffälligen Bewegungen.
+- ⚠️ Solana ist in 15 Min um 3,75 % gefallen (Grenze: 2,5 %)
 - _Grenzen (15 Min: 2,5 %, 1 Std: 5,0 %, 24 Std: 8,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
 
+- 15.12.2026 09:06: Solana ist in 15 Min um 3,75 % gefallen (Grenze: 2,5 %)
 - 11.12.2026 10:44: Solana ist in 15 Min um 3,69 % gefallen (Grenze: 2,5 %)
 - 10.12.2026 19:55: Solana ist in 15 Min um 2,57 % gefallen (Grenze: 2,5 %)
 - 08.12.2026 04:00: Solana ist in 15 Min um 3,93 % gefallen (Grenze: 2,5 %)
 - 06.12.2026 22:34: Solana ist in 24 Std um 11,50 % gestiegen (Grenze: 8,0 %)
-- 06.12.2026 22:34: Solana ist in 15 Min um 2,68 % gestiegen (Grenze: 2,5 %)

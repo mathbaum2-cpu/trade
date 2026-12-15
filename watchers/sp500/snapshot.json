@@ -2,77 +2,80 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-14T10:44:32+00:00",
-  "price": 7066.17,
+  "timestamp": "2026-12-15T08:06:15+00:00",
+  "price": 6984.58,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.066 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,28 %, über einen Monat gefallen um 6,93 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 11,02 %. In den Medien gab es in den letzten 24 Stunden 137 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,00 %)",
+  "summary": "Der S&P 500 steht bei 6.985 Punkten. Gegenüber dem Vortag ist er gefallen um 1,15 %, über einen Monat gefallen um 5,82 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,31 %. In den Medien gab es in den letzten 24 Stunden 160 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,15 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,15 % gefallen (Grenze: 1,0 %).",
+  "trend": "📉 abwärts (24 Std: -1,15 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 0.0,
-    "7 Tage": -3.164283746764107
+    "15 Min": -1.1546566244514376,
+    "1 Std": -1.1546566244514376,
+    "24 Std": -1.1546566244514376,
+    "7 Tage": -3.2946858030554353
   },
   "market_open": false,
   "factors": {
-    "volume_day": 3638493000,
-    "volume_avg_1mo": 5271765000.0,
-    "day_high": 7124.74,
-    "day_low": 7029.13,
+    "volume_day": 3395065000,
+    "volume_avg_1mo": 5409420000.0,
+    "day_high": 7126.6,
+    "day_low": 6983.69,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.27815201254211847,
-    "change_5d_pct": -3.1642814140602096,
-    "change_1mo_pct": -6.931008760238043,
+    "change_day_pct": -1.1546555315973817,
+    "change_5d_pct": -3.29468632607799,
+    "change_1mo_pct": -5.8249121611336925,
     "market_open": false
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 1,15 % gefallen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 1,15 % gefallen (Grenze: 1,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 137,
-    "positiv": 18,
-    "negativ": 22,
-    "neutral": 97,
-    "tendenz": "gemischt",
+    "anzahl": 160,
+    "positiv": 25,
+    "negativ": 40,
+    "neutral": 95,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 10,
-      "schwerer Schaden": 2
+      "Regulierung": 15,
+      "schwerer Schaden": 6
     },
     "personen": {
-      "Donald Trump": 6,
-      "Elon Musk": 1,
-      "Jerome Powell (Fed)": 1
+      "Donald Trump": 9,
+      "Jensen Huang (Nvidia)": 2,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "A rare Wall Street bear predicts negative stock returns in 2027. Here's his advice on how to invest.",
-        "quelle": "Business Insider",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGMtb3JFWm52aXk5T29NSmh1TnJrRXNhY3hCS056SzBtLUxncERYQzhJV0pwcVdmUWhFWEQzMWVWMDJsUEFRYURoT3VvaTdnY0R6djE0X0ZSeHRYQ0dKMWZ5WmVqMTZnb255eXhqNVFvbWR5MXNkLXJnVmFrc3Y1cW1VRzRrT0RpZnc1aEtUaDFrNHNa?oc=5"
-      },
-      {
-        "titel": "How Gen Z and Millennials Can Win From a Stock Market Selloff",
-        "quelle": "Barron's",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHVFMGlVTVI1NE83VnhpaExoRmhBeWhsNkZZdElaWXFrcE1ZTW04Q1FLMlB2NEdkQzdaZllTeER5d1VXSm44X20tYVlGRUdOS1U0ZjYzSDlXUHEtUHVBQWdCWkthTFNOZ3JWNnlKUGwxVW5fMFphZzNScnpURFpqa2Fsc01XT3dXVEE?oc=5"
-      },
-      {
-        "titel": "Is Edison International Stock Outperforming the S&P 500?",
-        "quelle": "Barchart.com",
+        "titel": "US-Börsengang: Warum Europas Konzerne nach New York gehen",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZXRSQWJuMzlsT2pUS1lBaEU3bThKbVlnYm52VGpzVjN1OFJXWEJmWTFybmxTQno3UUJmZEtWLXZhTGdMTmVMNTJmMGFrSnd5QVNBSmRQODBvaEhhbm1EanAxMGVDb2pfeG95OU5DS1FYanJKWFc4aE5XTDJ6aHVQSFhOVkZId0tlckFhdlNfTGlNTlUzNkV1Y0R4SWdSZnhl?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMenNfcURVeGdXT0tpaGdlVi1KTDZCVlN2YVNRSXlhOEJsOU9KYk5UNFpzMmZZdmxmeXJ5Ykl6d1JyMDVjZXREZU5aMXZWWWg0ZzZNVmw3NVRlSVpCcFZ3em5nNWliZXpRNjI5WVY5dnZxZF9fd1E?oc=5"
       },
       {
-        "titel": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Hints at Renewed US Offensive Against Iran",
-        "quelle": "Benzinga",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWwwN2xtbFltaEVLMldoNTdZb2wxZ3pfenotWnBKbDJJaFlNOExMdlk2TUtPdmN0dHMyZnFfc0RZUnFoWEh4djVYMHlCcDY4eF9BMktsa191T3hHeTFtekpiNTFKMy1Ec1c0UkwtbjlfcGJTWjZieFBfSnA3Wlh3STFaUnZBUm1DLXVaZFJLLWxjSzc0R1RBOGFJTXlYd3ZrLUwxVjNEeXgxVlJoczFPUFkxeTd3WFRlS3BLYlRUNEljVGpWUjZNTW45RmljSElVNE1BclR6N29zdzJZeDFtWVl4U0lmcC1aYmNmVWZ3SXBrR3pkdVJiczZmbm5OQTlvN1JQY1dZOWdNS1lLRHc?oc=5"
-      },
-      {
-        "titel": "Is ON Semiconductor Stock Outperforming the S&P 500?",
-        "quelle": "Barchart.com",
+        "titel": "Marktbericht Börse 15.12.: Börsen News zu DAX & Wall Street",
+        "quelle": "XTB.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFlVeTlMMmVpZmdaR1JJY0JXSDlvZ0JocFRKVHBoczdpV3Z3LU5xODE0MDNIY3hHMWMtRS01cEk5bmlFWnMtTnpTQTJCTHd4WTRrXzZFcmJVY2NuWFZOZV9UUlNTVnB5em41TGxJeVQwZGI5alJhWEwwUzl2b2tGMVpaWmhrMXZwaFVTMkN2QUluQUlpWWtHZFBoWQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEVsWG5RSVlmaFBDc2tCUDJZVVM3MkRBRGJ3aXJoQllXWkcwSU5RU0ZTLXV4cTZTTmY1ME00WjFNV1ZTdXlad2kxeWY5YWFTcnBSZl9jcDE2Z2xpc2JYTlBvRUNBaHFoMUJiajc3TENVd1lWcWNodl9tNTl3YzJwcmtCUTZteXdteGo4ZUxXaWRWNUtfMG5ieS1EYnF3V2ZIVnZlWWxSdk52dWFaRWNKLXlfQnZuQ1JERE5ZOVVnY3JEaEpmbUE?oc=5"
+      },
+      {
+        "titel": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
+        "quelle": "Bloomberg",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUElvM1o1ZVFQOGtaMHl3M3pJWVZVQW0wRXBqdlpZTE5ISUwxRDhKbk4yQ2tYZWduSWt6V04xNEdkOFE4WDZ6ZEtEcTlRZVNUUTJ5MjdOdFJhcldDaVdyclJwT3B2U3lCNnNsWFRBZDFITGRWbEJSemNjd1oycVFWZlB4RGtiRGE5ZWx5akY2ZlQ3N2ZmTzVmcExCQldpM252UFVkZXlYT29xWWpneUhQWA?oc=5"
+      },
+      {
+        "titel": "S&P 500: Wall Street weiter unter Druck",
+        "quelle": "FinanzNachrichten.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTFGUGlYUUxVemR2MWdObkVjcF80OUI2aFJYLWRWXy1QRE45RWhIUHI2c2xrTFJ5TW94OXBSaldJRXl6ZnJyUTh1UjVqMkVkbWZZTzlibEVJYVpWczJRQ1JPb0l0Qmg1ekVhZC1WazVpcVhhYUhQMkkwUGpLSTBhY3VocE5kdEJTSDFFNW5BR3dOc1dKaW0yODZJWVAxalYxdk1rYkw0REM3WVBk?oc=5"
+      },
+      {
+        "titel": "Aktiensplits 2026: Die Wall Street sendet ein Signal, das Anleger kennen sollten",
+        "quelle": "Investing.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcXVNdXpiTTBJM2REaWRNT0otaVY1MEJmMVNOVnNERFdPTmQtMGJZUi1yWGVxdWo5UGVRVzRiaWg0WWtRenE3UlBfOXIzbFNGVlhvNFc4U3hKRDBvTkpjQllhb3VQcjlpQzRUMm1ZZUJtdGhGU2dJT3V0bEZDeHNCa1prS3BwNG1oX3c2aGF0UXFaRmJ4VldtSGxDMllYRC1sLTVsenJPTVE2R3IzMGJJQnFiYWloeDRuN093ZkFySQ?oc=5"
       }
     ]
   },
