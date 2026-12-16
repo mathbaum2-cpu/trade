@@ -2,80 +2,76 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-16T03:43:13+00:00",
-  "price": 6893.46,
+  "timestamp": "2026-12-16T14:58:45+00:00",
+  "price": 6893.89,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 6.893 Punkten. Gegenüber dem Vortag ist er gefallen um 1,30 %, über einen Monat gefallen um 7,05 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 13,80 %. In den Medien gab es in den letzten 24 Stunden 129 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,30 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,30 % gefallen (Grenze: 1,0 %); S&P 500 ist in 24 Std um 2,44 % gefallen (Grenze: 2,0 %).",
-  "trend": "📉 abwärts (24 Std: -2,44 %)",
+  "summary": "Der S&P 500 steht bei 6.894 Punkten. Gegenüber dem Vortag ist er fast gleich geblieben, über einen Monat gefallen um 7,05 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 13,79 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -1,30 %)",
   "changes_pct": {
-    "15 Min": -1.3045881069441525,
-    "1 Std": -1.3045881069441525,
-    "24 Std": -2.444181218396954,
-    "7 Tage": -5.010555209533309
+    "15 Min": 0.006237796404132192,
+    "1 Std": 0.006237796404132192,
+    "24 Std": -1.298431688090044,
+    "7 Tage": -5.004629961361864
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 3542142000,
-    "volume_avg_1mo": 5416961500.0,
-    "day_high": 7025.14,
-    "day_low": 6893.32,
+    "volume_day": 409547436,
+    "volume_avg_1mo": 5435208571.428572,
+    "day_high": 6931.09,
+    "day_low": 6891.38,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -1.3045892108872637,
-    "change_5d_pct": -5.010556232127838,
-    "change_1mo_pct": -7.0535091567837505,
-    "market_open": false
+    "change_day_pct": 0.006238363099766852,
+    "change_5d_pct": -5.017585019691507,
+    "change_1mo_pct": -7.047711343920166,
+    "market_open": true
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 1,30 % gefallen (Grenze: 0,5 %)",
-    "S&P 500 ist in 1 Std um 1,30 % gefallen (Grenze: 1,0 %)",
-    "S&P 500 ist in 24 Std um 2,44 % gefallen (Grenze: 2,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 129,
-    "positiv": 22,
-    "negativ": 19,
-    "neutral": 88,
+    "anzahl": 182,
+    "positiv": 36,
+    "negativ": 24,
+    "neutral": 122,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 6,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 3,
+      "Regulierung": 8
     },
     "personen": {
-      "Donald Trump": 8,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 10,
+      "Jensen Huang (Nvidia)": 6
     },
     "schlagzeilen": [
       {
-        "titel": "Eine Verkaufswelle erfasste die Wall Street und vernichtete sämtliche Gewinne des Dow Jones für das Jahr 2026.",
-        "quelle": "Vietnam.vn",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnMwUzRTSng0N21sck9qUmdvSXlYX0NzcEFfZHNwTmlhMVA1ZG5lOU1oaWJGLV9sQkdwcUNIeWpSZWZacERCRmV4SGttTUlCRTRwNDZsOTdFY19vTUR4MDFLbHRBX3ZXVkV1X3l6V1J2U0NPRWxaV1RWckVoNktJdkJzLTNjWk5aeXdnX0hmcUNVZm9MSHNSMHFKOHdrX2VzNkxR?oc=5"
+        "titel": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
+        "quelle": "reflector.com",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOTNnTXVEYmwwU3plaTA0S1NNWTkwbEx3YWNZV0cxU0NIWl9lLVBQSk9QZmxhWTJ4TXhZZXZXaWx3OGdGcXl6ZF9BZFplYmQ5OHV3MlRQdTZtYV90eW1LOFJodTBGaUFHcm9uM21RcXBzNjEwSFlvX1haaXllN291bzUyWE1KaVVURXNyVmplVC1VTl9acnZ3UXRIUnZiRnQwNldwZ0JnWG1mSXVGTFdSenNYNXZLdEtIS25lYWpGTXZwbG8tNDF5eUxfUEdwSjhFNWV4OC1ONmJuRDJ5b2REc0xiSWczYXFrOS1pdzFoejVTalhNa0puM3lTcUxHMVBY?oc=5"
       },
       {
-        "titel": "Die Wall Street bricht ein, Dow Jones und Nasdaq vernichten ihre Gewinne des gesamten Jahres.",
-        "quelle": "Vietnam.vn",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPci1fY3ZOYzkyU1dSNjRWczVRR2dFdnAzWW81SEVSellKc0x0ZVJndGgtTXhIU21fdDByR01wUnlkSzhvbWlsZld3eVlQNkRLUTNvYzBDM3pIMm9QNi1HaWlQYXZXdFA4ZkdoUWZnSXhHSlhDRnl5NjdtTl9MUzZhN3Z5LXA3M1prMHRQZ1NpNFR3Zw?oc=5"
-      },
-      {
-        "titel": "Treasuries Outperforming Stocks as S&P 500 Ratio Hits Lowest Since June",
-        "quelle": "Yahoo Finance",
+        "titel": "The S&P 500 Is Down Nearly 9% in a Month and Jim Cramer Has a Rule for Buying the Dip",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFctTFJ4MzF5M3ZlWTRyNlk1bk9RMlpzU1p4S3REOE9mYVlhaVlMMnV4Vm5CZ0NZYXpzeHlYU1l1bFBzTmNKcDNDMWJET3NUcFROUWEtS1kyUFpfalRyZTlCb3QtQXJlMlpXZmxtWFVBeExMcXJLRW1QUFVpckl6ZW55UjE4b1pYMFZ3NmdfVlo0SGU3eDZaM3BEeUtjMWJnNkdvLQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlQY3lVb2hENmF4NEh3MHF2QjlMNE5vM0ZwN091VGdQd3RKekpEM0tCMlY0czBuUm9Lb21HcmdrYzgtSWE5TERGZHliZzJFSWVwNnAxWlZHM2JSTDMwbVJObDYxS2p0dk5pdEtSa1lLeFFlT2ptSVJ6MU1LeDJCQk5TS29YTHk0RzlGY0VzRVk2bzV5Um1PRURwM2RRdFRhaFB1RXAzQUZVWFlFbzdIZkEwaTUzRTc5a3NSUXphUUE3NVB1d3c?oc=5"
       },
       {
-        "titel": "Hongkonger Aktienmärkte eröffnen schwächer und folgen der Wall Street - Anleger verarbeiten Details des Treffens zwischen Trump und Xi",
-        "quelle": "MarketScreener Schweiz",
+        "titel": "Hexensabbat: Was Anleger am Verfallstag beim DAX und an der Wall Street erwartet",
+        "quelle": "FAZ",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWTZUUGxJM09SZzVXcF9RR0h0UzJteTJ2ZVB2THZ6N19vN2Nwd3BCMGR5amNUQ2U0bWlRZHFLT2RuaFJRUFJZc2JlX09oYjVqYVR2OXE2V2c3b2wzY2RKUC1ua2U1dC1qbUhPTXowLVJQQnRCMHBHUzJ1SE5tRFFDVDdfb0U3VGptN3BTZ1B2UzJWakZ5dE1PTURJS1U5SV94ZG1NVVJWVERMRW9GZmQ1TG1mTHpPTFNhUFF1WXE2SGxzLWt2S0RIa2RMQ25vZlNaWmVCOGh6TGpmZUN6cXRPalE4WHVUQ2dkanNqay1rejhKT2dCNVJvdk9B?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeXppNjhUcFRuMWhCZ0ItUVB0aHliWUstN0lPbDQzUmtYaW84MmhTN2cwWlE4ZzVzNWFKTU84Tjl4WlFtNlYtVkVKZ0ZGYTZtWTJiZTdkMFJYZzdmSmJuWmpiS3RjSklHbHo1NjJNaFBLVkhEeUtWMy1PV1EtV0ZVel9paGFQdlFxWTUzckJ5azdPbTl3bTRKUmNPcTh0R2syQXVxc21kODZuU2ZRcHo5RC1yT0lMQTdWeXdRSFIydjM5d1RKMld5RXRaTQ?oc=5"
       },
       {
-        "titel": "Hong Kong Stocks Open Lower, Tracking Wall Street as Investors Digest Trump-Xi Meeting Details",
-        "quelle": "marketscreener.com",
+        "titel": "Wall Street Whizzes? Avon HS Dominates Stock Market Challenge",
+        "quelle": "Patch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXZlWDNhM21Ed3ZyUEx5cC0wcjVVOTllM3p2Umh4alFxUEwwNUZlMkNuQ3FOLUhhX01fZW85aUNQTEtPT1pxcVI3SUVPczBiOWc3YWY2N2Noc0J1VUNGVHR4dDlRTUt6akFjZUJJaXdlM3YzeUdMU1pQWE9PQWNhNm1xeEVKdmQ5WU54aUpJMUpPMEZINExfM3Q1YTdWbHVLdjVfbUhxS2NiUHNBMEFWcmkyZjN3bUlNcXI1US1fcmdPclRRVTJaTUtyTXRzSHc5QkpVdnpBWE5jR2FyVnpj?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3BiUzBXRjdTLThuYlJBZnlIejEwcVUzLVRiLVhQT0szWmpiQ3Z3REJ5ZkNTWVJrMlN6ajNXVjBiLW5LeDUtMk1fUnZSRW5QazBIaFg3ajJQbGVWcU1rVmNIeG9UMHREMXc1SEI2Um9TWE50T0FGcUNmZnFsTXZzb0ktbURkZU9CU1lQaWp0bE9ndFJEWWpRLVNFSdIBrAFBVV95cUxPdlVIWFVUSzgwaVd3REprYkM1X3JKQUdkV05IS3pVd0ZEalVDVC1sS1MtYTNQZGwyZ01oTkxYbVVfZWp2Nm1qQUhiaEhtR05YY0JBdUhHUTNwSW84U0I3cFZCbmpZRG9fRGhEZllaZnd4ZmgtNGxSak4xUXpYOXFMaXU3bmNadFZNN2YxTDFnTk85eFEyX0xZM2hWb2REaGZYLWozc0lfTXVSNlk0?oc=5"
+      },
+      {
+        "titel": "Wall Street eröffnet fester, da sich der KI-Sektor erholt",
+        "quelle": "MarketScreener Deutschland",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjVlaThZYnNYWW9fVFdCWGVfUWdaZUJGWGV1OElFUXE0Uld5TEp1UEgtQjlsSXAzWUVmbVZiZnhYUGk2TTlQLVAzbkR6M2lrSWNiUGhOX3h4V2F3Q0VYX2REc3d1TDdtZmxpaFp2QUZ4NWFseThOY2FnMmg1VkJqMjBYNVA2SVJTQ1NJaGlOMlktRDRrVUp4dDQ4QllXejRleTJGWTNfTy1jeEJTZVNOU2hIaXhoWFZ0NzRjZU00T0s?oc=5"
       }
     ]
   },

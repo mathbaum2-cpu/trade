@@ -2,44 +2,62 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-16T03:43:13+00:00",
-  "price": 51.96,
+  "timestamp": "2026-12-16T14:58:45+00:00",
+  "price": 50.82,
   "currency": "EUR",
-  "summary": "Solana steht bei 51,96 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,46 % und über 7 Tage gefallen um 6,02 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 81,81 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 7 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,46 %)",
+  "summary": "Solana steht bei 50,82 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,88 % und über 7 Tage gefallen um 9,40 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 82,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 6 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,88 %)",
   "changes_pct": {
-    "15 Min": 1.345816266822699,
-    "1 Std": 1.345816266822699,
-    "24 Std": -2.4591702646893228,
-    "7 Tage": -6.02278893109061
+    "15 Min": -2.1939953810623565,
+    "1 Std": -2.1939953810623565,
+    "24 Std": -0.8777062609713338,
+    "7 Tage": -9.395614191477987
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2706884120,
-    "market_cap": 30944346779,
+    "volume_24h": 1984817284,
+    "market_cap": 30267552095,
     "market_cap_rank": 7,
-    "high_24h": 52.55,
-    "low_24h": 50.96,
-    "change_1h_pct": 0.7947,
-    "change_24h_pct": 0.89229,
-    "change_7d_pct": -7.3311,
-    "change_30d_pct": -22.0955,
+    "high_24h": 52.67,
+    "low_24h": 51.14,
+    "change_1h_pct": -0.4476,
+    "change_24h_pct": -2.01706,
+    "change_7d_pct": -11.052,
+    "change_30d_pct": -22.1627,
     "ath": 285.6,
-    "ath_change_pct": -81.80674
+    "ath_change_pct": -82.2063
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 7,
+    "anzahl": 6,
     "positiv": 0,
-    "negativ": 1,
+    "negativ": 0,
     "neutral": 6,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 1
+      "Regulierung": 1
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana overtakes Ethereum as Mercuryo’s top network for USDC purchases",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRVFmRkowc0M3YlliNXhxSkl5UDdHM1ZfNnhpT2dsaWdFRUI2V192YXFvZEllT0dPN0czWUY0Vk9mcVlTWmswZmVSbGZuTWw4Z04wRVNmZw?oc=5"
+      },
+      {
+        "titel": "SOL price on Dec 16, 2026 at 8am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORUJNWUNKVlZIRzVXVFhCcmd0M01lMFBCN2w2OGpzMXBMWWlwNmlwcHFUMmJ6Nnd1ZG5uX2ZMeUNSa1dDTzdtV1V5V2tJck80cldTQjFRU1BOLWdSbGJUcWpVS2JKR0hmVTZJa0N3ZmRfY041NUJNd0JVOVIwcmo2LVZ1cW81WUJIN3J4d0d6MFJlT3Bpdm9QWHE0QUpCUi1EdGJvZm5hT2lxTElJYmc?oc=5"
+      },
+      {
+        "titel": "Solana Kurs: 55 Dollar nach 30 Prozent Monatsminus – ETF-Zuflüsse tröpfeln, Quanten-Fahrplan bis März 2027 Wer kauft Solana jetzt noch?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYV9La2xXQjFhTS04M2pjNHZ1S09Pei1MQ2pxUEtiMEFkQkl4Y1d0alhsYk4yV2IxRDQwUUdXRWwtWDZZYXZtVkhqRkdOX3lDYlhiU0QwRXM5YzEtaXoyOTgzU1JTZ3ZxX0RsUnZCVnNhQ0p6dXVLa0t4NlExOHk1a1R3T1NsQk1aOXR1UVNubkQwa3QxVEhEZmZTZmk0Z0tsNHppejdETQ?oc=5"
+      },
       {
         "titel": "Prediction: What Would It Take for 50 Solana to Be Worth $10,000 by 2028?",
         "quelle": "24/7 Wall St.",
@@ -51,24 +69,6 @@
         "quelle": "Bitnovo",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZDZSUFNSbFI2bDRNbEs5cXhpMFd3bGx2blV1YWJBd04wUTBURjdpNklVaUhrTTYyNjRhTjdMREQ5WHBaV25sdjB1eXdLN2JvbW41VHNHWExxRm8?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 16, 2026 at 5pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0xiblRZc2RDWnRiWlNQaE5kYjE0TXlhVExSR2JXQVd4dEU3dk1rcnVNcWtMVDZjMWxEWVVCMHRKZk9jNDdwNHpJem5Jc0ljcjVhLUxuUHl3YkthMmxJdHB1Q3JKZTJtTDlwMjc5a0pTUmJrblVWMmQ4R2tRYi00OUhXM2xWSU5nRllwOHR5WEtOZHAyeGtCaUY1Q25Ib0NiLVI2ZVpTUVR3SnRpYUE?oc=5"
-      },
-      {
-        "titel": "Solana Tests Quantum-Resistant Signatures at 18,000 TPS, Sets 2027 Targets",
-        "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbWpJQUptSVBydTNzZkpYdGRjaURIWmRRY09GbE5mQTBMMnI4a0g1bVZDcFNoaDNCMUtDYThYemhMbmh6cWVDWUNEckh1VkxldHBVU1NKX0xpT0lPYkd6MDNlOG1kUVJvSTdDcHBaTnM5ajRVT3c?oc=5"
-      },
-      {
-        "titel": "Der nächste große Move steht bevor? | Bitcoin, Ethereum, Solana, XRP, Nasdaq, Gold",
-        "quelle": "Investing.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2NTZms1RUdEQ2pndVc0Q1FrbUlOSlZrM09SOWJwNkMwYlFhbXNvcFM4TUpoemdfeGJrRl93RWV2enljWmpfMzhkYWZmN1RzdXdUdGd4NTNlNFlaOXJ4SVRXZkZjY0hpal9iRUxMeTZNcl9yWlV5STJNeXZUZnd5QXpDYWI5aHB3M183Y1ZET0hsenp0aG1rTFhITEE4MTQ0M0tzRDhKeFYwUzlWTnlnS3VMSjNkekowaG9F?oc=5"
       }
     ]
   },

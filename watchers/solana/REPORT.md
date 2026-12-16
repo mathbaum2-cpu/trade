@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **16.12.2026 04:43 Uhr** (deutsche Zeit)
+Stand: **16.12.2026 15:58 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 51,96 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,46 % und über 7 Tage gefallen um 6,02 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 81,81 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 7 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 50,82 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,88 % und über 7 Tage gefallen um 9,40 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 82,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 6 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 51,96 €
+## Aktueller Kurs: 50,82 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,46 %)
-- **Letzte 24 Std:** Hoch 52,55 € · Tief 50,96 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,88 %)
+- **Letzte 24 Std:** Hoch 52,67 € · Tief 51,14 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,35 % |
-| 1 Std | 🟢 ▲ +1,35 % |
-| 24 Std | 🔴 ▼ -2,46 % |
-| 7 Tage | 🔴 ▼ -6,02 % |
+| 15 Min | 🔴 ▼ -2,19 % |
+| 1 Std | 🔴 ▼ -2,19 % |
+| 24 Std | 🔴 ▼ -0,88 % |
+| 7 Tage | 🔴 ▼ -9,40 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,7 Mrd. €
-- **Volumen ist** etwas höher als üblich (+11,62 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 30,9 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,81 % davon entfernt
-- **30 Tage:** 🔴 ▼ -22,10 %
+- **Handelsvolumen 24 Std:** 2,0 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-18,55 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 30,3 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -82,21 % davon entfernt
+- **30 Tage:** 🔴 ▼ -22,16 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 6/100 – extreme Angst
-- **Meldungen 24 Std:** 7 (0 positiv, 1 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (1)
-  - ⚪ [Prediction: What Would It Take for 50 Solana to Be Worth $10,000 by 2028?](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWGFUbUFqdkZQYklyTkQwXzV1VVB4OFNkbE9UVFdaTzlaaF81V2VaenVjaVI1UVpTdjhtMnBrc3VuTTBoMGdqTHp5bk5WeEVxZExrSFB2aHdfNWx0dkNYUld1aWNqbkk2UXc5VF9oRVJ3YUExN00tTUJuR3dWZm5tX0FoLTFROTMzY0VpUjBrRFhxRWxkTVZUVXh4b2VmYk5Cc2pBd2xvWGZHY1dtWFFxV3pWcksxcmt2RTF0alR4UUhVbzJHcUNr?oc=5) – _24/7 Wall St._
-  - ⚪ [What is Solscan? A step-by-step guide to the Solana explorer](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZDZSUFNSbFI2bDRNbEs5cXhpMFd3bGx2blV1YWJBd04wUTBURjdpNklVaUhrTTYyNjRhTjdMREQ5WHBaV25sdjB1eXdLN2JvbW41VHNHWExxRm8?oc=5) – _Bitnovo_
-  - ⚪ [SOL price on Dec 16, 2026 at 5pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0xiblRZc2RDWnRiWlNQaE5kYjE0TXlhVExSR2JXQVd4dEU3dk1rcnVNcWtMVDZjMWxEWVVCMHRKZk9jNDdwNHpJem5Jc0ljcjVhLUxuUHl3YkthMmxJdHB1Q3JKZTJtTDlwMjc5a0pTUmJrblVWMmQ4R2tRYi00OUhXM2xWSU5nRllwOHR5WEtOZHAyeGtCaUY1Q25Ib0NiLVI2ZVpTUVR3SnRpYUE?oc=5) – _Robinhood_
+- **Meldungen 24 Std:** 6 (0 positiv, 0 negativ) – gemischt
+- **Kategorien:** Regulierung (1)
+  - ⚪ [Solana overtakes Ethereum as Mercuryo’s top network for USDC purchases](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRVFmRkowc0M3YlliNXhxSkl5UDdHM1ZfNnhpT2dsaWdFRUI2V192YXFvZEllT0dPN0czWUY0Vk9mcVlTWmswZmVSbGZuTWw4Z04wRVNmZw?oc=5) – _Cryptonews.net_
+  - ⚪ [SOL price on Dec 16, 2026 at 8am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxORUJNWUNKVlZIRzVXVFhCcmd0M01lMFBCN2w2OGpzMXBMWWlwNmlwcHFUMmJ6Nnd1ZG5uX2ZMeUNSa1dDTzdtV1V5V2tJck80cldTQjFRU1BOLWdSbGJUcWpVS2JKR0hmVTZJa0N3ZmRfY041NUJNd0JVOVIwcmo2LVZ1cW81WUJIN3J4d0d6MFJlT3Bpdm9QWHE0QUpCUi1EdGJvZm5hT2lxTElJYmc?oc=5) – _Robinhood_
+  - ⚪ [Solana Kurs: 55 Dollar nach 30 Prozent Monatsminus – ETF-Zuflüsse tröpfeln, Quanten-Fahrplan bis März 2027 Wer kauft Solana jetzt noch?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQYV9La2xXQjFhTS04M2pjNHZ1S09Pei1MQ2pxUEtiMEFkQkl4Y1d0alhsYk4yV2IxRDQwUUdXRWwtWDZZYXZtVkhqRkdOX3lDYlhiU0QwRXM5YzEtaXoyOTgzU1JTZ3ZxX0RsUnZCVnNhQ0p6dXVLa0t4NlExOHk1a1R3T1NsQk1aOXR1UVNubkQwa3QxVEhEZmZTZmk0Z0tsNHppejdETQ?oc=5) – _AktienCheck.de_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
