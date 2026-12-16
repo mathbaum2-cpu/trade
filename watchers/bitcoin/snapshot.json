@@ -2,89 +2,83 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-15T08:06:15+00:00",
-  "price": 41072.0,
+  "timestamp": "2026-12-16T03:43:13+00:00",
+  "price": 41670.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 41.072,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 7,48 % und über 7 Tage gefallen um 4,77 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 61,85 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 205 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Bitcoin ist in 15 Min um 5,78 % gefallen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 5,78 % gefallen (Grenze: 3,0 %); Bitcoin ist in 24 Std um 7,48 % gefallen (Grenze: 5,0 %).",
-  "trend": "📉 abwärts (24 Std: -7,48 %)",
+  "summary": "Bitcoin steht bei 41.670,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,41 % und über 7 Tage gefallen um 4,75 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 61,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 171 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -4,41 %)",
   "changes_pct": {
-    "15 Min": -5.7830385612368955,
-    "1 Std": -5.7830385612368955,
-    "24 Std": -7.478825013515948,
-    "7 Tage": -4.767204600259692
+    "15 Min": 1.4559797428905337,
+    "1 Std": 1.4559797428905337,
+    "24 Std": -4.41125868832152,
+    "7 Tage": -4.7521086196255915
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 29736321118,
-    "market_cap": 826552194883,
+    "volume_24h": 36931298556,
+    "market_cap": 838582846473,
     "market_cap_rank": 1,
-    "high_24h": 43980,
-    "low_24h": 40683,
-    "change_1h_pct": 0.9995,
-    "change_24h_pct": -6.46252,
-    "change_7d_pct": -7.2726,
-    "change_30d_pct": -31.5238,
+    "high_24h": 42769,
+    "low_24h": 40656,
+    "change_1h_pct": 0.5337,
+    "change_24h_pct": -0.94483,
+    "change_7d_pct": -6.0471,
+    "change_30d_pct": -30.6768,
     "ath": 107662,
-    "ath_change_pct": -61.8507
+    "ath_change_pct": -61.29543
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 5,78 % gefallen (Grenze: 1,5 %)",
-    "Bitcoin ist in 1 Std um 5,78 % gefallen (Grenze: 3,0 %)",
-    "Bitcoin ist in 24 Std um 7,48 % gefallen (Grenze: 5,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 205,
-    "positiv": 14,
-    "negativ": 61,
-    "neutral": 130,
+    "anzahl": 171,
+    "positiv": 11,
+    "negativ": 58,
+    "neutral": 102,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 16,
-      "Regulierung": 12
+      "schwerer Schaden": 14,
+      "Regulierung": 6
     },
     "personen": {
-      "Donald Trump": 23,
-      "Michael Saylor (Strategy)": 21,
-      "Changpeng Zhao (Binance)": 1,
-      "Elon Musk": 1
+      "Donald Trump": 20,
+      "Michael Saylor (Strategy)": 18
     },
     "schlagzeilen": [
       {
-        "titel": "Trump Media Moves $28.4M in Bitcoin to Binance Over Four Days",
-        "quelle": "The Crypto Times",
+        "titel": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP steady but remain vulnerable after recent crypto downturn",
+        "quelle": "FXStreet",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0tHc1ZXTTJFOXdRY0paSlk0a2Vrcmx6MkowbGZBaWhoV0tRbTB6ZWNCLTZTOUJWUzFPYng2dmdUa1NOemhQYjJ5Y0VVM1hMc200ZnloQmQwNnM1bHZqcllyMjZ3R1JQM1gtS3dhT1k1a1l6dlZ4dVotNC12ZUQySjNHTUN0UVZpOGlOSTFySHZRSE5QYkp1N1ZleEZ0N1Bl?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNM2JKcloxZnRwTVRzcTUyZGhpaWFGeEs1ZDFrQW5QUDZUUFNKdzZlMHBKS3lLdmhTcVpqSDZLdVhrZlBzVlJzRklob0VfUW9KQXFudGh4Z1M3X085VEtXRzBnalNmV0VzM3FDOHF0aXJxSHVaNk9JNkJ1Y2RiajFWZC1NY2ZHc3phVzd2cTgzMnRuU1RKanlCOVI1Y2VJUDlkQUR1R1ctTnVlX1JFTDAxQWozNnEyV2x2RGhPUEhHVDRZNDBBVkJnSUpOVFdNZE5MN2F6cjJYSmhiTEM4RnJSSzZodzVUTklobUgzMV9wUmVLTkhJWlpmNHNVbEZlN3BYWC1IWWgwajlWZkRR?oc=5"
       },
       {
-        "titel": "US-Dollar auf 21-Monatshoch: Zinsängste drücken Aktien und Bitcoin",
-        "quelle": "aktien.news",
+        "titel": "Bitcoin pinned below $45k amid little relief from rate hike jitters",
+        "quelle": "Investing.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelhsaW9LVU5RT0lpZnZkZXhISXJvdTFLYjU3R1RSbG9zZm9pWThsWlJCSDFiVHJvbVRKZFdYR2ZZTnRwdDBlOEV0b3FKc1RMVHVLZjRNUm1maW1kRVBvVThCVXJrR1VWakVLcjBpZW43bjZtbTltdUkwOXRzMHY1NGljTmh2bmpMQl9FaWotdi10TG8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSTd6SlFZVHRTcmdVeG9WY1lheDFhNmlHU2Fubkd0bjVLdXlxM1JpT1hRMC1Kdy0yMXFYWjhtcjdlLXN3V0JJY2ctaGQ2Q0lGOVdHeDNxd1RsbDh0YWRwcnJfMFd3UWRmWFhmZ2haVEYwSEcxRlJ1NklpZFZkbi1WU3g5ampyam93VmMtQjZScDljUDZYaC1RWmE5NGh0akZ0OTZmUmJKUk82LWI5RGFNZm9ZeUhqbzUxTnlkX09BWnZIdGM?oc=5"
       },
       {
-        "titel": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-        "quelle": "Cointelegraph",
+        "titel": "Bitcoin supply exposed to AI and quantum threats falls by 880,000 BTC — CryptoQuant",
+        "quelle": "FXStreet",
         "stimmung": "negativ",
-        "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHZ0STJ1Z0FVZFBwQjZnZlhkbTY1bEU0dm5nRGZmaThUMjNYSkxQRFhwOWM0My1FdkhmWUdoRXF5TjZFZkNxQzRWUUl4cm54SmM2X01FbkgzZm91dGxvMUloV2wxQ2pNY0FyTWVKaDFwZXNZRXo5Y3VPRy1yak9mT1MzaTZXLUNDS3VSUDhfT3pwclR6NXlqQXdleEZYUzR4OFlaNHU5VDRXSmoyVVdvZkRWNDd4VG1janc5WGZUbVVSbkdOWkRKcG5RR2djYXhac1NNR2h2NDQ?oc=5"
       },
       {
-        "titel": "Gold, Bitcoin, Oracle, Take-Two, IBM, SAP, BMW, CTS Eventim im Fokus",
-        "quelle": "Der Aktionär",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRG5JMlNyYzVaYURtWUVmbVJfdzdIOVM5RV8ySlAwMGM1LVFTMEtOUE1HSVpzZDlYWW15ak04YmdyWk1ib01Qc1pOeW91VFJmMHFSTEdvNkc3UEl6YnAwSTNYSTFfYUVSam1RcFB1d1drLTdRYzBtUXplODhHdDNFeU5TNnBuN3VyNDMwZENGb0xmMjRRU2ZHcjlUdkpMNkszNDY3VlZIbUxFd1F1UnNvS21BZlZkSnRyNnpwenIwdmwwX3ZBdUVpTVlXVnM2WmZtc2JzQy1jYnNaRjJ0Ti1PRS1hQmpkdHRvVEZaTGo1TGx4S3dKZEY0NXhR?oc=5"
+        "titel": "Schiff Sees Bitcoin Sliding to $30,000, a 76% Drop From 2025 Peak",
+        "quelle": "BigGo Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PVFo3dFF4TlBvLU5oQTJqc0hxcUNZejlTVGRhOEQ5MDNKTGFCWUwxQ09xT0ZPaHFVUUFkS25hMUNzYW5mc29hUVRUSV9jbmJadWE2M1FmU1JsRnVhN3Y4UWJ2djVGME9nbnJaRDY2UmhUd292ZGc?oc=5"
       },
       {
-        "titel": "Krypto am Morgen: Bitcoin bricht um 6 Prozent ein – warum der Kreditmarkt jetzt entscheidend wird",
-        "quelle": "Cryptonews.net",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YNURVS3RySV92eGZYNUlCV2M3ZGQwWDNUSWpjQ3dISi1kMThmaldKcGxtRnktREV1WjhsUUFnZ1o1OVNacjMxODdhVlYySV9NX2Rtcm5zRXdZN2J6?oc=5"
+        "titel": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+        "quelle": "CoinDesk",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXlYanY3NkJRelRILWp1cnpNZXB0OTV3Nm1oSkVZOWtVNTZ0T0x2Ynd0M2dWaW41TU9IUk5sTmRfV2IwWmd6VGVGbllCbVBKTlNUVm12OWp4ZE82dG1weTZLdmV1YlBhZXZ4ajc1a3pubWpHTlJVWHdobldYdzQ4VEIySlBfOC1TaE80YmUzSHJRRFdLSmdXYmZkamlwUkduMGMwcndEZXduUURjeE9RT0Z6UWVwZw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 5,
+    "wert": 6,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 7
+    "vor_einer_woche": 5
   }
 }

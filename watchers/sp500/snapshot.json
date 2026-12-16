@@ -2,80 +2,80 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-15T08:06:15+00:00",
-  "price": 6984.58,
+  "timestamp": "2026-12-16T03:43:13+00:00",
+  "price": 6893.46,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 6.985 Punkten. Gegenüber dem Vortag ist er gefallen um 1,15 %, über einen Monat gefallen um 5,82 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,31 %. In den Medien gab es in den letzten 24 Stunden 160 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,15 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,15 % gefallen (Grenze: 1,0 %).",
-  "trend": "📉 abwärts (24 Std: -1,15 %)",
+  "summary": "Der S&P 500 steht bei 6.893 Punkten. Gegenüber dem Vortag ist er gefallen um 1,30 %, über einen Monat gefallen um 7,05 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 13,80 %. In den Medien gab es in den letzten 24 Stunden 129 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,30 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,30 % gefallen (Grenze: 1,0 %); S&P 500 ist in 24 Std um 2,44 % gefallen (Grenze: 2,0 %).",
+  "trend": "📉 abwärts (24 Std: -2,44 %)",
   "changes_pct": {
-    "15 Min": -1.1546566244514376,
-    "1 Std": -1.1546566244514376,
-    "24 Std": -1.1546566244514376,
-    "7 Tage": -3.2946858030554353
+    "15 Min": -1.3045881069441525,
+    "1 Std": -1.3045881069441525,
+    "24 Std": -2.444181218396954,
+    "7 Tage": -5.010555209533309
   },
   "market_open": false,
   "factors": {
-    "volume_day": 3395065000,
-    "volume_avg_1mo": 5409420000.0,
-    "day_high": 7126.6,
-    "day_low": 6983.69,
+    "volume_day": 3542142000,
+    "volume_avg_1mo": 5416961500.0,
+    "day_high": 7025.14,
+    "day_low": 6893.32,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -1.1546555315973817,
-    "change_5d_pct": -3.29468632607799,
-    "change_1mo_pct": -5.8249121611336925,
+    "change_day_pct": -1.3045892108872637,
+    "change_5d_pct": -5.010556232127838,
+    "change_1mo_pct": -7.0535091567837505,
     "market_open": false
   },
   "alerts": [
-    "S&P 500 ist in 15 Min um 1,15 % gefallen (Grenze: 0,5 %)",
-    "S&P 500 ist in 1 Std um 1,15 % gefallen (Grenze: 1,0 %)"
+    "S&P 500 ist in 15 Min um 1,30 % gefallen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 1,30 % gefallen (Grenze: 1,0 %)",
+    "S&P 500 ist in 24 Std um 2,44 % gefallen (Grenze: 2,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 160,
-    "positiv": 25,
-    "negativ": 40,
-    "neutral": 95,
-    "tendenz": "eher negativ",
+    "anzahl": 129,
+    "positiv": 22,
+    "negativ": 19,
+    "neutral": 88,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 15,
-      "schwerer Schaden": 6
+      "Regulierung": 6,
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 9,
-      "Jensen Huang (Nvidia)": 2,
-      "Elon Musk": 1
+      "Donald Trump": 8,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "US-Börsengang: Warum Europas Konzerne nach New York gehen",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMenNfcURVeGdXT0tpaGdlVi1KTDZCVlN2YVNRSXlhOEJsOU9KYk5UNFpzMmZZdmxmeXJ5Ykl6d1JyMDVjZXREZU5aMXZWWWg0ZzZNVmw3NVRlSVpCcFZ3em5nNWliZXpRNjI5WVY5dnZxZF9fd1E?oc=5"
+        "titel": "Eine Verkaufswelle erfasste die Wall Street und vernichtete sämtliche Gewinne des Dow Jones für das Jahr 2026.",
+        "quelle": "Vietnam.vn",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnMwUzRTSng0N21sck9qUmdvSXlYX0NzcEFfZHNwTmlhMVA1ZG5lOU1oaWJGLV9sQkdwcUNIeWpSZWZacERCRmV4SGttTUlCRTRwNDZsOTdFY19vTUR4MDFLbHRBX3ZXVkV1X3l6V1J2U0NPRWxaV1RWckVoNktJdkJzLTNjWk5aeXdnX0hmcUNVZm9MSHNSMHFKOHdrX2VzNkxR?oc=5"
       },
       {
-        "titel": "Marktbericht Börse 15.12.: Börsen News zu DAX & Wall Street",
-        "quelle": "XTB.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEVsWG5RSVlmaFBDc2tCUDJZVVM3MkRBRGJ3aXJoQllXWkcwSU5RU0ZTLXV4cTZTTmY1ME00WjFNV1ZTdXlad2kxeWY5YWFTcnBSZl9jcDE2Z2xpc2JYTlBvRUNBaHFoMUJiajc3TENVd1lWcWNodl9tNTl3YzJwcmtCUTZteXdteGo4ZUxXaWRWNUtfMG5ieS1EYnF3V2ZIVnZlWWxSdk52dWFaRWNKLXlfQnZuQ1JERE5ZOVVnY3JEaEpmbUE?oc=5"
+        "titel": "Die Wall Street bricht ein, Dow Jones und Nasdaq vernichten ihre Gewinne des gesamten Jahres.",
+        "quelle": "Vietnam.vn",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPci1fY3ZOYzkyU1dSNjRWczVRR2dFdnAzWW81SEVSellKc0x0ZVJndGgtTXhIU21fdDByR01wUnlkSzhvbWlsZld3eVlQNkRLUTNvYzBDM3pIMm9QNi1HaWlQYXZXdFA4ZkdoUWZnSXhHSlhDRnl5NjdtTl9MUzZhN3Z5LXA3M1prMHRQZ1NpNFR3Zw?oc=5"
       },
       {
-        "titel": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
-        "quelle": "Bloomberg",
+        "titel": "Treasuries Outperforming Stocks as S&P 500 Ratio Hits Lowest Since June",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUElvM1o1ZVFQOGtaMHl3M3pJWVZVQW0wRXBqdlpZTE5ISUwxRDhKbk4yQ2tYZWduSWt6V04xNEdkOFE4WDZ6ZEtEcTlRZVNUUTJ5MjdOdFJhcldDaVdyclJwT3B2U3lCNnNsWFRBZDFITGRWbEJSemNjd1oycVFWZlB4RGtiRGE5ZWx5akY2ZlQ3N2ZmTzVmcExCQldpM252UFVkZXlYT29xWWpneUhQWA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFctTFJ4MzF5M3ZlWTRyNlk1bk9RMlpzU1p4S3REOE9mYVlhaVlMMnV4Vm5CZ0NZYXpzeHlYU1l1bFBzTmNKcDNDMWJET3NUcFROUWEtS1kyUFpfalRyZTlCb3QtQXJlMlpXZmxtWFVBeExMcXJLRW1QUFVpckl6ZW55UjE4b1pYMFZ3NmdfVlo0SGU3eDZaM3BEeUtjMWJnNkdvLQ?oc=5"
       },
       {
-        "titel": "S&P 500: Wall Street weiter unter Druck",
-        "quelle": "FinanzNachrichten.de",
+        "titel": "Hongkonger Aktienmärkte eröffnen schwächer und folgen der Wall Street - Anleger verarbeiten Details des Treffens zwischen Trump und Xi",
+        "quelle": "MarketScreener Schweiz",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTFGUGlYUUxVemR2MWdObkVjcF80OUI2aFJYLWRWXy1QRE45RWhIUHI2c2xrTFJ5TW94OXBSaldJRXl6ZnJyUTh1UjVqMkVkbWZZTzlibEVJYVpWczJRQ1JPb0l0Qmg1ekVhZC1WazVpcVhhYUhQMkkwUGpLSTBhY3VocE5kdEJTSDFFNW5BR3dOc1dKaW0yODZJWVAxalYxdk1rYkw0REM3WVBk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWTZUUGxJM09SZzVXcF9RR0h0UzJteTJ2ZVB2THZ6N19vN2Nwd3BCMGR5amNUQ2U0bWlRZHFLT2RuaFJRUFJZc2JlX09oYjVqYVR2OXE2V2c3b2wzY2RKUC1ua2U1dC1qbUhPTXowLVJQQnRCMHBHUzJ1SE5tRFFDVDdfb0U3VGptN3BTZ1B2UzJWakZ5dE1PTURJS1U5SV94ZG1NVVJWVERMRW9GZmQ1TG1mTHpPTFNhUFF1WXE2SGxzLWt2S0RIa2RMQ25vZlNaWmVCOGh6TGpmZUN6cXRPalE4WHVUQ2dkanNqay1rejhKT2dCNVJvdk9B?oc=5"
       },
       {
-        "titel": "Aktiensplits 2026: Die Wall Street sendet ein Signal, das Anleger kennen sollten",
-        "quelle": "Investing.com",
+        "titel": "Hong Kong Stocks Open Lower, Tracking Wall Street as Investors Digest Trump-Xi Meeting Details",
+        "quelle": "marketscreener.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcXVNdXpiTTBJM2REaWRNT0otaVY1MEJmMVNOVnNERFdPTmQtMGJZUi1yWGVxdWo5UGVRVzRiaWg0WWtRenE3UlBfOXIzbFNGVlhvNFc4U3hKRDBvTkpjQllhb3VQcjlpQzRUMm1ZZUJtdGhGU2dJT3V0bEZDeHNCa1prS3BwNG1oX3c2aGF0UXFaRmJ4VldtSGxDMllYRC1sLTVsenJPTVE2R3IzMGJJQnFiYWloeDRuN093ZkFySQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXZlWDNhM21Ed3ZyUEx5cC0wcjVVOTllM3p2Umh4alFxUEwwNUZlMkNuQ3FOLUhhX01fZW85aUNQTEtPT1pxcVI3SUVPczBiOWc3YWY2N2Noc0J1VUNGVHR4dDlRTUt6akFjZUJJaXdlM3YzeUdMU1pQWE9PQWNhNm1xeEVKdmQ5WU54aUpJMUpPMEZINExfM3Q1YTdWbHVLdjVfbUhxS2NiUHNBMEFWcmkyZjN3bUlNcXI1US1fcmdPclRRVTJaTUtyTXRzSHc5QkpVdnpBWE5jR2FyVnpj?oc=5"
       }
     ]
   },

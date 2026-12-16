@@ -2,49 +2,62 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-15T08:06:15+00:00",
-  "price": 51.27,
+  "timestamp": "2026-12-16T03:43:13+00:00",
+  "price": 51.96,
   "currency": "EUR",
-  "summary": "Solana steht bei 51,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,17 % und über 7 Tage gefallen um 5,87 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 82,05 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (5 von 100). Achtung: Solana ist in 15 Min um 3,75 % gefallen (Grenze: 2,5 %).",
-  "trend": "📉 abwärts (24 Std: -4,17 %)",
+  "summary": "Solana steht bei 51,96 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,46 % und über 7 Tage gefallen um 6,02 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 81,81 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 7 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,46 %)",
   "changes_pct": {
-    "15 Min": -3.7544584193730053,
-    "1 Std": -3.7544584193730053,
-    "24 Std": -4.168224299065415,
-    "7 Tage": -5.874793464292264
+    "15 Min": 1.345816266822699,
+    "1 Std": 1.345816266822699,
+    "24 Std": -2.4591702646893228,
+    "7 Tage": -6.02278893109061
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2473238112,
-    "market_cap": 30534957724,
+    "volume_24h": 2706884120,
+    "market_cap": 30944346779,
     "market_cap_rank": 7,
-    "high_24h": 54.09,
-    "low_24h": 51.0,
-    "change_1h_pct": 0.541,
-    "change_24h_pct": -4.46331,
-    "change_7d_pct": -8.0294,
-    "change_30d_pct": -21.8162,
+    "high_24h": 52.55,
+    "low_24h": 50.96,
+    "change_1h_pct": 0.7947,
+    "change_24h_pct": 0.89229,
+    "change_7d_pct": -7.3311,
+    "change_30d_pct": -22.0955,
     "ath": 285.6,
-    "ath_change_pct": -82.04745
+    "ath_change_pct": -81.80674
   },
-  "alerts": [
-    "Solana ist in 15 Min um 3,75 % gefallen (Grenze: 2,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 11,
-    "positiv": 1,
+    "anzahl": 7,
+    "positiv": 0,
     "negativ": 1,
-    "neutral": 9,
+    "neutral": 6,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 1,
-      "Regulierung": 1
+      "schwerer Schaden": 1
     },
-    "personen": {
-      "Donald Trump": 2
-    },
+    "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Prediction: What Would It Take for 50 Solana to Be Worth $10,000 by 2028?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWGFUbUFqdkZQYklyTkQwXzV1VVB4OFNkbE9UVFdaTzlaaF81V2VaenVjaVI1UVpTdjhtMnBrc3VuTTBoMGdqTHp5bk5WeEVxZExrSFB2aHdfNWx0dkNYUld1aWNqbkk2UXc5VF9oRVJ3YUExN00tTUJuR3dWZm5tX0FoLTFROTMzY0VpUjBrRFhxRWxkTVZUVXh4b2VmYk5Cc2pBd2xvWGZHY1dtWFFxV3pWcksxcmt2RTF0alR4UUhVbzJHcUNr?oc=5"
+      },
+      {
+        "titel": "What is Solscan? A step-by-step guide to the Solana explorer",
+        "quelle": "Bitnovo",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WZDZSUFNSbFI2bDRNbEs5cXhpMFd3bGx2blV1YWJBd04wUTBURjdpNklVaUhrTTYyNjRhTjdMREQ5WHBaV25sdjB1eXdLN2JvbW41VHNHWExxRm8?oc=5"
+      },
+      {
+        "titel": "SOL price on Dec 16, 2026 at 5pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0xiblRZc2RDWnRiWlNQaE5kYjE0TXlhVExSR2JXQVd4dEU3dk1rcnVNcWtMVDZjMWxEWVVCMHRKZk9jNDdwNHpJem5Jc0ljcjVhLUxuUHl3YkthMmxJdHB1Q3JKZTJtTDlwMjc5a0pTUmJrblVWMmQ4R2tRYi00OUhXM2xWSU5nRllwOHR5WEtOZHAyeGtCaUY1Q25Ib0NiLVI2ZVpTUVR3SnRpYUE?oc=5"
+      },
       {
         "titel": "Solana Tests Quantum-Resistant Signatures at 18,000 TPS, Sets 2027 Targets",
         "quelle": "BigGo Finance",
@@ -56,30 +69,12 @@
         "quelle": "Investing.com",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2NTZms1RUdEQ2pndVc0Q1FrbUlOSlZrM09SOWJwNkMwYlFhbXNvcFM4TUpoemdfeGJrRl93RWV2enljWmpfMzhkYWZmN1RzdXdUdGd4NTNlNFlaOXJ4SVRXZkZjY0hpal9iRUxMeTZNcl9yWlV5STJNeXZUZnd5QXpDYWI5aHB3M183Y1ZET0hsenp0aG1rTFhITEE4MTQ0M0tzRDhKeFYwUzlWTnlnS3VMSjNkekowaG9F?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 15, 2026 at 2am EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUzlya055V1NZdE9QRnhKajA3WVo1dGJTLXVDSGUwa0NkdGtJZUJOeGFFa3BrSEJhZlN0bXFFSDJIcXBFc29MMFZHcHp1MnFPN0trNUktanVwYjc1Y291YkNFbTdrejFHaC1LemhIVUlHeUs3Uk5OOVlMaENLelFENXJvbmNWWHlOVGxtRTBkX2pJQ1hfWjhuanZNTHNsWUxWWFVrSFYxY3BzT2NsZ0E?oc=5"
-      },
-      {
-        "titel": "Will Ripple, Cardano, and Solana extend their crash?",
-        "quelle": "FXStreet",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbXVtTkRLMnBvREpWX0ZKakJfZFNGZXFLd1NacG1hbzZrTFR1eGZSckl4VnRRTmZFYlNOeEF3c1ZXbWFQWUNOb01saWhIQnpVUW93R1J4bUxNa3EyRW5PbG11YlMxZnphY2dMMVFOZEhxbWtRUTg0UVlDczV5UEE3Q24zOE4xOVRhWGtCMzZIUVhiZDF3dXJmRHh0djB2UmJXM1VIV0wtTGl5U19obXhJdGdfblhES05lSUlRUVNnbmxYdURRbjcwWks4czcyY2ZYTzk4WUVrcHd0emZa?oc=5"
-      },
-      {
-        "titel": "Trump Deploys AI to Scan for Vulnerabilities as Solana Protocol Loses $5.2 Million in 12 Seconds, Cybersecurity Battle Extends On-Chain",
-        "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QcENDQXZ5aWhQX2tQR3hTUUZvT0ZkWldtWHNEaE1TSG1NeE1wSVZ0XzRwM3NnbTdzM3Z5R2UwVDdwdjRCdFFPY2IyczJTZXdJbF9fZ1phSUsyOXItZXRRb0FjNTF2dHNnaEdmMURBYTlSWFlLWmc?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 5,
+    "wert": 6,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 7
+    "vor_einer_woche": 5
   }
 }
