@@ -2,76 +2,79 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-16T14:58:45+00:00",
-  "price": 6893.89,
+  "timestamp": "2026-12-16T22:38:42+00:00",
+  "price": 6974.08,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 6.894 Punkten. Gegenüber dem Vortag ist er fast gleich geblieben, über einen Monat gefallen um 7,05 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 13,79 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -1,30 %)",
+  "summary": "Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 221 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,16 % gestiegen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,16 % gestiegen (Grenze: 1,0 %).",
+  "trend": "➡️ seitwärts (24 Std: -0,15 %)",
   "changes_pct": {
-    "15 Min": 0.006237796404132192,
-    "1 Std": 0.006237796404132192,
-    "24 Std": -1.298431688090044,
-    "7 Tage": -5.004629961361864
+    "15 Min": 1.1632039385600814,
+    "1 Std": 1.1632039385600814,
+    "24 Std": -0.15033115806533823,
+    "7 Tage": -3.8996400756227025
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 409547436,
-    "volume_avg_1mo": 5435208571.428572,
-    "day_high": 6931.09,
-    "day_low": 6891.38,
+    "volume_day": 3910135000,
+    "volume_avg_1mo": 5449346000.0,
+    "day_high": 6993.77,
+    "day_low": 6885.91,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.006238363099766852,
-    "change_5d_pct": -5.017585019691507,
-    "change_1mo_pct": -7.047711343920166,
-    "market_open": true
+    "change_day_pct": 1.1695148665451265,
+    "change_5d_pct": -3.912745827701077,
+    "change_1mo_pct": -4.9921435629519735,
+    "market_open": false
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 1,16 % gestiegen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 1,16 % gestiegen (Grenze: 1,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 182,
-    "positiv": 36,
-    "negativ": 24,
-    "neutral": 122,
-    "tendenz": "gemischt",
+    "anzahl": 221,
+    "positiv": 60,
+    "negativ": 30,
+    "neutral": 131,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "schwerer Schaden": 3,
-      "Regulierung": 8
+      "Regulierung": 10,
+      "schwerer Schaden": 4
     },
     "personen": {
-      "Donald Trump": 10,
-      "Jensen Huang (Nvidia)": 6
+      "Donald Trump": 17,
+      "Jensen Huang (Nvidia)": 8
     },
     "schlagzeilen": [
       {
-        "titel": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
-        "quelle": "reflector.com",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOTNnTXVEYmwwU3plaTA0S1NNWTkwbEx3YWNZV0cxU0NIWl9lLVBQSk9QZmxhWTJ4TXhZZXZXaWx3OGdGcXl6ZF9BZFplYmQ5OHV3MlRQdTZtYV90eW1LOFJodTBGaUFHcm9uM21RcXBzNjEwSFlvX1haaXllN291bzUyWE1KaVVURXNyVmplVC1VTl9acnZ3UXRIUnZiRnQwNldwZ0JnWG1mSXVGTFdSenNYNXZLdEtIS25lYWpGTXZwbG8tNDF5eUxfUEdwSjhFNWV4OC1ONmJuRDJ5b2REc0xiSWczYXFrOS1pdzFoejVTalhNa0puM3lTcUxHMVBY?oc=5"
+        "titel": "Did Trump channel DiCaprio from ‘The Wolf of Wall Street’ with new Iran taunt?",
+        "quelle": "SILive.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdjanhuRG9naWV5bXAzZlpZQzlHc1B0aVotMW81YW1PZ0xGYm1sd2pVN0d3Smhpa0tFWElsejlPaVB3WndwTmJoTVJrN2pyX0U1VHVDSG52RHYybE9QemdObzhJSGQzS1dueFJodTZBWGQ1bXNIX2xZN0lja2pPVDJRTEJ6YV9GeHl1N04wenFCUnNEWEtwMldJbnhCSjF1RTgzMlJjU0h3Si1JWDEtSzhjeVNtWlZQSlZqMA?oc=5"
       },
       {
-        "titel": "The S&P 500 Is Down Nearly 9% in a Month and Jim Cramer Has a Rule for Buying the Dip",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlQY3lVb2hENmF4NEh3MHF2QjlMNE5vM0ZwN091VGdQd3RKekpEM0tCMlY0czBuUm9Lb21HcmdrYzgtSWE5TERGZHliZzJFSWVwNnAxWlZHM2JSTDMwbVJObDYxS2p0dk5pdEtSa1lLeFFlT2ptSVJ6MU1LeDJCQk5TS29YTHk0RzlGY0VzRVk2bzV5Um1PRURwM2RRdFRhaFB1RXAzQUZVWFlFbzdIZkEwaTUzRTc5a3NSUXphUUE3NVB1d3c?oc=5"
+        "titel": "S&P 500 2026: Alle Wall-Street-Prognosen lagen zu hoch",
+        "quelle": "AktienCheck.de",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcURkU1FXUU0tTlNGV1RoaVBzWnIwWS1uWXBjdHJ3M0lOZU1vcVNDOTBfRUsyWVFvMjAtNjFJMG8wVVBaVnBEdlR2WEJYbklUQ3NCSGZLZWhXWEwtRUFZSGo3TU1kb0dyVWZUcnlGdWJ6VG9xRzlDbndjbmZWSy1QblhXMVE3VncxRmFv?oc=5"
       },
       {
-        "titel": "Hexensabbat: Was Anleger am Verfallstag beim DAX und an der Wall Street erwartet",
-        "quelle": "FAZ",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeXppNjhUcFRuMWhCZ0ItUVB0aHliWUstN0lPbDQzUmtYaW84MmhTN2cwWlE4ZzVzNWFKTU84Tjl4WlFtNlYtVkVKZ0ZGYTZtWTJiZTdkMFJYZzdmSmJuWmpiS3RjSklHbHo1NjJNaFBLVkhEeUtWMy1PV1EtV0ZVel9paGFQdlFxWTUzckJ5azdPbTl3bTRKUmNPcTh0R2syQXVxc21kODZuU2ZRcHo5RC1yT0lMQTdWeXdRSFIydjM5d1RKMld5RXRaTQ?oc=5"
+        "titel": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
+        "quelle": "The Motley Fool",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTlFiTktBUjAyc2Vkb003RkNYcV9BdzMyVGlpR1IxSTAyV3dEVjNOR044TE5XX1hfaDRGdXJoUHhSYzlsN1JzQ1YyVGRoU3JlUFBCc1BNZTVLTWZjV244VjdGUTQyV2kzUjZLQndJV3llRTdJUmJzRk8wN2lTUmVZZFpPbGw2WHBzR0JIYkRNSC1uUTNoUGZqekc1bGxiVDFHazhIcm0wMWhzb2xoRTVGQ0VHbGlmWEplY2J5c3ZPUUszTE52czk3SGpwVWVmVkh1Y1NaNzBCU2JieWNZdHVjS2Z1NHVldF9oc2k0N2dQV190Xy1vaUNnWQ?oc=5"
       },
       {
-        "titel": "Wall Street Whizzes? Avon HS Dominates Stock Market Challenge",
-        "quelle": "Patch",
+        "titel": "J.P. Morgan and Jefferies cut S&P 500 targets over three 2027 risks",
+        "quelle": "qz.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3BiUzBXRjdTLThuYlJBZnlIejEwcVUzLVRiLVhQT0szWmpiQ3Z3REJ5ZkNTWVJrMlN6ajNXVjBiLW5LeDUtMk1fUnZSRW5QazBIaFg3ajJQbGVWcU1rVmNIeG9UMHREMXc1SEI2Um9TWE50T0FGcUNmZnFsTXZzb0ktbURkZU9CU1lQaWp0bE9ndFJEWWpRLVNFSdIBrAFBVV95cUxPdlVIWFVUSzgwaVd3REprYkM1X3JKQUdkV05IS3pVd0ZEalVDVC1sS1MtYTNQZGwyZ01oTkxYbVVfZWp2Nm1qQUhiaEhtR05YY0JBdUhHUTNwSW84U0I3cFZCbmpZRG9fRGhEZllaZnd4ZmgtNGxSak4xUXpYOXFMaXU3bmNadFZNN2YxTDFnTk85eFEyX0xZM2hWb2REaGZYLWozc0lfTXVSNlk0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEFfTUQtZ21FTTM1YldxMGd1ZFZ2MENYWmZvaW1pUTVBRDg2RVo4VWdJV2E3Nm5QS1NDbUZFSXFHckFyOG1tMnNKd1h0dkNvaTF6Z0FHbDQzMkpWX1dZamthWkFndldiLWJmUVJwTko4ajlOVV9vaFRsOFRUVVcwTGxzZldKQ1lQc1VsUV9B?oc=5"
       },
       {
-        "titel": "Wall Street eröffnet fester, da sich der KI-Sektor erholt",
-        "quelle": "MarketScreener Deutschland",
+        "titel": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjVlaThZYnNYWW9fVFdCWGVfUWdaZUJGWGV1OElFUXE0Uld5TEp1UEgtQjlsSXAzWUVmbVZiZnhYUGk2TTlQLVAzbkR6M2lrSWNiUGhOX3h4V2F3Q0VYX2REc3d1TDdtZmxpaFp2QUZ4NWFseThOY2FnMmg1VkJqMjBYNVA2SVJTQ1NJaGlOMlktRDRrVUp4dDQ4QllXejRleTJGWTNfTy1jeEJTZVNOU2hIaXhoWFZ0NzRjZU00T0s?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEhIQ3F6eXUwVnM1RGJkeW1QOFpsZzlTd2ZRbUdRNGdDeTNXZE52cjVtVzh6R05keGNvdDA2LVZNUUx5Y1NZQWNwenVBTU5IS25yZ3Rla25TVGtpSmhfWmdHenlXVk9hNG1mWnluWFVfNzUtblBNdk5VX0NrVWhUeldtMG8tRXZvUjJHUmtDQW5YaXdNbDMxcF9rM250WHM2dm8tWDg4TE9admpBT3RCcVdlcU5feFliNndFWTNIbjVMQWFXMllXd29Canl4Vk1iLU9ucHkyb1VMckctUHBFbllYRzJacjlxRml0bEJYQWdCLXgyVmlRR0JlSTJGYVBFZmc?oc=5"
       }
     ]
   },
