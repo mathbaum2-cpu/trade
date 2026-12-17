@@ -1,54 +1,54 @@
 {
-  "timestamp": "2026-12-17T09:00:50+00:00",
+  "timestamp": "2026-12-17T15:47:49+00:00",
   "prices": {
     "BTC": {
-      "price": 42019.0,
+      "price": 42496.0,
       "currency": "EUR",
       "extra": {
-        "volume_24h": 30895486107,
-        "market_cap": 846186199536,
+        "volume_24h": 31728499281,
+        "market_cap": 855132476294,
         "market_cap_rank": 1,
-        "high_24h": 42306,
-        "low_24h": 39739,
-        "change_1h_pct": -0.5106,
-        "change_24h_pct": 1.72922,
-        "change_7d_pct": -7.2323,
-        "change_30d_pct": -30.511,
+        "high_24h": 43068,
+        "low_24h": 39730,
+        "change_1h_pct": 0.9048,
+        "change_24h_pct": 6.02988,
+        "change_7d_pct": -4.6195,
+        "change_30d_pct": -29.4325,
         "ath": 107662,
-        "ath_change_pct": -60.97094
+        "ath_change_pct": -60.52812
       }
     },
     "SOL": {
-      "price": 52.5,
+      "price": 53.43,
       "currency": "EUR",
       "extra": {
-        "volume_24h": 2021729523,
-        "market_cap": 31273959320,
+        "volume_24h": 2152755773,
+        "market_cap": 31814495230,
         "market_cap_rank": 7,
-        "high_24h": 52.56,
-        "low_24h": 49.55,
-        "change_1h_pct": 0.1165,
-        "change_24h_pct": 1.42264,
-        "change_7d_pct": -7.3666,
-        "change_30d_pct": -22.9506,
+        "high_24h": 54.11,
+        "low_24h": 49.54,
+        "change_1h_pct": 1.3364,
+        "change_24h_pct": 6.10006,
+        "change_7d_pct": -4.1443,
+        "change_30d_pct": -21.7177,
         "ath": 285.6,
-        "ath_change_pct": -81.61872
+        "ath_change_pct": -81.29305
       }
     },
     "SPX": {
-      "price": 6974.08,
+      "price": 7132.45,
       "currency": "USD",
       "extra": {
-        "volume_day": 3910135000,
-        "volume_avg_1mo": 5449346000.0,
-        "day_high": 6993.77,
-        "day_low": 6885.91,
+        "volume_day": 844017484,
+        "volume_avg_1mo": 5479230476.190476,
+        "day_high": 7137.6,
+        "day_low": 7055.47,
         "high_52w": 7844.52,
         "low_52w": 6316.91,
-        "change_day_pct": 1.1695148665451265,
-        "change_5d_pct": -3.912745827701077,
-        "change_1mo_pct": -4.9921435629519735,
-        "market_open": false
+        "change_day_pct": 2.2708360113579023,
+        "change_5d_pct": 1.2187515049674726,
+        "change_1mo_pct": -2.834669856895363,
+        "market_open": true
       }
     }
   }

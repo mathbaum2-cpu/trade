@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **17.12.2026 10:00 Uhr** (deutsche Zeit)
+Stand: **17.12.2026 16:47 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 42.019,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,84 % und über 7 Tage gefallen um 6,83 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 60,97 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 293 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 42.496,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,98 % und über 7 Tage gefallen um 5,78 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 60,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 277 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 42.019,00 €
+## Aktueller Kurs: 42.496,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,84 %)
-- **Letzte 24 Std:** Hoch 42.306,00 € · Tief 39.739,00 €
+- **Trend:** 📈 aufwärts (24 Std: +4,98 %)
+- **Letzte 24 Std:** Hoch 43.068,00 € · Tief 39.730,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,26 % |
-| 1 Std | 🟢 ▲ +0,26 % |
-| 24 Std | 🟢 ▲ +0,84 % |
-| 7 Tage | 🔴 ▼ -6,83 % |
+| 15 Min | 🟢 ▲ +1,14 % |
+| 1 Std | 🟢 ▲ +1,14 % |
+| 24 Std | 🟢 ▲ +4,98 % |
+| 7 Tage | 🔴 ▼ -5,78 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 30,9 Mrd. €
-- **Volumen ist** etwas höher als üblich (+17,83 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 846,2 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -60,97 % davon entfernt
-- **30 Tage:** 🔴 ▼ -30,51 %
+- **Handelsvolumen 24 Std:** 31,7 Mrd. €
+- **Volumen ist** etwas höher als üblich (+19,37 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 855,1 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -60,53 % davon entfernt
+- **30 Tage:** 🔴 ▼ -29,43 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
-- **Meldungen 24 Std:** 293 (27 positiv, 81 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (15), Regulierung (27)
-- **Wichtige Personen:** Donald Trump (16), Michael Saylor (Strategy) (10), Elon Musk (2), Anatoly Yakovenko (Solana) (1)
-  - ⚪ [Kryptowährungen: Aktueller Marktbericht zu Bitcoin & Co.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnJNdEJpejdRZ2s5eGNOaUxBaW13QmJWWVAtejlRalZ1UlJSZUoyYlR2UThDWDUzaUh2SDVSb2dscmJiNmZEMlUwcXhfaDU3T2s1UTBwTDlXWDFOSGlKYzdSS0tPLVQ3ampqVGJXalIzYmdWUXBhZXdoREwyTUhSdkJNekd4UlFtekFiUlVVa2dDZnBfdWdpSVkzeWYtVGhoMVJUUDJlVkVmeHBSMkhn?oc=5) – _finanzen.ch_
-  - ⚪ [2,1 Mrd. Dollar in Bitcoin verlassen Börsen: größter Abfluss seit 1 Jahr](https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkRiSnVZaUNsWF9ZcWRldmh4bTlLa25fS21rSjRCQ24wSWs1dE9pZHlwTWZ0UlNGZGRuMmpLNEFLODlZWVM1bXc0OGRTYWRFVmJGXzdyTF9tbFBkMzQyS2g3a3BZbE1LUy0zR3FqcU5GM0YzVzhmVHduMFAtaDQyZVo2eHZmY0NoSVAtVEZGZXRNUlpHUk5RdjlycDBXTlpncmVqSXZUTWkyN3VRcFE5TEhxbGNuRVk?oc=5) – _Bitcoin News_
-  - ⚪ [EZB-Zinsentscheid: Droht BTC-Anlegern ein Doppelschlag?](https://news.google.com/rss/articles/CBMib0FVX3lxTE1sUDBsZzBMcmpiaVRxQXJlNkFUcHdTbVhpejlpMVNKcFRid2ItZDhPT3lMbHM5ZmVQRm81N0RtTGtpOEF3N0lzUGVkU2psLWctbmdjczh1eVdObmNzMExhMndLRm9PU2JIdzhhUy1Pcw?oc=5) – _Bitcoin2Go_
+- **Meldungen 24 Std:** 277 (22 positiv, 71 negativ) – eher negativ
+- **Kategorien:** Regulierung (22), schwerer Schaden (14)
+- **Wichtige Personen:** Donald Trump (14), Michael Saylor (Strategy) (10), Changpeng Zhao (Binance) (3), Elon Musk (2), Anatoly Yakovenko (Solana) (1)
+  - 🟢 [MARA Holdings gains 12% alongside Bitcoin-mining peers](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmJ6THdQOVJ2d0YyMkdpVmJTM1d6ZGU1R09RRTlVRE1WMHhKUHVzQ0xZeUFlTE5OeWtXY3ZUTzE2MXFIaXFsMXhOSXRsVGM3bFN0bm5PTk1YWUdOVmpEM2ZlRnR3QzZZalBWZE41RjhwM085QnFVX0JHczlDbG1pTmNIRl9aXzdwNjN0U2xVaUlTMnBJd2ktSFAyV1REdmtQ?oc=5) – _Seeking Alpha_
+  - ⚪ [Ethereum gibt Gas – besser für die Zukunft gerüstet als Bitcoin?](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG4xd3lNTHdrSDNfLWVCaEg0dVNtQmZmaEJvZExzcGlYMzZtT3lIdG03Q2U0bm5OREJhYzF4cHZxdDQ5bXRDZ0RyMTJWSE13MDlpMEdLcVZYOUxoXzd0aDA2eXhvMWtQQ09HNlYtTE5jLXNkR1lZUGY4X3B5cmN4d1hlVXcxQ0RGc0lsdS1ray13UTRQS1FvOEhpSmJzdUZzam5IdHQ2SnNYQ2Vjb0pHZzRXNHY4OFhlT08yZU9VcmNuX0FlV3BIVXZB?oc=5) – _Der Aktionär_
+  - ⚪ [Bitcoin’s $41,666 Low—The Bull And Bear Case From Here](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlBGNWZNLWlLeXl3S2xjY0JKdVZ6V2pjZjVueEZUclBUT2NkY2ZCaWRibk9QaXpaaXV4QnV5Y1VKT3drR1MtaUFoZUJ0WS0tM0lyUXZSb0hkZUFaZFVZZWFIYzFYRnJBYk1ycEdDZzI2cVlVTjhrbmljekhQNWpENzh2aktCZkNZVUtfRkdlXzhGRlVKLUN2NklZQzk?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

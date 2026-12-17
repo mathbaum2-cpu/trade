@@ -2,76 +2,80 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-17T09:00:50+00:00",
-  "price": 6974.08,
+  "timestamp": "2026-12-17T15:47:49+00:00",
+  "price": 7132.45,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 245 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +1,17 %)",
+  "summary": "Der S&P 500 steht bei 7.132 Punkten. Gegenüber dem Vortag ist er gestiegen um 2,27 %, über einen Monat gefallen um 2,83 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 9,98 %. In den Medien gab es in den letzten 24 Stunden 225 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 2,27 % gestiegen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 2,27 % gestiegen (Grenze: 1,0 %); S&P 500 ist in 24 Std um 3,46 % gestiegen (Grenze: 2,0 %).",
+  "trend": "📈 aufwärts (24 Std: +3,46 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 1.1695142932576659,
-    "7 Tage": -3.9127481548125025
+    "15 Min": 2.270837157015691,
+    "1 Std": 2.270837157015691,
+    "24 Std": 3.4604555628244644,
+    "7 Tage": -1.7307631367567398
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 3910135000,
-    "volume_avg_1mo": 5449346000.0,
-    "day_high": 6993.77,
-    "day_low": 6885.91,
+    "volume_day": 844017484,
+    "volume_avg_1mo": 5479230476.190476,
+    "day_high": 7137.6,
+    "day_low": 7055.47,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 1.1695148665451265,
-    "change_5d_pct": -3.912745827701077,
-    "change_1mo_pct": -4.9921435629519735,
-    "market_open": false
+    "change_day_pct": 2.2708360113579023,
+    "change_5d_pct": 1.2187515049674726,
+    "change_1mo_pct": -2.834669856895363,
+    "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 2,27 % gestiegen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 2,27 % gestiegen (Grenze: 1,0 %)",
+    "S&P 500 ist in 24 Std um 3,46 % gestiegen (Grenze: 2,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 245,
-    "positiv": 75,
-    "negativ": 23,
-    "neutral": 147,
+    "anzahl": 225,
+    "positiv": 66,
+    "negativ": 19,
+    "neutral": 140,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 16,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 1
     },
     "personen": {
-      "Donald Trump": 14,
-      "Jensen Huang (Nvidia)": 5
+      "Donald Trump": 10,
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street erholt sich dank Halbleiterwerten, DAX mit Rückenwind",
-        "quelle": "aktien.news",
+        "titel": "Wall Street Sold Texas Instruments Down 12% While Missing a 249% Free Cash Flow Explosion That I Keep Buying",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGtGWGU0bGNYblVFY3NGUGVLRmxXODhVOXpPZXN3bzRWaDIwZV9rcTFhWDRHR1M2Ry1iRmd6UEtlc0ltSEM3RTFCUTJZSUd4emdhaHFhaTcybTRYVjVHREYzZWZaN2hwWXdGekdrdHotLXhQalAxaW1vT0c5bkFYV1JTQ3pfcTlHaFZhMm1fbkNkUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzJheHNPeFdpUjlieXd0VGlYZThneXZVOE9hcUZueWNrV19UQ1ZVTlA0YmtPU1l0Sm1uMGRuQ3c0RjJteHZLWmlEQ0JNcUoxV0xwZVNjSFUtR0Z1UXpqaV9ZbUhEb3VNLU82WGtMcmZ0OTg1UlUyVXFYWEpVcEtxNkVya2FxUUtpZjZ4UnU3STZWRlhkUHpPZURUaVFDLVBydVZkRUswV1lud1R3QVJPYWlGMTlTYnNCUUhqWl91MlpleHV1b1pIZGtpUGRpRDMtck4td2ZNbjVyZ0diZ2VROGxlVk4?oc=5"
       },
       {
-        "titel": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
-        "quelle": "investingLive",
+        "titel": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDFUQ3Y1RjNZOEE5MmxXWlFiTGdaTGhrcEQxWkFOa0xJU3gtVk5SQ0Y3STNBaVdHbllJVlI3bTJKbkRYT2FOQ2xDZW9xWV9TNW1ZTFVwUk1md1NGR3lWdlRfZ2RveG1BVGM3dVh0ZWFzbk5YV3BqNmExcDJFeG1VUm5VU3QyV1N0dERvWng4MDhFQU1LS0ltaFhIZGJBYU1aVmVwT2QxaUxKUTUtSjZzNXd6ZEplMjhWRFlRckhXdVJKQ1diMnpGSVhGVGZsTjZhcTg0Mk9WZmFKYmZPUF9sUHdRTTZ4U1pVZ2xHN3dUOUpiejZyM1E?oc=5"
+      },
+      {
+        "titel": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus",
+        "quelle": "Reuters",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdktwanNQYUk5WkxCTXc4UlIyNUIzY2tzdTNhdWxjaW9paTctaUtnbTBTYXI4SkhLZzF4LTQ3MkJscnJtZlU2UnNDY1JkbVhGdVpoVlBFeDYyOWh6ZGFJSXl4bEk1eEpBTm8xd1d2X1VFZEVfbXhuV2o4TzNDaUxVV0NQLWhsWjhUSHNXY1JnUXhvdE8wSlJrYlhqWEJqYjh2Tm1vUnRFaWF1QzZpYlN5aXRFOTZObVFxRGNERmt1MU80djg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
       },
       {
-        "titel": "Micron vor Quartalszahlen: Wall Street fürchtet Einbruch im Speichermarkt",
-        "quelle": "aktien.news",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDF5OU11OU9rWmphR2J6VmliN0w0a2pxZWJnc3psSzVwUE00RDlVdElaNlhyMm8zT2FpdlVqcmFiVm9DemJLSWJTMFh5T0NNUTU2WXlWOUpZSTFVclZ3V1dmaHpob0VGUVkwbGtxeEVXWHFLUEJ2OFdBTlU1TGJzdnUxNEp6LVdrQkloM0JuYWtINjNCSWxoVkoyM0w?oc=5"
-      },
-      {
-        "titel": "KI-Rechenzentren: Wall Street wird bei der Schuldenfinanzierung zunehmend selektiver",
+        "titel": "Aktienmarkt preist fast doppeltes Rezessionsrisiko ein wie Wall-Street-Ökonomen",
         "quelle": "aktien.news",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1ptWnRCV1BZNHpYaFlMOXV5azdJM21LNlcyZGItUUNvNHdIeDZENDN0ZDF4MThyc2JQUkVSNk41V0ZtNHl0Z19WMGVxNUlBTmo2MjRza05JbUxLMU5mMGxIc0l2alV5d1UwTjgwN2oxbFFIUzJVdDBhbVBvREI4VjIzaXlPbnV5ZHpoWVZPV0M3cDFlZXNxVEpNN0o3dGpaU2NpZnBJZ1IxdlE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDlJSlNhMzY0bE5SUHdtazM1eFk2T3ZaVjVaWlIyUDl0c1VkQjNlWllnVGF1STBsRTNoQk9mcHZOQ3JyakJjdjR6MFJPNFctQVl3TkhSWHFydjlwcjJIMTdSUkxTTkpHc3M5RnNWWndjQVBBSDFiU2x2bnloUHVlRmRVcC1NYUdhTUhOS1o1WU04V1cxTXo0clJRWEtBUFhndGJCVml3?oc=5"
       },
       {
-        "titel": "Cramer: Wall Street braucht schlechte Nachrichten – aber nicht zu viele",
-        "quelle": "aktien.news",
+        "titel": "The Stock Market Just Started December in a Way Seen Only 7 Times in 99 Years. History Says What Comes Next.",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGVpdnZnMHhNaTN0YW1HamowZUdOaVBnM2puT0VqRUJpYW9odHhWVjdtQmh2R2N0Z2h5UUZqQmVOQmJFZnVDNVJpdC1HY3lvYVJNYkw1aks2aGxFREFoTjVlaFhmOFV3ZHREWFJPdy1rRUhhcVJ0M0JxNVE1Y1hUZDdtUkVGQWZ5anFPWWIzOEEwZHEtRVpB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNXy1sWnFvS05jbXRHcEx3WHJXdEZNU2d4dXhMSGFQMHc2QnRCV3dFRm1KYUN4ZlFaN3Y3VW5wZ05nMU9aMmdLM2hLQWM5aGktR0hrUGdUTDFNUDZIX29GLUdmN0F2QzhBSXVYVnF2WlN3OUdkVVRWVWhuck51ZXJhMUFNSFpXVXdIWDIwbVJPYnZyUXdFR0k3ajljamgzdXBMYi1TZWlvbjQxbU9mWDFaNTE5YWVoTkQ3UEVuS1JDMlh3RWR1SEg4amoyVGhtNy1fNnVSamdYb3VuTnlMQVNqejB4WQ?oc=5"
       }
     ]
   },
