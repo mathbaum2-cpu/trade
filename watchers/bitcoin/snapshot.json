@@ -2,80 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-17T15:47:49+00:00",
-  "price": 42496.0,
+  "timestamp": "2026-12-17T20:05:28+00:00",
+  "price": 42745.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 42.496,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,98 % und über 7 Tage gefallen um 5,78 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 60,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 277 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +4,98 %)",
+  "summary": "Bitcoin steht bei 42.745,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,60 % und über 7 Tage gefallen um 2,76 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 272 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 24 Std um 5,60 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +5,60 %)",
   "changes_pct": {
-    "15 Min": 1.1352007425212405,
-    "1 Std": 1.1352007425212405,
-    "24 Std": 4.982830603522814,
-    "7 Tage": -5.775925145783907
+    "15 Min": 0.5859375,
+    "1 Std": 0.5859375,
+    "24 Std": 5.597964376590331,
+    "7 Tage": -2.755027755027755
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 31728499281,
-    "market_cap": 855132476294,
+    "volume_24h": 28136216333,
+    "market_cap": 860237015067,
     "market_cap_rank": 1,
-    "high_24h": 43068,
-    "low_24h": 39730,
-    "change_1h_pct": 0.9048,
-    "change_24h_pct": 6.02988,
-    "change_7d_pct": -4.6195,
-    "change_30d_pct": -29.4325,
+    "high_24h": 43290,
+    "low_24h": 40762,
+    "change_1h_pct": -0.6737,
+    "change_24h_pct": 4.07729,
+    "change_7d_pct": -3.2568,
+    "change_30d_pct": -28.021,
     "ath": 107662,
-    "ath_change_pct": -60.52812
+    "ath_change_pct": -60.29728
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 24 Std um 5,60 % gestiegen (Grenze: 5,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 277,
-    "positiv": 22,
-    "negativ": 71,
-    "neutral": 184,
+    "anzahl": 272,
+    "positiv": 28,
+    "negativ": 53,
+    "neutral": 191,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 22,
-      "schwerer Schaden": 14
+      "Regulierung": 18,
+      "schwerer Schaden": 8
     },
     "personen": {
-      "Donald Trump": 14,
-      "Michael Saylor (Strategy)": 10,
-      "Changpeng Zhao (Binance)": 3,
+      "Donald Trump": 15,
+      "Changpeng Zhao (Binance)": 9,
+      "Michael Saylor (Strategy)": 8,
       "Elon Musk": 2,
       "Anatoly Yakovenko (Solana)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "MARA Holdings gains 12% alongside Bitcoin-mining peers",
-        "quelle": "Seeking Alpha",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmJ6THdQOVJ2d0YyMkdpVmJTM1d6ZGU1R09RRTlVRE1WMHhKUHVzQ0xZeUFlTE5OeWtXY3ZUTzE2MXFIaXFsMXhOSXRsVGM3bFN0bm5PTk1YWUdOVmpEM2ZlRnR3QzZZalBWZE41RjhwM085QnFVX0JHczlDbG1pTmNIRl9aXzdwNjN0U2xVaUlTMnBJd2ktSFAyV1REdmtQ?oc=5"
-      },
-      {
-        "titel": "Ethereum gibt Gas – besser für die Zukunft gerüstet als Bitcoin?",
-        "quelle": "Der Aktionär",
+        "titel": "Prediction: Where Could Bitcoin End 2026?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOG4xd3lNTHdrSDNfLWVCaEg0dVNtQmZmaEJvZExzcGlYMzZtT3lIdG03Q2U0bm5OREJhYzF4cHZxdDQ5bXRDZ0RyMTJWSE13MDlpMEdLcVZYOUxoXzd0aDA2eXhvMWtQQ09HNlYtTE5jLXNkR1lZUGY4X3B5cmN4d1hlVXcxQ0RGc0lsdS1ray13UTRQS1FvOEhpSmJzdUZzam5IdHQ2SnNYQ2Vjb0pHZzRXNHY4OFhlT08yZU9VcmNuX0FlV3BIVXZB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkQ3NFpqTEx4S0lGTnJtR3Rqc1FlM2c3ejhUM2UtTWNscU5yYUoxRkhKRUt6Zy03eHZkUlMwNTZwVmJ3Tm5CZmpCM283dDREckJFYnNiS1VXUC12ejNOTFZ2RnlUb3pIWERQU0dfb0N2QU54WklTQ0Z0cHR6ZktFV2luWFJEM3EwOUVpeVhZdlFyWUhoU09CSFBsVDhVdE0?oc=5"
       },
       {
-        "titel": "Bitcoin’s $41,666 Low—The Bull And Bear Case From Here",
+        "titel": "Glassnode says Bitcoin sellers showed less urgency in drop below $43,000",
+        "quelle": "TradingView",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFEzZjUtSDhEM2NzcEpoRkhsd2NLY1VCODdaXzJaSDYyQWx6ZjZFTGZxcTAyY01GNkxHdVNHRmJ2RjVQNU9aaUIzQ2dpa0t4ejFfYWhNU09zczI4UEZoWmZrQzgxM0ZFNkEtNHNuaHNJNnN5Q3RHQ0p3VFVLc3lEM3EtUDVaRXVseUFqbDNXOFdvWmJvbEt1NFhrdFJlNHNzNGNiTFJfTlFRVHpVd3lRSHR6N2NISEQteWlVc0N0NVF4VzVuQi1LNURpcGczUk94Vnc?oc=5"
+      },
+      {
+        "titel": "Is This Bitcoin’s Worst December Ever?",
+        "quelle": "Yahoo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDZOcl9tSXlnRXNqemNLcmZfeklEcDdfa2dMYVFUUTJkcEduUE1jclFvUEZldUxVZXMxa3NOM3dnUGFPZVNhRlkwamIxdGI3Y0pGcWYtM2Q5NXRuLTRZY1ZQVUxFNXY5RmczaHhEb0R5UjM2Q19XUzdYWkdGWHJYQjRWZjlGd1E0T2VzclY4NWs4eXhHcTVj?oc=5"
+      },
+      {
+        "titel": "Superplanet plans to build a large Bitcoin balance sheet with preferred equity, says CIO",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTmp6U1Rwcmg5WUNCbDJnNmtFa3V1Vm1mX0tJc1p4RG4ydHMzS3pJSXhhQUo1blMwQWZrMjJRb0tSaWdXa3RfcUxvRUNvT2MyTUpvUU8tcE9KMUYtYVBNMWo4QlY1Zmp3TzFVdldGQjNBMmdURTB5Sk1XQkZBNm9ZVkZodHlERWtONHlzWlRSNjNJM1dKTk5MRkRvY29vSDlzUnFGd2ZDV3BYNTJTLUM3VTNMd0pDZzJvNXpzTHV1cm9udXR1VHUtcG5qRnpoSlF5ZGRzZ3pEZk94VXdoMVAzcEdrRHd4eFE?oc=5"
+      },
+      {
+        "titel": "Mark Yusko Says Bitcoin in 'Screaming Buy' Zone, Eyes 2027 Fund",
         "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlBGNWZNLWlLeXl3S2xjY0JKdVZ6V2pjZjVueEZUclBUT2NkY2ZCaWRibk9QaXpaaXV4QnV5Y1VKT3drR1MtaUFoZUJ0WS0tM0lyUXZSb0hkZUFaZFVZZWFIYzFYRnJBYk1ycEdDZzI2cVlVTjhrbmljekhQNWpENzh2aktCZkNZVUtfRkdlXzhGRlVKLUN2NklZQzk?oc=5"
-      },
-      {
-        "titel": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-        "quelle": "Decrypt",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlV0dwRTJONVJjZFN3ZU1lcWxrVVJKTDNmV2l3VU1TQWlsdVFVc3NONGJ1U3NDYTgyUWZpZV9CUjVqNm4wNUhhSVhUMnBkN0d5VTJaM1VUY2Y3eUNoS1hNUVdpMTM2RnVhVi0tMHFCdDNaZw?oc=5"
-      },
-      {
-        "titel": "Bitcoin Rebounds as Dollar Pressure Relents -- Market Talk",
-        "quelle": "Moomoo",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTFfNGIydDlZdTVZUVFtM0Q5TXZDMUFRWDY0Z3R6QUZmeDBUejFaMHRzZS01c1RiUUFqZWZKa2M4cU9zS3VNdjVrWXVrUGp1bzVRQUFwTDhUMGNtN1hnOXdIZFNJWHc1OHVKR19xYzhRYXU5UmRkMGVzVy1OQk40MmdPZkstbm9qWnlFTTBRNDB1b05mLWlkSEhjMWV5Z2xu?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNREttUEI4ZGFkaFF5M1lzWXg5ZkpVcWJLNEVaNWZEbjhMV3kzS2RVVUhRdnRWRlpsaEkwOXpQQllfcXlQWFBCRkZZRkZ5SVRTMmlPbUx0YkFta2JObGhPT0tYbW51aFpiMmtnV1hMbXJrRmJ6UUNuWDdkU2dIelBURUUwbTFYUFlZbHNBRDM2TlpFa3JtSFl2ZXJIUmxPQk9rMFVGZ3A1MlRQYjREZDNSLTBXYjdORG9zeUlraVFINA?oc=5"
       }
     ]
   },

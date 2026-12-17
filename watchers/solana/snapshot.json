@@ -2,76 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-17T15:47:49+00:00",
-  "price": 53.43,
+  "timestamp": "2026-12-17T20:05:28+00:00",
+  "price": 53.78,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,43 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,14 % und über 7 Tage gefallen um 4,83 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,29 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 23 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +5,14 %)",
+  "summary": "Solana steht bei 53,78 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,82 % und über 7 Tage gefallen um 1,68 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +5,82 %)",
   "changes_pct": {
-    "15 Min": 1.771428571428571,
-    "1 Std": 1.771428571428571,
-    "24 Std": 5.135773317591498,
-    "7 Tage": -4.827217670110439
+    "15 Min": 0.655062698858322,
+    "1 Std": 0.655062698858322,
+    "24 Std": 5.82447855175128,
+    "7 Tage": -1.6819012797074984
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2152755773,
-    "market_cap": 31814495230,
+    "volume_24h": 1992149367,
+    "market_cap": 32036241316,
     "market_cap_rank": 7,
-    "high_24h": 54.11,
-    "low_24h": 49.54,
-    "change_1h_pct": 1.3364,
-    "change_24h_pct": 6.10006,
-    "change_7d_pct": -4.1443,
-    "change_30d_pct": -21.7177,
+    "high_24h": 54.48,
+    "low_24h": 50.11,
+    "change_1h_pct": -0.3981,
+    "change_24h_pct": 6.61116,
+    "change_7d_pct": -2.3426,
+    "change_30d_pct": -20.3352,
     "ath": 285.6,
-    "ath_change_pct": -81.29305
+    "ath_change_pct": -81.16913
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 23,
+    "anzahl": 26,
     "positiv": 1,
     "negativ": 2,
-    "neutral": 20,
+    "neutral": 23,
     "tendenz": "eher negativ",
-    "kategorien": {
-      "schwerer Schaden": 1
-    },
+    "kategorien": {},
     "personen": {
-      "Anatoly Yakovenko (Solana)": 4,
+      "Anatoly Yakovenko (Solana)": 5,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Solana Price Prediction: SOL’s Recovery Won’t Last as DEX Volumes Drop to Two-Year Low",
-        "quelle": "FXEmpire",
+        "titel": "Solana-incubated Morfi Markets launches with $2.5M in funding",
+        "quelle": "Dealroom",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0RIOVIyQm9DVTY1SDZmelhDRi1kVS12YnF6WEZlZ1lEeE9oZlBGRm9PZ2kzbG1oU0d4cnVYQ2MwMENPVHdNVDJTOHcySUx5U210XzNkUnRNaW5MenVySGg2RGFScnFXVV9QMXJ2UUJMek5OT2QtNWdkb2R2LWZRREwwUDhkNUZQQnZQcXNoT0FFSEowdFlEdGZR?oc=5"
+      },
+      {
+        "titel": "Solana: So viel Wert wäre mit einer Investition von vor 1 Jahr verloren gegangen",
+        "quelle": "finanzen.ch",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamJyYkxqY212RWZGNWI3cFdsWnlRZnFCNW9HV2tNQ3RCbW51SjBzWFZkS0lObUpqWkV3Q2lUa3JqbUd2M0VtUDZGSGx1LTdtbHhzeTNlbDFQbzBYbHRkNFNLVXl5aFAwZ0RVZ1EzZ0wwdEJhcENfcFUzZl9JRjE5OEdFMTB2S3RvMWxZeG5rWk1vTWllcG1KdktQemhKcU9wNDJQLV9iMnhFTkdvYmRzZFVkejVGNWhGa0hzV3ZtQWlwMXRuMDcxN0ZjQVpQbVlG?oc=5"
+      },
+      {
+        "titel": "So viel Verlust hätte eine Investition in Solana von vor 1 Jahr bedeutet",
+        "quelle": "Finanzen.net",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTkxuS0g0M3JwSWpNdmFxQ0Zpb2xoZ3ctb2E4NFV1NkxERlVQdGp1UlppcVQ5TzBMZktIU0FGdDhEOE43dHVZR1M2YnFlT19ORTNyNUt4Q21OS1NDUm5iS2JnS2U3TWo5bWlBbkw3d05KMWl6N2pIUnNsQi1sVFZYWHZKTUtVa3lHb0FFc0dlWmgwdnhhdlR3Z19mZFduT004a1M3NlI4d0F6SlJ0cXpJUWs1b3NkakZLQm4zai1KMnpBX1ZFQlJ2VWUtM2hkZTA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXNRNXNIMjlxbFB6cXdiUld2TTRPbTBYZUtoSDk4bEREX0VnajA1aGNVWjBzZk1mVndMMDhlRFNFQUlLbG1iU0o5dGRMUHFhN3p5TzVhaVQ1NVUyTmx6bHlrR1lBWS0zWFNXWmpnVUF6SXYwekJXbW9jdTA1Z2dVbk5aSXpuOWJIZUU5Y0o1emFnR0lucWhocWowdmp2bWdzR0ZGTjZQUkhxdHRKa3liYlkyQW9XZXp1OUoxcFJOMTRnTDQ?oc=5"
       },
       {
-        "titel": "Solana Co-Founder Says Quantum-Resistant Block Finality Could Arrive by Q1 2027: how 5 outlets framed it",
-        "quelle": "NewsCord",
+        "titel": "Solana Beach thanks outgoing deputy mayor",
+        "quelle": "The Coast News Group",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSVpkb29yVmd0TTRxcFFSQm9sSVJSQTNnVFlISzRxTl9sTGlVUVdGa05VTGdrTmFwbEZtRkJ3RC1oQTZ2VTJMeXpOQUdCZ09kSE41MkJtWXJNMUlFZHRFa1NGQW9oVFFZY2VzdGtYVjZfWnpzbnZEVkJiblEzaGJrRWQwbGhtczZ0WkhTRzM5dF82SUM0dnRtRHhDUFE4Q1VmN1U0emplcS1fUDFSVVBTQTRjYVVzdjNabjZmNWE5VF84TkVseXdxaG9QSnB0MFhfWnF6bTU0aW85bWprU2xpMW9NQm04cnhZ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ckttaHRQRnVMU1VNWWVmRDBiWlJhZ0JVOElyYVIwSHg4TTJvQmF2dlM4ckJJOXVNT01pR3hnUEcxX3pBQnloNmY0U2RpZ3dLMUs0eDNYZ1hfcXRYeDlMeTJXRzF3eFR5SWtYMEV5TGRoVDk4aUE?oc=5"
       },
       {
-        "titel": "Solana (SOL) Co-Founder Sets New Quantum Security Target for the First Quarter of 2027",
-        "quelle": "Kriptofoni",
+        "titel": "Samsung Wallet now lets you send USDC in a few taps, powered by Solana",
+        "quelle": "Business Insider",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUE5lNHgycDRRRURycDl3bGRNM2YySUprNF9VeDQ4N29ENjdOQS1aX1dMdjNMQlc0eUNqeFVUYnpmX1dGZmJ2R3ZjQmZhRGhlUExjQU5semhrNXJrbHNPeXRYRmQ0MWRzQnpYMDQtOGZjdU1EbW1mbGJ4ejZGNTBjR25kc2ZpVWtNN0RST0N1dw?oc=5"
-      },
-      {
-        "titel": "Key facts: Solana proposes quantum votes; Anza tests quantum-safe code; Yakovenko forecasts 2027",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLW1GSlpzZ3pWeXQ5THQyVGMwNmJhdEZQNHZrbERLZnQtby1ZelFpOG42bXhXSEcxaDByWm9FenRXQmVTd3FEaGQyV3ZHS00zaTdkRkpRbzdvNEg3TXgxLWwydEpaSFhPRWl2X0I0azFvMzFydDVDNmVBLTlSdXR2MzJ5RXlNVXJiVnZ2UUpHbHVZcjc1TVZqQkpmQnBGZ1JORTZMQ3ppc0g3SDJyUlNDckVVcXhoS3lBZkxFWHd1d1ZPZmh2LTVpRUN2ckpFRURDY29kOVBaQnh2Nlp4dVU3bFVMekR4TnlJTzNj?oc=5"
-      },
-      {
-        "titel": "Solana-Mitgründer strebt quantenresistente Blockfinalität im 1. Quartal 2027 an",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CTVljb2dDYmZ3emJzNVRwcHhrWXE4VDYtalZZU0tLTDg0SXV4NXpacEl2dDVGakJxZktiZUdINEJMRnNnSE5JdTZUeVpkRVNkQnE1dFM2Vm5YVDVFNFhxUlZNYUhkNWgwc29sdzE2aF8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNURDeUdRMUJIVTU1SnVpVlYyWGdEQVhVUGVzNmdBMEFDVTUyaTA2SkxFdlc2elo5b1NwSFdpd0FoVVpZYnlIWkwyYnZjN09mT3o2UHJIejBYby1Ea21iVTNfdGtJY1ZsYVZ4WTE5TF9CSk5YQ3pUTHliMWxONWc1dFlxdW9VeEZfaXEwU3NFSk12alZPeEE?oc=5"
       }
     ]
   },

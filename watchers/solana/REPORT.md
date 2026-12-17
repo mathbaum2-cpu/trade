@@ -1,42 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **17.12.2026 16:47 Uhr** (deutsche Zeit)
+Stand: **17.12.2026 21:05 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 53,43 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,14 % und über 7 Tage gefallen um 4,83 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,29 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 23 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 53,78 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,82 % und über 7 Tage gefallen um 1,68 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 53,43 €
+## Aktueller Kurs: 53,78 €
 
-- **Trend:** 📈 aufwärts (24 Std: +5,14 %)
-- **Letzte 24 Std:** Hoch 54,11 € · Tief 49,54 €
+- **Trend:** 📈 aufwärts (24 Std: +5,82 %)
+- **Letzte 24 Std:** Hoch 54,48 € · Tief 50,11 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,77 % |
-| 1 Std | 🟢 ▲ +1,77 % |
-| 24 Std | 🟢 ▲ +5,14 % |
-| 7 Tage | 🔴 ▼ -4,83 % |
+| 15 Min | 🟢 ▲ +0,66 % |
+| 1 Std | 🟢 ▲ +0,66 % |
+| 24 Std | 🟢 ▲ +5,82 % |
+| 7 Tage | 🔴 ▼ -1,68 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,2 Mrd. €
-- **Volumen ist** im üblichen Bereich (-2,81 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 31,8 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,29 % davon entfernt
-- **30 Tage:** 🔴 ▼ -21,72 %
+- **Handelsvolumen 24 Std:** 2,0 Mrd. €
+- **Volumen ist** im üblichen Bereich (-6,93 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 32,0 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,17 % davon entfernt
+- **30 Tage:** 🔴 ▼ -20,34 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
-- **Meldungen 24 Std:** 23 (1 positiv, 2 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (1)
-- **Wichtige Personen:** Anatoly Yakovenko (Solana) (4), Elon Musk (1)
-  - 🔴 [Solana Price Prediction: SOL’s Recovery Won’t Last as DEX Volumes Drop to Two-Year Low](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTkxuS0g0M3JwSWpNdmFxQ0Zpb2xoZ3ctb2E4NFV1NkxERlVQdGp1UlppcVQ5TzBMZktIU0FGdDhEOE43dHVZR1M2YnFlT19ORTNyNUt4Q21OS1NDUm5iS2JnS2U3TWo5bWlBbkw3d05KMWl6N2pIUnNsQi1sVFZYWHZKTUtVa3lHb0FFc0dlWmgwdnhhdlR3Z19mZFduT004a1M3NlI4d0F6SlJ0cXpJUWs1b3NkakZLQm4zai1KMnpBX1ZFQlJ2VWUtM2hkZTA?oc=5) – _FXEmpire_
-  - ⚪ [Solana Co-Founder Says Quantum-Resistant Block Finality Could Arrive by Q1 2027: how 5 outlets framed it](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSVpkb29yVmd0TTRxcFFSQm9sSVJSQTNnVFlISzRxTl9sTGlVUVdGa05VTGdrTmFwbEZtRkJ3RC1oQTZ2VTJMeXpOQUdCZ09kSE41MkJtWXJNMUlFZHRFa1NGQW9oVFFZY2VzdGtYVjZfWnpzbnZEVkJiblEzaGJrRWQwbGhtczZ0WkhTRzM5dF82SUM0dnRtRHhDUFE4Q1VmN1U0emplcS1fUDFSVVBTQTRjYVVzdjNabjZmNWE5VF84TkVseXdxaG9QSnB0MFhfWnF6bTU0aW85bWprU2xpMW9NQm04cnhZ?oc=5) – _NewsCord_
-  - ⚪ [Solana (SOL) Co-Founder Sets New Quantum Security Target for the First Quarter of 2027](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUE5lNHgycDRRRURycDl3bGRNM2YySUprNF9VeDQ4N29ENjdOQS1aX1dMdjNMQlc0eUNqeFVUYnpmX1dGZmJ2R3ZjQmZhRGhlUExjQU5semhrNXJrbHNPeXRYRmQ0MWRzQnpYMDQtOGZjdU1EbW1mbGJ4ejZGNTBjR25kc2ZpVWtNN0RST0N1dw?oc=5) – _Kriptofoni_
+- **Meldungen 24 Std:** 26 (1 positiv, 2 negativ) – eher negativ
+- **Wichtige Personen:** Anatoly Yakovenko (Solana) (5), Elon Musk (1)
+  - ⚪ [Solana-incubated Morfi Markets launches with $2.5M in funding](https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0RIOVIyQm9DVTY1SDZmelhDRi1kVS12YnF6WEZlZ1lEeE9oZlBGRm9PZ2kzbG1oU0d4cnVYQ2MwMENPVHdNVDJTOHcySUx5U210XzNkUnRNaW5MenVySGg2RGFScnFXVV9QMXJ2UUJMek5OT2QtNWdkb2R2LWZRREwwUDhkNUZQQnZQcXNoT0FFSEowdFlEdGZR?oc=5) – _Dealroom_
+  - ⚪ [Solana: So viel Wert wäre mit einer Investition von vor 1 Jahr verloren gegangen](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamJyYkxqY212RWZGNWI3cFdsWnlRZnFCNW9HV2tNQ3RCbW51SjBzWFZkS0lObUpqWkV3Q2lUa3JqbUd2M0VtUDZGSGx1LTdtbHhzeTNlbDFQbzBYbHRkNFNLVXl5aFAwZ0RVZ1EzZ0wwdEJhcENfcFUzZl9JRjE5OEdFMTB2S3RvMWxZeG5rWk1vTWllcG1KdktQemhKcU9wNDJQLV9iMnhFTkdvYmRzZFVkejVGNWhGa0hzV3ZtQWlwMXRuMDcxN0ZjQVpQbVlG?oc=5) – _finanzen.ch_
+  - 🔴 [So viel Verlust hätte eine Investition in Solana von vor 1 Jahr bedeutet](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXNRNXNIMjlxbFB6cXdiUld2TTRPbTBYZUtoSDk4bEREX0VnajA1aGNVWjBzZk1mVndMMDhlRFNFQUlLbG1iU0o5dGRMUHFhN3p5TzVhaVQ1NVUyTmx6bHlrR1lBWS0zWFNXWmpnVUF6SXYwekJXbW9jdTA1Z2dVbk5aSXpuOWJIZUU5Y0o1emFnR0lucWhocWowdmp2bWdzR0ZGTjZQUkhxdHRKa3liYlkyQW9XZXp1OUoxcFJOMTRnTDQ?oc=5) – _Finanzen.net_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
