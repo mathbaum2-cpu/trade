@@ -2,79 +2,79 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-17T20:05:28+00:00",
-  "price": 7192.7,
+  "timestamp": "2026-12-17T23:37:23+00:00",
+  "price": 7196.6,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.193 Punkten. Gegenüber dem Vortag ist er gestiegen um 3,13 %, über einen Monat gefallen um 2,01 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 9,06 %. In den Medien gab es in den letzten 24 Stunden 230 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 0,84 % gestiegen (Grenze: 0,5 %); S&P 500 ist in 24 Std um 4,33 % gestiegen (Grenze: 2,0 %).",
-  "trend": "📈 aufwärts (24 Std: +4,33 %)",
+  "summary": "Der S&P 500 steht bei 7.197 Punkten. Gegenüber dem Vortag ist er gestiegen um 3,19 %, über einen Monat gefallen um 1,73 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 9,00 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Achtung: S&P 500 ist in 24 Std um 3,19 % gestiegen (Grenze: 2,0 %).",
+  "trend": "📈 aufwärts (24 Std: +3,19 %)",
   "changes_pct": {
-    "15 Min": 0.8447307727358762,
-    "1 Std": 0.8447307727358762,
-    "24 Std": 4.334417868576369,
-    "7 Tage": 1.623242217578593
+    "15 Min": 0.05422164138641325,
+    "1 Std": 0.05422164138641325,
+    "24 Std": 3.190671744516846,
+    "7 Tage": 1.6783440075390545
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 2154685000,
-    "volume_avg_1mo": 5479230476.190476,
-    "day_high": 7193.83,
+    "volume_day": 3752076000,
+    "volume_avg_1mo": 5494937000.0,
+    "day_high": 7198.5,
     "day_low": 7055.47,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 3.1347492346800863,
-    "change_5d_pct": 2.073777446708991,
-    "change_1mo_pct": -2.01388441274615,
-    "market_open": true
+    "change_day_pct": 3.1906705885548914,
+    "change_5d_pct": 2.1291235242657107,
+    "change_1mo_pct": -1.7345207888047485,
+    "market_open": false
   },
   "alerts": [
-    "S&P 500 ist in 15 Min um 0,84 % gestiegen (Grenze: 0,5 %)",
-    "S&P 500 ist in 24 Std um 4,33 % gestiegen (Grenze: 2,0 %)"
+    "S&P 500 ist in 24 Std um 3,19 % gestiegen (Grenze: 2,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 230,
-    "positiv": 68,
-    "negativ": 20,
-    "neutral": 142,
+    "anzahl": 223,
+    "positiv": 77,
+    "negativ": 16,
+    "neutral": 130,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 15,
-      "schwerer Schaden": 1
+      "schwerer Schaden": 2,
+      "Regulierung": 12
     },
     "personen": {
-      "Donald Trump": 11,
+      "Donald Trump": 13,
+      "Elon Musk": 1,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "4 Senior Living REITs Showing Strength in a Weak Stock Market",
-        "quelle": "MarketWise",
+        "titel": "JPMorgan revamps S&P 500 target for 2027 in a rare flip",
+        "quelle": "TheStreet",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVM5OHlpX2xNeXZsOVpQVTFUWVQwdDhCNW5Famtub0RtalZ1YW8wNnJjUVJZd041V0NpYjNxM2ZyaW11OWwyakJ5eUxLS09NUDF4Zk5EOEQ1eXk0d05UQ216QjUyS1c3UTBhQTdHQ3VHUUhTMjZKNW1JTjRxZWRlM3pCdHpBUnZXM1VuWnViZkZQazJTc1laUVF1WlpzMUJyc3BSQ0pvaS1RdmM?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa25WX1lxeExfVFU3d1JmMzVIcjJ2cUVOYjFrNFg3cXpMZ29MUGZZUE9IeC1Nd1pTaFR0QVc1WVdsQnVGemNnTUo1SFlyTU5uWk1SeEptVFJVUzNZTDg0VWVFRlp0amhUMWNCOC1KalVxN2o5MVFaWjJOc1Q4UER1ZEpCcnNnVlQyN2lR?oc=5"
       },
       {
-        "titel": "Wall Street Tech Rally Surges as Nvidia Leads Chip Stocks",
-        "quelle": "Eurasia Business News",
+        "titel": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+        "quelle": "CNBC",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWdnbXptNkNlTTh4T3NBUWRVajBVU2NNcWxLa3ZSbm93OHdDWDJxWTIzV3ZCYW1TWkpYS2oyQkVybGl3ZzFwRldDTGtKNU9fdF96OFFOWkZvTUZXc2N4SG9HWFg1T1YyNk0wRWd1elV5Y0JXQU5JY1kzaFZ2QUNrRWl1empvYmtVZURPX2J1aGRoUlVHMjRlQU9WY2NULWlF0gGmAUFVX3lxTE1yVDgxNzdmN3NxX3pJY0Jveno4Nm9nbkhGS3d6UTQ4NW9ZYU12T3BZQXhSeG90NkZxb2E2WUVTakh6akFiMVUxSUxvb3E3cU1qSVVra0dzM1R0YzlNV0ZHZ3ljbEZqa2N1NUQtR3FPUUFtRkQ1LUEtamFlY3ZlcV82NVczamhPSUpHei0xaU5WZkpNRGltdUdEUDVOeXBhNVFUVll5NWc?oc=5"
+      },
+      {
+        "titel": "Japan Stock Market May Reclaim 60,000-Point Level",
+        "quelle": "Nasdaq",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHBzaDh3cF9yME96LVczOXUyNDVNLXZWakxtOXNpLU1icnptaXZqbXJjVkNEZ05wamJrb1kyZWZqWkthSTJnQWVFUDZaWkJxYzNDNmJzMXJ2QnZFdEl3Q0tfU1F4eFpfNVk3eTFZMlRJeFdGdjVGdEdiaXJYbkgxY1FQWnBINHM?oc=5"
+      },
+      {
+        "titel": "Stock market rebounds",
+        "quelle": "Nonstop Local News",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzNfczFfcEZJcXlRU0g0YjAyaTFObUZmRzR1X203ZWZ3cjl4RUIyVDhGRDhyN0JFdTYya2pwU1RMcnBzVlBhdWJGeU5XbGdPT1hVbDZiVzN5WEZHYWNid2FSN1owRUtnclhYVUt2c29YU1hRUlo4azl0YXB0ZWlsNVhUdXhvWnUyRkcwSFpQUUt0MHFhRTVSbHFPaWQ3ZDhNVGhaczFGWlB2WnA1QnlTeG5iQVNGa1BGbzkyUHBXNzBLc3UyT0dWX0tmSk5ib1E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazd6bUpXeUMtaDk4MFNhTzlYaWhMOXlNTlJNXzU0MmdkeW01SGNoV29Kc0k5SFpwaWxoQ0pXcVhzNW1DejRHZ1pDZGpqSnVJSkhzVHg2aDRoTnlMWmRIeDRmbWN5bWVndGY0cFMzWVRDaFFXdk10STU2bTB5TDEtRFpiWU1zMkR3d1JRNTZNM2h4NXkxWUs3N0kzZW9qZw?oc=5"
       },
       {
-        "titel": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
-        "quelle": "AP News",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5"
-      },
-      {
-        "titel": "Congress Overrides Trump Veto - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "quelle": "Benzinga",
+        "titel": "Micron Q1 Earnings: The Most Dangerous 5x P/E On Wall Street (NASDAQ:MU)",
+        "quelle": "Seeking Alpha",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYktxNzNtZlJvZmtPQTluQjNtWWlUUXo5SXJRbm5QSEVST0V5TnV3MTVuSFRuZjJ0RFJsR3lzeHpPYnZQZUNYZ0JMOFhDWEtfajlYNmdUeWpUbFJlb3dQOVBnZDgxc2lBUXVsYUpXdTRBVjFoblJmLXd2OXVWN0xyNkY5TTdoM1NfOW84NE9uWGdUU1MtcFdyYU5iZmpaN0Q4ejEydW5hV0hna3M1eEpwaW5TWTQ2elZsS0d6ZGtEa2h1TUFWYTEtSW1KR0U?oc=5"
-      },
-      {
-        "titel": "From AI Ambition to Earnings Acceleration: Is Wall Street Underpricing Jabil?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUDBqaC1HbWp5Y3liVHFYamw0Z3ExVjJaTm1oSUlra2xuMC14Zk9nTG9JLTN4Ynp2WlpFaHBUa1NJa0tlRi12Wjg5S0lYM2pZX1FZME9LdjIyTzZINGZGM19NTDl5LUJ3UUVjMmNETExoelNsRVAzS3I5dktYMVo1XzVucExlSnZmd0ZDXzVQVkRXOWloUGwtTGM2NDZWbTZ6bjVQcTVR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcm54bHBPRnBRaEhEQ2pTNGxndmxrUVFZUTFLYmhSZXFXc25SZkFVa0RnNEd3dHFsdTF6SDVNUk5meGxiR2VpQjhKbllXUTVmMWExOEZjYWFwbXNVUF9VN3dudkI0T2xZNHBVcTMyZU5WM2JoRXE4aXN4T0tZQ0d4UEE5eFpDY0JvemlNVF9DVDFrNEc3U0ljOVNqMzZqUVlE?oc=5"
       }
     ]
   },

@@ -2,74 +2,76 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-17T20:05:28+00:00",
-  "price": 53.78,
+  "timestamp": "2026-12-17T23:37:23+00:00",
+  "price": 52.34,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,78 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,82 % und über 7 Tage gefallen um 1,68 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +5,82 %)",
+  "summary": "Solana steht bei 52,34 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,53 % und über 7 Tage gefallen um 4,31 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,67 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 32 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Solana ist in 15 Min um 2,68 % gefallen (Grenze: 2,5 %).",
+  "trend": "📈 aufwärts (24 Std: +2,53 %)",
   "changes_pct": {
-    "15 Min": 0.655062698858322,
-    "1 Std": 0.655062698858322,
-    "24 Std": 5.82447855175128,
-    "7 Tage": -1.6819012797074984
+    "15 Min": -2.6775753068054997,
+    "1 Std": -2.6775753068054997,
+    "24 Std": 2.526934378060737,
+    "7 Tage": -4.314442413162705
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1992149367,
-    "market_cap": 32036241316,
+    "volume_24h": 2007399626,
+    "market_cap": 31174533972,
     "market_cap_rank": 7,
-    "high_24h": 54.48,
-    "low_24h": 50.11,
-    "change_1h_pct": -0.3981,
-    "change_24h_pct": 6.61116,
-    "change_7d_pct": -2.3426,
-    "change_30d_pct": -20.3352,
+    "high_24h": 54.47,
+    "low_24h": 50.33,
+    "change_1h_pct": -0.8332,
+    "change_24h_pct": 3.35129,
+    "change_7d_pct": -2.4525,
+    "change_30d_pct": -21.8935,
     "ath": 285.6,
-    "ath_change_pct": -81.16913
+    "ath_change_pct": -81.67483
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 2,68 % gefallen (Grenze: 2,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 26,
+    "anzahl": 32,
     "positiv": 1,
     "negativ": 2,
-    "neutral": 23,
+    "neutral": 29,
     "tendenz": "eher negativ",
     "kategorien": {},
     "personen": {
-      "Anatoly Yakovenko (Solana)": 5,
-      "Elon Musk": 1
+      "Anatoly Yakovenko (Solana)": 6,
+      "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Solana-incubated Morfi Markets launches with $2.5M in funding",
-        "quelle": "Dealroom",
+        "titel": "Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0RIOVIyQm9DVTY1SDZmelhDRi1kVS12YnF6WEZlZ1lEeE9oZlBGRm9PZ2kzbG1oU0d4cnVYQ2MwMENPVHdNVDJTOHcySUx5U210XzNkUnRNaW5MenVySGg2RGFScnFXVV9QMXJ2UUJMek5OT2QtNWdkb2R2LWZRREwwUDhkNUZQQnZQcXNoT0FFSEowdFlEdGZR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVGgtaUszcklJTTFDUG5TYlBnMGlGd2ZaUEdOUms3WFhVTlVfbk5NcDZuWG5SaFprOTFVZGxvMWZHdTM1WU1PSjY1NmdqaWR5bUdyYk1WTGRFazlGWDg1SktQS2QxX0pkTk1CVVZMTlJGRFNxa3pXa3dERF8zbVJOXzVzbkZKZzlfVE5IOEtfVWNQQ0FaN0hSbWoxY19VNEM2VzJ6X09oNldHSDFzd29RbFgtazFURWVrd1lING54UGVydThFMGVYblVrc09hN29pWWotbWxDV2U?oc=5"
       },
       {
-        "titel": "Solana: So viel Wert wäre mit einer Investition von vor 1 Jahr verloren gegangen",
-        "quelle": "finanzen.ch",
+        "titel": "SOL price on Dec 17, 2026 at 7pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamJyYkxqY212RWZGNWI3cFdsWnlRZnFCNW9HV2tNQ3RCbW51SjBzWFZkS0lObUpqWkV3Q2lUa3JqbUd2M0VtUDZGSGx1LTdtbHhzeTNlbDFQbzBYbHRkNFNLVXl5aFAwZ0RVZ1EzZ0wwdEJhcENfcFUzZl9JRjE5OEdFMTB2S3RvMWxZeG5rWk1vTWllcG1KdktQemhKcU9wNDJQLV9iMnhFTkdvYmRzZFVkejVGNWhGa0hzV3ZtQWlwMXRuMDcxN0ZjQVpQbVlG?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2xzV194WkZQeHM1b0s1UFZxZnZycmNERkNsS0tsbEpMVUlMdnEtT0d0R3BILTJWOFlkcldaZW5PalhMcTlYbExYc01jRWh5QTdJeVNFWjVuYTFoS181cTZxVHM2TVVpSGhRekhlanhyX3RKNW9FcUR6RmFzZ0JPRnkyZ0I4LTFHQllpdmpoQ0RvMm8zbXdjZlpLYVFuZFotSDVWZWNQWDVfREZRMVE?oc=5"
       },
       {
-        "titel": "So viel Verlust hätte eine Investition in Solana von vor 1 Jahr bedeutet",
-        "quelle": "Finanzen.net",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXNRNXNIMjlxbFB6cXdiUld2TTRPbTBYZUtoSDk4bEREX0VnajA1aGNVWjBzZk1mVndMMDhlRFNFQUlLbG1iU0o5dGRMUHFhN3p5TzVhaVQ1NVUyTmx6bHlrR1lBWS0zWFNXWmpnVUF6SXYwekJXbW9jdTA1Z2dVbk5aSXpuOWJIZUU5Y0o1emFnR0lucWhocWowdmp2bWdzR0ZGTjZQUkhxdHRKa3liYlkyQW9XZXp1OUoxcFJOMTRnTDQ?oc=5"
+        "titel": "1 TA to SOL - Trump Accounts to Solana Live Exchange Rate",
+        "quelle": "Bleap",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSF9qdFZDOFlhcktxTVd1aDFUQk0zM0dWcGVtM05UbnFQVWxtblJHRmNEcEp6WFRmSzVMMHNsblUxSjdXTjJDSTVleGNQOW4wZjZGcmoyeHFJQmc5Ujc1b3U3ZDBkb3BEQk4w?oc=5"
       },
       {
-        "titel": "Solana Beach thanks outgoing deputy mayor",
-        "quelle": "The Coast News Group",
+        "titel": "Solana: Kraken bringt private Firmen onchain",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ckttaHRQRnVMU1VNWWVmRDBiWlJhZ0JVOElyYVIwSHg4TTJvQmF2dlM4ckJJOXVNT01pR3hnUEcxX3pBQnloNmY0U2RpZ3dLMUs0eDNYZ1hfcXRYeDlMeTJXRzF3eFR5SWtYMEV5TGRoVDk4aUE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YclhOWjZ3aUhTUEZnMTdOQjVwT3VFczh1eHlnbzZBRVhPWWZQR3BVeTZTcGhGbkNpSHlVSEExNDZkNUthYWVxeWNRWWU2MzRDSGxEajBqY25yTkdxSlZtRU5xLWlyMWpmd3EwMzBjN0wyalloRjEwT182bU44cVk?oc=5"
       },
       {
-        "titel": "Samsung Wallet now lets you send USDC in a few taps, powered by Solana",
-        "quelle": "Business Insider",
+        "titel": "Solana Labs co-founder says post-quantum finality could arrive on Solana by Q1 2027",
+        "quelle": "TheStreet",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNURDeUdRMUJIVTU1SnVpVlYyWGdEQVhVUGVzNmdBMEFDVTUyaTA2SkxFdlc2elo5b1NwSFdpd0FoVVpZYnlIWkwyYnZjN09mT3o2UHJIejBYby1Ea21iVTNfdGtJY1ZsYVZ4WTE5TF9CSk5YQ3pUTHliMWxONWc1dFlxdW9VeEZfaXEwU3NFSk12alZPeEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0tTbm05cExhZDhKbFljc2xqNVByV2RMX2p1T0FsamNiTjlOM1FlczRaRzc4RklZcHRPbFAxSkp1MGFhWlZLdTNQTTBBRG1xTW5YTXgwbW8tcGFqTnFaT0UwYWRVSWN2TlJhaU9Tb2VGb1h0dVdBdmZIbDdhT19qZUYxMUFDX2JBYS0ycVBWNFI3QWR5MjlnbVBINnZSc0V2YlU4RVFGakttV1hRQmg2VW1FM2FSUTc0dUxTVHpqTGRlcUduamc?oc=5"
       }
     ]
   },

@@ -1,53 +1,53 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **17.12.2026 21:05 Uhr** (deutsche Zeit)
+Stand: **18.12.2026 00:37 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 42.745,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,60 % und über 7 Tage gefallen um 2,76 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 272 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 24 Std um 5,60 % gestiegen (Grenze: 5,0 %).
+Bitcoin steht bei 41.807,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,96 % und über 7 Tage gefallen um 4,89 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 268 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 15 Min um 2,19 % gefallen (Grenze: 1,5 %).
 
-## Aktueller Kurs: 42.745,00 €
+## Aktueller Kurs: 41.807,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +5,60 %)
-- **Letzte 24 Std:** Hoch 43.290,00 € · Tief 40.762,00 €
+- **Trend:** ➡️ seitwärts (24 Std: +0,96 %)
+- **Letzte 24 Std:** Hoch 43.280,00 € · Tief 40.861,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,59 % |
-| 1 Std | 🟢 ▲ +0,59 % |
-| 24 Std | 🟢 ▲ +5,60 % |
-| 7 Tage | 🔴 ▼ -2,76 % |
+| 15 Min | 🔴 ▼ -2,19 % |
+| 1 Std | 🔴 ▼ -2,19 % |
+| 24 Std | 🟢 ▲ +0,96 % |
+| 7 Tage | 🔴 ▼ -4,89 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 28,1 Mrd. €
-- **Volumen ist** im üblichen Bereich (+6,89 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 860,2 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -60,30 % davon entfernt
-- **30 Tage:** 🔴 ▼ -28,02 %
+- **Handelsvolumen 24 Std:** 27,3 Mrd. €
+- **Volumen ist** im üblichen Bereich (+3,39 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 841,3 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -61,17 % davon entfernt
+- **30 Tage:** 🔴 ▼ -28,94 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
-- **Meldungen 24 Std:** 272 (28 positiv, 53 negativ) – eher negativ
+- **Meldungen 24 Std:** 268 (33 positiv, 52 negativ) – eher negativ
 - **Kategorien:** Regulierung (18), schwerer Schaden (8)
-- **Wichtige Personen:** Donald Trump (15), Changpeng Zhao (Binance) (9), Michael Saylor (Strategy) (8), Elon Musk (2), Anatoly Yakovenko (Solana) (1)
-  - ⚪ [Prediction: Where Could Bitcoin End 2026?](https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkQ3NFpqTEx4S0lGTnJtR3Rqc1FlM2c3ejhUM2UtTWNscU5yYUoxRkhKRUt6Zy03eHZkUlMwNTZwVmJ3Tm5CZmpCM283dDREckJFYnNiS1VXUC12ejNOTFZ2RnlUb3pIWERQU0dfb0N2QU54WklTQ0Z0cHR6ZktFV2luWFJEM3EwOUVpeVhZdlFyWUhoU09CSFBsVDhVdE0?oc=5) – _24/7 Wall St._
-  - 🔴 [Glassnode says Bitcoin sellers showed less urgency in drop below $43,000](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFEzZjUtSDhEM2NzcEpoRkhsd2NLY1VCODdaXzJaSDYyQWx6ZjZFTGZxcTAyY01GNkxHdVNHRmJ2RjVQNU9aaUIzQ2dpa0t4ejFfYWhNU09zczI4UEZoWmZrQzgxM0ZFNkEtNHNuaHNJNnN5Q3RHQ0p3VFVLc3lEM3EtUDVaRXVseUFqbDNXOFdvWmJvbEt1NFhrdFJlNHNzNGNiTFJfTlFRVHpVd3lRSHR6N2NISEQteWlVc0N0NVF4VzVuQi1LNURpcGczUk94Vnc?oc=5) – _TradingView_
-  - ⚪ [Is This Bitcoin’s Worst December Ever?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDZOcl9tSXlnRXNqemNLcmZfeklEcDdfa2dMYVFUUTJkcEduUE1jclFvUEZldUxVZXMxa3NOM3dnUGFPZVNhRlkwamIxdGI3Y0pGcWYtM2Q5NXRuLTRZY1ZQVUxFNXY5RmczaHhEb0R5UjM2Q19XUzdYWkdGWHJYQjRWZjlGd1E0T2VzclY4NWs4eXhHcTVj?oc=5) – _Yahoo Finance_
+- **Wichtige Personen:** Donald Trump (12), Changpeng Zhao (Binance) (9), Michael Saylor (Strategy) (6), Anatoly Yakovenko (Solana) (1), Elon Musk (1)
+  - ⚪ [AI-assisted attack claims target Bitcoin crypto](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJUVG1Ea2JsNnV2ZENPbFFEWFVsVzhKSHo1b0czM0p6SjVUNXFZNkZMN1JBTW9janQ5YmNSSFpvZ2FLUENzYUpIQkhRenJvZ3JycXpvSzR6QTZoRGxOcjBkOVUyWWktZThXU2R0N09oQ2YzRnR3cWkwNFBDcDN3YVp2cGVpRmt0UlItNS13XzBBdw?oc=5) – _Briefs Finance_
+  - 🔴 [Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again?](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcTdwMXFKVWlhaHJHZkJEdk1Xc2lKWEcydFNTSlJZMEROT1AwV2dRaHZ3Q0hUdnNqNU5NMU5USmJGTHhLQ1FhSW9HcUUwUlFtZGc5ZVFaRk9UQ2FIR1Jvb2I4cnpEQUcwN3U4SC1sc2lUOHZMZElCNk10NVhVY0tIOWt4Wk5GRE5lMVBqWENXa3BqbTFuT1dpSVBTcUlJdmpmWEpTU0hZbFo4TWJTcWdsd0JxRWMwUFhOU19yelBuRy1EUlduZnFETG1EVHNJLXRQLU9DQnFjN3I0TmNCTi04dk5JdHpQejJ0MFE?oc=5) – _The Globe and Mail_
+  - ⚪ [Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzVzeWpVOGZ2SFRBWXQ4S2d6YkRLMmJudnUyQXdfSzcxT01WLWRJdnU4b2NjREM1OENSWEZtdnl3cXI1VnpWODdmcWliaHNYTVpzSlVjbnlwY1lXaUFJMzFPQjVmTGt1dTZmTE5yRGdveVpnSW9jQndNeTVYclhCMUdGRXhGLVp5YlE?oc=5) – _Decrypt_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 24 Std um 5,60 % gestiegen (Grenze: 5,0 %)
+- ⚠️ Bitcoin ist in 15 Min um 2,19 % gefallen (Grenze: 1,5 %)
 - _Grenzen (15 Min: 1,5 %, 1 Std: 3,0 %, 24 Std: 5,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
 
+- 18.12.2026 00:37: Bitcoin ist in 15 Min um 2,19 % gefallen (Grenze: 1,5 %)
 - 17.12.2026 21:05: Bitcoin ist in 24 Std um 5,60 % gestiegen (Grenze: 5,0 %)
 - 16.12.2026 23:38: Bitcoin ist in 15 Min um 2,30 % gestiegen (Grenze: 1,5 %)
 - 16.12.2026 15:58: Bitcoin ist in 15 Min um 2,86 % gefallen (Grenze: 1,5 %)
 - 15.12.2026 09:06: Bitcoin ist in 24 Std um 7,48 % gefallen (Grenze: 5,0 %)
-- 15.12.2026 09:06: Bitcoin ist in 1 Std um 5,78 % gefallen (Grenze: 3,0 %)
