@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **17.12.2026 03:50 Uhr** (deutsche Zeit)
+Stand: **17.12.2026 10:00 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 231 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 245 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 6.974,08 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,15 %)
+- **Trend:** 📈 aufwärts (24 Std: +1,17 %)
 - **Heute:** Hoch 6.993,77 Pkt · Tief 6.885,91 Pkt
 - **Börse:** geschlossen
 
@@ -18,8 +18,8 @@ Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🔴 ▼ -0,15 % |
-| 7 Tage | 🔴 ▼ -3,90 % |
+| 24 Std | 🟢 ▲ +1,17 % |
+| 7 Tage | 🔴 ▼ -3,91 % |
 
 ## Markt & Faktoren
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 231 (70 positiv, 23 negativ) – eher positiv
-- **Kategorien:** Regulierung (13), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (14), Jensen Huang (Nvidia) (8)
-  - 🟢 [AI chip stocks lead biggest Wall Street rally in weeks](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQkRfZjdMYjJiYnVKNDlaRXBlQVR2RE1KS1NaVmswNmhvOFFnelJRa3VKX3plSHpBel9uR0lnbS0zazJkRDZadURGaUFGR0xoSXlBYWh5cWhZbTBJMXpmVzI2by1YYlp2MTlVS2ZuLVM3OF9jUTFDbFhvYm5rcU9EVlNB?oc=5) – _Ticker News_
-  - ⚪ [Dividendenaktien der Wall Street 2026: Die fünf besten Titel laut Forbes Advisor im Renditevergleich](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjFvWFlXWFdROEV2MElQR2M1V2dLeEpKdlpFWHJ1V0lsbllBcWtfRHFOZ0NWaElmcjJVT0VLVC1Tb2RFMjZUbWFvWGVnZzA3R0c3aGpkamFVRzBCd2lZTlc0TEo2aWdRSnpxRExJcjV4QjdZQkZhWEFEcGRZYmFBcGRzU2dJYmhoQmtnN0tXUjc5Y3pJYUJlOUktU3hPeXpyOFItdzZUTWRTZ0hvUVJpLW9veEdZb1p3RVhTM05YdzNzR3BfRENCNzJmU1B1WDl1UThFVU8zYUxUNWJuYW52S1hxbw?oc=5) – _Finanzen.net_
-  - ⚪ [Stocks rally ahead on cues from Wall Street, central banks loom](https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5) – _Reuters_
+- **Meldungen 24 Std:** 245 (75 positiv, 23 negativ) – eher positiv
+- **Kategorien:** Regulierung (16), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (14), Jensen Huang (Nvidia) (5)
+  - ⚪ [Wall Street erholt sich dank Halbleiterwerten, DAX mit Rückenwind](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGtGWGU0bGNYblVFY3NGUGVLRmxXODhVOXpPZXN3bzRWaDIwZV9rcTFhWDRHR1M2Ry1iRmd6UEtlc0ltSEM3RTFCUTJZSUd4emdhaHFhaTcybTRYVjVHREYzZWZaN2hwWXdGekdrdHotLXhQalAxaW1vT0c5bkFYV1JTQ3pfcTlHaFZhMm1fbkNkUQ?oc=5) – _aktien.news_
+  - 🟢 [European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdktwanNQYUk5WkxCTXc4UlIyNUIzY2tzdTNhdWxjaW9paTctaUtnbTBTYXI4SkhLZzF4LTQ3MkJscnJtZlU2UnNDY1JkbVhGdVpoVlBFeDYyOWh6ZGFJSXl4bEk1eEpBTm8xd1d2X1VFZEVfbXhuV2o4TzNDaUxVV0NQLWhsWjhUSHNXY1JnUXhvdE8wSlJrYlhqWEJqYjh2Tm1vUnRFaWF1QzZpYlN5aXRFOTZObVFxRGNERmt1MU80djg?oc=5) – _investingLive_
+  - 🔴 [Micron vor Quartalszahlen: Wall Street fürchtet Einbruch im Speichermarkt](https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDF5OU11OU9rWmphR2J6VmliN0w0a2pxZWJnc3psSzVwUE00RDlVdElaNlhyMm8zT2FpdlVqcmFiVm9DemJLSWJTMFh5T0NNUTU2WXlWOUpZSTFVclZ3V1dmaHpob0VGUVkwbGtxeEVXWHFLUEJ2OFdBTlU1TGJzdnUxNEp6LVdrQkloM0JuYWtINjNCSWxoVkoyM0w?oc=5) – _aktien.news_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -2,76 +2,77 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-17T02:50:54+00:00",
-  "price": 51.67,
+  "timestamp": "2026-12-17T09:00:50+00:00",
+  "price": 52.5,
   "currency": "EUR",
-  "summary": "Solana steht bei 51,67 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,78 % und über 7 Tage gefallen um 7,88 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,91 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 13 Meldungen, gemischt. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,78 %)",
+  "summary": "Solana steht bei 52,50 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,04 % und über 7 Tage gefallen um 6,48 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,62 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,04 %)",
   "changes_pct": {
-    "15 Min": 1.2144955925563263,
-    "1 Std": 1.2144955925563263,
-    "24 Std": 0.7801833430856223,
-    "7 Tage": -7.880192547691213
+    "15 Min": 1.606347977549832,
+    "1 Std": 1.606347977549832,
+    "24 Std": 1.0392609699769038,
+    "7 Tage": -6.483790523690774
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1980880941,
-    "market_cap": 30777423838,
+    "volume_24h": 2021729523,
+    "market_cap": 31273959320,
     "market_cap_rank": 7,
-    "high_24h": 52.5,
-    "low_24h": 49.63,
-    "change_1h_pct": 1.2175,
-    "change_24h_pct": -0.18998,
-    "change_7d_pct": -10.3491,
-    "change_30d_pct": -22.9163,
+    "high_24h": 52.56,
+    "low_24h": 49.55,
+    "change_1h_pct": 0.1165,
+    "change_24h_pct": 1.42264,
+    "change_7d_pct": -7.3666,
+    "change_30d_pct": -22.9506,
     "ath": 285.6,
-    "ath_change_pct": -81.90659
+    "ath_change_pct": -81.61872
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 13,
+    "anzahl": 18,
     "positiv": 1,
     "negativ": 1,
-    "neutral": 11,
+    "neutral": 16,
     "tendenz": "gemischt",
     "kategorien": {
       "schwerer Schaden": 1,
       "Regulierung": 1
     },
     "personen": {
+      "Anatoly Yakovenko (Solana)": 2,
       "Elon Musk": 1
     },
     "schlagzeilen": [
+      {
+        "titel": "Solana Co-Founder Anatoly Yakovenko Says Bitcoin Is Safe if Espresso’s Post-Quantum Vault System Works",
+        "quelle": "FinanceFeeds",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0tjLVE0SWhGM3RKdll1MTAzYjFtaFZMM3kxZ3A4MTRla010dUl6eU9yNG1ZY3NzanNIbDNLSUdjcnZaelhtYW1mWkVmbzZjYkNIZ1RLdEFrLVg4N0M1akkyeFo0TWRfbFFMQkI1MW45bWZKNkpIRFlmXzBUSTc5VmxkYVRsMXByYVZsOXJ6R1MybUJxSUtweHRXV2dvT0hBOUdLWVJXMjZybVBGZFVXS0lXQzFNakFucVlOcm9HZTdNdE5oMmc?oc=5"
+      },
+      {
+        "titel": "Solana co-founder says quantum-resistant finality is achievable by March 2027",
+        "quelle": "Crypto News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mT1dvV05aOUFQLXZQaC1ObjdmVnJPZ0FxRHVjNmJnMnVSZGFXVFVKVEhCQ1ZDYVByREZSTlhwS3dtWjQtMGxwTDZwZGVIY05pRWZBbVpKcURIR1N4dVhOTWZTSFA4SjVod05yb2tHaV83Y2c?oc=5"
+      },
+      {
+        "titel": "Solana Post-Quantum Finality and Security Expected in Q1 2027",
+        "quelle": "www.tokenpost.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tS2VqSFdpREhZRVpweV9ISjloMURobUdraTlRQ1hnYWdVZHZ6Vlh5eEtCNkFod25tTVVBUks5M1hNS3NFdE9RRno2QlFOb2hicmIwRnZ6bHlFUkk?oc=5"
+      },
+      {
+        "titel": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy'",
+        "quelle": "The Block",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHRkSElwZXBNUkRpcmZ6eHVSdkc4OUstcTNyOFF3OXMxd2VUVE1BVE1xcy0zQWh6MGFFT1A5czNIQ2ZwbFM3R2NxUW1hM3Rhc2E3aWZseXF2Q3YyWERJd3VHMGZGamxLM2RYcDg3SC0xdGR1Sjc3Um1HeExETW05N3Y2TXNBUVEzczNmMm1LcFVNZHhEVWY2bld3MjdZWV9XUng5cUZpZFY3SnRoNG5HUDRIWQ?oc=5"
+      },
       {
         "titel": "Solana Accelerates Post-Quantum Roadmap, Aiming",
         "quelle": "Cryptonews.net",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uby1uSWZjMEQzRV9wV2hya3BxeFlHc3IwdXU2d01FaXVPenpDZ1JNN0tKYkZmdWxpaHAzT29QWFJsczdKMjVkSEx0b0tGeWFQdWhBeUJybklVZw?oc=5"
-      },
-      {
-        "titel": "What $1,000 in Solana, Dogecoin or Cardano 5 Years Ago Is Worth Today",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGNoYnQzM1NVNEtoemVXM0JSQ0N0cUNsejQ0dTFxNFByYUl1bmdoa2prNFNreHdnUThsYjVBWXFBclJGUERuRGJEQXAtYzJwdkM3eV9od0xqbmJaYmROMHp5a1dhSmFZQk9Yck5YakY2dlIwaVRpRnp1LVBCU1dZSlFTX0pkakdpUUVNSm1UWDlPdHgxQ2VSMm1zMU5ja01JOWdfWFlYTGhaX210TjF3RGQwQnB2TDFkcW5wN0xjSzd3RWs?oc=5"
-      },
-      {
-        "titel": "Solana Draft Outlines Quantum-Resistant Finality",
-        "quelle": "The Defiant",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGVtMFE3WU1CY2hLb2ZQVGdOZXVJWnRpZGlrdU82dW1jR0ZTZU5jMXhkMHo0WDZCWUh3cXF2OHEyUG9oVUtiVE11dURvc0FEMHBRTnVWZlFBRzFDc1dpV0p6YkQwNVJpVzM3bVVfM0lWQUpWdUcyS0FDbzFuY1lWTFZJbTNmU1pkTlpjenJkRGU?oc=5"
-      },
-      {
-        "titel": "Elon Musk’s Grok AI Predicts a Monster $410 Solana (SOL) Rally: Could This Happen?",
-        "quelle": "Cryptonews",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCdWwwc3FkS1NocTFSdkx3NWNOeGdEQTRLZldTVWlGdEhZSXlTS3pscUV6Vzg1TENyck9UczM5WDNCMXcxWlBLRWhHbkVWMUdnVTZtdWtMZXFGbU5qa1M4cW1DY3FaZkNOSGZZQmtSQkNtNExK?oc=5"
-      },
-      {
-        "titel": "Solana holds No. 5 spot on the Roundtable 100",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOVpDLUVYLXRYNVZRSk1KYnZ3cUQ3VUNScGdaNkVqR3F6amxJY3YzZ3FBOGY2WFZUMWI5c29TWXgzQXBnb2tLVjFTRTdsVGhMU0FFa2hBdlM1SG5kTS1RZ0NTNV83RGFMUFpCNjVOM0MzcW9HRGlDb2RfMEpSWExINi1FODlhSUNqdU5KNmRFcmU?oc=5"
       }
     ]
   },

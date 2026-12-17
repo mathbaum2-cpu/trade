@@ -1,42 +1,42 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **17.12.2026 03:50 Uhr** (deutsche Zeit)
+Stand: **17.12.2026 10:00 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 51,67 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,78 % und über 7 Tage gefallen um 7,88 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,91 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 13 Meldungen, gemischt. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 52,50 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,04 % und über 7 Tage gefallen um 6,48 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,62 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 51,67 €
+## Aktueller Kurs: 52,50 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,78 %)
-- **Letzte 24 Std:** Hoch 52,50 € · Tief 49,63 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,04 %)
+- **Letzte 24 Std:** Hoch 52,56 € · Tief 49,55 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,21 % |
-| 1 Std | 🟢 ▲ +1,21 % |
-| 24 Std | 🟢 ▲ +0,78 % |
-| 7 Tage | 🔴 ▼ -7,88 % |
+| 15 Min | 🟢 ▲ +1,61 % |
+| 1 Std | 🟢 ▲ +1,61 % |
+| 24 Std | 🟢 ▲ +1,04 % |
+| 7 Tage | 🔴 ▼ -6,48 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 2,0 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-16,29 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 30,8 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,91 % davon entfernt
-- **30 Tage:** 🔴 ▼ -22,92 %
+- **Volumen ist** im üblichen Bereich (-9,39 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 31,3 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,62 % davon entfernt
+- **30 Tage:** 🔴 ▼ -22,95 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
-- **Meldungen 24 Std:** 13 (1 positiv, 1 negativ) – gemischt
+- **Meldungen 24 Std:** 18 (1 positiv, 1 negativ) – gemischt
 - **Kategorien:** schwerer Schaden (1), Regulierung (1)
-- **Wichtige Personen:** Elon Musk (1)
-  - ⚪ [Solana Accelerates Post-Quantum Roadmap, Aiming](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uby1uSWZjMEQzRV9wV2hya3BxeFlHc3IwdXU2d01FaXVPenpDZ1JNN0tKYkZmdWxpaHAzT29QWFJsczdKMjVkSEx0b0tGeWFQdWhBeUJybklVZw?oc=5) – _Cryptonews.net_
-  - ⚪ [What $1,000 in Solana, Dogecoin or Cardano 5 Years Ago Is Worth Today](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGNoYnQzM1NVNEtoemVXM0JSQ0N0cUNsejQ0dTFxNFByYUl1bmdoa2prNFNreHdnUThsYjVBWXFBclJGUERuRGJEQXAtYzJwdkM3eV9od0xqbmJaYmROMHp5a1dhSmFZQk9Yck5YakY2dlIwaVRpRnp1LVBCU1dZSlFTX0pkakdpUUVNSm1UWDlPdHgxQ2VSMm1zMU5ja01JOWdfWFlYTGhaX210TjF3RGQwQnB2TDFkcW5wN0xjSzd3RWs?oc=5) – _24/7 Wall St._
-  - ⚪ [Solana Draft Outlines Quantum-Resistant Finality](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGVtMFE3WU1CY2hLb2ZQVGdOZXVJWnRpZGlrdU82dW1jR0ZTZU5jMXhkMHo0WDZCWUh3cXF2OHEyUG9oVUtiVE11dURvc0FEMHBRTnVWZlFBRzFDc1dpV0p6YkQwNVJpVzM3bVVfM0lWQUpWdUcyS0FDbzFuY1lWTFZJbTNmU1pkTlpjenJkRGU?oc=5) – _The Defiant_
+- **Wichtige Personen:** Anatoly Yakovenko (Solana) (2), Elon Musk (1)
+  - ⚪ [Solana Co-Founder Anatoly Yakovenko Says Bitcoin Is Safe if Espresso’s Post-Quantum Vault System Works](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa0tjLVE0SWhGM3RKdll1MTAzYjFtaFZMM3kxZ3A4MTRla010dUl6eU9yNG1ZY3NzanNIbDNLSUdjcnZaelhtYW1mWkVmbzZjYkNIZ1RLdEFrLVg4N0M1akkyeFo0TWRfbFFMQkI1MW45bWZKNkpIRFlmXzBUSTc5VmxkYVRsMXByYVZsOXJ6R1MybUJxSUtweHRXV2dvT0hBOUdLWVJXMjZybVBGZFVXS0lXQzFNakFucVlOcm9HZTdNdE5oMmc?oc=5) – _FinanceFeeds_
+  - ⚪ [Solana co-founder says quantum-resistant finality is achievable by March 2027](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mT1dvV05aOUFQLXZQaC1ObjdmVnJPZ0FxRHVjNmJnMnVSZGFXVFVKVEhCQ1ZDYVByREZSTlhwS3dtWjQtMGxwTDZwZGVIY05pRWZBbVpKcURIR1N4dVhOTWZTSFA4SjVod05yb2tHaV83Y2c?oc=5) – _Crypto News_
+  - ⚪ [Solana Post-Quantum Finality and Security Expected in Q1 2027](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tS2VqSFdpREhZRVpweV9ISjloMURobUdraTlRQ1hnYWdVZHZ6Vlh5eEtCNkFod25tTVVBUks5M1hNS3NFdE9RRno2QlFOb2hicmIwRnZ6bHlFUkk?oc=5) – _www.tokenpost.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

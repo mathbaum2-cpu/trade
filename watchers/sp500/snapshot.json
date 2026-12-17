@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-17T02:50:54+00:00",
+  "timestamp": "2026-12-17T09:00:50+00:00",
   "price": 6974.08,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 231 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,15 %)",
+  "summary": "Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 245 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +1,17 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": -0.15033115806533823,
-    "7 Tage": -3.8996400756227025
+    "24 Std": 1.1695142932576659,
+    "7 Tage": -3.9127481548125025
   },
   "market_open": false,
   "factors": {
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 231,
-    "positiv": 70,
+    "anzahl": 245,
+    "positiv": 75,
     "negativ": 23,
-    "neutral": 138,
+    "neutral": 147,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 13,
+      "Regulierung": 16,
       "schwerer Schaden": 2
     },
     "personen": {
       "Donald Trump": 14,
-      "Jensen Huang (Nvidia)": 8
+      "Jensen Huang (Nvidia)": 5
     },
     "schlagzeilen": [
       {
-        "titel": "AI chip stocks lead biggest Wall Street rally in weeks",
-        "quelle": "Ticker News",
+        "titel": "Wall Street erholt sich dank Halbleiterwerten, DAX mit Rückenwind",
+        "quelle": "aktien.news",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGtGWGU0bGNYblVFY3NGUGVLRmxXODhVOXpPZXN3bzRWaDIwZV9rcTFhWDRHR1M2Ry1iRmd6UEtlc0ltSEM3RTFCUTJZSUd4emdhaHFhaTcybTRYVjVHREYzZWZaN2hwWXdGekdrdHotLXhQalAxaW1vT0c5bkFYV1JTQ3pfcTlHaFZhMm1fbkNkUQ?oc=5"
+      },
+      {
+        "titel": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
+        "quelle": "investingLive",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQkRfZjdMYjJiYnVKNDlaRXBlQVR2RE1KS1NaVmswNmhvOFFnelJRa3VKX3plSHpBel9uR0lnbS0zazJkRDZadURGaUFGR0xoSXlBYWh5cWhZbTBJMXpmVzI2by1YYlp2MTlVS2ZuLVM3OF9jUTFDbFhvYm5rcU9EVlNB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdktwanNQYUk5WkxCTXc4UlIyNUIzY2tzdTNhdWxjaW9paTctaUtnbTBTYXI4SkhLZzF4LTQ3MkJscnJtZlU2UnNDY1JkbVhGdVpoVlBFeDYyOWh6ZGFJSXl4bEk1eEpBTm8xd1d2X1VFZEVfbXhuV2o4TzNDaUxVV0NQLWhsWjhUSHNXY1JnUXhvdE8wSlJrYlhqWEJqYjh2Tm1vUnRFaWF1QzZpYlN5aXRFOTZObVFxRGNERmt1MU80djg?oc=5"
       },
       {
-        "titel": "Dividendenaktien der Wall Street 2026: Die fünf besten Titel laut Forbes Advisor im Renditevergleich",
-        "quelle": "Finanzen.net",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjFvWFlXWFdROEV2MElQR2M1V2dLeEpKdlpFWHJ1V0lsbllBcWtfRHFOZ0NWaElmcjJVT0VLVC1Tb2RFMjZUbWFvWGVnZzA3R0c3aGpkamFVRzBCd2lZTlc0TEo2aWdRSnpxRExJcjV4QjdZQkZhWEFEcGRZYmFBcGRzU2dJYmhoQmtnN0tXUjc5Y3pJYUJlOUktU3hPeXpyOFItdzZUTWRTZ0hvUVJpLW9veEdZb1p3RVhTM05YdzNzR3BfRENCNzJmU1B1WDl1UThFVU8zYUxUNWJuYW52S1hxbw?oc=5"
+        "titel": "Micron vor Quartalszahlen: Wall Street fürchtet Einbruch im Speichermarkt",
+        "quelle": "aktien.news",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDF5OU11OU9rWmphR2J6VmliN0w0a2pxZWJnc3psSzVwUE00RDlVdElaNlhyMm8zT2FpdlVqcmFiVm9DemJLSWJTMFh5T0NNUTU2WXlWOUpZSTFVclZ3V1dmaHpob0VGUVkwbGtxeEVXWHFLUEJ2OFdBTlU1TGJzdnUxNEp6LVdrQkloM0JuYWtINjNCSWxoVkoyM0w?oc=5"
       },
       {
-        "titel": "Stocks rally ahead on cues from Wall Street, central banks loom",
-        "quelle": "Reuters",
+        "titel": "KI-Rechenzentren: Wall Street wird bei der Schuldenfinanzierung zunehmend selektiver",
+        "quelle": "aktien.news",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1ptWnRCV1BZNHpYaFlMOXV5azdJM21LNlcyZGItUUNvNHdIeDZENDN0ZDF4MThyc2JQUkVSNk41V0ZtNHl0Z19WMGVxNUlBTmo2MjRza05JbUxLMU5mMGxIc0l2alV5d1UwTjgwN2oxbFFIUzJVdDBhbVBvREI4VjIzaXlPbnV5ZHpoWVZPV0M3cDFlZXNxVEpNN0o3dGpaU2NpZnBJZ1IxdlE?oc=5"
       },
       {
-        "titel": "Aktien legen nach Signalen von der Wall Street zu, Notenbankentscheidungen rücken näher",
-        "quelle": "MarketScreener Deutschland",
+        "titel": "Cramer: Wall Street braucht schlechte Nachrichten – aber nicht zu viele",
+        "quelle": "aktien.news",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQMG5lc29xNmlHemVJY2hHX3NIdy1vU1E1SE9SOXhMdXVidHJMY0EyVDQ0ZDRFQkE1SWVodU9LM2xDTk5oYkhoanJZTnFpbThUVy00b1RyRVNkT2c2bHVtdzhHSmM4TkhBNUUxamcyNDRpaklmcEpMRm9lNXBSbmpNb1htMGVQekdkNjFqWVlGcWN4SFBkbUsxZlZPWmpoYk9IcmRUeVhiWUoybEhEZzhWY1BFT0xGQy05UV9Vd0JXNmJBeUdLTXFHS3BSTnBVQklaMl9RTlRoaDRGRkFWeEMxQWZkYmc3LUUxZ2NfX0lGZFA3Wi1ndnRBczBWclc0R19jeGlUUHpDX3ZvSXpVM2NUTmpwQ2w0VWlQcndPSnozeG16WWhRdVYyNktxZksza0VmbXMtcFIyNjdFTUJ2S2dTbTluX01OaXFQRlliUHNpWQ?oc=5"
-      },
-      {
-        "titel": "Aktien legen dank Impulsen von der Wall Street zu – Zentralbanken stehen im Fokus",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoS1pTQ0ZiYmFXT3BObXp1VnBxeEM2U1ZuckNKREFuTEZjZXB5bVBPZGFTdWI2anZ5TDk1V2lzSGV0dm81X2VXYVFKSUJ2U000SURDU3VwTFVsaVdCZl9iWDR2VkdlQktKQmRBNW00MlRnSUxlaktn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNGVpdnZnMHhNaTN0YW1HamowZUdOaVBnM2puT0VqRUJpYW9odHhWVjdtQmh2R2N0Z2h5UUZqQmVOQmJFZnVDNVJpdC1HY3lvYVJNYkw1aks2aGxFREFoTjVlaFhmOFV3ZHREWFJPdy1rRUhhcVJ0M0JxNVE1Y1hUZDdtUkVGQWZ5anFPWWIzOEEwZHEtRVpB?oc=5"
       }
     ]
   },
