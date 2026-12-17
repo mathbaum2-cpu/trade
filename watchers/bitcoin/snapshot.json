@@ -2,84 +2,83 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-16T22:38:42+00:00",
-  "price": 41411.0,
+  "timestamp": "2026-12-17T02:50:54+00:00",
+  "price": 41909.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 41.411,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,83 % und über 7 Tage gefallen um 7,56 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 61,54 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 290 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (6 von 100). Achtung: Bitcoin ist in 15 Min um 2,30 % gestiegen (Grenze: 1,5 %).",
-  "trend": "➡️ seitwärts (24 Std: +0,83 %)",
+  "summary": "Bitcoin steht bei 41.909,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,04 % und über 7 Tage gefallen um 6,44 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 61,07 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 282 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,04 %)",
   "changes_pct": {
-    "15 Min": 2.302428419674399,
-    "1 Std": 2.302428419674399,
-    "24 Std": 0.8253798208024932,
-    "7 Tage": -7.556478256987232
+    "15 Min": 1.2025790248967665,
+    "1 Std": 1.2025790248967665,
+    "24 Std": 2.037884690299961,
+    "7 Tage": -6.444771854629877
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 32052756095,
-    "market_cap": 833365867220,
+    "volume_24h": 31932054079,
+    "market_cap": 843386758750,
     "market_cap_rank": 1,
-    "high_24h": 42318,
-    "low_24h": 39845,
-    "change_1h_pct": 0.3678,
-    "change_24h_pct": -0.81405,
-    "change_7d_pct": -12.3515,
-    "change_30d_pct": -32.3898,
+    "high_24h": 42341,
+    "low_24h": 39804,
+    "change_1h_pct": 1.3907,
+    "change_24h_pct": 0.4328,
+    "change_7d_pct": -9.6513,
+    "change_30d_pct": -30.4036,
     "ath": 107662,
-    "ath_change_pct": -61.53622
+    "ath_change_pct": -61.0737
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 2,30 % gestiegen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 290,
-    "positiv": 23,
-    "negativ": 84,
-    "neutral": 183,
+    "anzahl": 282,
+    "positiv": 22,
+    "negativ": 80,
+    "neutral": 180,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 25,
-      "schwerer Schaden": 18
+      "schwerer Schaden": 16,
+      "Regulierung": 24
     },
     "personen": {
-      "Donald Trump": 23,
-      "Michael Saylor (Strategy)": 12
+      "Donald Trump": 20,
+      "Michael Saylor (Strategy)": 10,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
-        "quelle": "CryptoSlate",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ1ZtUzlleV80TU83MUFVdVg2M3FtM0tjQ090cElPdi1sUGZTOGdNT21SNkNpYThZZ1hUZ2xzS2NaMmlxOVVUbmZCaEg4SmE2Szd2RmFjRzhVT1pEYmdrbWszYlNtakVuU1FnVlNIQklyaVMxbkZWcmdJbk9fZEFWSzFlMkNTV3U2VjZ2SDB1T3NINDF2bGlxbU5kdVZaVk5venBlcVpR?oc=5"
-      },
-      {
-        "titel": "Bitcoin \"aspires to be gold\" but trust and AI fears loom large, says CIO",
-        "quelle": "Reuters",
+        "titel": "Bitcoin-Prognosen 2027: Zwischen Crash und Kursrally – worauf sich Anleger einstellen müssen",
+        "quelle": "Finanzen.net",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43VWExMHROTzRPSlBLeC1KS2sxS18zX1psRjJmX0hjQ2JCbmxVMHg3WTNOeEhTNHBzRm5PdVJkXzZHWWFRNnBaN2pTbVZNaFlYY0lUNllOWDdPd0E0TXNCN01IN0llUUk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZDBjMk15anhhWjc4MWlOLThGYUpvUXVHcG56MjM1ZTZhd213RHotSGNxM2dnU3VVRGU4RjJqdkFIWTJ1bGNXSWVIT3VJNmFrVEZLeW1NdnZFQnJNZnlRWTk4TndldktiTnBIU3lOVkJ6VVJBMHUyQjFSVXdwRnQ4VzlKTDhSdDk0ZHNKQThsT2h5dC1ZM1VoTEtOQ1hoMjZaQjV3cEFmQ2hlLWNMWHRQbm15M0pqb2xUREhpQzJpUF9WVktucFJrV3F3ZEtHd2dWNVZnM3Q0dThIV2Y0bTRtSXUwVzVtMlBvS2VacnRqZ054ck85NGhpRUkyeWlMN0dWWUZtaDRR?oc=5"
       },
       {
-        "titel": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
-        "quelle": "The Motley Fool",
+        "titel": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst",
+        "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEhIQ3F6eXUwVnM1RGJkeW1QOFpsZzlTd2ZRbUdRNGdDeTNXZE52cjVtVzh6R05keGNvdDA2LVZNUUx5Y1NZQWNwenVBTU5IS25yZ3Rla25TVGtpSmhfWmdHenlXVk9hNG1mWnluWFVfNzUtblBNdk5VX0NrVWhUeldtMG8tRXZvUjJHUmtDQW5YaXdNbDMxcF9rM250WHM2dm8tWDg4TE9admpBT3RCcVdlcU5feFliNndFWTNIbjVMQWFXMllXd29Canl4Vk1iLU9ucHkyb1VMckctUHBFbllYRzJacjlxRml0bEJYQWdCLXgyVmlRR0JlSTJGYVBFZmc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZGN3E2dmVUNXJ6NFJhOHF3SGszeVlwMGNVSmVOYUdwU3J1TjU3LWt4bnktbk9vc1V6SUsxeHcyNklIbTZKdXkyQThjZWxpWTBHSGVxWDlLWkpqWDVTTmpuYm9OemYySThsSGRlTzBDSEpHY3kwdGtHdlNVdVlpY0hSZGpkY2hmZ01JWjg1bnR6RG9CVUt2X1AtS2FTRkM1TFZnVFJxOERxODlO?oc=5"
       },
       {
-        "titel": "He’s Issued Over $100 Million in Crypto-Backed Mortgages—and Says They’re Built To Withstand Bitcoin’s Crash",
-        "quelle": "Realtor.com",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE1aSlJ2YVFzUDFqNGc5eUZndFlNUmNRU3F6eVpvVGJNMkFBdDhFNk84ZW80TzJxR3IwcXY3UjBmSlpTNGxxY1NsTFV0Yi1CWlhILWZiUVlTa29TMW9SQnVGTXRNSjZKZHpiYzVfaklPTURwMFRIRFJPcDRWZENtQnFYMA?oc=5"
-      },
-      {
-        "titel": "BTC price range on Dec 16, 2026 at 6pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Dunamu Says Bitcoin Private Keys Remain Beyond Reach of Current Technology",
+        "quelle": "Businesskorea",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWE5RTEVZMlQ1NUhzNlYtYWVzY2s0VzB1cjR6eUd6eDhLaC00ZXB4MU1lSzhYRTBBVmpPV1oyWW1Ia05lQUswLURTcnQ3bDVuLWJ5UU9rbWw3bWNLaEdOWjJubU9CblQ3OU9lUG5IdWpSMHJ2Z1JEQ3FwRzljZGlVR2o3QWZySHdvYXl6VENEMDlCZWl6MXNKMFBzb0ZGcDRBS2w4WEx4SWp0RnRSVkVmYWVnTklJZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBscEs3eDl3WlYtQmF2ZDBlekctV3FUZ2lvQk53UE82RFFreVRyQnlFRjgxaHFsUExxcUY2bUw5QTltZXpadHkxckxZWGhJSTBKZHJLQ3N0N2JHSVFXRUZDYXVYQUdMYldram1BVHAzRVdaa0Zz?oc=5"
+      },
+      {
+        "titel": "Neue KI-Forschung stellt Bitcoin-Verschlüsselung infrage, Experten sehen jedoch keine Gefahr",
+        "quelle": "BeInCrypto",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TXzJablpSVFN4bW1WMFNVWXBQWlJRODlCRnZsU0tEVXNkcXN5dGZTdWRIVE4wY2RtMUdmSy1VbVVTR1NFNUhQLTg1VC1RMlp4QlFSRGlPNHJITVVRQXRRNDhCczZvR2RwSUVBRnd1QVV1cnRJNm0tdFIxUQ?oc=5"
+      },
+      {
+        "titel": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+        "quelle": "Yahoo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXRxOHRLcm1aandrbnFNZmFFMHRiSEZhUXczWHliUTVfYXJ5aG91bW1oZEtEUGRhcC0wTFA0WW0xb3BoMmprODE1dnByUVZHMzkwOWFyQ3ZMbE1iRmhPWDlHYThMckFXbHdTOUhfRGtldThtVVQ0SkQxangzT0tiTTRpaWlENVVncUI0MnpvZWtZaVZtS1dfMlZlOA?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 6,
+    "wert": 8,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 5
   }

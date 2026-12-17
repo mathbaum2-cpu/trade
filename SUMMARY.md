@@ -1,28 +1,26 @@
 # 📈 Kurs-Übersicht
 
-Stand: **16.12.2026 23:38 Uhr** (deutsche Zeit)
+Stand: **17.12.2026 03:50 Uhr** (deutsche Zeit)
 
 | Watcher | Kurs | 15 Min | 1 Std | 24 Std | 7 Tage | Trend |
 |---|---:|---:|---:|---:|---:|---|
-| [Bitcoin](watchers/bitcoin/REPORT.md) | 41.411,00 € | 🟢 ▲ +2,30 % | 🟢 ▲ +2,30 % | 🟢 ▲ +0,83 % | 🔴 ▼ -7,56 % | ➡️ seitwärts (24 Std: +0,83 %) |
-| [Solana](watchers/solana/REPORT.md) | 51,05 € | 🟢 ▲ +0,45 % | 🟢 ▲ +0,45 % | 🔴 ▼ -0,43 % | 🔴 ▼ -8,99 % | ➡️ seitwärts (24 Std: -0,43 %) |
-| [S&P 500](watchers/sp500/REPORT.md) | 6.974,08 Pkt | 🟢 ▲ +1,16 % | 🟢 ▲ +1,16 % | 🔴 ▼ -0,15 % | 🔴 ▼ -3,90 % | ➡️ seitwärts (24 Std: -0,15 %) |
+| [Bitcoin](watchers/bitcoin/REPORT.md) | 41.909,00 € | 🟢 ▲ +1,20 % | 🟢 ▲ +1,20 % | 🟢 ▲ +2,04 % | 🔴 ▼ -6,44 % | 📈 aufwärts (24 Std: +2,04 %) |
+| [Solana](watchers/solana/REPORT.md) | 51,67 € | 🟢 ▲ +1,21 % | 🟢 ▲ +1,21 % | 🟢 ▲ +0,78 % | 🔴 ▼ -7,88 % | ➡️ seitwärts (24 Std: +0,78 %) |
+| [S&P 500](watchers/sp500/REPORT.md) | 6.974,08 Pkt | ⚪ ■ +0,00 % | ⚪ ■ +0,00 % | 🔴 ▼ -0,15 % | 🔴 ▼ -3,90 % | ➡️ seitwärts (24 Std: -0,15 %) |
 
-**Seit dem letzten Lauf:** am stärksten gestiegen: Bitcoin (+2,30 %).
+**Seit dem letzten Lauf:** am stärksten gestiegen: Solana (+1,21 %).
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 15 Min um 2,30 % gestiegen (Grenze: 1,5 %)
-- ⚠️ S&P 500 ist in 15 Min um 1,16 % gestiegen (Grenze: 0,5 %)
-- ⚠️ S&P 500 ist in 1 Std um 1,16 % gestiegen (Grenze: 1,0 %)
+- ✅ Keine auffälligen Bewegungen.
 
 ## [Medien](media/REPORT.md)
 
-- Krypto-Stimmung (Fear & Greed): **6/100 – extreme Angst**
-- Bitcoin: 290 Meldungen in 24 Std, eher negativ
-- Solana: 11 Meldungen in 24 Std, gemischt
-- S&P 500: 221 Meldungen in 24 Std, eher positiv
-- Allgemeiner Markt: 371 Meldungen in 24 Std, eher negativ
+- Krypto-Stimmung (Fear & Greed): **8/100 – extreme Angst**
+- Bitcoin: 282 Meldungen in 24 Std, eher negativ
+- Solana: 13 Meldungen in 24 Std, gemischt
+- S&P 500: 231 Meldungen in 24 Std, eher positiv
+- Allgemeiner Markt: 361 Meldungen in 24 Std, eher negativ
 
 _Details zu jedem Asset: auf den Namen in der Tabelle klicken._  
 _– bedeutet: noch nicht genug Verlauf für diesen Zeitraum._

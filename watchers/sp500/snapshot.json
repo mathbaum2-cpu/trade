@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-16T22:38:42+00:00",
+  "timestamp": "2026-12-17T02:50:54+00:00",
   "price": 6974.08,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 221 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Achtung: S&P 500 ist in 15 Min um 1,16 % gestiegen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,16 % gestiegen (Grenze: 1,0 %).",
+  "summary": "Der S&P 500 steht bei 6.974 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,17 %, über einen Monat gefallen um 4,99 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 12,48 %. In den Medien gab es in den letzten 24 Stunden 231 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jensen Huang. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: -0,15 %)",
   "changes_pct": {
-    "15 Min": 1.1632039385600814,
-    "1 Std": 1.1632039385600814,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": -0.15033115806533823,
     "7 Tage": -3.8996400756227025
   },
@@ -26,55 +26,52 @@
     "change_1mo_pct": -4.9921435629519735,
     "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 1,16 % gestiegen (Grenze: 0,5 %)",
-    "S&P 500 ist in 1 Std um 1,16 % gestiegen (Grenze: 1,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 221,
-    "positiv": 60,
-    "negativ": 30,
-    "neutral": 131,
+    "anzahl": 231,
+    "positiv": 70,
+    "negativ": 23,
+    "neutral": 138,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 10,
-      "schwerer Schaden": 4
+      "Regulierung": 13,
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 17,
+      "Donald Trump": 14,
       "Jensen Huang (Nvidia)": 8
     },
     "schlagzeilen": [
       {
-        "titel": "Did Trump channel DiCaprio from ‘The Wolf of Wall Street’ with new Iran taunt?",
-        "quelle": "SILive.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHdjanhuRG9naWV5bXAzZlpZQzlHc1B0aVotMW81YW1PZ0xGYm1sd2pVN0d3Smhpa0tFWElsejlPaVB3WndwTmJoTVJrN2pyX0U1VHVDSG52RHYybE9QemdObzhJSGQzS1dueFJodTZBWGQ1bXNIX2xZN0lja2pPVDJRTEJ6YV9GeHl1N04wenFCUnNEWEtwMldJbnhCSjF1RTgzMlJjU0h3Si1JWDEtSzhjeVNtWlZQSlZqMA?oc=5"
-      },
-      {
-        "titel": "S&P 500 2026: Alle Wall-Street-Prognosen lagen zu hoch",
-        "quelle": "AktienCheck.de",
+        "titel": "AI chip stocks lead biggest Wall Street rally in weeks",
+        "quelle": "Ticker News",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcURkU1FXUU0tTlNGV1RoaVBzWnIwWS1uWXBjdHJ3M0lOZU1vcVNDOTBfRUsyWVFvMjAtNjFJMG8wVVBaVnBEdlR2WEJYbklUQ3NCSGZLZWhXWEwtRUFZSGo3TU1kb0dyVWZUcnlGdWJ6VG9xRzlDbndjbmZWSy1QblhXMVE3VncxRmFv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQkRfZjdMYjJiYnVKNDlaRXBlQVR2RE1KS1NaVmswNmhvOFFnelJRa3VKX3plSHpBel9uR0lnbS0zazJkRDZadURGaUFGR0xoSXlBYWh5cWhZbTBJMXpmVzI2by1YYlp2MTlVS2ZuLVM3OF9jUTFDbFhvYm5rcU9EVlNB?oc=5"
       },
       {
-        "titel": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
-        "quelle": "The Motley Fool",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTlFiTktBUjAyc2Vkb003RkNYcV9BdzMyVGlpR1IxSTAyV3dEVjNOR044TE5XX1hfaDRGdXJoUHhSYzlsN1JzQ1YyVGRoU3JlUFBCc1BNZTVLTWZjV244VjdGUTQyV2kzUjZLQndJV3llRTdJUmJzRk8wN2lTUmVZZFpPbGw2WHBzR0JIYkRNSC1uUTNoUGZqekc1bGxiVDFHazhIcm0wMWhzb2xoRTVGQ0VHbGlmWEplY2J5c3ZPUUszTE52czk3SGpwVWVmVkh1Y1NaNzBCU2JieWNZdHVjS2Z1NHVldF9oc2k0N2dQV190Xy1vaUNnWQ?oc=5"
-      },
-      {
-        "titel": "J.P. Morgan and Jefferies cut S&P 500 targets over three 2027 risks",
-        "quelle": "qz.com",
+        "titel": "Dividendenaktien der Wall Street 2026: Die fünf besten Titel laut Forbes Advisor im Renditevergleich",
+        "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEFfTUQtZ21FTTM1YldxMGd1ZFZ2MENYWmZvaW1pUTVBRDg2RVo4VWdJV2E3Nm5QS1NDbUZFSXFHckFyOG1tMnNKd1h0dkNvaTF6Z0FHbDQzMkpWX1dZamthWkFndldiLWJmUVJwTko4ajlOVV9vaFRsOFRUVVcwTGxzZldKQ1lQc1VsUV9B?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjFvWFlXWFdROEV2MElQR2M1V2dLeEpKdlpFWHJ1V0lsbllBcWtfRHFOZ0NWaElmcjJVT0VLVC1Tb2RFMjZUbWFvWGVnZzA3R0c3aGpkamFVRzBCd2lZTlc0TEo2aWdRSnpxRExJcjV4QjdZQkZhWEFEcGRZYmFBcGRzU2dJYmhoQmtnN0tXUjc5Y3pJYUJlOUktU3hPeXpyOFItdzZUTWRTZ0hvUVJpLW9veEdZb1p3RVhTM05YdzNzR3BfRENCNzJmU1B1WDl1UThFVU8zYUxUNWJuYW52S1hxbw?oc=5"
       },
       {
-        "titel": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
-        "quelle": "The Motley Fool",
+        "titel": "Stocks rally ahead on cues from Wall Street, central banks loom",
+        "quelle": "Reuters",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEhIQ3F6eXUwVnM1RGJkeW1QOFpsZzlTd2ZRbUdRNGdDeTNXZE52cjVtVzh6R05keGNvdDA2LVZNUUx5Y1NZQWNwenVBTU5IS25yZ3Rla25TVGtpSmhfWmdHenlXVk9hNG1mWnluWFVfNzUtblBNdk5VX0NrVWhUeldtMG8tRXZvUjJHUmtDQW5YaXdNbDMxcF9rM250WHM2dm8tWDg4TE9admpBT3RCcVdlcU5feFliNndFWTNIbjVMQWFXMllXd29Canl4Vk1iLU9ucHkyb1VMckctUHBFbllYRzJacjlxRml0bEJYQWdCLXgyVmlRR0JlSTJGYVBFZmc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+      },
+      {
+        "titel": "Aktien legen nach Signalen von der Wall Street zu, Notenbankentscheidungen rücken näher",
+        "quelle": "MarketScreener Deutschland",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQMG5lc29xNmlHemVJY2hHX3NIdy1vU1E1SE9SOXhMdXVidHJMY0EyVDQ0ZDRFQkE1SWVodU9LM2xDTk5oYkhoanJZTnFpbThUVy00b1RyRVNkT2c2bHVtdzhHSmM4TkhBNUUxamcyNDRpaklmcEpMRm9lNXBSbmpNb1htMGVQekdkNjFqWVlGcWN4SFBkbUsxZlZPWmpoYk9IcmRUeVhiWUoybEhEZzhWY1BFT0xGQy05UV9Vd0JXNmJBeUdLTXFHS3BSTnBVQklaMl9RTlRoaDRGRkFWeEMxQWZkYmc3LUUxZ2NfX0lGZFA3Wi1ndnRBczBWclc0R19jeGlUUHpDX3ZvSXpVM2NUTmpwQ2w0VWlQcndPSnozeG16WWhRdVYyNktxZksza0VmbXMtcFIyNjdFTUJ2S2dTbTluX01OaXFQRlliUHNpWQ?oc=5"
+      },
+      {
+        "titel": "Aktien legen dank Impulsen von der Wall Street zu – Zentralbanken stehen im Fokus",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoS1pTQ0ZiYmFXT3BObXp1VnBxeEM2U1ZuckNKREFuTEZjZXB5bVBPZGFTdWI2anZ5TDk1V2lzSGV0dm81X2VXYVFKSUJ2U000SURDU3VwTFVsaVdCZl9iWDR2VkdlQktKQmRBNW00MlRnSUxlaktn?oc=5"
       }
     ]
   },
