@@ -2,80 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-18T15:44:55+00:00",
-  "price": 42036.0,
+  "timestamp": "2026-12-18T23:48:03+00:00",
+  "price": 42898.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 42.036,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,08 % und über 7 Tage gefallen um 2,34 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,96 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 269 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,08 %)",
+  "summary": "Bitcoin steht bei 42.898,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,61 % und über 7 Tage gefallen um 0,34 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,15 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 255 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 15 Min um 2,05 % gestiegen (Grenze: 1,5 %).",
+  "trend": "📈 aufwärts (24 Std: +2,61 %)",
   "changes_pct": {
-    "15 Min": 0.7429420505200593,
-    "1 Std": 0.7429420505200593,
-    "24 Std": -1.0824548192771084,
-    "7 Tage": -2.339520944172107
+    "15 Min": 2.0506232752878484,
+    "1 Std": 2.0506232752878484,
+    "24 Std": 2.609610830722128,
+    "7 Tage": -0.3368724298956857
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 25808283180,
-    "market_cap": 845862705858,
+    "volume_24h": 26055050101,
+    "market_cap": 863226094689,
     "market_cap_rank": 1,
-    "high_24h": 43512,
-    "low_24h": 41088,
-    "change_1h_pct": 1.3718,
-    "change_24h_pct": -1.03679,
-    "change_7d_pct": -4.1561,
-    "change_30d_pct": -30.1397,
+    "high_24h": 43195,
+    "low_24h": 41082,
+    "change_1h_pct": -0.6907,
+    "change_24h_pct": 3.02547,
+    "change_7d_pct": -2.1489,
+    "change_30d_pct": -26.6094,
     "ath": 107662,
-    "ath_change_pct": -60.95511
+    "ath_change_pct": -60.15455
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 2,05 % gestiegen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 269,
-    "positiv": 31,
-    "negativ": 54,
-    "neutral": 184,
+    "anzahl": 255,
+    "positiv": 24,
+    "negativ": 56,
+    "neutral": 175,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 9,
-      "Regulierung": 19
+      "schwerer Schaden": 11,
+      "Regulierung": 23
     },
     "personen": {
-      "Donald Trump": 11,
-      "Michael Saylor (Strategy)": 8,
-      "Changpeng Zhao (Binance)": 6,
-      "Jamie Dimon (JPMorgan)": 1,
-      "Elon Musk": 1
+      "Donald Trump": 12,
+      "Michael Saylor (Strategy)": 6,
+      "Changpeng Zhao (Binance)": 3,
+      "Elon Musk": 2,
+      "Jamie Dimon (JPMorgan)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
+        "titel": "Bitcoin users may need custodians to prove their wallets have quantum protection",
+        "quelle": "CryptoSlate",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0dGQWU1ZHNrRjJESVBFb3l6UldQWmFyY0ZtaFplRUJBTHdteFdITFA2azRzZ0lRMmdYRE5EUk1JOWRhRS1HNWhVenB5VnNPQW1EMmgzbnFDam4xZ0lqLTFJeDNhM2s3LVNiZ0c0RndvblZHOVl0OWhyUVZCcDhIZFF5d1lUWFl6dzRKYUFBNERtNnBNSHE0WmlKSlFKcHA3bHdVaFJ6clA?oc=5"
+      },
+      {
+        "titel": "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
         "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFpJNFk0R3hJczctaUpQSXNzaWFCa0otMHJjcU16bm14RmwyNDF5Z2FmNThxaUFlSEtPX3g1dTRIRmN4WTBGREFGVHVUSGI1Q3ZWdVhGejRQR2NoWThEaWZNTFg4T0hWNDR0R0ZzMEZPeXhZeEE1XzBadDBuVlNqM1M3M0VuYThSaWJ5bWNkb2pPdnUzUF9XNktfVXIteFlCT3g5eHc2SkhNV0VWamgxcHpqTkRZYWxDVUVRTXZTMFZSM1dBbmQyc0hXenFIbndsOWlVTUd2QTE5ekZfa2VpV19oOG1Sc1VVeFhDTzlJcw?oc=5"
-      },
-      {
-        "titel": "Krypto-Hacks: 9,6 Milliarden Dollar gestohlen, so viel wie nie – Wie sicher sind Bitcoin und Börsen noch?",
-        "quelle": "AktienCheck.de",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnQwVFlvRmZBbW5jSzJKNnpZejlqVlo5TjFDOU5wNURjSU5OT0FtQnh1bHlxVjhPd042aTRaWVRJYy16YzRyWk45X0pOcnNGR3dMMkd6TnBpSDRQeDZaN1JudGJZX3dheTlUWkdTeUlFZ19ka3FWRV9tTGUyVDU5R2IxYjZVSXA3LVZfa1BPakZTRVEzM0VNdlZqMVY1aTRoTnJMU0xCNmVpUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3dkLVdGUmQ0VlBKV2hmcWloLUpxWmNMUWVNdk1xaXZJd1dzWURza0JMSFYtNm1fblE4UEo5WGxGYTE4TlF4NEwxLXFlTjc0MmNWem10ckc4ZVpKajA1U21Ga21DM0NQbjZpclBWY0JwSnFyalNCNXBjLVJaSVNGMUROX3BFbnNBVGdXWk1BUEpPdGZFVF9BUlhIYk9SeGR3cGVfV2dUSlRpR1lOb0lHNXB0dUJEaFlYcEM0S005UkF3Q2E5RG40VHBVNjc0LW94VDV2RUxzY0lxcFhVdi1TMUNKQW1JUnZQYlRr?oc=5"
       },
       {
-        "titel": "Der Börsen-Tag: Enttäuschung über Micron belastet Bitcoin",
-        "quelle": "n-tv.de",
+        "titel": "What Bitcoin's Recent Price Swings Show About How the Market Is Built",
+        "quelle": "San Angelo Standard Times",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWJ3b1JYck03Vmg5dURSOVdaYmRvbUNiMnlXOVYwcVFscm9qT3d3ZDVWOFl1ZjFUdXIycGxwck5UVmtienJyWTN3dGlMbXpSU1dmV2tvREp1YnJwRDFkZ3N2OFkyanVYNG1FYUZyTzZsdkhuS0NzN09faG5Wb08xd1RqemJlNDRUR3EwZzd1Z0x4NzY4QmlwUG1wc1hfZFVZQkRYeHBUTnVoZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzk5Z0xKS0FrT1k2Mjl3UGVUc3dCVGRPU0ZCa3QzYWFKdm5ScGFhOURqNTFDM3dlRjNZLUcydEplQUpGVG5FVWtxSVpVZGhybnFma1hFWWZVdXJGVXRkWHJQT2xXSjIycHh2dl9fa2thRGFfVnBrTklMQ0stR1RfV3JQbmdESU90bjR4Wllac3dhT3lqMnhOX1RkaGJIYTdLVW12YjZNeVNmT0h4Ti1aWjZudDF0aUc4YXBxSEZXbUp3WFE1LUhENEFuNXBqeUNhU21JUGJzUEVWMExEa0U2WGM3N2dzT3JFeUE?oc=5"
       },
       {
-        "titel": "Bitcoin crash warning: Why Kevin O’Leary and Peter Schiff predict BTC USD price could fall to $25,000? Reg",
-        "quelle": "The Economic Times",
+        "titel": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+        "quelle": "The Motley Fool",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTjY2blhuZkpIZTlBYzhsdXJwcjhRcUtOVTdhYkxnNTdWWE1XSlU1X19vT2xtWW9QNVFabWFfdGl3Tnl6SGlBb1ZWQ2thUnVWNFhmdkxzbWVUdE9IV3FZR1N4bG1EUnktYlRTc1NxSHh2QVNTT0syMHVIOG5yUUFhZVM4Y21Sa2tmZ1ZERlZvUEpIZ2FuVmw4RDVHM2RKY2hwcnRlWndtODRCOUZjQXFuVm12VkhMRTlDaWx6Vi1fOWdvSFpNZ0l6ZTI1MXo5Q3RwMmJwZzZTb2ZZTlpFMGJ2OWdUQnZkRFc1YVJ4YUxsOS10YWdCSmQwMUh1eGpDZE92R0t3OUdiYU5VNlZpS0syMWF4aUZKcjkzV0VQblB0M21wYkVMWHM4Y2x4MEppNFR2RjQxNzBlcm9DU0RtUTBUYW5YYVlJUTFLRUlnajJ0Rmlzc3pxdGYzbnRQNTA4YTF0SkhkVmVIb1TSAeICQVVfeXFMTlp3bG5KMm9MN1Vma2kwUUV6X2NOdVBGOHNfMm9id3dUU3NBT2h5dk0yU1oybnJKR1Uxa0RPdnRpekdWc092SnYzNnhaNUxmcGlvaWVCcm81MV9uZ1dQS2NMLVFOTGFDRDRsTUNqWEh2MlZMRS1lTU1qZUFDc3laM25jbTMwV0dUSXF1bEMzM1dQUEhXNGljRmVRbHBjZnBYaVZaUElKT1dlUXJUY0ktazg0d1U4OVFmZWdiZGlIS2dGN0dTUFhQSHZZZjdpNG4wMlhmODZodmdnM0h2NDhCb2M4anlhQlFsUV9oNV9fVUdQWjF3WnZILUljcTB2YjJZY2xKejdKdkVkalh5b0J5TGJLUU14VTlCQnI2X21lR1F4V1llTTVLVi1kZDZzNXdKemo5VVBzYmw0WVBYcnFGc3BSdWMzWEZ4Z2Z6N0x4LUdGbUNISmQ4dHMzNVI0QzhMMWpR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWExGYUNMVXItVVY2SXJLWDJrQ3cwMmVBZGJVSEh0RGVpbDdvR3JZdHJxR2Y5ME90THJNemRMODJVSzZyWnRrbnQ2d0k2S01iakYyUnRqUDJsR29HRUk0R05qYVR4X0ZMRmlxUmhhVG5RTkxUalF0aVZoU0N1YVNIcXlCS1NCLWVWR080YUFRNXVsMnFoams0RHFfdnB2cnJsaWVTanRxWkNheDFJSVZ4NUQ3TUtxdEROQUxialFtdDNOdEwyaFp4clo5a1ZHdnhYLURocWJRRVBuSnc5TlUzSmU3OHlWcHlVenB0QmZXWQ?oc=5"
       },
       {
-        "titel": "Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTk9SUElkaGx0bW9GWmxhNU16Qm9UOEFHbFlfNDRGbXEyMEJ4MVlqMmd6X2h2Rl85c1A5aEkwOFFEWjJCRldISWVDRnlBZFBKc1JEYndqU05ITlJmek5Uc0F6bG1wMW9NX01wSlM5cEJodEU2eFUxOE44cGNiWUZJRjZyT1k0MXF0Wmg3dkk4eGllNjNqQmJJYzY5TTlTNk9QQ2pTbXZ3ajBoeFhPYXJFOU9ZM3QzWjk2WW1fZHFCNUtxRGg0cVJCOVBqZXRNdE1UWmNSWFk1MThVTUZJWUJiQUtmTW9JSHM?oc=5"
+        "titel": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+        "quelle": "CryptoSlate",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3dKWFJoSnFGSWp6SVJFVUd4LTZ2V3BfYnBRcDd4aloyWHN6dWJTcXZBY1M5VTE3N3Z2VGpWcTFSVEo3VkhVWDdPZWZTREswbWhTZlNBN194MWVwcnFkVnBlOTdQcXVxT3psRVYtSjVuRnVHVEZYYmFTQll4clA0N2xROFUtQi1VSEhvZVVQU3dTODRheWg3SldFb00xTHg1cDZLczk2RUxQUDhrU19VaktnYmw5QnE4SlN1NnRWWGJUa1B1?oc=5"
       }
     ]
   },
