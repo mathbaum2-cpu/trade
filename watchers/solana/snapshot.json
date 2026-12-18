@@ -2,74 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-18T08:56:39+00:00",
-  "price": 51.68,
+  "timestamp": "2026-12-18T15:44:55+00:00",
+  "price": 52.25,
   "currency": "EUR",
-  "summary": "Solana steht bei 51,68 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,56 % und über 7 Tage gefallen um 5,52 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,91 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 29 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,56 %)",
+  "summary": "Solana steht bei 52,25 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,21 % und über 7 Tage gefallen um 0,82 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,70 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 28 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,21 %)",
   "changes_pct": {
-    "15 Min": 0.6426484907497533,
-    "1 Std": 0.6426484907497533,
-    "24 Std": -1.5619047619047624,
-    "7 Tage": -5.521023765996349
+    "15 Min": 1.1029411764705888,
+    "1 Std": 1.1029411764705888,
+    "24 Std": -2.2084970990080475,
+    "7 Tage": -0.8162490508731961
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2223520662,
-    "market_cap": 30778838255,
+    "volume_24h": 2304611635,
+    "market_cap": 31117343684,
     "market_cap_rank": 7,
-    "high_24h": 54.52,
-    "low_24h": 51.42,
-    "change_1h_pct": -0.1866,
-    "change_24h_pct": -1.67384,
-    "change_7d_pct": -3.5949,
-    "change_30d_pct": -25.5657,
+    "high_24h": 54.76,
+    "low_24h": 51.23,
+    "change_1h_pct": 1.2132,
+    "change_24h_pct": -2.19759,
+    "change_7d_pct": -2.8273,
+    "change_30d_pct": -25.2187,
     "ath": 285.6,
-    "ath_change_pct": -81.90647
+    "ath_change_pct": -81.70473
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 29,
-    "positiv": 1,
-    "negativ": 2,
-    "neutral": 26,
+    "anzahl": 28,
+    "positiv": 0,
+    "negativ": 3,
+    "neutral": 25,
     "tendenz": "eher negativ",
     "kategorien": {},
     "personen": {
-      "Anatoly Yakovenko (Solana)": 4,
-      "Donald Trump": 1
+      "Donald Trump": 1,
+      "Anatoly Yakovenko (Solana)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Private Markets No Longer Waiting for IPO Bell on Solana",
-        "quelle": "Coinfomania",
+        "titel": "Most big cryptocurrencies decline as Solana declines",
+        "quelle": "MarketWatch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjJySjVFYk1aQWZnYjdoMEZsc2FwOTFFcGNCNHZ0d2VPTUthRXZxV190UTJ1NkVNVDJsTThEOXpNODA0aW50RTFfTDNDRzlGOUlETnl1SzN1WDYyQUFJbG5OaVlodjc1ZjU3RDBPczVwcWlNeGotM21id2JwQ1VLbmVIMW1YdEQ0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVlkRHpmTVdoS3BvUzl5UWdTaTBnalNhel9QNURpSkJQNkw4TkV6OUZxQ1RaYXNEQnZpTURWQTloTnpSQnh1eHF2MWRGeWdrcFdWWlI5SjdQSnhZTmV5OHhvcHBnZExVYkpSVTN3TjA1NWNadDF5Z05GdnBlN3ZQQW9pTmRDb3VNNHYzQVpudmhDU0lpVVozVzczVEhVVEVGRWc2VHVJY1FmWWNwdDBUZ0JR?oc=5"
       },
       {
-        "titel": "Ethereum Beats Solana in Crypto Security Matters",
-        "quelle": "Cointribune",
+        "titel": "Größte Solana-Treasury meldet Jahresverlust von 548 Millionen USD, Wettbewerber verkaufen oder restrukturieren",
+        "quelle": "Yahoo! Finanzen Deutschland",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNblJwZHpjQy1SbUxYcnpSNlBKT280V2FQQVd0UlVQUkhaTm91aHJuRjRqc0M0Z3M0STk5V0h1UEdEclVHSmtmcGJ2cDdndzlKMHo4bGcwYktVNVptZ0FUTFplelgxU2JGZ3VHeWhjU0FWUTFRdjFxVWFBRHRNa1oyN3ozRHlSaEk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmFjVUdPTmx2RG5heFl1V09kQ2dobnFIelRBMHluZGhFVjFma01BODR1cHE3cE5nblRjc3dZVmlFWHdXTXh2WnJYbUh2aDdGbmJxNzhYbDZqVkFreWVhN3FxM0RlRm1JY0FVZEJNdk8zNGpWMW5VVWpLR1FJb3FfejcwRkpzZXFsYTVlSE16NFhNSkQ2OUZhWmcxRi0xVzA4YUN0WEJTQXc4TXZiblE?oc=5"
       },
       {
-        "titel": "SOL price on Dec 18, 2026 at 2am EST Crypto Prediction Market",
+        "titel": "SOL price on Dec 18, 2026 at 8am EST Crypto Prediction Market",
         "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUl1TUJhYThwczduRXlkZjd1OXVHWGNCOXh6TWFUQ05jMVpraEYtV1JzN1E0Z050TExNdGtwVERTVHJaYzNEYUN1dU5NeVBBRlJYaVhwM3hHdzE5eW10NEJOQ0ZxcUhKUzBSMTRyOVBZdUg3UTFKQjZDMXEteFlNUk5LbE12ZTJfNWVBNG5tSDlfVGhLME4yQ3U2a3R4V3hZRG8yX2wzSXBNMmxMMXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQno5Q1hxU2QwRVJSODBoX0MyUFFpU2IwS2NIRXJuNHJteFdPbG9mRExUallxbE1zbElvbUJkdjJkN3BlZzZnTzJVYl9Ma21PQll5dlpxT3dLSEF3bXk3N3k5OVRoRmtFU1VsNUwxZ19ZeHdTMEo1NlAxRTNqYnhmQ3VJQnotTFI1QWgwSDZvYWV5MVB0dnBaUTFPcUlzXzNUMlRsMkd6cnRSV09hc0E?oc=5"
       },
       {
-        "titel": "Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Solana plant quantensichere Upgrades bis Februar 2027",
+        "quelle": "FinanceFeeds",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVGgtaUszcklJTTFDUG5TYlBnMGlGd2ZaUEdOUms3WFhVTlVfbk5NcDZuWG5SaFprOTFVZGxvMWZHdTM1WU1PSjY1NmdqaWR5bUdyYk1WTGRFazlGWDg1SktQS2QxX0pkTk1CVVZMTlJGRFNxa3pXa3dERF8zbVJOXzVzbkZKZzlfVE5IOEtfVWNQQ0FaN0hSbWoxY19VNEM2VzJ6X09oNldHSDFzd29RbFgtazFURWVrd1lING54UGVydThFMGVYblVrc09hN29pWWotbWxDV2U?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXgxZmh2ejZxb01MWXYyRGNyR0prYmRPb1ZQR256eEduRDNqVDg3ZmVEZktVVFRzQ2wxSGk2ekVvYWUwV0twZGpKcFp6UVNEOEdsem8tYTM5NURJaklHdDE4MlhKOHB5QWcyYmhxU2xGWDJ5N1BuMVY5QmtqOS1kSUZIZWlabFJ6Zi1Sd3gxTnY?oc=5"
       },
       {
-        "titel": "SOL price on Dec 17, 2026 at 7pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
+        "quelle": "CryptoSlate",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2xzV194WkZQeHM1b0s1UFZxZnZycmNERkNsS0tsbEpMVUlMdnEtT0d0R3BILTJWOFlkcldaZW5PalhMcTlYbExYc01jRWh5QTdJeVNFWjVuYTFoS181cTZxVHM2TVVpSGhRekhlanhyX3RKNW9FcUR6RmFzZ0JPRnkyZ0I4LTFHQllpdmpoQ0RvMm8zbXdjZlpLYVFuZFotSDVWZWNQWDVfREZRMVE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3FFaWEzXzhfRjgyOTNXY05hMjBpcktxYWtpTUFHTm1LRFpqWVY1b2s1Rkw4dk9Ic2JFQXVZSmF1Y29nRzBOTnRGTm5hcldDT3d3US1tZk9EWGdGWjQ0bW9VSTBiN2c2UEk2alk2US1ScTJoeHp6NE5uRzJZTWFkSTFwU1ctN3dfU2RsVFEyTU9lR1J4WW52MmYzdlhUMzNjTUlPaXNQOVQ?oc=5"
       }
     ]
   },

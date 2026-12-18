@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **18.12.2026 09:56 Uhr** (deutsche Zeit)
+Stand: **18.12.2026 16:44 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 41.726,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,70 % und über 7 Tage gefallen um 5,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 288 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 42.036,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,08 % und über 7 Tage gefallen um 2,34 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,96 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 269 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 41.726,00 €
+## Aktueller Kurs: 42.036,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,70 %)
-- **Letzte 24 Std:** Hoch 43.326,00 € · Tief 41.347,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,08 %)
+- **Letzte 24 Std:** Hoch 43.512,00 € · Tief 41.088,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,08 % |
-| 1 Std | 🟢 ▲ +1,08 % |
-| 24 Std | 🔴 ▼ -0,70 % |
-| 7 Tage | 🔴 ▼ -5,07 % |
+| 15 Min | 🟢 ▲ +0,74 % |
+| 1 Std | 🟢 ▲ +0,74 % |
+| 24 Std | 🔴 ▼ -1,08 % |
+| 7 Tage | 🔴 ▼ -2,34 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 27,7 Mrd. €
-- **Volumen ist** im üblichen Bereich (+4,16 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 839,6 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -61,24 % davon entfernt
-- **30 Tage:** 🔴 ▼ -30,67 %
+- **Handelsvolumen 24 Std:** 25,8 Mrd. €
+- **Volumen ist** im üblichen Bereich (-2,84 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 845,9 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -60,96 % davon entfernt
+- **30 Tage:** 🔴 ▼ -30,14 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
-- **Meldungen 24 Std:** 288 (32 positiv, 50 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (7), Regulierung (19)
-- **Wichtige Personen:** Donald Trump (17), Changpeng Zhao (Binance) (11), Michael Saylor (Strategy) (7)
-  - ⚪ [4 Bitcoin Indicators Hint BTC Market Bottom May Be Near](https://news.google.com/rss/articles/CBMikAFBVV95cUxORlNkY290czNlbV90bjhxdF9XSGdJYldscVBuSlhKRTBuVE5QeHZwN1JYSEtKSE4tbnp4YzZnWHotck15N0pCVmwtemwzRUhrZ1c0TDhZNGR3c2JwU2dOSEllSk5qMlRoSTJZQUVNYm5SaDd3Mmh0SGRyakt2SGxUWGplTVVZbk9RcHF6YU8tVkPSAZABQVVfeXFMTkZTZGNvdHMzZW1fdG44cXRfV0hnSWJXbHFQbkpYSkUwblROUHh2cDdSWEhLSkhOLW56eGM2Z1h6LXJNeTdKQlZsLXpsM0VIa2dXNEw4WTRkd3NicFNnTkhJZUpOajJUaEkyWUFFTWJuUmg3dzJodEhkcmpLdkhsVFhqZU1VWW5PUXBxemFPLVZD?oc=5) – _Coinpedia_
-  - ⚪ [Kryptokurse heute: Bitcoin, Ethereum & Co. am Freitagvormittag](https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2JseF9KTlJYMlg2MzhnN1lmdEZaZktJMHB4VTZyWlVjOXRaLU1EWEZkQmg5NXJ1OW8xOUkwaDlzYVkycW83QkZDNGpSck9CdGFCdWFlN0laUHVSQXFqMGdSRC1TSnE2cnRhZURiUEc0cWdPU04zdW45bktoNnRxZE1YcGpYeHB1WU1QR2FzM3JUMDFVS2NRUzZOS0tmQlBkN2paUUNib3JMS052Q1UyMW1aRjFkZlpqa2c?oc=5) – _Finanzen.net_
-  - 🔴 [Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXBSZnB3NGVrcy1ybnJXSXl0VlhmRVZBNFZxTkdtaXFsWHNXWmFFYWFsSy01TXV0QTFya1JEZ0p0b3Y1WnJLYk9yYjZoVzV5T0p3TUNFYmFQV2xtYVBLQW1hbnVkYklLWDNJWDhFTGlOZ0xOTUlRS2NNMF92LVhnT25BMnJwdVhGWGNvTGpialIzMGxGa2d5Unl2RnNhdkpQSTVpcjBBb1BwZUNM?oc=5) – _Blockhead_
+- **Meldungen 24 Std:** 269 (31 positiv, 54 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (9), Regulierung (19)
+- **Wichtige Personen:** Donald Trump (11), Michael Saylor (Strategy) (8), Changpeng Zhao (Binance) (6), Jamie Dimon (JPMorgan) (1), Elon Musk (1)
+  - ⚪ [Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFpJNFk0R3hJczctaUpQSXNzaWFCa0otMHJjcU16bm14RmwyNDF5Z2FmNThxaUFlSEtPX3g1dTRIRmN4WTBGREFGVHVUSGI1Q3ZWdVhGejRQR2NoWThEaWZNTFg4T0hWNDR0R0ZzMEZPeXhZeEE1XzBadDBuVlNqM1M3M0VuYThSaWJ5bWNkb2pPdnUzUF9XNktfVXIteFlCT3g5eHc2SkhNV0VWamgxcHpqTkRZYWxDVUVRTXZTMFZSM1dBbmQyc0hXenFIbndsOWlVTUd2QTE5ekZfa2VpV19oOG1Sc1VVeFhDTzlJcw?oc=5) – _24/7 Wall St._
+  - 🔴 [Krypto-Hacks: 9,6 Milliarden Dollar gestohlen, so viel wie nie – Wie sicher sind Bitcoin und Börsen noch?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnQwVFlvRmZBbW5jSzJKNnpZejlqVlo5TjFDOU5wNURjSU5OT0FtQnh1bHlxVjhPd042aTRaWVRJYy16YzRyWk45X0pOcnNGR3dMMkd6TnBpSDRQeDZaN1JudGJZX3dheTlUWkdTeUlFZ19ka3FWRV9tTGUyVDU5R2IxYjZVSXA3LVZfa1BPakZTRVEzM0VNdlZqMVY1aTRoTnJMU0xCNmVpUQ?oc=5) – _AktienCheck.de_
+  - ⚪ [Der Börsen-Tag: Enttäuschung über Micron belastet Bitcoin](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWJ3b1JYck03Vmg5dURSOVdaYmRvbUNiMnlXOVYwcVFscm9qT3d3ZDVWOFl1ZjFUdXIycGxwck5UVmtienJyWTN3dGlMbXpSU1dmV2tvREp1YnJwRDFkZ3N2OFkyanVYNG1FYUZyTzZsdkhuS0NzN09faG5Wb08xd1RqemJlNDRUR3EwZzd1Z0x4NzY4QmlwUG1wc1hfZFVZQkRYeHBUTnVoZw?oc=5) – _n-tv.de_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

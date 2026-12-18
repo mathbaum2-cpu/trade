@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18T08:54:35+00:00",
-  "neue_meldungen": 180,
+  "timestamp": "2026-12-18T15:42:50+00:00",
+  "neue_meldungen": 291,
   "fear_greed": {
     "wert": 10,
     "stimmung": "extreme Angst",
@@ -8,194 +8,195 @@
   },
   "assets": {
     "BTC": {
-      "anzahl": 288,
-      "positiv": 32,
-      "negativ": 50,
-      "neutral": 206,
+      "anzahl": 269,
+      "positiv": 31,
+      "negativ": 54,
+      "neutral": 184,
       "tendenz": "eher negativ",
       "kategorien": {
-        "schwerer Schaden": 7,
+        "schwerer Schaden": 9,
         "Regulierung": 19
       },
       "personen": {
-        "Donald Trump": 17,
-        "Changpeng Zhao (Binance)": 11,
-        "Michael Saylor (Strategy)": 7
-      },
-      "schlagzeilen": [
-        {
-          "titel": "4 Bitcoin Indicators Hint BTC Market Bottom May Be Near",
-          "quelle": "Coinpedia",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlNkY290czNlbV90bjhxdF9XSGdJYldscVBuSlhKRTBuVE5QeHZwN1JYSEtKSE4tbnp4YzZnWHotck15N0pCVmwtemwzRUhrZ1c0TDhZNGR3c2JwU2dOSEllSk5qMlRoSTJZQUVNYm5SaDd3Mmh0SGRyakt2SGxUWGplTVVZbk9RcHF6YU8tVkPSAZABQVVfeXFMTkZTZGNvdHMzZW1fdG44cXRfV0hnSWJXbHFQbkpYSkUwblROUHh2cDdSWEhLSkhOLW56eGM2Z1h6LXJNeTdKQlZsLXpsM0VIa2dXNEw4WTRkd3NicFNnTkhJZUpOajJUaEkyWUFFTWJuUmg3dzJodEhkcmpLdkhsVFhqZU1VWW5PUXBxemFPLVZD?oc=5"
-        },
-        {
-          "titel": "Kryptokurse heute: Bitcoin, Ethereum & Co. am Freitagvormittag",
-          "quelle": "Finanzen.net",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2JseF9KTlJYMlg2MzhnN1lmdEZaZktJMHB4VTZyWlVjOXRaLU1EWEZkQmg5NXJ1OW8xOUkwaDlzYVkycW83QkZDNGpSck9CdGFCdWFlN0laUHVSQXFqMGdSRC1TSnE2cnRhZURiUEc0cWdPU04zdW45bktoNnRxZE1YcGpYeHB1WU1QR2FzM3JUMDFVS2NRUzZOS0tmQlBkN2paUUNib3JMS052Q1UyMW1aRjFkZlpqa2c?oc=5"
-        },
-        {
-          "titel": "Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire",
-          "quelle": "Blockhead",
-          "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXBSZnB3NGVrcy1ybnJXSXl0VlhmRVZBNFZxTkdtaXFsWHNXWmFFYWFsSy01TXV0QTFya1JEZ0p0b3Y1WnJLYk9yYjZoVzV5T0p3TUNFYmFQV2xtYVBLQW1hbnVkYklLWDNJWDhFTGlOZ0xOTUlRS2NNMF92LVhnT25BMnJwdVhGWGNvTGpialIzMGxGa2d5Unl2RnNhdkpQSTVpcjBBb1BwZUNM?oc=5"
-        },
-        {
-          "titel": "Bitcoin unter Druck: Droht ein Absturz auf 30.000 US-Dollar?",
-          "quelle": "MarketScreener Deutschland",
-          "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3hwbFFVajhqeU5iYTZFejhNU19XM0JIUl9kWUZaR0s3THVsVzBSSjNzQXRvQm5TVVdhWEQzbHN6Y1BiVlg0SG1OTTBiVzlvODMxYWx0ekgyaldpN2dnNFE5N2NVTUZNNWM4VWpRUkJhNDBDNWhPNDJIUkZmRFhPS3FZSTBoSE82Mm52d1RoMl8xaXJhUTdHWm1vZ21hdldnS3I0elB6OVJ6WHdrVXNUQXMzTy0xVXp0TDRiaW5xZmtXdw?oc=5"
-        },
-        {
-          "titel": "Gelingt der Turnaround? Nasdaq 100, S&P 500, Nvidia, Micron, Nike, Robinhood, Bitcoin im Check",
-          "quelle": "Der Aktionär",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmd3ZVlXTWx6bDBvSjZTdlRvUVVLZnNCQThGWGMzSVhNZWtVa1ZMRmpWQUxMR0RFVjZGcTdONDdmUkp4N1hfMzM1XzMxdjhadG9qNVRQYzhqeVg3UUxLME1BaElkTjlCOWowRkdNb3owZDRUR0VDMktoX3J5bGMwRGkzWDVadkg4MFhpMzdxUjhtUmhuVzNIY0FtNURqZmJkcnFYS3I3MzBZV0Ffa0ZTLW1YTzhDUWtsa3liRy10XzJDVkhfdnBKUjdOSmtMQzd5MmpnWEc4Uk1NWDF0NE1TVi1R?oc=5"
-        }
-      ]
-    },
-    "SOL": {
-      "anzahl": 29,
-      "positiv": 1,
-      "negativ": 2,
-      "neutral": 26,
-      "tendenz": "eher negativ",
-      "kategorien": {},
-      "personen": {
-        "Anatoly Yakovenko (Solana)": 4,
-        "Donald Trump": 1
-      },
-      "schlagzeilen": [
-        {
-          "titel": "Private Markets No Longer Waiting for IPO Bell on Solana",
-          "quelle": "Coinfomania",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjJySjVFYk1aQWZnYjdoMEZsc2FwOTFFcGNCNHZ0d2VPTUthRXZxV190UTJ1NkVNVDJsTThEOXpNODA0aW50RTFfTDNDRzlGOUlETnl1SzN1WDYyQUFJbG5OaVlodjc1ZjU3RDBPczVwcWlNeGotM21id2JwQ1VLbmVIMW1YdEQ0?oc=5"
-        },
-        {
-          "titel": "Ethereum Beats Solana in Crypto Security Matters",
-          "quelle": "Cointribune",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNblJwZHpjQy1SbUxYcnpSNlBKT280V2FQQVd0UlVQUkhaTm91aHJuRjRqc0M0Z3M0STk5V0h1UEdEclVHSmtmcGJ2cDdndzlKMHo4bGcwYktVNVptZ0FUTFplelgxU2JGZ3VHeWhjU0FWUTFRdjFxVWFBRHRNa1oyN3ozRHlSaEk?oc=5"
-        },
-        {
-          "titel": "SOL price on Dec 18, 2026 at 2am EST Crypto Prediction Market",
-          "quelle": "Robinhood",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUl1TUJhYThwczduRXlkZjd1OXVHWGNCOXh6TWFUQ05jMVpraEYtV1JzN1E0Z050TExNdGtwVERTVHJaYzNEYUN1dU5NeVBBRlJYaVhwM3hHdzE5eW10NEJOQ0ZxcUhKUzBSMTRyOVBZdUg3UTFKQjZDMXEteFlNUk5LbE12ZTJfNWVBNG5tSDlfVGhLME4yQ3U2a3R4V3hZRG8yX2wzSXBNMmxMMXc?oc=5"
-        },
-        {
-          "titel": "Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL?",
-          "quelle": "24/7 Wall St.",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVGgtaUszcklJTTFDUG5TYlBnMGlGd2ZaUEdOUms3WFhVTlVfbk5NcDZuWG5SaFprOTFVZGxvMWZHdTM1WU1PSjY1NmdqaWR5bUdyYk1WTGRFazlGWDg1SktQS2QxX0pkTk1CVVZMTlJGRFNxa3pXa3dERF8zbVJOXzVzbkZKZzlfVE5IOEtfVWNQQ0FaN0hSbWoxY19VNEM2VzJ6X09oNldHSDFzd29RbFgtazFURWVrd1lING54UGVydThFMGVYblVrc09hN29pWWotbWxDV2U?oc=5"
-        },
-        {
-          "titel": "SOL price on Dec 17, 2026 at 7pm EST Crypto Prediction Market",
-          "quelle": "Robinhood",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2xzV194WkZQeHM1b0s1UFZxZnZycmNERkNsS0tsbEpMVUlMdnEtT0d0R3BILTJWOFlkcldaZW5PalhMcTlYbExYc01jRWh5QTdJeVNFWjVuYTFoS181cTZxVHM2TVVpSGhRekhlanhyX3RKNW9FcUR6RmFzZ0JPRnkyZ0I4LTFHQllpdmpoQ0RvMm8zbXdjZlpLYVFuZFotSDVWZWNQWDVfREZRMVE?oc=5"
-        }
-      ]
-    },
-    "SPX": {
-      "anzahl": 221,
-      "positiv": 77,
-      "negativ": 19,
-      "neutral": 125,
-      "tendenz": "eher positiv",
-      "kategorien": {
-        "Regulierung": 15,
-        "schwerer Schaden": 2
-      },
-      "personen": {
-        "Donald Trump": 9,
-        "Jensen Huang (Nvidia)": 2,
+        "Donald Trump": 11,
+        "Michael Saylor (Strategy)": 8,
+        "Changpeng Zhao (Binance)": 6,
+        "Jamie Dimon (JPMorgan)": 1,
         "Elon Musk": 1
       },
       "schlagzeilen": [
         {
-          "titel": "Nike enttäuscht Wall Street erneut und bittet Anleger um Geduld",
-          "quelle": "aktien.news",
+          "titel": "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong",
+          "quelle": "24/7 Wall St.",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWk1vRTVVM0FUWUU1UHlSaFVQUUh2V2VuUW94TlQtWEo2NDZpUHdjZGJ5ckpYT2RGXzN6cTkwcGJBaDU1NVowX3YtWTN5MWdVdGxJZXhDUjVMYU1BdkFIeVpJVkJWQTI0bGJFTE41dm42VXNWRERLckRVQVNTNmVqNzJfNnJWRmJsZWNXdHk0azI?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFpJNFk0R3hJczctaUpQSXNzaWFCa0otMHJjcU16bm14RmwyNDF5Z2FmNThxaUFlSEtPX3g1dTRIRmN4WTBGREFGVHVUSGI1Q3ZWdVhGejRQR2NoWThEaWZNTFg4T0hWNDR0R0ZzMEZPeXhZeEE1XzBadDBuVlNqM1M3M0VuYThSaWJ5bWNkb2pPdnUzUF9XNktfVXIteFlCT3g5eHc2SkhNV0VWamgxcHpqTkRZYWxDVUVRTXZTMFZSM1dBbmQyc0hXenFIbndsOWlVTUd2QTE5ekZfa2VpV19oOG1Sc1VVeFhDTzlJcw?oc=5"
         },
         {
-          "titel": "Gelingt der Turnaround? Nasdaq 100, S&P 500, Nvidia, Micron, Nike, Robinhood, Bitcoin im Check",
-          "quelle": "Der Aktionär",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmd3ZVlXTWx6bDBvSjZTdlRvUVVLZnNCQThGWGMzSVhNZWtVa1ZMRmpWQUxMR0RFVjZGcTdONDdmUkp4N1hfMzM1XzMxdjhadG9qNVRQYzhqeVg3UUxLME1BaElkTjlCOWowRkdNb3owZDRUR0VDMktoX3J5bGMwRGkzWDVadkg4MFhpMzdxUjhtUmhuVzNIY0FtNURqZmJkcnFYS3I3MzBZV0Ffa0ZTLW1YTzhDUWtsa3liRy10XzJDVkhfdnBKUjdOSmtMQzd5MmpnWEc4Uk1NWDF0NE1TVi1R?oc=5"
+          "titel": "Krypto-Hacks: 9,6 Milliarden Dollar gestohlen, so viel wie nie – Wie sicher sind Bitcoin und Börsen noch?",
+          "quelle": "AktienCheck.de",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnQwVFlvRmZBbW5jSzJKNnpZejlqVlo5TjFDOU5wNURjSU5OT0FtQnh1bHlxVjhPd042aTRaWVRJYy16YzRyWk45X0pOcnNGR3dMMkd6TnBpSDRQeDZaN1JudGJZX3dheTlUWkdTeUlFZ19ka3FWRV9tTGUyVDU5R2IxYjZVSXA3LVZfa1BPakZTRVEzM0VNdlZqMVY1aTRoTnJMU0xCNmVpUQ?oc=5"
         },
         {
-          "titel": "Chinesische Aktien beenden die Woche unverändert - Technologierally an der Wall Street verpufft",
-          "quelle": "MarketScreener Deutschland",
+          "titel": "Der Börsen-Tag: Enttäuschung über Micron belastet Bitcoin",
+          "quelle": "n-tv.de",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNamFKemZRMVB1NDVKRkFsUFN2UWF0cWFHXzZYMEcxbDBrRXN6cTNodnVPRWFTdFc2U1RFMWR4dDl0R3BGbDFycWQzV19PWHc0SzdrM2NGNWxiNmtiRDV4Z1p5VFpkdWpIbTNyWHVIZDJNNVRNRzBoSHlyZUF4dlR0RjY2WmsybkltZVZScmhBSE9aY21aSjlDVVBiM1ZaaDg5NGxoMmZZWHQ3VnBFSTc0THZRdndiVndqem1YaS1PVGctZ2pLMzdMSVROUnVuYlgwSUZMeVRBZWlvc0RuRHJkYTZiOURmUWRKMm9HNE94aW1oQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWJ3b1JYck03Vmg5dURSOVdaYmRvbUNiMnlXOVYwcVFscm9qT3d3ZDVWOFl1ZjFUdXIycGxwck5UVmtienJyWTN3dGlMbXpSU1dmV2tvREp1YnJwRDFkZ3N2OFkyanVYNG1FYUZyTzZsdkhuS0NzN09faG5Wb08xd1RqemJlNDRUR3EwZzd1Z0x4NzY4QmlwUG1wc1hfZFVZQkRYeHBUTnVoZw?oc=5"
         },
         {
-          "titel": "Power Metallic VP Duncan Roy on Lion 3.86% CuEq resource, 900 m drilling & Nasdaq plans",
-          "quelle": "wallstreetONLINE",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGNzR0RQSjZSWG02ODVzcnZKX3c4NERZNTIzTlcxbnRVcURFRVREZllWWnFEMFdwWVhfZl90ZVREQmFCaGlTWlVDb09pUWVtaEpzZmlmRnJRN0NxSERRc1BOX3NKRlpub0M2WUpLdThKS2M2MEl0Q0FjcFdlZ0hDaGFCU1lmTklYazM4ZVhKMjNDZDFWRXNqY0ZMQmRsZUVLeTR2R09sN2VXRm5mZkV1eElwM3E1NTMzT1BiUFY2OERLVndWY0IyQ1lXeEU0ZHNj?oc=5"
+          "titel": "Bitcoin crash warning: Why Kevin O’Leary and Peter Schiff predict BTC USD price could fall to $25,000? Reg",
+          "quelle": "The Economic Times",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTjY2blhuZkpIZTlBYzhsdXJwcjhRcUtOVTdhYkxnNTdWWE1XSlU1X19vT2xtWW9QNVFabWFfdGl3Tnl6SGlBb1ZWQ2thUnVWNFhmdkxzbWVUdE9IV3FZR1N4bG1EUnktYlRTc1NxSHh2QVNTT0syMHVIOG5yUUFhZVM4Y21Sa2tmZ1ZERlZvUEpIZ2FuVmw4RDVHM2RKY2hwcnRlWndtODRCOUZjQXFuVm12VkhMRTlDaWx6Vi1fOWdvSFpNZ0l6ZTI1MXo5Q3RwMmJwZzZTb2ZZTlpFMGJ2OWdUQnZkRFc1YVJ4YUxsOS10YWdCSmQwMUh1eGpDZE92R0t3OUdiYU5VNlZpS0syMWF4aUZKcjkzV0VQblB0M21wYkVMWHM4Y2x4MEppNFR2RjQxNzBlcm9DU0RtUTBUYW5YYVlJUTFLRUlnajJ0Rmlzc3pxdGYzbnRQNTA4YTF0SkhkVmVIb1TSAeICQVVfeXFMTlp3bG5KMm9MN1Vma2kwUUV6X2NOdVBGOHNfMm9id3dUU3NBT2h5dk0yU1oybnJKR1Uxa0RPdnRpekdWc092SnYzNnhaNUxmcGlvaWVCcm81MV9uZ1dQS2NMLVFOTGFDRDRsTUNqWEh2MlZMRS1lTU1qZUFDc3laM25jbTMwV0dUSXF1bEMzM1dQUEhXNGljRmVRbHBjZnBYaVZaUElKT1dlUXJUY0ktazg0d1U4OVFmZWdiZGlIS2dGN0dTUFhQSHZZZjdpNG4wMlhmODZodmdnM0h2NDhCb2M4anlhQlFsUV9oNV9fVUdQWjF3WnZILUljcTB2YjJZY2xKejdKdkVkalh5b0J5TGJLUU14VTlCQnI2X21lR1F4V1llTTVLVi1kZDZzNXdKemo5VVBzYmw0WVBYcnFGc3BSdWMzWEZ4Z2Z6N0x4LUdGbUNISmQ4dHMzNVI0QzhMMWpR?oc=5"
         },
         {
-          "titel": "Pressestimme/'Wall Street Journal': Nvidia-Problem verschwindet für Trump nicht - 18.12.26 - News",
-          "quelle": "Ariva",
+          "titel": "Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says",
+          "quelle": "TradingView",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzlmdHhqZ1VLcTM3RnZURkF5cFg0ZzI1MEhaZmlTUEVYTTdiSThQMVFreTdMTTJ4WWJiRmhSZUk1a0trZURmc3N1N1hNRGZrZ2Nhdy1CaWhyZFhIa0ZBeTZzZUFRcFpUVDVBQ3dsZDdsTktqNWJzejY2UHQ5dy1qVFhjQ2NXUG92V0E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTk9SUElkaGx0bW9GWmxhNU16Qm9UOEFHbFlfNDRGbXEyMEJ4MVlqMmd6X2h2Rl85c1A5aEkwOFFEWjJCRldISWVDRnlBZFBKc1JEYndqU05ITlJmek5Uc0F6bG1wMW9NX01wSlM5cEJodEU2eFUxOE44cGNiWUZJRjZyT1k0MXF0Wmg3dkk4eGllNjNqQmJJYzY5TTlTNk9QQ2pTbXZ3ajBoeFhPYXJFOU9ZM3QzWjk2WW1fZHFCNUtxRGg0cVJCOVBqZXRNdE1UWmNSWFk1MThVTUZJWUJiQUtmTW9JSHM?oc=5"
+        }
+      ]
+    },
+    "SOL": {
+      "anzahl": 28,
+      "positiv": 0,
+      "negativ": 3,
+      "neutral": 25,
+      "tendenz": "eher negativ",
+      "kategorien": {},
+      "personen": {
+        "Donald Trump": 1,
+        "Anatoly Yakovenko (Solana)": 1
+      },
+      "schlagzeilen": [
+        {
+          "titel": "Most big cryptocurrencies decline as Solana declines",
+          "quelle": "MarketWatch",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVlkRHpmTVdoS3BvUzl5UWdTaTBnalNhel9QNURpSkJQNkw4TkV6OUZxQ1RaYXNEQnZpTURWQTloTnpSQnh1eHF2MWRGeWdrcFdWWlI5SjdQSnhZTmV5OHhvcHBnZExVYkpSVTN3TjA1NWNadDF5Z05GdnBlN3ZQQW9pTmRDb3VNNHYzQVpudmhDU0lpVVozVzczVEhVVEVGRWc2VHVJY1FmWWNwdDBUZ0JR?oc=5"
+        },
+        {
+          "titel": "Größte Solana-Treasury meldet Jahresverlust von 548 Millionen USD, Wettbewerber verkaufen oder restrukturieren",
+          "quelle": "Yahoo! Finanzen Deutschland",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmFjVUdPTmx2RG5heFl1V09kQ2dobnFIelRBMHluZGhFVjFma01BODR1cHE3cE5nblRjc3dZVmlFWHdXTXh2WnJYbUh2aDdGbmJxNzhYbDZqVkFreWVhN3FxM0RlRm1JY0FVZEJNdk8zNGpWMW5VVWpLR1FJb3FfejcwRkpzZXFsYTVlSE16NFhNSkQ2OUZhWmcxRi0xVzA4YUN0WEJTQXc4TXZiblE?oc=5"
+        },
+        {
+          "titel": "SOL price on Dec 18, 2026 at 8am EST Crypto Prediction Market",
+          "quelle": "Robinhood",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQno5Q1hxU2QwRVJSODBoX0MyUFFpU2IwS2NIRXJuNHJteFdPbG9mRExUallxbE1zbElvbUJkdjJkN3BlZzZnTzJVYl9Ma21PQll5dlpxT3dLSEF3bXk3N3k5OVRoRmtFU1VsNUwxZ19ZeHdTMEo1NlAxRTNqYnhmQ3VJQnotTFI1QWgwSDZvYWV5MVB0dnBaUTFPcUlzXzNUMlRsMkd6cnRSV09hc0E?oc=5"
+        },
+        {
+          "titel": "Solana plant quantensichere Upgrades bis Februar 2027",
+          "quelle": "FinanceFeeds",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXgxZmh2ejZxb01MWXYyRGNyR0prYmRPb1ZQR256eEduRDNqVDg3ZmVEZktVVFRzQ2wxSGk2ekVvYWUwV0twZGpKcFp6UVNEOEdsem8tYTM5NURJaklHdDE4MlhKOHB5QWcyYmhxU2xGWDJ5N1BuMVY5QmtqOS1kSUZIZWlabFJ6Zi1Sd3gxTnY?oc=5"
+        },
+        {
+          "titel": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
+          "quelle": "CryptoSlate",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3FFaWEzXzhfRjgyOTNXY05hMjBpcktxYWtpTUFHTm1LRFpqWVY1b2s1Rkw4dk9Ic2JFQXVZSmF1Y29nRzBOTnRGTm5hcldDT3d3US1tZk9EWGdGWjQ0bW9VSTBiN2c2UEk2alk2US1ScTJoeHp6NE5uRzJZTWFkSTFwU1ctN3dfU2RsVFEyTU9lR1J4WW52MmYzdlhUMzNjTUlPaXNQOVQ?oc=5"
+        }
+      ]
+    },
+    "SPX": {
+      "anzahl": 227,
+      "positiv": 90,
+      "negativ": 16,
+      "neutral": 121,
+      "tendenz": "eher positiv",
+      "kategorien": {
+        "schwerer Schaden": 3,
+        "Regulierung": 12
+      },
+      "personen": {
+        "Donald Trump": 8,
+        "Jensen Huang (Nvidia)": 1,
+        "Elon Musk": 1
+      },
+      "schlagzeilen": [
+        {
+          "titel": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq Composite rise for third straight day - CNBC TV18",
+          "quelle": "LinkedIn",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0hFek5NcW1zMzNmYzZ2WXFCRTljYWhwQmpIZ1VNVEpFQmxCdG8tMFFVeUhCaE5McWRBN1lWTGxCTXRUcGlxaFF4WWZUN3ZyVzR2RFlEOGxZNWRzdlJITThTOXdiRWs4ZUpaNVhhZ2xxNFVzMlFucHdCYk1FWWdSejJqTHp5LXkyVzlKOWRmREJsWVY1SURPLUt4ZzBaaGRQZmpYOWZKd2cyRGRqN2RvRngxUQ?oc=5"
+        },
+        {
+          "titel": "Micron Stock Falls Despite Record Earnings—Is Wall Street Missing the Bigger Picture?",
+          "quelle": "Yahoo Finance",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEp1WnlNMFpxZnhvM3VoV09fekxSRGI5enE4WFNXNXlBZVBHckRFdUdOMmRtckI3bktoWElabmFxVy1wWUMzZmY1aDJzN1BXOUVfV29XTTRLRVRScUxLTnVhbEJVT1NIMTZFNEJRWDVIMFFVN0huUWFwdmpHUmgzaU42OEIzMW51dXdvZ01SMGVnd3JQWTcxVlBFNE5JbVk?oc=5"
+        },
+        {
+          "titel": "US stocks are drifting higher a day after Wall Street's euphoric rally",
+          "quelle": "Clinton Herald",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVkFvOUlqR3lHUDREaVNnYTlmYWgtbjRIUWxHSHJ0ZFA5M1lGbzZIelZJVlUtcGtHSHNoX2t1UFFsVGVBMENNcVBHTmRCczRDLUlublBXNkszREtoWnVDbmhJaEZTaTNvX3ZNOGdYcWQ1a1RXVG1JQU5hTHE2SWROakZmempTVFBxcVJMeURnZHg3Wlk3bUdRYUJCd2FDSGRacjBsb0RvdTlqTHVvT0c2LThOTi1tUzdraVZHcjZsS2RZRGZtU1ZURFFOU3QwWjhEUzRlM0N0dXZ5UUZrVkJPNTc2Z0ptaHZXU2NwM2VwaWJEUGFRbEpWVmdZUGs?oc=5"
+        },
+        {
+          "titel": "Börsen-Ticker: Wall Street uneinheitlich - Micron bremst - Palo Alto Networks im Hoch - SMI in der Gewinnzone - Logitech top",
+          "quelle": "Cash",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdFlPQzRONWxzVloydVJwSjNQSDl2ZkhxcFJDY0dKaG5SU3A5VjVYQkhGN3kwdjB1TTBaVjBqbENjcERuOUVjam9hbVhCaGtxV1NMSHIxRUZkOWdkVnBoLVkzSHhvMnNhOGcxUU9iUFpBUFFhY0R5TENSR1B6WEJ2eGNvbzRBSzlEMEw2andQUEx6VDVQWkNCS21zTHI4S1oyVzlWUnVleGdVQll2UVFqT3Bla3pWQXhPRUdlZXhZNmRBZlRreUloQXZ0TUptZGdhU3JlSkMxd2l1YXY3S3owbWRJX1pnN19FdXhVdg?oc=5"
+        },
+        {
+          "titel": "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them.",
+          "quelle": "Investor's Business Daily",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjYwUFl3WmFfNDhiSzNVTVN0cV9jbUZId3FHXzNjVWZkMG55SlBTN1MyVkZjeEZEbWd0aHNuSHlQeElVNnhNQmVxSG91RGJNVjg0ajJ2cmZTejJMbTVtb2tQRHdEajdaMFFINFJNdFJGSkpFeExPeFdzT21yNmtCU0w3MWxWUFhCYWcwQlBmX1hYWnRrbEduM21mVlNpSHUtTXNmaTNjZm4ta0dseGYxU0IwOER2dDRaOXM4VXQ4YUhxdmc?oc=5"
         }
       ]
     },
     "MARKT": {
-      "anzahl": 367,
-      "positiv": 39,
-      "negativ": 52,
-      "neutral": 276,
+      "anzahl": 337,
+      "positiv": 44,
+      "negativ": 48,
+      "neutral": 245,
       "tendenz": "gemischt",
       "kategorien": {
-        "schwerer Schaden": 20,
-        "Regulierung": 47,
-        "Social Media": 2
+        "schwerer Schaden": 17,
+        "Regulierung": 42
       },
       "personen": {
-        "Donald Trump": 149,
-        "Jensen Huang (Nvidia)": 11,
-        "Elon Musk": 11,
-        "Changpeng Zhao (Binance)": 4,
-        "Brian Armstrong (Coinbase)": 3,
-        "Jerome Powell (Fed)": 1
+        "Donald Trump": 130,
+        "Jensen Huang (Nvidia)": 8,
+        "Elon Musk": 6,
+        "Brian Armstrong (Coinbase)": 4,
+        "Changpeng Zhao (Binance)": 3,
+        "Michael Saylor (Strategy)": 2
       },
       "schlagzeilen": [
         {
-          "titel": "FBI says North Korean hackers used fake firm to steal crypto",
-          "quelle": "upi",
+          "titel": "Krypto-Hacks: 9,6 Milliarden Dollar gestohlen, so viel wie nie – Wie sicher sind Bitcoin und Börsen noch?",
+          "quelle": "AktienCheck.de",
           "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkhZMXU3a3hRa05pNjBEMjJpM3FXSXJfdTJGNi02S2hCS1FRTEtHdHlRQ1cwX0ZuZS1iZVUtOG13NkdRZjdRMFNfc2NBR09EX0xQa1FrZWFtSEpBYlhfMTVwZzA3R1lBRkdjUE1CNjdaU09ocV9RMWU1M3UtNFc1QUVBRlM4UmRMRTlRdEtpS24yS0VmZkVhQnRES1J2UjhUYm8yQjdBb215dzRfcmZxejF30gG3AUFVX3lxTFBVX2p0R01kTUdPUXRsSmtWZXlOZzY1d2M2N3E2TGppc2JxdkJOOXZudkllaFlmd1JHRnFnVVJPM1FhY1RiNTFMenZMc0NDejJvQUhzeU9YamNqMllJWHVwTW9NWTI5YV8zT2gyM2o4TERmLS01ckhmcWZEUnJ0VUwyby1IeUhEVGM1dG1lWHIxTGNMOTAtc1NiYjg0ODJkWW90WndHQWlqRE1iYl9vamlWN2Z1QXFJUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnQwVFlvRmZBbW5jSzJKNnpZejlqVlo5TjFDOU5wNURjSU5OT0FtQnh1bHlxVjhPd042aTRaWVRJYy16YzRyWk45X0pOcnNGR3dMMkd6TnBpSDRQeDZaN1JudGJZX3dheTlUWkdTeUlFZ19ka3FWRV9tTGUyVDU5R2IxYjZVSXA3LVZfa1BPakZTRVEzM0VNdlZqMVY1aTRoTnJMU0xCNmVpUQ?oc=5"
         },
         {
-          "titel": "Kryptokurse heute: Bitcoin, Ethereum & Co. am Freitagvormittag",
-          "quelle": "Finanzen.net",
+          "titel": "Krypto-Anbieter: ESMA warnt vor Plattformen ohne MiCA-Zulassung – Hat Ihre Börse die Lizenz?",
+          "quelle": "AktienCheck.de",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2JseF9KTlJYMlg2MzhnN1lmdEZaZktJMHB4VTZyWlVjOXRaLU1EWEZkQmg5NXJ1OW8xOUkwaDlzYVkycW83QkZDNGpSck9CdGFCdWFlN0laUHVSQXFqMGdSRC1TSnE2cnRhZURiUEc0cWdPU04zdW45bktoNnRxZE1YcGpYeHB1WU1QR2FzM3JUMDFVS2NRUzZOS0tmQlBkN2paUUNib3JMS052Q1UyMW1aRjFkZlpqa2c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUM0cGJ1YmlWM2JNd0p6TkpDZ2FTZEVEXzU3M2VrUW93dUpsazZTeUZuUEgwSHlXWExkQlZEX3N2b2NLMWlkT2pxeW14S3FWbFJOcE9qVmlnZ1dDYTJXeE93QV8wdmZiSVRSSjNWVnliV3ZaemZnVTBsQmlQMjlUZy04SVE0VFZpR1dIaFVUU3VBQzFia2Z1dkRGU1NvWjJmZ3l1ZmtCNk80ZURuWXc?oc=5"
         },
         {
-          "titel": "$600bn trade claim and zero tariffs: What Trump said vs what India actually agreed",
-          "quelle": "The Week",
+          "titel": "Hyperliquid's Bitcoin whales have held net short positions for 86 days, CryptoQuant says",
+          "quelle": "TradingView",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFUtZjlXRTY0NW1OODJzNFRDYXhwVkhxU3hHM2xkdkpCdUpBQmtidXVlVnpjd3h2bmhCM1pMRm5qNzRFb2gzbXJWQWJQVDR1aV96SlotNHV5SmVMMU5yaTAwV0tUWXhNbFZDSWtiT3VEaFo1Qy1PNGNuZTJsMTktMWxZQmoyUnl3Ml9VeWVNSGNHR2_SAZgBQVVfeXFMTzlEb1N6bmV0U3VLbnlZQnF5OEtBUkpQdFR0U200RlRteVJFd2FsQ3FoWjZfckpJQ0RLb2x2dGl5b2FPVG9pZnlQem01NFBiUmViSHYyU193UW00ZGE0Um53RWVfSUlYTTlwOVJGRVBhVmpqSnRkMzdMRktZa0p5c0JERFl4Y2lMR2c2ZlRCaU1MaU1VazlkYVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTk9SUElkaGx0bW9GWmxhNU16Qm9UOEFHbFlfNDRGbXEyMEJ4MVlqMmd6X2h2Rl85c1A5aEkwOFFEWjJCRldISWVDRnlBZFBKc1JEYndqU05ITlJmek5Uc0F6bG1wMW9NX01wSlM5cEJodEU2eFUxOE44cGNiWUZJRjZyT1k0MXF0Wmg3dkk4eGllNjNqQmJJYzY5TTlTNk9QQ2pTbXZ3ajBoeFhPYXJFOU9ZM3QzWjk2WW1fZHFCNUtxRGg0cVJCOVBqZXRNdE1UWmNSWFk1MThVTUZJWUJiQUtmTW9JSHM?oc=5"
         },
         {
-          "titel": "Pressestimme/'De Telegraaf': Ein herber Schlag für Trump - 18.12.26 - News",
-          "quelle": "Ariva",
+          "titel": "Trump Claims India Agreed To Zero Tariffs, $600 Billion Spending Deal—What Do The Announcements Say?",
+          "quelle": "The Times of India",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWtnNmw2Z2pya3NPamE5TFBVdDhDS0dTNWtMUUlMeHBPeTJBM0h1T1BibDdKXzNSbHM5ZU1zeGxybWZYVmxrZ1BQYnJ1clZsaklTZU0tTWFJNXh5bGktTldRZndUb1ZBM09tY0h2RHFtVGdOWWJqQW82Z29kd251SDJsZXJaendUR3haQ2hiODBDZGs?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOEtUQ1VlX3M5bjEySzRCVHJJT3RpOVlKSjViR1Nnc2NKcTVtVFpMQk9iRFF4dm5KeGItQUNUSjd2V0JyY2hCd3pNQmpVbmlKVW52TVR0Ty1wRW83bVJ0bGhqTnpOeTEzOExEaXlTcHMzVTRaUVR3cDJDZ0ZvWmNlVVhPeTdiMTNUUUMzaEVuVWxncjF5eGE4MEVwX2JFN3RDbEduakMtVmpZNmh1UFc3MjBuQ3pZOWtQTEpmV3ctZ05QdkU1eXdNLXY3clJ1VHJreHM3T1ZsVmctN0N1d2RrM2FHVXNyaDB5N2NBVXNnSGJSX2pfMHhuWTdveFlJeURXTXljSWNSd9IBjAJBVV95cUxQcmwtYzdvRG5JOEl0Z3phZ3RJMkozcUpOQnVrUVJLYmtZUEwxdlJRRGVHMTBUcFlXQ0dZSWw3NHlsNXdWanNQVHFBb051cTVuTHhDUFVPRVJsTDFKa3I5SjlvMENGRE5tSVNmdEpucXRaS1gxRFRYRGV3a0w5LXlSLWp5VXFLekZXdF91ZnRsQk1lOWFFNTFRUkFZWjVNNlhqUk91YVFWQ2pYMEN6Q2lyMG5BWGZwaklISkY1aDNla0JsYXBEaHlyQnRJRnJVTTN3Vm9yZEhXZVpsaWFxZ25waE9oc1czVVI2NGhmQS13OHRTRjRvR0dvZGJySUpIbjVDMF9vbEdRVER0YTd2?oc=5"
         },
         {
-          "titel": "Pressestimme/'La Repubblica': Blamage für Trump - 18.12.26 - News",
-          "quelle": "Ariva",
+          "titel": "Sherrod Brown to Oversee Crypto Regulator After $100M Fight",
+          "quelle": "Gizmodo",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRml4ZkFSVk5paVp6V1JOaGZVeHNYVC1aeXQzS3dPcEZQUlhnM0w3Q2U0eHZwVDhJS0tWQWhIeDFNaG8wVnZvS0RsZzZzX3VRdXpld1pvS09ZWWlBeHo2eE9GRWVocGduLU9lNTQ0Zkh3OHpCTHZhTjR0MUVYbXJfc2NLbktQTnM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUdvS0Z2YWRUNUwzODViTkthYWVSV3gwT085SXI5OW42M0NGaWVPZWh0R2w0c0NGU2dOR1JNUW5HZVBUX1VqZkVENnNuUC1tT2FVNENSZUt2azFTeVJIMWt0aTVnd1FnZHIxVVFSRHhlbU5LOHk2NW42TzZqS0ljNDd0NXl6X0wyMnVyNzRBUVA4V3RJUnNBNjZWNENjX0ViSTE0TlZidldFNW5MZTAyb3JVdkxMZlgzLUlXSjBR?oc=5"
         }
       ]
     }
@@ -205,71 +206,71 @@
   ],
   "personen": {
     "Donald Trump": {
-      "anzahl": 169,
+      "anzahl": 146,
       "schlagzeilen": [
         {
-          "titel": "$600bn trade claim and zero tariffs: What Trump said vs what India actually agreed",
-          "quelle": "The Week",
+          "titel": "Trump Claims India Agreed To Zero Tariffs, $600 Billion Spending Deal—What Do The Announcements Say?",
+          "quelle": "The Times of India",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFUtZjlXRTY0NW1OODJzNFRDYXhwVkhxU3hHM2xkdkpCdUpBQmtidXVlVnpjd3h2bmhCM1pMRm5qNzRFb2gzbXJWQWJQVDR1aV96SlotNHV5SmVMMU5yaTAwV0tUWXhNbFZDSWtiT3VEaFo1Qy1PNGNuZTJsMTktMWxZQmoyUnl3Ml9VeWVNSGNHR2_SAZgBQVVfeXFMTzlEb1N6bmV0U3VLbnlZQnF5OEtBUkpQdFR0U200RlRteVJFd2FsQ3FoWjZfckpJQ0RLb2x2dGl5b2FPVG9pZnlQem01NFBiUmViSHYyU193UW00ZGE0Um53RWVfSUlYTTlwOVJGRVBhVmpqSnRkMzdMRktZa0p5c0JERFl4Y2lMR2c2ZlRCaU1MaU1VazlkYVU?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOEtUQ1VlX3M5bjEySzRCVHJJT3RpOVlKSjViR1Nnc2NKcTVtVFpMQk9iRFF4dm5KeGItQUNUSjd2V0JyY2hCd3pNQmpVbmlKVW52TVR0Ty1wRW83bVJ0bGhqTnpOeTEzOExEaXlTcHMzVTRaUVR3cDJDZ0ZvWmNlVVhPeTdiMTNUUUMzaEVuVWxncjF5eGE4MEVwX2JFN3RDbEduakMtVmpZNmh1UFc3MjBuQ3pZOWtQTEpmV3ctZ05QdkU1eXdNLXY3clJ1VHJreHM3T1ZsVmctN0N1d2RrM2FHVXNyaDB5N2NBVXNnSGJSX2pfMHhuWTdveFlJeURXTXljSWNSd9IBjAJBVV95cUxQcmwtYzdvRG5JOEl0Z3phZ3RJMkozcUpOQnVrUVJLYmtZUEwxdlJRRGVHMTBUcFlXQ0dZSWw3NHlsNXdWanNQVHFBb051cTVuTHhDUFVPRVJsTDFKa3I5SjlvMENGRE5tSVNmdEpucXRaS1gxRFRYRGV3a0w5LXlSLWp5VXFLekZXdF91ZnRsQk1lOWFFNTFRUkFZWjVNNlhqUk91YVFWQ2pYMEN6Q2lyMG5BWGZwaklISkY1aDNla0JsYXBEaHlyQnRJRnJVTTN3Vm9yZEhXZVpsaWFxZ25waE9oc1czVVI2NGhmQS13OHRTRjRvR0dvZGJySUpIbjVDMF9vbEdRVER0YTd2?oc=5",
           "assets": [
             "MARKT"
           ]
         },
         {
-          "titel": "Pressestimme/'Wall Street Journal': Nvidia-Problem verschwindet für Trump nicht - 18.12.26 - News",
-          "quelle": "Ariva",
+          "titel": "Trump Impeachment Odds Top 50%: What It Means for Stocks - Trump Media & Tech Gr (NASDAQ:DJT)",
+          "quelle": "Benzinga",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzlmdHhqZ1VLcTM3RnZURkF5cFg0ZzI1MEhaZmlTUEVYTTdiSThQMVFreTdMTTJ4WWJiRmhSZUk1a0trZURmc3N1N1hNRGZrZ2Nhdy1CaWhyZFhIa0ZBeTZzZUFRcFpUVDVBQ3dsZDdsTktqNWJzejY2UHQ5dy1qVFhjQ2NXUG92V0E?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZENTbFRSamMtMWdZYnVqZktPblRxc3I2S1FQb3lVUWZUY1BfWm5sQldJa3NCU2g5anprc0FTSllRUjlmNEhUS2pfcXFYeExvYWtJWkFoSEtVcXEtVHR4eWF3S3FOaVpWdTdaOHBkTThzWFVwZmxDQm1WdVpydDRCYlBGY0lkejhNXzRlNzZVcTBxakNoZDhwaXA2T09oQXIwM2lqaXFFOHNmZXZ6ZGpYb0lhRl91RzlRbE9YZ1NB?oc=5",
           "assets": [
             "SPX"
           ]
         },
         {
-          "titel": "Pressestimme/'De Telegraaf': Ein herber Schlag für Trump - 18.12.26 - News",
-          "quelle": "Ariva",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWtnNmw2Z2pya3NPamE5TFBVdDhDS0dTNWtMUUlMeHBPeTJBM0h1T1BibDdKXzNSbHM5ZU1zeGxybWZYVmxrZ1BQYnJ1clZsaklTZU0tTWFJNXh5bGktTldRZndUb1ZBM09tY0h2RHFtVGdOWWJqQW82Z29kd251SDJsZXJaendUR3haQ2hiODBDZGs?oc=5",
+          "titel": "AMD stock jumps over 20% in two days after China reports Trump is open to more chip exports",
+          "quelle": "Crypto Briefing",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yQkJicjc0M1p3RzJUWkJ0MXVROWdZbEFTMkplYzJXSDFPNVdnZFFoN2NHNnRxME1wTjlSTUJNMGc2WUUwd3lueGFlNWFZVERuSGFfcVpFRHFGcWtnbW5HLXpnS0tYajRvbS1zVHBKZ0FyNnk0aVdF?oc=5",
           "assets": [
             "MARKT"
           ]
         }
       ]
     },
-    "Changpeng Zhao (Binance)": {
-      "anzahl": 15,
+    "Michael Saylor (Strategy)": {
+      "anzahl": 9,
       "schlagzeilen": [
         {
-          "titel": "Binance’s CZ Denies ‘Narrative’ That He Dumped $2B of Trump’s USD1 for Bitcoin",
-          "quelle": "The Crypto Times",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWV3bzAwS1VNa3NFSlc4Sl9IakozRHBkOVV4MS1EcVY1ZGRkNmdySnFMRHpvMnoyMDhUUmV3LU04WnZaTDlpalpJaVdsbXBNSEtodjZBTW1jbm1kMHlKVlNPazVUaXpKT01jaVJBYlZWaEZJcmc0UWxJVzF5Vkt1cFRDRDJKR0Z4Y3dKN3lYRWhYbUJ2dEtHQllfNDhyY0tqZUxidmtxZFBCdHZCSG92NDlB?oc=5",
-          "assets": [
-            "BTC"
-          ]
-        },
-        {
-          "titel": "CZ dumps Trump-linked stablecoin to load up on Bitcoin",
-          "quelle": "Crypto Briefing",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3hSdFNIYUlHNDFRN2cxWHNaVFRLWkxNNXE3UlN2T181RmUxZ1JPQnlnaGJaYnF1dW5DUzlkMlp1TW1YaGxMYnltREpqUjNYSDhCZk53WWRLeFQxME1nb1hTakJDakx3RFd0SElBdnhXLVpZbjlPM1ctNENvcWJvVnIwa0ZKYmNSVWc?oc=5",
-          "assets": [
-            "BTC"
-          ]
-        },
-        {
-          "titel": "CZ Swapped $2B in USD1 Before $3.4B Market Cap Drop",
-          "quelle": "Bitcoin Foundation",
+          "titel": "Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105",
+          "quelle": "Yahoo Finance",
           "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOW5RODd3ZkZ3TzFiVDJLaWQwN0owWjdJU05obUwtQVhqMGhWWTFKRzVvcHZGMjZjS005N2U0cmlqczJPOTQzOVlVNmZ3ZjJZUS14c1J3WTdVTnJkaldCaGtfSXE2OXZjMzBpNlZWNWdkMERsU0ctd0lFVTdNZEkyc3dRWE1aLW5tME5haVhDcUFfbUZBRGthWHZySDZzMXBfbXpHaUtORG1uREFuaWk5NEZMQlppTzZkWV80OVRDUEdBQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeU9nZld1UjFwN0owWERmZlc5WHFYZUpHdVJWb0hKVTY1TlU1LXRYc1ZadkVLdENIVlNDWTBEUDh1U3JvYk05N1NEbUlkaUxwaGlqVS1WM2dEVU1mZzVnY0pXc2JmWFRlcmxMMnVkcUVITWNLNnlpWWRzMktSRGpjSXZpLXJBa0tNWUZMRG12RkRQYUxWLWc?oc=5",
           "assets": [
-            "MARKT"
+            "BTC"
+          ]
+        },
+        {
+          "titel": "Strategy’s Michael Saylor Says “Bitcoin Is on Sale” and Points to 33.3% Discount amid MSTR Stock Drop",
+          "quelle": "TipRanks",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0JPekNGak5wYkswaHd3ZkhMVmZvWV9SUUxQeDdpMFN1SUl6bndBQmFvam1nM3Z1dGc2NjlqWnNsREYzaEczOERDeFVGQUNMSHhEZFNST094ekVQUDVQb0N4ZDlzQldTNHhnZV9yTENhcDJHc292bmZxSDN5a0hIWU1rTWdVYmExVTA0Z2FtTGtBNTdyLU5ZNEEyRG04UGtsQzNtWU5SVVBUR2pVYWExcS1EWFBDVG1iZmp3a3E2UTZsWkx5LUE?oc=5",
+          "assets": [
+            "BTC"
+          ]
+        },
+        {
+          "titel": "Saylor's $13 Million Bitcoin Call Comes With a $3 Million Bear Case",
+          "quelle": "Altcoin Buzz",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jNHpmaVBJdy04U1VsZU0xSldIOE5vdkZzMTNtY1lGOUNxM1h1VFlueVQzeDM2QVEyZEtfeXZ3UVZwdV9WWHMxeTV3SVdYbmpXOGNXLXJxRE5VMHQtdzA3YUx1SG9mOWlYTzJacnd5QQ?oc=5",
+          "assets": [
+            "BTC"
           ]
         }
       ]
     },
     "Jensen Huang (Nvidia)": {
-      "anzahl": 13,
+      "anzahl": 9,
       "schlagzeilen": [
         {
           "titel": "Jensen Huang’s $10.4 billion windfall: Nvidia soars nearly 12% as tech stocks rebound",
@@ -300,105 +301,83 @@
         }
       ]
     },
-    "Elon Musk": {
-      "anzahl": 12,
+    "Changpeng Zhao (Binance)": {
+      "anzahl": 8,
       "schlagzeilen": [
         {
-          "titel": "Elon Musk’s 2-word answer changes the SpaceX and Broadcom story",
-          "quelle": "TheStreet",
+          "titel": "Binance's Changpeng Zhao Calls $2B USD1 Stablecoin 'Sold' Claims 'False News'",
+          "quelle": "Benzinga",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0I4amZIZmdER0ctT21HQUhwV2s0VnlZZ1l4NTdyeDBoNVFoblRXZnBveXlVQjdERGctRVUxREdsbEFNNzFua1BIVjM5eFk5MWNINk45eGl5TVc2cXV0eUFQYTloVVgwSzNPY3NvUW9jNk1FVjg2U3dhVGhBRU1pZ3hlYllQWGJ0c3RjLWVFeGZXZlNHMGE5QlZCQmltLXFmam5aaGlzNA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMFlwRnNKWW4xWlN2enhSY2k0RWpwNFZ3RVotSUlWMGR6YlZtdTFKdnF2bndTS3lCQjhGbThjVVhETVZNYVF2OE1DV3FiRkFETTlVS0diRkotRzdUNnZXalpVMWhLaTZlWndWa19OaTNpamt5eUtZYWlvUHlVX2l6RVJMYXBHdXFtWlVVcXpyWEdmeHhLUUlZd1pSaUVFNUR6UWkzYTJpOXFJVGpZeTBNXzI3WjBzTzNjOTlUd1VoaFM5ZTI4YWJ6TlBpOHRldw?oc=5",
           "assets": [
             "MARKT"
           ]
         },
         {
-          "titel": "Stock Market Today, Dec. 17: SpaceX Rises as CEO Elon Musk Denies AI Chip Report",
-          "quelle": "The Motley Fool",
-          "stimmung": "positiv",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGFfXzVRT29kUEFCbjlLcXVLY0cyYTJZZjl1c3M0a1phTG9MbEpmYU9zWVpjOEhGa1E4SHR0ZlR2OU94QVpNbHFVUkNsejVkR1ZOVGR3VG1tSDJlbjdHRWZrT2g2QVV3N00tdFNKVndMS05oZ1ZJRHRnZFA2ckoyLUVBVk9yam5TUndWMk5zb2hONThPZzV2SlVnY3Z2M2dhdkRLMmZuLWd1dG5IMTJ5Z0QxVGdaYU9qdTRjYXlIMnF0VWlrc3JOc2s2ZFViS0pZcUF6cA?oc=5",
+          "titel": "Binance Founder CZ Warns Crypto Investors: Who Wants Your Bitcoin?",
+          "quelle": "Coinpaper",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUowckdRRFVTVEFfR0pUOVhGWk1FUEVqVVFHRjVvQ2l1WllLRTd0dW5jTnN5VWJ0VjUyWEQzSVNpN3FGbVhNQU9uMTZtTzVvQ29DRDhiS1NzTDlpMldsS0lHWGVETVp3SXBiTllsNjdDd3ZLcFNTaGJjQnBjRW1hY3NPSkdLS0QtWXN6Zk15ekZHNEZWTnJR?oc=5",
           "assets": [
-            "SPX"
+            "BTC",
+            "MARKT"
           ]
         },
         {
-          "titel": "Elon Musk says owning a Tesla, or any car, will soon be optional",
-          "quelle": "TheStreet",
+          "titel": "Binance’s CZ Denies ‘Narrative’ That He Dumped $2B of Trump’s USD1 for Bitcoin",
+          "quelle": "The Crypto Times",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcS1SX1NHeGF1ckkzNk1BdHZfNmg5cUV1dE01NmdWdFJWb2tIZ1ZuTDhkRXRKMnJzSFJhb1hWWkRjaWVPS1NYMFFQSXZXZFo0R1ZhSWRKckhxdWJ0VHNUdnZ1eWtZR1M3VG9PNmhGRUZMVHFoWDg2OGlmX2xDSTRLelRmclVHaDZnazZlM0U1M2VyVVBIQTJNUzAxSnNYU3ZScUFtWEVFWUU?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWV3bzAwS1VNa3NFSlc4Sl9IakozRHBkOVV4MS1EcVY1ZGRkNmdySnFMRHpvMnoyMDhUUmV3LU04WnZaTDlpalpJaVdsbXBNSEtodjZBTW1jbm1kMHlKVlNPazVUaXpKT01jaVJBYlZWaEZJcmc0UWxJVzF5Vkt1cFRDRDJKR0Z4Y3dKN3lYRWhYbUJ2dEtHQllfNDhyY0tqZUxidmtxZFBCdHZCSG92NDlB?oc=5",
           "assets": [
-            "MARKT"
+            "BTC"
           ]
         }
       ]
     },
-    "Michael Saylor (Strategy)": {
-      "anzahl": 7,
+    "Elon Musk": {
+      "anzahl": 8,
       "schlagzeilen": [
         {
-          "titel": "Saylor says Strategy could buy all newly mined Bitcoin indefinitely through a system he says could scale to $100 trillion.",
+          "titel": "„Jahrhundertflut“: Tim Cook und Elon Musk warnen vor beispiellosem Preisschock",
+          "quelle": "Börse Online",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT2U5aUJDMnRicUlXRkpfTWhZZFdwRXZTU1FLNzUyMjFxN2txTl93VXEzcGx1V1hSZlRhcUZMamxETl84RU5OOWlkUTlvOUoyX3d3TjdpVUhRYi16dW54ZlBvQzFTNHY0cDkzQ3NvOVVWbk9pNXhhWTJhMXIyYktNOFFuLWdtSXBIbFFYOGVnYm9VMnJnUDdjX3lhSEpYcEtoSmdrOTZtNzhUeVJBMllILVpXQkdDWmFrYlI2RjdsWXVfVmhMNVRXWWxqOFlHc0Zsd2I4?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "SpaceX Stock Price Rises 3.5% as Elon Musk Denies Reports of AI Chip Partnership With Broadcom",
+          "quelle": "Kotak Neo",
+          "stimmung": "positiv",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQelVON1YxSElFeW9QOE56cENtVk1XaVZ0WlNNbEhLNmJZcDdTak9fY1hHU3Q1WkFsRTlJQlFKbXBEcUVteVpSRGtURnVhb0FtU21sSWJ0WnBEWjc1S0s1Tk9HQ3BtMXBCWUlId0ZHRmJsekxRN2FqZDdOb1R4a3l6OVdhYXJ5X09zZHFXWGh6WDFlYnpsOG9NY1dBWjJHWE5KdDdQT0VMLXJUejFjQ3gyTWtwdmlidjBPV1RqMVg0REk5SHdOSUFZcVVlQ1NOZkVTanFpYXpR?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
+        {
+          "titel": "Elon Musk’s reported $949.6 billion net worth e...",
           "quelle": "Pluang",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ05yMl9qYXJNNkdXaGRHeFpKTkRvUHJUeXRCcGI2TGh5WEFacG1NYVhPeXJkRGJBc1dXNm54ZHZMTDdUeEhXNl8zYlFONG0tZ3hmZXJhNEJlbmx5UDJ0NkJQa1Q1Tko1WVhQclM4NTVpa0xCLU1Ea3d4N3IyLU5vQzcyM2RweG5V?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU0piQVI4LUNSZWxEMjNKT0xtemNHaW5CN3BFSzNNWTJWamQxSE1YV3ctbndlTklLX19STFZQOEw0TFQzZksyVjBsR1hJUFZGTnlldWs5aEp4QXNpLTYwLXI4c2JyakVFeE5zMW12eHd4aXpIaUlQdEhZX3RMTF9Va21RUFdOUlBCMEE?oc=5",
           "assets": [
-            "BTC"
-          ]
-        },
-        {
-          "titel": "Michael Saylor Says Strategy Could Buy All Newly Mined Bitcoin",
-          "quelle": "www.tokenpost.com",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxSWdHZ3JubExzMFItOUpJZlRqZlpBSHdnQzZMV04zLV96b05kcXgzdnhuMDhrTFhZV0hxSlN5VWNidXRsX2FGUGhuNFJKU3JGN3gtOG9qd0o?oc=5",
-          "assets": [
-            "BTC"
-          ]
-        },
-        {
-          "titel": "Strategy Aktie: 26 Milliarden Dollar Buchverlust auf Bitcoin – wie lange trägt Saylors Modell?",
-          "quelle": "AktienCheck.de",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWpqYmhPTFRtYV9GNDAxRER2X0JoTW5KMHZER09rQi01SWp6d1ZvSXZyYTNZVTVjYTNJSlBCUVljYjRpTnd1UFZFUTRIV1gxd1Y3Y1JabFZNVTdHcWdjT0xUWHE4S1YzZ2x1aHZ0SXlYNVRod1UtX0ZoaWdCN1M0eGQ4dHdBeDMxbFAxd1FqUWNoVXFHaGp0NHNzeWRPd3liRTYzT0xNWktRb0k?oc=5",
-          "assets": [
-            "BTC"
-          ]
-        }
-      ]
-    },
-    "Anatoly Yakovenko (Solana)": {
-      "anzahl": 4,
-      "schlagzeilen": [
-        {
-          "titel": "Anatoly Yakovenko Says Solana’s Q1 Post-Quantum Finality Goal Is Reachable",
-          "quelle": "Crypto Economy",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzlBdmx1Y2RuOE1GNld0YzduY2YxRm1ldTBUbDlobng1WTBNUDh0UkpNMndXYzdoWGxPR2xaMWM4U012aG5mTHhOTktJWUNqRHgxZW5iXy05SzRhYklsUnhrNUhZb0ZtMDVwUzF2d2hqZGFMblZtYVplbW54MU1mUXRKREppQQ?oc=5",
-          "assets": [
-            "SOL"
-          ]
-        },
-        {
-          "titel": "Solana Price Rebounds as Yakovenko Eyes Q1 Quantum-Safe Finality",
-          "quelle": "The Market Periodical",
-          "stimmung": "positiv",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeHZ1ZlpJNzkyZFhJSy11X1NTVERkenFuamxRLVE5OUxQTU9IM01CZGJaV3ZiakxYWWdOeE15LTRGdFAybW42b1owd0Q2WGcxUnV6blI0bEdtUF9yNWFZMHFGclM3dHZyWnp5bDk5dVlFZWk2Z1BsWXh4ODcyQXdDb2o3R29SNUVGNERJMmdrd1JkZk9xa1FDNlhlR0dldW51TnEtV25BT3VKWEtndHI1czBiVHZuYVF5akRFaw?oc=5",
-          "assets": [
-            "SOL"
-          ]
-        },
-        {
-          "titel": "Key facts: Solana proposes quantum votes; Anza tests quantum-safe code; Yakovenko forecasts 2027",
-          "quelle": "TradingView",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLW1GSlpzZ3pWeXQ5THQyVGMwNmJhdEZQNHZrbERLZnQtby1ZelFpOG42bXhXSEcxaDByWm9FenRXQmVTd3FEaGQyV3ZHS00zaTdkRkpRbzdvNEg3TXgxLWwydEpaSFhPRWl2X0I0azFvMzFydDVDNmVBLTlSdXR2MzJ5RXlNVXJiVnZ2UUpHbHVZcjc1TVZqQkpmQnBGZ1JORTZMQ3ppc0g3SDJyUlNDckVVcXhoS3lBZkxFWHd1d1ZPZmh2LTVpRUN2ckpFRURDY29kOVBaQnh2Nlp4dVU3bFVMekR4TnlJTzNj?oc=5",
-          "assets": [
-            "SOL"
+            "MARKT"
           ]
         }
       ]
     },
     "Brian Armstrong (Coinbase)": {
-      "anzahl": 3,
+      "anzahl": 4,
       "schlagzeilen": [
+        {
+          "titel": "Coinbase CEO Brian Armstrong Unveils New Strategy: We’re No Longer Just a Cryptocurrency Company",
+          "quelle": "Cryptonews.net",
+          "stimmung": "neutral",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdUlIU1piOUxqdFR0d2cxY3kwVENXYXlxWGxCOS1ES1FRdENUU1dMTm9lZ2pIelc1X215MTZTbDdSeTJHdlBmYjZBYnhTajBYTjd0V21Zcw?oc=5",
+          "assets": [
+            "MARKT"
+          ]
+        },
         {
           "titel": "Coinbase CEO Brian Armstrong Says It Is an Agentic Finance Company Now",
           "quelle": "The Crypto Times",
@@ -416,28 +395,33 @@
           "assets": [
             "MARKT"
           ]
-        },
+        }
+      ]
+    },
+    "Jamie Dimon (JPMorgan)": {
+      "anzahl": 1,
+      "schlagzeilen": [
         {
-          "titel": "Coinbase Is Now an Agentic Finance Company, Says CEO Brian Armstrong",
-          "quelle": "Blockonomi",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQjQwZGtIWUlERjJUbjR1SWRKTmwtSXBqbllrV0RNNC11RVFfYWs4Q3p5TENEN1JPRkZxMjRnbjF6TXlzS3plMzVUVGFzekJFM2ZWS3V0dlFFdDF1M2hQd2ZvT3VVWGJLZEg4aEZGNHVtMWE2d1g5bXdGSmJTeWdTMjZQVTJGcW1TYWV0RUZndlplYm9maWc?oc=5",
+          "titel": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+          "quelle": "Bitcoin Magazine",
+          "stimmung": "negativ",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZEtZZ1VjaEJVTWpVLUhOa0kyblJ5REZqQk1ObzhwWEVJNC1PNjZxY2hiTVVkNlVtaDJMVWtDT3BnWWRhemJXUVdtUGV6WERQb2Z1WWFtZW1TZGo5UnllTkNyd3lORk9YcUJ4cHUwLUJINFhKZTJIMXhEakdoRjg?oc=5",
           "assets": [
-            "MARKT"
+            "BTC"
           ]
         }
       ]
     },
-    "Jerome Powell (Fed)": {
+    "Anatoly Yakovenko (Solana)": {
       "anzahl": 1,
       "schlagzeilen": [
         {
-          "titel": "3 Things Investors Should Know About Powell's Q4",
-          "quelle": "The Motley Fool",
+          "titel": "Anatoly Yakovenko Says Solana’s Q1 Post-Quantum Finality Goal Is Reachable",
+          "quelle": "Crypto Economy",
           "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTBzMGpjc1RaTWc3UjYzUlNxZGprYmE1QmVXM1RLTEl5ci1mV3BwdjRXUVJva01SdjJoZjBaNWVQRWxXX0Q1WUVaREhqdkdYVkNweHdYVWpqV3EzRWZTZ0FOelN3bnNUdHhPUF9ISWpFNHdfbDFOZjBzZUVYQjZ6dGI3YjNTc3NhOW9CbWF4YWcydDdkLVRWQWFpbllxTnM?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzlBdmx1Y2RuOE1GNld0YzduY2YxRm1ldTBUbDlobng1WTBNUDh0UkpNMndXYzdoWGxPR2xaMWM4U012aG5mTHhOTktJWUNqRHgxZW5iXy05SzRhYklsUnhrNUhZb0ZtMDVwUzF2d2hqZGFMblZtYVplbW54MU1mUXRKREppQQ?oc=5",
           "assets": [
-            "MARKT"
+            "SOL"
           ]
         }
       ]
