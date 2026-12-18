@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **18.12.2026 03:45 Uhr** (deutsche Zeit)
+Stand: **18.12.2026 09:56 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 51,35 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,59 % und über 7 Tage gefallen um 6,12 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 82,02 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 30 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 51,68 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,56 % und über 7 Tage gefallen um 5,52 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,91 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 29 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 51,35 €
+## Aktueller Kurs: 51,68 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,59 %)
-- **Letzte 24 Std:** Hoch 54,44 € · Tief 51,39 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,56 %)
+- **Letzte 24 Std:** Hoch 54,52 € · Tief 51,42 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,89 % |
-| 1 Std | 🔴 ▼ -1,89 % |
-| 24 Std | 🟢 ▲ +0,59 % |
-| 7 Tage | 🔴 ▼ -6,12 % |
+| 15 Min | 🟢 ▲ +0,64 % |
+| 1 Std | 🟢 ▲ +0,64 % |
+| 24 Std | 🔴 ▼ -1,56 % |
+| 7 Tage | 🔴 ▼ -5,52 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,1 Mrd. €
-- **Volumen ist** im üblichen Bereich (-0,96 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 30,6 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -82,02 % davon entfernt
-- **30 Tage:** 🔴 ▼ -25,06 %
+- **Handelsvolumen 24 Std:** 2,2 Mrd. €
+- **Volumen ist** im üblichen Bereich (+4,86 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 30,8 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,91 % davon entfernt
+- **30 Tage:** 🔴 ▼ -25,57 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
-- **Meldungen 24 Std:** 30 (1 positiv, 2 negativ) – eher negativ
-- **Wichtige Personen:** Anatoly Yakovenko (Solana) (6), Donald Trump (1)
-  - ⚪ [Ethereum and Solana Handle Billions in Activity. How Much Value Reaches ETH and SOL?](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVGgtaUszcklJTTFDUG5TYlBnMGlGd2ZaUEdOUms3WFhVTlVfbk5NcDZuWG5SaFprOTFVZGxvMWZHdTM1WU1PSjY1NmdqaWR5bUdyYk1WTGRFazlGWDg1SktQS2QxX0pkTk1CVVZMTlJGRFNxa3pXa3dERF8zbVJOXzVzbkZKZzlfVE5IOEtfVWNQQ0FaN0hSbWoxY19VNEM2VzJ6X09oNldHSDFzd29RbFgtazFURWVrd1lING54UGVydThFMGVYblVrc09hN29pWWotbWxDV2U?oc=5) – _24/7 Wall St._
-  - ⚪ [SOL price on Dec 17, 2026 at 7pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxPY2xzV194WkZQeHM1b0s1UFZxZnZycmNERkNsS0tsbEpMVUlMdnEtT0d0R3BILTJWOFlkcldaZW5PalhMcTlYbExYc01jRWh5QTdJeVNFWjVuYTFoS181cTZxVHM2TVVpSGhRekhlanhyX3RKNW9FcUR6RmFzZ0JPRnkyZ0I4LTFHQllpdmpoQ0RvMm8zbXdjZlpLYVFuZFotSDVWZWNQWDVfREZRMVE?oc=5) – _Robinhood_
-  - ⚪ [1 TA to SOL - Trump Accounts to Solana Live Exchange Rate](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nSF9qdFZDOFlhcktxTVd1aDFUQk0zM0dWcGVtM05UbnFQVWxtblJHRmNEcEp6WFRmSzVMMHNsblUxSjdXTjJDSTVleGNQOW4wZjZGcmoyeHFJQmc5Ujc1b3U3ZDBkb3BEQk4w?oc=5) – _Bleap_
+- **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
+- **Meldungen 24 Std:** 29 (1 positiv, 2 negativ) – eher negativ
+- **Wichtige Personen:** Anatoly Yakovenko (Solana) (4), Donald Trump (1)
+  - ⚪ [Private Markets No Longer Waiting for IPO Bell on Solana](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjJySjVFYk1aQWZnYjdoMEZsc2FwOTFFcGNCNHZ0d2VPTUthRXZxV190UTJ1NkVNVDJsTThEOXpNODA0aW50RTFfTDNDRzlGOUlETnl1SzN1WDYyQUFJbG5OaVlodjc1ZjU3RDBPczVwcWlNeGotM21id2JwQ1VLbmVIMW1YdEQ0?oc=5) – _Coinfomania_
+  - ⚪ [Ethereum Beats Solana in Crypto Security Matters](https://news.google.com/rss/articles/CBMihwFBVV95cUxNblJwZHpjQy1SbUxYcnpSNlBKT280V2FQQVd0UlVQUkhaTm91aHJuRjRqc0M0Z3M0STk5V0h1UEdEclVHSmtmcGJ2cDdndzlKMHo4bGcwYktVNVptZ0FUTFplelgxU2JGZ3VHeWhjU0FWUTFRdjFxVWFBRHRNa1oyN3ozRHlSaEk?oc=5) – _Cointribune_
+  - ⚪ [SOL price on Dec 18, 2026 at 2am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUl1TUJhYThwczduRXlkZjd1OXVHWGNCOXh6TWFUQ05jMVpraEYtV1JzN1E0Z050TExNdGtwVERTVHJaYzNEYUN1dU5NeVBBRlJYaVhwM3hHdzE5eW10NEJOQ0ZxcUhKUzBSMTRyOVBZdUg3UTFKQjZDMXEteFlNUk5LbE12ZTJfNWVBNG5tSDlfVGhLME4yQ3U2a3R4V3hZRG8yX2wzSXBNMmxMMXc?oc=5) – _Robinhood_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

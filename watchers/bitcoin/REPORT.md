@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **18.12.2026 03:45 Uhr** (deutsche Zeit)
+Stand: **18.12.2026 09:56 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 41.282,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,31 % und über 7 Tage gefallen um 6,08 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,66 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 273 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 41.726,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,70 % und über 7 Tage gefallen um 5,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 288 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 41.282,00 €
+## Aktueller Kurs: 41.726,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,31 %)
-- **Letzte 24 Std:** Hoch 43.258,00 € · Tief 41.483,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,70 %)
+- **Letzte 24 Std:** Hoch 43.326,00 € · Tief 41.347,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,26 % |
-| 1 Std | 🔴 ▼ -1,26 % |
-| 24 Std | 🔴 ▼ -0,31 % |
-| 7 Tage | 🔴 ▼ -6,08 % |
+| 15 Min | 🟢 ▲ +1,08 % |
+| 1 Std | 🟢 ▲ +1,08 % |
+| 24 Std | 🔴 ▼ -0,70 % |
+| 7 Tage | 🔴 ▼ -5,07 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 27,5 Mrd. €
-- **Volumen ist** im üblichen Bereich (+3,81 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 830,8 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -61,66 % davon entfernt
-- **30 Tage:** 🔴 ▼ -30,19 %
+- **Handelsvolumen 24 Std:** 27,7 Mrd. €
+- **Volumen ist** im üblichen Bereich (+4,16 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 839,6 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -61,24 % davon entfernt
+- **30 Tage:** 🔴 ▼ -30,67 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 8/100 – extreme Angst
-- **Meldungen 24 Std:** 273 (33 positiv, 47 negativ) – gemischt
-- **Kategorien:** Regulierung (17), schwerer Schaden (6)
-- **Wichtige Personen:** Donald Trump (14), Changpeng Zhao (Binance) (10), Michael Saylor (Strategy) (5), Anatoly Yakovenko (Solana) (1), Elon Musk (1)
-  - ⚪ [IREN and CleanSpark rally on Nasdaq chip optimism while bitcoin sinks](https://news.google.com/rss/articles/CBMingFBVV95cUxQOWdlNnlTQ3QzTGcyUS1qZ3R5QUZDSnBubW1uMVdrYi1iX0J1M0o4M0wwbGFJRGVIVDhHNzdoRy1fYlZtN1NkSTJFdjNQaENQU05ONmFoazJhMWhFVnBIMWJCaDRlN0NLNC1kWTdKTHVDRWp4c0hsTDBrMld0WGU4dmZvOERxYmd2RVh2bXdIMUtmaXVoQkI3bDVldVdNUQ?oc=5) – _Startup Fortune_
-  - ⚪ [Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFFFSXBqT2NUNzd2UzJvemtmNF9wdW9FYnY5Si1ySFNFUWtGdzBvYnk5cXBZVHJKNGN2a05xSF9OTkFkdWh1NjNFWm14dmp6ZWhXUmhrOExqUlQxU1kyQ1pobm1vN3pUWWZoSFRMcEJ5U0NTZFJEN3pxTWl3b0RGanRqZ255VVRWSE0tOGNXblpZblNXWEJucHhxeTRDSFlXSVc3RzVqZlpfVmVrWUhWanN6Zw?oc=5) – _Benzinga_
-  - ⚪ [Hedgefonds-Manager Mark Yusko nennt Bitcoin eine klar attraktive Kaufzone](https://news.google.com/rss/articles/CBMilgFBVV95cUxQblY4WkVhUkpka2FLUmlTeXF4UElzbzhrMUthS3I0TEQ4V3NjeEI1eks5RGh6aE1OMHZyTVc0VFZzQWtIS1hhdUQyQnJESTNldURSSXQzdE5hbzJvRW94eGduOS1pTFpOajIyMlh2WGZrS3JfN3QwTWhUX1h0NElydWhuX24zZklRTlJDOXU0YjM4bU5KR1E?oc=5) – _Yahoo! Finanzen Deutschland_
+- **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
+- **Meldungen 24 Std:** 288 (32 positiv, 50 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (7), Regulierung (19)
+- **Wichtige Personen:** Donald Trump (17), Changpeng Zhao (Binance) (11), Michael Saylor (Strategy) (7)
+  - ⚪ [4 Bitcoin Indicators Hint BTC Market Bottom May Be Near](https://news.google.com/rss/articles/CBMikAFBVV95cUxORlNkY290czNlbV90bjhxdF9XSGdJYldscVBuSlhKRTBuVE5QeHZwN1JYSEtKSE4tbnp4YzZnWHotck15N0pCVmwtemwzRUhrZ1c0TDhZNGR3c2JwU2dOSEllSk5qMlRoSTJZQUVNYm5SaDd3Mmh0SGRyakt2SGxUWGplTVVZbk9RcHF6YU8tVkPSAZABQVVfeXFMTkZTZGNvdHMzZW1fdG44cXRfV0hnSWJXbHFQbkpYSkUwblROUHh2cDdSWEhLSkhOLW56eGM2Z1h6LXJNeTdKQlZsLXpsM0VIa2dXNEw4WTRkd3NicFNnTkhJZUpOajJUaEkyWUFFTWJuUmg3dzJodEhkcmpLdkhsVFhqZU1VWW5PUXBxemFPLVZD?oc=5) – _Coinpedia_
+  - ⚪ [Kryptokurse heute: Bitcoin, Ethereum & Co. am Freitagvormittag](https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2JseF9KTlJYMlg2MzhnN1lmdEZaZktJMHB4VTZyWlVjOXRaLU1EWEZkQmg5NXJ1OW8xOUkwaDlzYVkycW83QkZDNGpSck9CdGFCdWFlN0laUHVSQXFqMGdSRC1TSnE2cnRhZURiUEc0cWdPU04zdW45bktoNnRxZE1YcGpYeHB1WU1QR2FzM3JUMDFVS2NRUzZOS0tmQlBkN2paUUNib3JMS052Q1UyMW1aRjFkZlpqa2c?oc=5) – _Finanzen.net_
+  - 🔴 [Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXBSZnB3NGVrcy1ybnJXSXl0VlhmRVZBNFZxTkdtaXFsWHNXWmFFYWFsSy01TXV0QTFya1JEZ0p0b3Y1WnJLYk9yYjZoVzV5T0p3TUNFYmFQV2xtYVBLQW1hbnVkYklLWDNJWDhFTGlOZ0xOTUlRS2NNMF92LVhnT25BMnJwdVhGWGNvTGpialIzMGxGa2d5Unl2RnNhdkpQSTVpcjBBb1BwZUNM?oc=5) – _Blockhead_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

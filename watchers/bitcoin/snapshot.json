@@ -2,85 +2,83 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-18T02:45:31+00:00",
-  "price": 41282.0,
+  "timestamp": "2026-12-18T08:56:39+00:00",
+  "price": 41726.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 41.282,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,31 % und über 7 Tage gefallen um 6,08 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,66 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 273 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,31 %)",
+  "summary": "Bitcoin steht bei 41.726,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,70 % und über 7 Tage gefallen um 5,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 288 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,70 %)",
   "changes_pct": {
-    "15 Min": -1.2557705647379627,
-    "1 Std": -1.2557705647379627,
-    "24 Std": -0.3115114341600058,
-    "7 Tage": -6.083356083356083
+    "15 Min": 1.0755292863717842,
+    "1 Std": 1.0755292863717842,
+    "24 Std": -0.6973036007520407,
+    "7 Tage": -5.073255073255073
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 27520551378,
-    "market_cap": 830776132832,
+    "volume_24h": 27681134354,
+    "market_cap": 839600771650,
     "market_cap_rank": 1,
-    "high_24h": 43258,
-    "low_24h": 41483,
-    "change_1h_pct": 0.0586,
-    "change_24h_pct": -1.71519,
-    "change_7d_pct": -4.522,
-    "change_30d_pct": -30.1922,
+    "high_24h": 43326,
+    "low_24h": 41347,
+    "change_1h_pct": -0.055,
+    "change_24h_pct": -0.9507,
+    "change_7d_pct": -4.3997,
+    "change_30d_pct": -30.666,
     "ath": 107662,
-    "ath_change_pct": -61.65574
+    "ath_change_pct": -61.24316
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 273,
-    "positiv": 33,
-    "negativ": 47,
-    "neutral": 193,
-    "tendenz": "gemischt",
+    "anzahl": 288,
+    "positiv": 32,
+    "negativ": 50,
+    "neutral": 206,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 17,
-      "schwerer Schaden": 6
+      "schwerer Schaden": 7,
+      "Regulierung": 19
     },
     "personen": {
-      "Donald Trump": 14,
-      "Changpeng Zhao (Binance)": 10,
-      "Michael Saylor (Strategy)": 5,
-      "Anatoly Yakovenko (Solana)": 1,
-      "Elon Musk": 1
+      "Donald Trump": 17,
+      "Changpeng Zhao (Binance)": 11,
+      "Michael Saylor (Strategy)": 7
     },
     "schlagzeilen": [
       {
-        "titel": "IREN and CleanSpark rally on Nasdaq chip optimism while bitcoin sinks",
-        "quelle": "Startup Fortune",
+        "titel": "4 Bitcoin Indicators Hint BTC Market Bottom May Be Near",
+        "quelle": "Coinpedia",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWdlNnlTQ3QzTGcyUS1qZ3R5QUZDSnBubW1uMVdrYi1iX0J1M0o4M0wwbGFJRGVIVDhHNzdoRy1fYlZtN1NkSTJFdjNQaENQU05ONmFoazJhMWhFVnBIMWJCaDRlN0NLNC1kWTdKTHVDRWp4c0hsTDBrMld0WGU4dmZvOERxYmd2RVh2bXdIMUtmaXVoQkI3bDVldVdNUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlNkY290czNlbV90bjhxdF9XSGdJYldscVBuSlhKRTBuVE5QeHZwN1JYSEtKSE4tbnp4YzZnWHotck15N0pCVmwtemwzRUhrZ1c0TDhZNGR3c2JwU2dOSEllSk5qMlRoSTJZQUVNYm5SaDd3Mmh0SGRyakt2SGxUWGplTVVZbk9RcHF6YU8tVkPSAZABQVVfeXFMTkZTZGNvdHMzZW1fdG44cXRfV0hnSWJXbHFQbkpYSkUwblROUHh2cDdSWEhLSkhOLW56eGM2Z1h6LXJNeTdKQlZsLXpsM0VIa2dXNEw4WTRkd3NicFNnTkhJZUpOajJUaEkyWUFFTWJuUmg3dzJodEhkcmpLdkhsVFhqZU1VWW5PUXBxemFPLVZD?oc=5"
       },
       {
-        "titel": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar",
-        "quelle": "Benzinga",
+        "titel": "Kryptokurse heute: Bitcoin, Ethereum & Co. am Freitagvormittag",
+        "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFFFSXBqT2NUNzd2UzJvemtmNF9wdW9FYnY5Si1ySFNFUWtGdzBvYnk5cXBZVHJKNGN2a05xSF9OTkFkdWh1NjNFWm14dmp6ZWhXUmhrOExqUlQxU1kyQ1pobm1vN3pUWWZoSFRMcEJ5U0NTZFJEN3pxTWl3b0RGanRqZ255VVRWSE0tOGNXblpZblNXWEJucHhxeTRDSFlXSVc3RzVqZlpfVmVrWUhWanN6Zw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2JseF9KTlJYMlg2MzhnN1lmdEZaZktJMHB4VTZyWlVjOXRaLU1EWEZkQmg5NXJ1OW8xOUkwaDlzYVkycW83QkZDNGpSck9CdGFCdWFlN0laUHVSQXFqMGdSRC1TSnE2cnRhZURiUEc0cWdPU04zdW45bktoNnRxZE1YcGpYeHB1WU1QR2FzM3JUMDFVS2NRUzZOS0tmQlBkN2paUUNib3JMS052Q1UyMW1aRjFkZlpqa2c?oc=5"
       },
       {
-        "titel": "Hedgefonds-Manager Mark Yusko nennt Bitcoin eine klar attraktive Kaufzone",
-        "quelle": "Yahoo! Finanzen Deutschland",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblY4WkVhUkpka2FLUmlTeXF4UElzbzhrMUthS3I0TEQ4V3NjeEI1eks5RGh6aE1OMHZyTVc0VFZzQWtIS1hhdUQyQnJESTNldURSSXQzdE5hbzJvRW94eGduOS1pTFpOajIyMlh2WGZrS3JfN3QwTWhUX1h0NElydWhuX24zZklRTlJDOXU0YjM4bU5KR1E?oc=5"
-      },
-      {
-        "titel": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-        "quelle": "investingLive",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEV1blNHRnhlSnc3NklndFFkZkpGVlRGQTIyVG44aHNEU3M3YlZKNjlCT25MUm1GbDJvREdKV2FkOVFTR3h0c3V1UkExVzVuYy1fdGxOOERSaTIwcVA3WnJrTFY4RW5lLUJaeDdCS2RfTk5kT3ZYLXFpT1JlenZiYjZycXFJeWFvNl9TTUg2dmV1bFVoWkFNTTdkUGk2dGhqYXhleWFfUEw3cEFibHBxMkJkM25DRy1DSFpMUQ?oc=5"
-      },
-      {
-        "titel": "Bitcoin has fallen 42%. Why quantum computing poses a threat to crypto",
-        "quelle": "The Indian Express",
+        "titel": "Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire",
+        "quelle": "Blockhead",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejNvTEhBSFc1TGFySUx1QmsxSm5KQW5Wa3Y5NVYxZmwtRWlCZ2tsTVJPalNndVYxMkw5V0pqZ2ExMzRQYkF3RE0zVXpGM2xWTVhfc010UjNjRVNDa3NkNzlsU2Y3T1pQQmV3LUZtUTBBdG5mU1NIZE5OYjVrZ25HdmFsT2otRnVwdnpRZUl6OEM5blN3V1FSTDRiS0RqUGdnT2NVb1JQZ19FcnRk0gGzAUFVX3lxTE9XYUlTakhnM09uVS1waWZwaGwxYzdueHZDMHFSSWxyYXZtYVRRa1plWE9ZWDY2Y1ZMM1pLZkd5ZEIzcWJtYTNCZWtKcWp0SjE4X1gyMGtOc0xUWWJncW93ZmtnTkp2akdoNVoxZkJBLXRNMG16SEFUZ1N2bGVkSlRGaEhiNTdBdXM5VXJOVWF4a1hILTdQUWNDeUItVVc2cktsbk5rU2gtdkpaSkpLaDM4a293?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXBSZnB3NGVrcy1ybnJXSXl0VlhmRVZBNFZxTkdtaXFsWHNXWmFFYWFsSy01TXV0QTFya1JEZ0p0b3Y1WnJLYk9yYjZoVzV5T0p3TUNFYmFQV2xtYVBLQW1hbnVkYklLWDNJWDhFTGlOZ0xOTUlRS2NNMF92LVhnT25BMnJwdVhGWGNvTGpialIzMGxGa2d5Unl2RnNhdkpQSTVpcjBBb1BwZUNM?oc=5"
+      },
+      {
+        "titel": "Bitcoin unter Druck: Droht ein Absturz auf 30.000 US-Dollar?",
+        "quelle": "MarketScreener Deutschland",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3hwbFFVajhqeU5iYTZFejhNU19XM0JIUl9kWUZaR0s3THVsVzBSSjNzQXRvQm5TVVdhWEQzbHN6Y1BiVlg0SG1OTTBiVzlvODMxYWx0ekgyaldpN2dnNFE5N2NVTUZNNWM4VWpRUkJhNDBDNWhPNDJIUkZmRFhPS3FZSTBoSE82Mm52d1RoMl8xaXJhUTdHWm1vZ21hdldnS3I0elB6OVJ6WHdrVXNUQXMzTy0xVXp0TDRiaW5xZmtXdw?oc=5"
+      },
+      {
+        "titel": "Gelingt der Turnaround? Nasdaq 100, S&P 500, Nvidia, Micron, Nike, Robinhood, Bitcoin im Check",
+        "quelle": "Der Aktionär",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmd3ZVlXTWx6bDBvSjZTdlRvUVVLZnNCQThGWGMzSVhNZWtVa1ZMRmpWQUxMR0RFVjZGcTdONDdmUkp4N1hfMzM1XzMxdjhadG9qNVRQYzhqeVg3UUxLME1BaElkTjlCOWowRkdNb3owZDRUR0VDMktoX3J5bGMwRGkzWDVadkg4MFhpMzdxUjhtUmhuVzNIY0FtNURqZmJkcnFYS3I3MzBZV0Ffa0ZTLW1YTzhDUWtsa3liRy10XzJDVkhfdnBKUjdOSmtMQzd5MmpnWEc4Uk1NWDF0NE1TVi1R?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 8,
+    "wert": 10,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 5
   }
