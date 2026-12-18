@@ -2,82 +2,80 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-17T23:37:23+00:00",
-  "price": 41807.0,
+  "timestamp": "2026-12-18T02:45:31+00:00",
+  "price": 41282.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 41.807,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,96 % und über 7 Tage gefallen um 4,89 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,17 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 268 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Achtung: Bitcoin ist in 15 Min um 2,19 % gefallen (Grenze: 1,5 %).",
-  "trend": "➡️ seitwärts (24 Std: +0,96 %)",
+  "summary": "Bitcoin steht bei 41.282,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,31 % und über 7 Tage gefallen um 6,08 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 61,66 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 273 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (8 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,31 %)",
   "changes_pct": {
-    "15 Min": -2.194408702772254,
-    "1 Std": -2.194408702772254,
-    "24 Std": 0.9562676583516456,
-    "7 Tage": -4.88897988897989
+    "15 Min": -1.2557705647379627,
+    "1 Std": -1.2557705647379627,
+    "24 Std": -0.3115114341600058,
+    "7 Tage": -6.083356083356083
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 27347730895,
-    "market_cap": 841339924482,
+    "volume_24h": 27520551378,
+    "market_cap": 830776132832,
     "market_cap_rank": 1,
-    "high_24h": 43280,
-    "low_24h": 40861,
-    "change_1h_pct": -0.5167,
-    "change_24h_pct": 1.66042,
-    "change_7d_pct": -3.5112,
-    "change_30d_pct": -28.9373,
+    "high_24h": 43258,
+    "low_24h": 41483,
+    "change_1h_pct": 0.0586,
+    "change_24h_pct": -1.71519,
+    "change_7d_pct": -4.522,
+    "change_30d_pct": -30.1922,
     "ath": 107662,
-    "ath_change_pct": -61.16818
+    "ath_change_pct": -61.65574
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 2,19 % gefallen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 268,
+    "anzahl": 273,
     "positiv": 33,
-    "negativ": 52,
-    "neutral": 183,
-    "tendenz": "eher negativ",
+    "negativ": 47,
+    "neutral": 193,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 18,
-      "schwerer Schaden": 8
+      "Regulierung": 17,
+      "schwerer Schaden": 6
     },
     "personen": {
-      "Donald Trump": 12,
-      "Changpeng Zhao (Binance)": 9,
-      "Michael Saylor (Strategy)": 6,
+      "Donald Trump": 14,
+      "Changpeng Zhao (Binance)": 10,
+      "Michael Saylor (Strategy)": 5,
       "Anatoly Yakovenko (Solana)": 1,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "AI-assisted attack claims target Bitcoin crypto",
-        "quelle": "Briefs Finance",
+        "titel": "IREN and CleanSpark rally on Nasdaq chip optimism while bitcoin sinks",
+        "quelle": "Startup Fortune",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJUVG1Ea2JsNnV2ZENPbFFEWFVsVzhKSHo1b0czM0p6SjVUNXFZNkZMN1JBTW9janQ5YmNSSFpvZ2FLUENzYUpIQkhRenJvZ3JycXpvSzR6QTZoRGxOcjBkOVUyWWktZThXU2R0N09oQ2YzRnR3cWkwNFBDcDN3YVp2cGVpRmt0UlItNS13XzBBdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWdlNnlTQ3QzTGcyUS1qZ3R5QUZDSnBubW1uMVdrYi1iX0J1M0o4M0wwbGFJRGVIVDhHNzdoRy1fYlZtN1NkSTJFdjNQaENQU05ONmFoazJhMWhFVnBIMWJCaDRlN0NLNC1kWTdKTHVDRWp4c0hsTDBrMld0WGU4dmZvOERxYmd2RVh2bXdIMUtmaXVoQkI3bDVldVdNUQ?oc=5"
       },
       {
-        "titel": "Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again?",
-        "quelle": "The Globe and Mail",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcTdwMXFKVWlhaHJHZkJEdk1Xc2lKWEcydFNTSlJZMEROT1AwV2dRaHZ3Q0hUdnNqNU5NMU5USmJGTHhLQ1FhSW9HcUUwUlFtZGc5ZVFaRk9UQ2FIR1Jvb2I4cnpEQUcwN3U4SC1sc2lUOHZMZElCNk10NVhVY0tIOWt4Wk5GRE5lMVBqWENXa3BqbTFuT1dpSVBTcUlJdmpmWEpTU0hZbFo4TWJTcWdsd0JxRWMwUFhOU19yelBuRy1EUlduZnFETG1EVHNJLXRQLU9DQnFjN3I0TmNCTi04dk5JdHpQejJ0MFE?oc=5"
-      },
-      {
-        "titel": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-        "quelle": "Decrypt",
+        "titel": "Bitcoin, Ethereum, XRP, Dogecoin Climb Even as ‘Extreme Fear’ Lingers: Analyst Says Optimism ‘Surging’ Ar",
+        "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzVzeWpVOGZ2SFRBWXQ4S2d6YkRLMmJudnUyQXdfSzcxT01WLWRJdnU4b2NjREM1OENSWEZtdnl3cXI1VnpWODdmcWliaHNYTVpzSlVjbnlwY1lXaUFJMzFPQjVmTGt1dTZmTE5yRGdveVpnSW9jQndNeTVYclhCMUdGRXhGLVp5YlE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFFFSXBqT2NUNzd2UzJvemtmNF9wdW9FYnY5Si1ySFNFUWtGdzBvYnk5cXBZVHJKNGN2a05xSF9OTkFkdWh1NjNFWm14dmp6ZWhXUmhrOExqUlQxU1kyQ1pobm1vN3pUWWZoSFRMcEJ5U0NTZFJEN3pxTWl3b0RGanRqZ255VVRWSE0tOGNXblpZblNXWEJucHhxeTRDSFlXSVc3RzVqZlpfVmVrWUhWanN6Zw?oc=5"
       },
       {
-        "titel": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire",
-        "quelle": "The Defiant",
+        "titel": "Hedgefonds-Manager Mark Yusko nennt Bitcoin eine klar attraktive Kaufzone",
+        "quelle": "Yahoo! Finanzen Deutschland",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblY4WkVhUkpka2FLUmlTeXF4UElzbzhrMUthS3I0TEQ4V3NjeEI1eks5RGh6aE1OMHZyTVc0VFZzQWtIS1hhdUQyQnJESTNldURSSXQzdE5hbzJvRW94eGduOS1pTFpOajIyMlh2WGZrS3JfN3QwTWhUX1h0NElydWhuX24zZklRTlJDOXU0YjM4bU5KR1E?oc=5"
+      },
+      {
+        "titel": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
+        "quelle": "investingLive",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEV1blNHRnhlSnc3NklndFFkZkpGVlRGQTIyVG44aHNEU3M3YlZKNjlCT25MUm1GbDJvREdKV2FkOVFTR3h0c3V1UkExVzVuYy1fdGxOOERSaTIwcVA3WnJrTFY4RW5lLUJaeDdCS2RfTk5kT3ZYLXFpT1JlenZiYjZycXFJeWFvNl9TTUg2dmV1bFVoWkFNTTdkUGk2dGhqYXhleWFfUEw3cEFibHBxMkJkM25DRy1DSFpMUQ?oc=5"
+      },
+      {
+        "titel": "Bitcoin has fallen 42%. Why quantum computing poses a threat to crypto",
+        "quelle": "The Indian Express",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNei1SSHU3a1drcTd3ajhrZEI5Mk9BNUE1eDNLakNwcEIxU0NnZFBNRV9BbUZLU19zSzRCNTduSkd6eWRRaWo5emVhSUU5cEZCVmJjb3pZUXdaV0lxNUFnQkF6WkRMb1BaSlMtSTZKMG9mRGQ2Tjh6bjhhWlBuVE04d29Lb0N5ekFndnk4WGhvTXNJQQ?oc=5"
-      },
-      {
-        "titel": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-        "quelle": "The Motley Fool",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOejNvTEhBSFc1TGFySUx1QmsxSm5KQW5Wa3Y5NVYxZmwtRWlCZ2tsTVJPalNndVYxMkw5V0pqZ2ExMzRQYkF3RE0zVXpGM2xWTVhfc010UjNjRVNDa3NkNzlsU2Y3T1pQQmV3LUZtUTBBdG5mU1NIZE5OYjVrZ25HdmFsT2otRnVwdnpRZUl6OEM5blN3V1FSTDRiS0RqUGdnT2NVb1JQZ19FcnRk0gGzAUFVX3lxTE9XYUlTakhnM09uVS1waWZwaGwxYzdueHZDMHFSSWxyYXZtYVRRa1plWE9ZWDY2Y1ZMM1pLZkd5ZEIzcWJtYTNCZWtKcWp0SjE4X1gyMGtOc0xUWWJncW93ZmtnTkp2akdoNVoxZkJBLXRNMG16SEFUZ1N2bGVkSlRGaEhiNTdBdXM5VXJOVWF4a1hILTdQUWNDeUItVVc2cktsbk5rU2gtdkpaSkpLaDM4a293?oc=5"
       }
     ]
   },
