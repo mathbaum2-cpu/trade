@@ -2,10 +2,10 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-19T08:44:57+00:00",
+  "timestamp": "2026-12-19T14:48:32+00:00",
   "price": 56.66,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,66 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 10,34 % und über 7 Tage gestiegen um 6,30 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 24 Std um 10,34 % gestiegen (Grenze: 8,0 %).",
+  "summary": "Solana steht bei 56,66 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 10,34 % und über 7 Tage gestiegen um 6,30 %. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 24 Std um 10,34 % gestiegen (Grenze: 8,0 %).",
   "trend": "📈 aufwärts (24 Std: +10,34 %)",
   "changes_pct": {
     "15 Min": 1.814914645103321,
@@ -14,29 +14,17 @@
     "7 Tage": 6.303939962476547
   },
   "market_open": null,
-  "factors": {
-    "volume_24h": 3318874432,
-    "market_cap": 33754210618,
-    "market_cap_rank": 7,
-    "high_24h": 56.59,
-    "low_24h": 51.22,
-    "change_1h_pct": 0.1145,
-    "change_24h_pct": 9.78988,
-    "change_7d_pct": 3.9626,
-    "change_30d_pct": -19.8099,
-    "ath": 285.6,
-    "ath_change_pct": -80.16012
-  },
+  "factors": {},
   "alerts": [
     "Solana ist in 24 Std um 10,34 % gestiegen (Grenze: 8,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 25,
+    "anzahl": 18,
     "positiv": 1,
-    "negativ": 3,
-    "neutral": 21,
-    "tendenz": "eher negativ",
+    "negativ": 1,
+    "neutral": 16,
+    "tendenz": "gemischt",
     "kategorien": {},
     "personen": {
       "Donald Trump": 1,

@@ -1,6 +1,6 @@
 # 📰 Media Watcher
 
-Stand: **19.12.2026 09:42 Uhr** (deutsche Zeit) · 112 neue Meldungen in diesem Lauf
+Stand: **19.12.2026 15:45 Uhr** (deutsche Zeit) · 0 neue Meldungen in diesem Lauf
 
 **Krypto-Stimmung (Fear & Greed Index):** 12 von 100 – extreme Angst (vor einer Woche: 7)
 
@@ -8,24 +8,24 @@ Stand: **19.12.2026 09:42 Uhr** (deutsche Zeit) · 112 neue Meldungen in diesem 
 
 | Thema | Meldungen | 🟢 | 🔴 | Tendenz |
 |---|---:|---:|---:|---|
-| Bitcoin | 230 | 24 | 52 | eher negativ |
-| Solana | 25 | 1 | 3 | eher negativ |
-| S&P 500 | 205 | 78 | 15 | eher positiv |
-| Allgemeiner Markt | 277 | 31 | 45 | gemischt |
+| Bitcoin | 131 | 14 | 28 | eher negativ |
+| Solana | 18 | 1 | 1 | gemischt |
+| S&P 500 | 126 | 51 | 12 | eher positiv |
+| Allgemeiner Markt | 169 | 18 | 26 | gemischt |
 
 ## 🗣️ Wichtige Personen (24 Std)
 
-**Donald Trump** – 112 Meldungen
+**Donald Trump** – 69 Meldungen
 - ⚪ [Democrats Plan Sweeping First 100 Days Agenda as Hakeem Jeffries Lays Roadmap to Repeal Trump Tariffs, En](https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUJUZThwOUJfR2J4TUM1eEN2T0FxM1RtdTRDMW1kOXVadjVYemxlOFo0UUMwTXQyQjFRTTI1YVFmM2ZrZ1BHeFBhM2NveEhxelVMVS1fTGxmakR6bm1FcDMzVC1CVW1hakVnNnhDakFpb0V4a01mYzZ3bFFyVVdfRENsTm0?oc=5) – _Benzinga_ (Allgemeiner Markt)
 - 🔴 [Schumer unveils plan to ban Congress and Trump from trading stocks in Democrats’ first 100 days](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS21NNk9XclFhUEhlWG01UE1najFGSkRqajF2RnJwaDB5V19ZTV9QbGpmTXFLR3RRaDVCYWhwaXlzanBUajRFeTlxRDdlRUxJci1RWWxYLU9vRHQ1V01FR0xwd1NVUXpFb2xzYnhxejFKZE5WZWttR3I3MC1VY2ZpOERINW1DLWpRcHM1UGlnbUNXSEpCUkQta2FLYzRwYmFJUDliYk9Da2ZLWWt5cy1ELWgwOEhpYkpFLXpOTHByZ0ktSHFqR1NLN0F3?oc=5) – _Bushwick Daily_ (Allgemeiner Markt)
 - ⚪ [Nvidia Aktie: Trump meldet Einigung bei Exportstreit](https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWhOQzMzUnF0LW9pdUVqdEJ1S1pnblNEUlE4R1lod0RaZF9DdmhFd010cXVhX3VQTjNwNlpoZjBNZmZlUnZBbGRueWZkUUxmeVJxWDVWV0pQNGVZUjRqRmNEdDV6X29aaWhxXzJRYU4tS3pBeEpBRVlGNThsWW0ybUYwUXdyUmFFU1E?oc=5) – _AktienCheck.de_ (Allgemeiner Markt)
 
-**Elon Musk** – 13 Meldungen
+**Elon Musk** – 7 Meldungen
 - ⚪ [Elon Musk’s $500 million Nvidia chip claim still hangs over Tesla](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDdZczhVakpidWloNFdmdkZBOFRfS3VUTEpteDh1ZFFwSEhYSWhFcncxVTR0RGlOX0txaXNLMFFRUGVyRUlzRXlLS2ZTZ01TLW50MGt5SHM0TXZDdWNhNzlFLVF5dnY1cU5PNlp6ZEZ0UWtzZ3lnMlBFUmFBalFpekF4bzVaV1FaZ05lc284Ukx5VmpoTm1qRHFmU0NYSVRkZHpmMlJfalU?oc=5) – _TheStreet_ (Allgemeiner Markt)
 - ⚪ [Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined](https://news.google.com/rss/articles/CBMingFBVV95cUxQLUN4WnBWQ0RNbXEwalNRUkplMmxLdlRIdmFHUEUwNzJVckFRcW14NTJfbzdaM0lrMVNaaWdLMkhrWGtHcXRsT3AzelhHMTNKb1RDUExRdzU3VmFCU0ZScnN0aW1STkxuYVRDNzctXy1JRDhLRlkxY2pjRE16aDlYdEd4SHA1WEZsTVVQNEJIZHgxdEVUUTFJS0tnc01odw?oc=5) – _Yahoo Finance_ (Allgemeiner Markt)
 - 🔴 [Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off](https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0JtLWFuc09YNHpicmFMMzhlUFdqLVkxM3F2VW5tZVFMRkh1X1liaGpDQzc0OV9MUjZOLWlMeW81cjZuVVkxLTlpWm1xdTBJOUs1QTd2WFl5MHloemdsSmtIbG9sY25hem1LRW9kX0FjXy1xRldBS1pOa2pMUlVQTTZJNmZjaWI4Vl90akx3YTdZWDVsaDdyVEE5SEJkZUgtVUhqSUp3N1IxTW9pZ3J3RUdfVTI3VTQ?oc=5) – _Nasdaq_ (S&P 500)
 
-**Michael Saylor (Strategy)** – 7 Meldungen
+**Michael Saylor (Strategy)** – 5 Meldungen
 - 🔴 [Is Michael Saylor About to Sell Bitcoin? Strategy Sits on a $26 Billion Paper Loss as Prices Slide](https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnVjbGNDc3A5d2k4R1NWZVZxZmVhbFRCaEJ1UmgxbDVQdU5BbU54TVV0emladGtoTEh4SGlfbFdvMDBfZ3gyZkx0SThBRTVRVmIwSEdsSUZoSTU4dUdmQlZoZUhDVU1FNXVfS2s5WGJ0WGt5WmpnVS05LUdycXlxRA?oc=5) – _NiftyTrader_ (Bitcoin)
 - ⚪ [Saylor's Bitcoin Bet: From Predicting BTC's Death to Spending $64 Billion](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BUWd5UzdnbDNqN2ZLNThrQ3Z4NUJBLW16R19DSUNEMTJIb0dEbzNERER4WnhYUGtGRkU0aXd0bHhtM2pzYXNLb2U1S3RKWEZpNFdWbFhKZWY?oc=5) – _Cryptonews.net_ (Bitcoin)
 - ⚪ [Why Michael Saylor Must Rethink Strategy’s Bitcoin Debt Strategy](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmg5cF9jd3RqdkJRVG1sQUx5VDVKYXNTdFdkTHg2c0ZkT0RrOV9DemFfWWtBZ1BHSVkzUlJTYVZmQUFaM3dCYmE0ZG1NVl9fQU9ZMmRQSTdMd0tpRUFSWVVFWDlwbmgzRUUwMkY0WjloVmtSMGx6TFZqTVI4eFYxcm55clJ2d0hGV2x2UExjRWVJZw?oc=5) – _Tekedia_ (Bitcoin)
@@ -39,23 +39,12 @@ Stand: **19.12.2026 09:42 Uhr** (deutsche Zeit) · 112 neue Meldungen in diesem 
 - 🟢 [Powell Industries shares fell 3.2% after earnings despite record backlog](https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTNOcy1qb08xVDd6MDJsLWV2a29KcXZpRWtlUzFNbTBPNUtVbHhEVWhqcm8tNFZ5VnpXejBSZDVFeDZkVUVpNURhRHNsZFFjZzh5QkFjY0dwNDV0U2F0TmJVUDNkTEY2SzgwVlVZRWpiTmNNUWQyZUdOTXh2ejVMRGNCS2o5S3I1V2VuVGowanllMVdIM2VvRVJSdXZNTGU1alk5V1pvRklHdFJhbi1r?oc=5) – _JournalArta_ (Allgemeiner Markt)
 - ⚪ [Jerome Powell: Fed-Zinspolitik beschleunigt Tech-Ausverkauf](https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWZ6d1dHRU5VbXlLeVU3RGxLbmpDSWlPUjVKWWxBUmREMVZnMDdZS25VOGdmbDg2QUpKUkNHSUZVcHNyXzR5UGUtMTYyc0NSWlhJbWpBY2lOdVljMkVJUVEtWUI1OG1XY2RPcEdlQjZSYzN5eVF4Z3E4N1d5a21YOTJud0REZmZxUjRacnZkemFkZw?oc=5) – _joinmares.com_ (Allgemeiner Markt)
 
-**Jamie Dimon (JPMorgan)** – 2 Meldungen
-- 🔴 [JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target](https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZEtZZ1VjaEJVTWpVLUhOa0kyblJ5REZqQk1ObzhwWEVJNC1PNjZxY2hiTVVkNlVtaDJMVWtDT3BnWWRhemJXUVdtUGV6WERQb2Z1WWFtZW1TZGo5UnllTkNyd3lORk9YcUJ4cHUwLUJINFhKZTJIMXhEakdoRjg?oc=5) – _Bitcoin Magazine_ (Bitcoin)
-- ⚪ [Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVGJaT1pxZFRjNlk5OW9hX1dVcWlxNUt4YXFVaG82NHJHeTB3WDBZel9uRW4wcURMOWJwZHNISnpueG85TG5McktfSTdGZl9LSm5aMFZudGlxTjNQdkMxeHhUX3pLRGFic3Q2MGYwUHFuLWotWmdJeENxUUNhWXphVlotM1h3anNvUkdCaHJtcHhSNVFMNEY1ZERXdFROMUZPcjB0WEUxaFpQbWdJN01XY2NId2JXQ2JYbTk4MnpUaE9kdE00c2FVcWFvWldZMDdFUG1FUE1zUWZvY0NPWWVqYk42blVrc0pvbko0?oc=5) – _Benzinga_ (Allgemeiner Markt)
-
-**Changpeng Zhao (Binance)** – 2 Meldungen
-- ⚪ [Binance's Changpeng Zhao Calls $2B USD1 Stablecoin 'Sold' Claims 'False News'](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMFlwRnNKWW4xWlN2enhSY2k0RWpwNFZ3RVotSUlWMGR6YlZtdTFKdnF2bndTS3lCQjhGbThjVVhETVZNYVF2OE1DV3FiRkFETTlVS0diRkotRzdUNnZXalpVMWhLaTZlWndWa19OaTNpamt5eUtZYWlvUHlVX2l6RVJMYXBHdXFtWlVVcXpyWEdmeHhLUUlZd1pSaUVFNUR6UWkzYTJpOXFJVGpZeTBNXzI3WjBzTzNjOTlUd1VoaFM5ZTI4YWJ6TlBpOHRldw?oc=5) – _Benzinga_ (Allgemeiner Markt)
-- 🔴 [Binance Founder CZ Warns Crypto Investors: Who Wants Your Bitcoin?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUowckdRRFVTVEFfR0pUOVhGWk1FUEVqVVFHRjVvQ2l1WllLRTd0dW5jTnN5VWJ0VjUyWEQzSVNpN3FGbVhNQU9uMTZtTzVvQ29DRDhiS1NzTDlpMldsS0lHWGVETVp3SXBiTllsNjdDd3ZLcFNTaGJjQnBjRW1hY3NPSkdLS0QtWXN6Zk15ekZHNEZWTnJR?oc=5) – _Coinpaper_ (Bitcoin, Allgemeiner Markt)
-
 **Anatoly Yakovenko (Solana)** – 1 Meldung
 - ⚪ [Yakovenko says quantum-resistant votes would need at most 20 MB/s per Solana validator](https://news.google.com/rss/articles/CBMif0FVX3lxTE4taUx4SkZRRHVpeGV2cHBSeGZIdFhUcXFLNnU2SHA2TFpsQ2YxdXJrQVJiTkx0NE1vRndGaVREM0d3NDJfS3lGTUVMY2JRLTh3VVVybGh2XzlKSUM4RHlyWF93UE51N0tya212bXlZNG13SEw4bElVcTVCaEY4SUE?oc=5) – _Crypto Briefing_ (Solana)
 
-**Brian Armstrong (Coinbase)** – 1 Meldung
-- ⚪ [Coinbase CEO Brian Armstrong Unveils New Strategy: We’re No Longer Just a Cryptocurrency Company](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdUlIU1piOUxqdFR0d2cxY3kwVENXYXlxWGxCOS1ES1FRdENUU1dMTm9lZ2pIelc1X215MTZTbDdSeTJHdlBmYjZBYnhTajBYTjd0V21Zcw?oc=5) – _Cryptonews.net_ (Allgemeiner Markt)
-
 ### Bitcoin
 
-Kategorien: Regulierung (21), schwerer Schaden (9)
+Kategorien: Regulierung (11), schwerer Schaden (6)
 
 - ⚪ [Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZVljd01SZlY4LXFDM1BFdmF5TVlyQzJCeHdCZGxkallrZS1KUFg5N2pRVEMyZnZCSFhPYVREMTItOUNTRERhTDlGWGRmd3ZoYzZmNzNUb0E3R3RJNVZCZlk2TnRESnZKWDMw?oc=5) – _Crypto News_
 - ⚪ [Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends](https://news.google.com/rss/articles/CBMingFBVV95cUxQTHd4NmVLUm4wcGp2R1NBNzVCVGVsQkFYSWNiU1lFaXV6alhpb2FRVGVFNm9fajRldjdRSy12MGlhUVgzaXZ5WlFsNVJTRzZPSmZNU0RZRmpFVDBhZ0xhbHBCY256c2NyYUNGRjJKM3UxSmljSHJPcnhERExCNG96Tm93cy1PWUgtYVowc2JuVnF1NVBFTXdJZ3prWlZRdw?oc=5) – _Bitcoin News_
@@ -73,7 +62,7 @@ Kategorien: Regulierung (21), schwerer Schaden (9)
 
 ### S&P 500
 
-Kategorien: Regulierung (6), schwerer Schaden (2)
+Kategorien: Regulierung (5)
 
 - 🟢 [Triple Witching: Rekord-Optionsverfall von 7,6 Billionen Dollar an der Wall Street](https://news.google.com/rss/articles/CBMipwFBVV95cUxQczd3TTFZeTc5cGxDUVRxT2M3bm1OQl93MzdOYjQ1ZWFvMXA2Z1dSaE15UTNtZlVkaTZDQWlacmJlSU5CSVVEM1RzbWR3dlczNWQ3NEpDZHN5RGs1RTV0ZVozdWtJYVpOcHRwN2xoOG1GM190djhDYkprbUYzeFVRT0FONVdaLTdHNTdDck5WeWdmbnZkWm5odnI1ZGVTWkdxTlppZXJGcw?oc=5) – _aktien.news_
 - ⚪ [8 S&P 500 Stocks Hit 52-Week Highs On Friday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUi13TDYtQlYzVW5KSUFSdzAzREp4eEt5SHZRV21xRUp3U2gzbmdlVHdPTXV3UEF1OGRQblE4dTU0QURHRjBUUERGV1d3SkFDc01RbFhpOWVYcHdTUlJENXRoZUsxR19QN1VtWkJmLXItS1ZXeUtMTUpKM3psVG90QUpRYVR4X0xzZXVZTW01U0pDOWxfT0ExTDc3cklHaDlrNDRzUEhR?oc=5) – _Trefis_
@@ -83,7 +72,7 @@ Kategorien: Regulierung (6), schwerer Schaden (2)
 
 ### Allgemeiner Markt
 
-Kategorien: schwerer Schaden (12), Regulierung (37)
+Kategorien: schwerer Schaden (8), Regulierung (22)
 
 - 🟢 [Krypto-Rallye: Warum Ethereum-Anleger heute doppelt profitieren](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3A5RDMtMGVWb3JkV3J0M0J4TmdWV0I3U0xRMGhWa25MV214cTF3Ny1sR2hCWGtiOWlsTFlfSFcwQzZOc3UzcGxMRmttb24zbU5pMWNYTDRaa1Zuc1dUcTRkMElSRGZSZTYySnJQUDJWUHp1S2QzM1IwdG5zRDRSeDRTUmkwM0U4QUJLemQ2SlRNeHVHRUU0?oc=5) – _BTC-ECHO_
 - 🔴 [FBI Uncovers North Korean Hackers’ Fake Crypto Company](https://news.google.com/rss/articles/CBMigwFBVV95cUxOcXcxSU1JWWxJdk1EV1NTX3JNTFN6a2VfWjc4S1o0UC1hMGs3SGZjRE5LWERVeUtYRnR5NGJVTDFwdlRhOVpNSDY0TWVsYkI2UlZIR0hBYUJsZmRFU3ZlUEhLbUotdGRxZURLU2xYV0VKSFdKb0U4eTY2TzdUaTgyaHBMcw?oc=5) – _ForkLog_
@@ -94,4 +83,12 @@ Kategorien: schwerer Schaden (12), Regulierung (37)
 _Stimmung = einfache Stichwort-Suche in den Überschriften (Wörter in `media/config.json`)._
 
 ⚠️ Probleme:
+- Google News DE – Krypto: HTTP Error 503: Service Unavailable
+- Google News EN – Crypto: HTTP Error 503: Service Unavailable
+- Google News DE – Börse: HTTP Error 503: Service Unavailable
+- Google News EN – Stocks: HTTP Error 503: Service Unavailable
 - CoinDesk: HTTP Error 429: Too Many Requests
+- Google News EN – Personen & Krypto: HTTP Error 503: Service Unavailable
+- Google News EN – Personen & Börse: HTTP Error 503: Service Unavailable
+- Google News EN – Posts auf X / Truth Social: HTTP Error 503: Service Unavailable
+- Google News DE – Personen: HTTP Error 503: Service Unavailable

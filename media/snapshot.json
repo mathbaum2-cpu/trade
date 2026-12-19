@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T08:42:52+00:00",
-  "neue_meldungen": 112,
+  "timestamp": "2026-12-19T14:45:30+00:00",
+  "neue_meldungen": 0,
   "fear_greed": {
     "wert": 12,
     "stimmung": "extreme Angst",
@@ -8,21 +8,19 @@
   },
   "assets": {
     "BTC": {
-      "anzahl": 230,
-      "positiv": 24,
-      "negativ": 52,
-      "neutral": 154,
+      "anzahl": 131,
+      "positiv": 14,
+      "negativ": 28,
+      "neutral": 89,
       "tendenz": "eher negativ",
       "kategorien": {
-        "Regulierung": 21,
-        "schwerer Schaden": 9
+        "Regulierung": 11,
+        "schwerer Schaden": 6
       },
       "personen": {
-        "Donald Trump": 8,
-        "Michael Saylor (Strategy)": 6,
-        "Elon Musk": 2,
-        "Jamie Dimon (JPMorgan)": 1,
-        "Changpeng Zhao (Binance)": 1
+        "Michael Saylor (Strategy)": 5,
+        "Donald Trump": 4,
+        "Elon Musk": 1
       },
       "schlagzeilen": [
         {
@@ -58,11 +56,11 @@
       ]
     },
     "SOL": {
-      "anzahl": 25,
+      "anzahl": 18,
       "positiv": 1,
-      "negativ": 3,
-      "neutral": 21,
-      "tendenz": "eher negativ",
+      "negativ": 1,
+      "neutral": 16,
+      "tendenz": "gemischt",
       "kategorien": {},
       "personen": {
         "Donald Trump": 1,
@@ -102,17 +100,16 @@
       ]
     },
     "SPX": {
-      "anzahl": 205,
-      "positiv": 78,
-      "negativ": 15,
-      "neutral": 112,
+      "anzahl": 126,
+      "positiv": 51,
+      "negativ": 12,
+      "neutral": 63,
       "tendenz": "eher positiv",
       "kategorien": {
-        "Regulierung": 6,
-        "schwerer Schaden": 2
+        "Regulierung": 5
       },
       "personen": {
-        "Donald Trump": 7,
+        "Donald Trump": 4,
         "Elon Musk": 2,
         "Jensen Huang (Nvidia)": 1
       },
@@ -150,24 +147,20 @@
       ]
     },
     "MARKT": {
-      "anzahl": 277,
-      "positiv": 31,
-      "negativ": 45,
-      "neutral": 201,
+      "anzahl": 169,
+      "positiv": 18,
+      "negativ": 26,
+      "neutral": 125,
       "tendenz": "gemischt",
       "kategorien": {
-        "schwerer Schaden": 12,
-        "Regulierung": 37
+        "schwerer Schaden": 8,
+        "Regulierung": 22
       },
       "personen": {
-        "Donald Trump": 99,
-        "Elon Musk": 9,
+        "Donald Trump": 61,
+        "Elon Musk": 4,
         "Jensen Huang (Nvidia)": 3,
-        "Jerome Powell (Fed)": 2,
-        "Changpeng Zhao (Binance)": 2,
-        "Brian Armstrong (Coinbase)": 1,
-        "Michael Saylor (Strategy)": 1,
-        "Jamie Dimon (JPMorgan)": 1
+        "Jerome Powell (Fed)": 2
       },
       "schlagzeilen": [
         {
@@ -204,11 +197,19 @@
     }
   },
   "fehler": [
-    "CoinDesk: HTTP Error 429: Too Many Requests"
+    "Google News DE – Krypto: HTTP Error 503: Service Unavailable",
+    "Google News EN – Crypto: HTTP Error 503: Service Unavailable",
+    "Google News DE – Börse: HTTP Error 503: Service Unavailable",
+    "Google News EN – Stocks: HTTP Error 503: Service Unavailable",
+    "CoinDesk: HTTP Error 429: Too Many Requests",
+    "Google News EN – Personen & Krypto: HTTP Error 503: Service Unavailable",
+    "Google News EN – Personen & Börse: HTTP Error 503: Service Unavailable",
+    "Google News EN – Posts auf X / Truth Social: HTTP Error 503: Service Unavailable",
+    "Google News DE – Personen: HTTP Error 503: Service Unavailable"
   ],
   "personen": {
     "Donald Trump": {
-      "anzahl": 112,
+      "anzahl": 69,
       "schlagzeilen": [
         {
           "titel": "Democrats Plan Sweeping First 100 Days Agenda as Hakeem Jeffries Lays Roadmap to Repeal Trump Tariffs, En",
@@ -240,7 +241,7 @@
       ]
     },
     "Elon Musk": {
-      "anzahl": 13,
+      "anzahl": 7,
       "schlagzeilen": [
         {
           "titel": "Elon Musk’s $500 million Nvidia chip claim still hangs over Tesla",
@@ -272,7 +273,7 @@
       ]
     },
     "Michael Saylor (Strategy)": {
-      "anzahl": 7,
+      "anzahl": 5,
       "schlagzeilen": [
         {
           "titel": "Is Michael Saylor About to Sell Bitcoin? Strategy Sits on a $26 Billion Paper Loss as Prices Slide",
@@ -358,53 +359,6 @@
         }
       ]
     },
-    "Jamie Dimon (JPMorgan)": {
-      "anzahl": 2,
-      "schlagzeilen": [
-        {
-          "titel": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-          "quelle": "Bitcoin Magazine",
-          "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yZEtZZ1VjaEJVTWpVLUhOa0kyblJ5REZqQk1ObzhwWEVJNC1PNjZxY2hiTVVkNlVtaDJMVWtDT3BnWWRhemJXUVdtUGV6WERQb2Z1WWFtZW1TZGo5UnllTkNyd3lORk9YcUJ4cHUwLUJINFhKZTJIMXhEakdoRjg?oc=5",
-          "assets": [
-            "BTC"
-          ]
-        },
-        {
-          "titel": "Jamie Dimon Sounds Quantum Encryption Alarm, Sets July 2027 Target for JPMorgan’s Security Revamp: Report",
-          "quelle": "Benzinga",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVGJaT1pxZFRjNlk5OW9hX1dVcWlxNUt4YXFVaG82NHJHeTB3WDBZel9uRW4wcURMOWJwZHNISnpueG85TG5McktfSTdGZl9LSm5aMFZudGlxTjNQdkMxeHhUX3pLRGFic3Q2MGYwUHFuLWotWmdJeENxUUNhWXphVlotM1h3anNvUkdCaHJtcHhSNVFMNEY1ZERXdFROMUZPcjB0WEUxaFpQbWdJN01XY2NId2JXQ2JYbTk4MnpUaE9kdE00c2FVcWFvWldZMDdFUG1FUE1zUWZvY0NPWWVqYk42blVrc0pvbko0?oc=5",
-          "assets": [
-            "MARKT"
-          ]
-        }
-      ]
-    },
-    "Changpeng Zhao (Binance)": {
-      "anzahl": 2,
-      "schlagzeilen": [
-        {
-          "titel": "Binance's Changpeng Zhao Calls $2B USD1 Stablecoin 'Sold' Claims 'False News'",
-          "quelle": "Benzinga",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMFlwRnNKWW4xWlN2enhSY2k0RWpwNFZ3RVotSUlWMGR6YlZtdTFKdnF2bndTS3lCQjhGbThjVVhETVZNYVF2OE1DV3FiRkFETTlVS0diRkotRzdUNnZXalpVMWhLaTZlWndWa19OaTNpamt5eUtZYWlvUHlVX2l6RVJMYXBHdXFtWlVVcXpyWEdmeHhLUUlZd1pSaUVFNUR6UWkzYTJpOXFJVGpZeTBNXzI3WjBzTzNjOTlUd1VoaFM5ZTI4YWJ6TlBpOHRldw?oc=5",
-          "assets": [
-            "MARKT"
-          ]
-        },
-        {
-          "titel": "Binance Founder CZ Warns Crypto Investors: Who Wants Your Bitcoin?",
-          "quelle": "Coinpaper",
-          "stimmung": "negativ",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUowckdRRFVTVEFfR0pUOVhGWk1FUEVqVVFHRjVvQ2l1WllLRTd0dW5jTnN5VWJ0VjUyWEQzSVNpN3FGbVhNQU9uMTZtTzVvQ29DRDhiS1NzTDlpMldsS0lHWGVETVp3SXBiTllsNjdDd3ZLcFNTaGJjQnBjRW1hY3NPSkdLS0QtWXN6Zk15ekZHNEZWTnJR?oc=5",
-          "assets": [
-            "BTC",
-            "MARKT"
-          ]
-        }
-      ]
-    },
     "Anatoly Yakovenko (Solana)": {
       "anzahl": 1,
       "schlagzeilen": [
@@ -415,20 +369,6 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4taUx4SkZRRHVpeGV2cHBSeGZIdFhUcXFLNnU2SHA2TFpsQ2YxdXJrQVJiTkx0NE1vRndGaVREM0d3NDJfS3lGTUVMY2JRLTh3VVVybGh2XzlKSUM4RHlyWF93UE51N0tya212bXlZNG13SEw4bElVcTVCaEY4SUE?oc=5",
           "assets": [
             "SOL"
-          ]
-        }
-      ]
-    },
-    "Brian Armstrong (Coinbase)": {
-      "anzahl": 1,
-      "schlagzeilen": [
-        {
-          "titel": "Coinbase CEO Brian Armstrong Unveils New Strategy: We’re No Longer Just a Cryptocurrency Company",
-          "quelle": "Cryptonews.net",
-          "stimmung": "neutral",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdUlIU1piOUxqdFR0d2cxY3kwVENXYXlxWGxCOS1ES1FRdENUU1dMTm9lZ2pIelc1X215MTZTbDdSeTJHdlBmYjZBYnhTajBYTjd0V21Zcw?oc=5",
-          "assets": [
-            "MARKT"
           ]
         }
       ]

@@ -2,10 +2,10 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-19T08:44:57+00:00",
+  "timestamp": "2026-12-19T14:48:32+00:00",
   "price": 44139.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.139,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,92 % und über 7 Tage gestiegen um 0,51 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 59,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 230 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %).",
+  "summary": "Bitcoin steht bei 44.139,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,92 % und über 7 Tage gestiegen um 0,51 %. In den Medien gab es in den letzten 24 Stunden 131 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %).",
   "trend": "📈 aufwärts (24 Std: +6,92 %)",
   "changes_pct": {
     "15 Min": 0.4620356882738529,
@@ -14,39 +14,25 @@
     "7 Tage": 0.5054990094951841
   },
   "market_open": null,
-  "factors": {
-    "volume_24h": 27564333261,
-    "market_cap": 888265377088,
-    "market_cap_rank": 1,
-    "high_24h": 44282,
-    "low_24h": 41082,
-    "change_1h_pct": 0.4241,
-    "change_24h_pct": 6.12748,
-    "change_7d_pct": -0.7017,
-    "change_30d_pct": -25.8202,
-    "ath": 107662,
-    "ath_change_pct": -59.00234
-  },
+  "factors": {},
   "alerts": [
     "Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 230,
-    "positiv": 24,
-    "negativ": 52,
-    "neutral": 154,
+    "anzahl": 131,
+    "positiv": 14,
+    "negativ": 28,
+    "neutral": 89,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 21,
-      "schwerer Schaden": 9
+      "Regulierung": 11,
+      "schwerer Schaden": 6
     },
     "personen": {
-      "Donald Trump": 8,
-      "Michael Saylor (Strategy)": 6,
-      "Elon Musk": 2,
-      "Jamie Dimon (JPMorgan)": 1,
-      "Changpeng Zhao (Binance)": 1
+      "Michael Saylor (Strategy)": 5,
+      "Donald Trump": 4,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {

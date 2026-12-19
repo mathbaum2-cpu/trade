@@ -1,6 +1,6 @@
 # 📈 Kurs-Übersicht
 
-Stand: **19.12.2026 09:44 Uhr** (deutsche Zeit)
+Stand: **19.12.2026 15:48 Uhr** (deutsche Zeit)
 
 | Watcher | Kurs | 15 Min | 1 Std | 24 Std | 7 Tage | Trend |
 |---|---:|---:|---:|---:|---:|---|
@@ -18,10 +18,10 @@ Stand: **19.12.2026 09:44 Uhr** (deutsche Zeit)
 ## [Medien](media/REPORT.md)
 
 - Krypto-Stimmung (Fear & Greed): **12/100 – extreme Angst**
-- Bitcoin: 230 Meldungen in 24 Std, eher negativ
-- Solana: 25 Meldungen in 24 Std, eher negativ
-- S&P 500: 205 Meldungen in 24 Std, eher positiv
-- Allgemeiner Markt: 277 Meldungen in 24 Std, gemischt
+- Bitcoin: 131 Meldungen in 24 Std, eher negativ
+- Solana: 18 Meldungen in 24 Std, gemischt
+- S&P 500: 126 Meldungen in 24 Std, eher positiv
+- Allgemeiner Markt: 169 Meldungen in 24 Std, gemischt
 
 _Details zu jedem Asset: auf den Namen in der Tabelle klicken._  
 _– bedeutet: noch nicht genug Verlauf für diesen Zeitraum._
