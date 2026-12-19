@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **19.12.2026 03:47 Uhr** (deutsche Zeit)
+Stand: **19.12.2026 09:44 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 205 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -19,7 +19,7 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🟢 ▲ +1,46 % |
-| 7 Tage | 🟢 ▲ +3,62 % |
+| 7 Tage | 🟢 ▲ +3,33 % |
 
 ## Markt & Faktoren
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 223 (84 positiv, 19 negativ) – eher positiv
-- **Kategorien:** Regulierung (14), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (8), Elon Musk (2)
-  - 🟢 [US-Börsen: Schnäppchenjäger treiben Wall Street zum dritten Gewinntag](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNlowZWpFVU1yejcwRWRsSHJmZmF3U2tsYloxMFJGLVRpSEdlaWVOSUVCTHVpbEtuQVk1N0F3aHg4Y3l4NGJlV1Y1TWFoam1lN3NySTVhQUpzWXpMamxBdjlGM0YyZ1RIYzl2UGF1RWhGRVRaV1hweVVkbmhuc2VUdWZfSWtoam9oa2xzT0NCQUdVOTRkQWhDZDNnRzFLNUFuenJlM0kyN2xlSW1sN1ozNzRCOW1meDVWNW9tSFgzbFF6WkdseXhKd2lWcl9FSHhjRFJmV3Vnaw?oc=5) – _FAZ_
-  - ⚪ [Micron-Warnung stoppt Chip-Rallye, während Wall Street ohne Veränderung eröffnet.](https://news.google.com/rss/articles/CBMifkFVX3lxTE96Q2tCTlozUm5NNjBGcUlQZW5LTjNiV1A3UHdMZzZqUzZaNUlYRXJmX2l1X1c2a19yYkJvYllGcXlucDdLZVh6cUJLX0Z0eHJrQ0VFQl9hczVhejZHSWJwX1Q2dGw5S0JoNEJzNjJQYVg1eXZsWlQ4dTNBa01HUQ?oc=5) – _de.qz.com_
-  - ⚪ [S&P-500-Prognosen im Faktencheck Wie oft die Wall Street danebenlag](https://news.google.com/rss/articles/CBMingFBVV95cUxQMGZOMUVLUkFzbFlqRXBDZXRWVHMtRlpfbHNrSmZLREc5MlQ4RkpjS3QyVUpnMGJmcFpwS1cyY0NJenl0WUxUc05VeXdYdDZhczk3QjdTVHJZaWRwUkF1b2ZQX2s3M3A5TWlBbHNMbGRma252TEJyVDZTMm9BcV9DeUFsV0sxeExicXRibnhXOWlYR1JRWmwzVnpQc2tqdw?oc=5) – _AktienCheck.de_
+- **Meldungen 24 Std:** 205 (78 positiv, 15 negativ) – eher positiv
+- **Kategorien:** Regulierung (6), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (7), Elon Musk (2), Jensen Huang (Nvidia) (1)
+  - 🟢 [Triple Witching: Rekord-Optionsverfall von 7,6 Billionen Dollar an der Wall Street](https://news.google.com/rss/articles/CBMipwFBVV95cUxQczd3TTFZeTc5cGxDUVRxT2M3bm1OQl93MzdOYjQ1ZWFvMXA2Z1dSaE15UTNtZlVkaTZDQWlacmJlSU5CSVVEM1RzbWR3dlczNWQ3NEpDZHN5RGs1RTV0ZVozdWtJYVpOcHRwN2xoOG1GM190djhDYkprbUYzeFVRT0FONVdaLTdHNTdDck5WeWdmbnZkWm5odnI1ZGVTWkdxTlppZXJGcw?oc=5) – _aktien.news_
+  - ⚪ [8 S&P 500 Stocks Hit 52-Week Highs On Friday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUi13TDYtQlYzVW5KSUFSdzAzREp4eEt5SHZRV21xRUp3U2gzbmdlVHdPTXV3UEF1OGRQblE4dTU0QURHRjBUUERGV1d3SkFDc01RbFhpOWVYcHdTUlJENXRoZUsxR19QN1VtWkJmLXItS1ZXeUtMTUpKM3psVG90QUpRYVR4X0xzZXVZTW01U0pDOWxfT0ExTDc3cklHaDlrNDRzUEhR?oc=5) – _Trefis_
+  - ⚪ [S&P 500 Movers | Winners: APP, RDDT, NCLH | Losers: NKE, MU, TWLO](https://news.google.com/rss/articles/CBMitAFBVV95cUxQanR5V3VCaDZSVTV1dlhOOFRTLTNiREVIa2VqaXFYNmZSemZxUmxwVXo3REtDZFRKTi1fWjE3SVZNOWVGWnJTWldGakt5ZzNYelpUQVhIbU5RZVlRV1hpSGRPNGppMkRBY0ZuM3ZvQlVkZmlNYXQ0WVh6dE96VlFBcEt3dnZtNjlXNWZpTUhqNVlJMGxyaE5wMGMtSEotVHkwa09sZnVuLTJMejk3dnVZWWd6c0E?oc=5) – _Trefis_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

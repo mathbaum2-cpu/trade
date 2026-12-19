@@ -2,34 +2,33 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-19T02:47:03+00:00",
-  "price": 55.65,
+  "timestamp": "2026-12-19T08:44:57+00:00",
+  "price": 56.66,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,65 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 8,37 % und über 7 Tage gestiegen um 5,64 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,51 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 15 Min um 2,77 % gestiegen (Grenze: 2,5 %); Solana ist in 24 Std um 8,37 % gestiegen (Grenze: 8,0 %).",
-  "trend": "📈 aufwärts (24 Std: +8,37 %)",
+  "summary": "Solana steht bei 56,66 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 10,34 % und über 7 Tage gestiegen um 6,30 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 24 Std um 10,34 % gestiegen (Grenze: 8,0 %).",
+  "trend": "📈 aufwärts (24 Std: +10,34 %)",
   "changes_pct": {
-    "15 Min": 2.7700831024930745,
-    "1 Std": 2.7700831024930745,
-    "24 Std": 8.373904576436217,
-    "7 Tage": 5.6378132118451
+    "15 Min": 1.814914645103321,
+    "1 Std": 1.814914645103321,
+    "24 Std": 10.340798442064255,
+    "7 Tage": 6.303939962476547
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 3095909686,
-    "market_cap": 33160711460,
+    "volume_24h": 3318874432,
+    "market_cap": 33754210618,
     "market_cap_rank": 7,
-    "high_24h": 55.94,
+    "high_24h": 56.59,
     "low_24h": 51.22,
-    "change_1h_pct": 0.8075,
-    "change_24h_pct": 8.34469,
-    "change_7d_pct": 3.4993,
-    "change_30d_pct": -19.1894,
+    "change_1h_pct": 0.1145,
+    "change_24h_pct": 9.78988,
+    "change_7d_pct": 3.9626,
+    "change_30d_pct": -19.8099,
     "ath": 285.6,
-    "ath_change_pct": -80.51347
+    "ath_change_pct": -80.16012
   },
   "alerts": [
-    "Solana ist in 15 Min um 2,77 % gestiegen (Grenze: 2,5 %)",
-    "Solana ist in 24 Std um 8,37 % gestiegen (Grenze: 8,0 %)"
+    "Solana ist in 24 Std um 10,34 % gestiegen (Grenze: 8,0 %)"
   ],
   "rules": [],
   "media": {
@@ -44,6 +43,18 @@
       "Anatoly Yakovenko (Solana)": 1
     },
     "schlagzeilen": [
+      {
+        "titel": "Solana: Quantensichere Signaturen öffentlich testbar",
+        "quelle": "Börse Global",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnVEQW1nTkxsanJ4Q0tacENQb1BJckZ6YmFsbF9iN3hVWE50OFZUdW5ZWXoydlMyVV9xMXFEbE03RG1BbGtHZGxDZTR6Z1BVOWgtM04tUTBFMkpIdk83NzJxcTdSNVVWU0g3UGdJVjVwTkhDNGxhN1duS0UxTmxwSDZyM005aUwwVnVERkRiOVBUdw?oc=5"
+      },
+      {
+        "titel": "How Much Ethereum or Solana Would You Need to Have $50,000 at Their Highs?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSk5nVHlJazJfSWx1amxYeXFVelNPSmJuYnp5RFRia2tfaXdIQXYxaURRRUtROVFmd01xOEVKdUhRRU5FS3N5YTJ5NExRSE95Wm5ZRVktTmVnWnZ0N2hkQkFCekREVl9xOE1VM0E5S0lzMWpFWUdqbFhCUUpMQzZreTlUVFlGMGkwb1A1SmFydjZBRWNUcUg4QVhJVVIxRnUtNXJ5SXFPb1BBc1lDZWdvbFhtQUtMdTRsblhLbkNCaXR6aXJERS0yZWJR?oc=5"
+      },
       {
         "titel": "Solana quantum-resistant signature upgrade activation date Odds & Prediction Market Analysis",
         "quelle": "CryptoSlate",
@@ -61,18 +72,6 @@
         "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0UyN2JKaXhmUWZ6aC15dGZOT0RJVEUtMjlpa19haW9wcDV4WmgweU9tSHUySUFVcmZqbzB1M3FBMXhNdmdHSEJ1cTlQTU1lcU5ISHpLbjEycU5YdmI1NHl0dnhKaUQxWGtUNUNicVcySXpmZDVhdVN1ZTh6Rkg4cld4YjJrSDQ3eWlkTVN6T0N2MnB2WlpJb2x3V2FyeF82b2dyd3RDaUpXazA4MlFFLThuUC1hWVhNOVVUYjZjdEJZZXJTdHpVQnIxZnFaQWN0eGxnTl9LNA?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 18, 2026 at 7pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2o2ZnZQSVAtcjR4YWlkNTg0SVJ6Q0p2Mkg4S3E4LS1DNlBGLVViTEZlZ1Z2bGhtM3J5aTBKcS1rVUk0OFI4YjIyckxvd2tBXzRlU0h2ZTZoaTlfVEMxN0ZCRkJ2QWVHWGpJMFlnR0Fiblg1QTZBaG1OWXV1TTVwcEMwbTBCbEYzRV9LalNpTzJJdExxd2M0cHFKM3NOSVZobFZHUUlaZUJxR3VxOGc?oc=5"
-      },
-      {
-        "titel": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa0VWbm9pVTlLOG5aTWtCRnlJdFF3dlZHSWg5V3k5S1hCU0xFeE5qbGo3X0V1ZWRvam1kcTl2eUY5aVZIS1RrUEZIOE9TUmtrNVpTWXhnNno1Z29nT0lWYjM3eHREcmxNMXlWeXM1QXdVZGZGREo3VDZJaTh0TU5SbEQyYVc2ZUNsTzQ0cG8wRC1ZWWhZUUp5TU9OS0RKV0xyNEZsWklRaVJsdXhUVTdQNEttaXBDWWs?oc=5"
       }
     ]
   },

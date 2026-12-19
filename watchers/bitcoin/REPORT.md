@@ -1,48 +1,47 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **19.12.2026 03:47 Uhr** (deutsche Zeit)
+Stand: **19.12.2026 09:44 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 43.936,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,43 % und über 7 Tage gestiegen um 2,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 59,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 255 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 15 Min um 2,42 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 6,43 % gestiegen (Grenze: 5,0 %).
+Bitcoin steht bei 44.139,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,92 % und über 7 Tage gestiegen um 0,51 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 59,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 230 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %).
 
-## Aktueller Kurs: 43.936,00 €
+## Aktueller Kurs: 44.139,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +6,43 %)
-- **Letzte 24 Std:** Hoch 44.202,00 € · Tief 41.082,00 €
+- **Trend:** 📈 aufwärts (24 Std: +6,92 %)
+- **Letzte 24 Std:** Hoch 44.282,00 € · Tief 41.082,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +2,42 % |
-| 1 Std | 🟢 ▲ +2,42 % |
-| 24 Std | 🟢 ▲ +6,43 % |
-| 7 Tage | 🟢 ▲ +2,07 % |
+| 15 Min | 🟢 ▲ +0,46 % |
+| 1 Std | 🟢 ▲ +0,46 % |
+| 24 Std | 🟢 ▲ +6,92 % |
+| 7 Tage | 🟢 ▲ +0,51 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 27,3 Mrd. €
-- **Volumen ist** im üblichen Bereich (+3,19 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 884,2 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -59,19 % davon entfernt
-- **30 Tage:** 🔴 ▼ -25,53 %
+- **Handelsvolumen 24 Std:** 27,6 Mrd. €
+- **Volumen ist** im üblichen Bereich (+3,71 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 888,3 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -59,00 % davon entfernt
+- **30 Tage:** 🔴 ▼ -25,82 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 255 (25 positiv, 55 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (11), Regulierung (22)
-- **Wichtige Personen:** Donald Trump (13), Michael Saylor (Strategy) (6), Elon Musk (2), Changpeng Zhao (Binance) (2), Jamie Dimon (JPMorgan) (1)
-  - ⚪ [Best Crypto Casinos 2027 | Honest Bitcoin Casino Reviews After Testing 50+ Sites](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1c4TEQ1MDRoa2U0QjFoNzdQRi1Ndm9xbVp6Y0YzeFp4akRKTVcwZkN2WXBDWkFDNGNxLTA4SDlVbm1rNHdsd21hS3QxQW01MHlVMmtyV3ROQlZuOTI2T2t4Q1JKNDR4cVZuME54aW41bHJTejdDd1ROdGNZbjM3WmtwRHRJODdyNkJqenZJV3VlWG9YYWtHellNQnZ2b2kwelg1RndwZ3F6MGZrNUZJQ3FrNG9OZ1By?oc=5) – _Houston Press_
-  - 🟢 [Bitcoin, Ethereum & Co.: Gewinner und Verlierer - Die Top Flop Kryptowährungen in KW 51/26](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DdXJVZXFEVjlSX191b05QT05SUXI0TENseTFVZzhsQ1A2cGhRQXJOWEJnZ3dEVWx3cEI1MHpHWTJyUDdTTHZYVTVXVjJoSWFIaTBz?oc=5) – _Finanzen.net_
-  - 🟢 [Bitcoin, Ethereum & Co. in KW 51: Gewinner und Verlierer am Kryptomarkt](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNem05SjkwUG9JUWI0MTRoR2NZek9NVVQtX25aeTdGMlN2dTZEbGpDWFk1UU0tcExSVTNycUhRN29VV1RqM1hQOHRBbEZmZkxKakViazkzM1dfQm9rdFBHRjZPMHRvVFczZ1NTNmF4Wk1aRXk3TXVyTTFrZHRNSGpYQjExUU9TMEd3aVlwX2hWdkc2a2ZMVDkwOWhnSk9QbFF2ZWU0ZkFNak4tQmFTRnVPY08xUV8xOFdzSTJidDdySnJXQ2FNOWVpRVNFdmNyb0VseTJ0WG1fcnluTFE?oc=5) – _Finanzen.net_
+- **Meldungen 24 Std:** 230 (24 positiv, 52 negativ) – eher negativ
+- **Kategorien:** Regulierung (21), schwerer Schaden (9)
+- **Wichtige Personen:** Donald Trump (8), Michael Saylor (Strategy) (6), Elon Musk (2), Jamie Dimon (JPMorgan) (1), Changpeng Zhao (Binance) (1)
+  - ⚪ [Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZVljd01SZlY4LXFDM1BFdmF5TVlyQzJCeHdCZGxkallrZS1KUFg5N2pRVEMyZnZCSFhPYVREMTItOUNTRERhTDlGWGRmd3ZoYzZmNzNUb0E3R3RJNVZCZlk2TnRESnZKWDMw?oc=5) – _Crypto News_
+  - ⚪ [Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends](https://news.google.com/rss/articles/CBMingFBVV95cUxQTHd4NmVLUm4wcGp2R1NBNzVCVGVsQkFYSWNiU1lFaXV6alhpb2FRVGVFNm9fajRldjdRSy12MGlhUVgzaXZ5WlFsNVJTRzZPSmZNU0RZRmpFVDBhZ0xhbHBCY256c2NyYUNGRjJKM3UxSmljSHJPcnhERExCNG96Tm93cy1PWUgtYVowc2JuVnF1NVBFTXdJZ3prWlZRdw?oc=5) – _Bitcoin News_
+  - ⚪ [Are investors starting to shift from Bitcoin to Ethereum?](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnh2S2F5NHdnOU1hMldIWnRTSUt4cTZScTV4WUtkbnhNZVd6LW9PVHB6ZVlyeHBsZjcyZUFwYUh2TXkwQU1QSndRWW5ZeDE2dk5hOEVwZV9zUDR2V0pteDQ1RTRwOHQwdEN3TEM0a0ZiWTdveHJOVUNjRldIOXdVSWRpYw?oc=5) – _Latest news from Azerbaijan_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 15 Min um 2,42 % gestiegen (Grenze: 1,5 %)
-- ⚠️ Bitcoin ist in 24 Std um 6,43 % gestiegen (Grenze: 5,0 %)
+- ⚠️ Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %)
 - _Grenzen (15 Min: 1,5 %, 1 Std: 3,0 %, 24 Std: 5,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen
