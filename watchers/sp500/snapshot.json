@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-19T18:57:51+00:00",
+  "timestamp": "2026-12-19T22:04:13+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 141 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 115 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "📈 aufwärts (24 Std: +0,60 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,50 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 141,
-    "positiv": 46,
-    "negativ": 11,
-    "neutral": 84,
+    "anzahl": 115,
+    "positiv": 32,
+    "negativ": 10,
+    "neutral": 73,
     "tendenz": "eher positiv",
     "kategorien": {
-      "schwerer Schaden": 1,
-      "Regulierung": 7
+      "schwerer Schaden": 2,
+      "Regulierung": 6
     },
     "personen": {
-      "Donald Trump": 7,
+      "Donald Trump": 5,
       "Elon Musk": 2,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market?",
-        "quelle": "Coinpaper",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5jbnlINlAzY1BFaXBRS0dlN1c4cW1JQm1MSE1PWDYxOXhIU3hBcWVEQ0pOdlZ4TF9fcmFUQ191cDVBVERrTktsd1UyQkR5UjlaeUVCUG1tVTZRMGlfcU1uOERtQXpwY1AyMXY4RVN6RDRCMTBwVmVBR3VEanMtNnliM0E2MVlqVnJmQg?oc=5"
-      },
-      {
-        "titel": "Weniger Rabatte, mehr Rendite: Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
-        "quelle": "FinanzNachrichten.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdldIM3RYN2hia0VXYmxWM1hYZ2ZpZjJTc0ZUckt3ejgxalJ0dzZCVFVud1BDdjhWOFNEQnd0RjlkOV9JZkxlTENHX2N0MnA1bndDWXZaaXRYRlVaendLQnpxeWRZd051N0dCMlF3WHJubTRBSUpoVUZodEVUOUdlemhLbjdtdnV0ekxuRzVOeERPa1RJSjBpYVRaSndnLTF0eXFDMVlnT0hRWEUzWG9WV2NCWmN6eDZPcEVKYThHMzNUWGxqY25WMTJVT3JocXk1SkQ0UkFRYTFJdk94dGJNNVdHMkRlRHZRYlJwTG1VQ085QWpvVDdUaXRTMElmQQ?oc=5"
-      },
-      {
-        "titel": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+        "titel": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
         "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcUxEaF9fSlRmalZSX2hLN1pmM2YzQVpZcko3VkZKeFo4UDhNV05mVnM4a0YxWklZcHJ6S2pqYUVsc0M2SHhFY1VCS2tIM1A1YUxiRGEyU0Flc0toSjJnSE9wcWFyQTZ4TXowX25tQXpuM0pZNzE2NF9vVnI4SS1ZSlc4RlVXUGlzYW84SHE0US1mOVZJWUlrd2dzLU9WSG4zSXVvQUNHTElmUzdYZWcxQU9KQk0ybk43bUtidGplRWx3Ujl4bDBxS1NJckMtT1pHTFJISFFDa2czd0lfZG96RUlsMFNlZmZTbl9nei1oeFFmUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhIU1lrai1aRl9VUW5VaUZvZFFibENyejU5R3A2OFB5VVpKRnl2MVlHOTNVb2oyS2lacmhVVWZkWUotcFJrZ2NlZy1oandZYTJCUkNFV0Iyc3hxZ3RpUVdCMngzMkFHY1dEdkNpZDd1cXNOM3hyc09ZdWJsSjJZd1FGVldOeUFoNzl3QnVwUWFMXzZBZ0lWMnV6d2tMTE1mTGpuUkJtLTFOOWxaZEMtc3cwb2RoSmlyaElMYXBwZ05keG5ZTGhZcHNRZHVUdno0MDlHajRpazd4ZGJYSHdINTVpZmh4eXFHZm02NE1ibXpzLThFX2c?oc=5"
       },
       {
-        "titel": "Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
-        "quelle": "wallstreetONLINE",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM2ZRNzNKMkZMbGVwVGMwSFVHa0R2MEhQV2E1LVlQTHBwMkZGNmlhbWF4SkZreUlzYW5nZDQ4NkZXZHN2RVIwM0F1ZWF1MVZLRVVKWW9fLXVqMVpDMzFJX1JoUlRSa050ZGFZRkYzN29rZkd0X3dxbHJhUWxRamhRZVllRzd0ZEd4ZlIxTUJnRUxhWTUtWko2Q0xpUVdGNUZybUNJc2oxWXZuUmRFT0I2NnJPUjhJQ0czYndzd0F6NDNOZWI3ZXc?oc=5"
+        "titel": "Seahawks star QB rises in Fox Sports' latest QB stock market update",
+        "quelle": "Seahawks Wire",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjNOUDF0cEtYOVdMTzdFbjhLX3FkWlZ4TGxjNjlmQWpVUEp0S05fd3NsbE1aQjEyaHBHVGdnQmdtWWVzUjhkUWtqT2I0TW56bVpHd1FSdkR6NnI3bGNTekJKRllZSy1Nc29XWVl3RDEyakdDLTVRSks0aURTa21sdmlGR3RrV0Y4M2hWT0N0ai1CbkN3UV9GVDRSSk1aV0lGYkVybEc2TUhFckNmRXU2TjI3MHlJZzdyZzdxWVJHWjBzMlAwMEMzNzRwTTNMRE9sazRoY1hxT2JxOVV3ZVd5VHBZVl96Zw?oc=5"
       },
       {
-        "titel": "Wall Street has only three full trading days next week. Why thin holiday trading can turn small surprises",
-        "quelle": "The Economic Times",
+        "titel": "S&P 500 Technical Analysis: The Weekly Chart Agrees With Our Bearish Call - TalkMarkets",
+        "quelle": "Howl.link",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnbHJqT1ZFRXlOOFFiZkI4cUdJa0h1em1jdDhSRm4xWWhSb1ljbWV0eWMydVZjeGlkZjZN?oc=5"
+      },
+      {
+        "titel": "Why I Avoid the Best Days In The Stock Market",
+        "quelle": "Howl.link",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNci05TVNyNFdsWkJ2MUI5WlBQME1rb3d5aFAzbmhQVFA0NmlNUUozY2JOWEFhbk1qeVB0Y3ZDQ2p1TDVlelJKN0wzQWk1RjUyQkQwdVVRUjdpQVBheGVkWks5cGNaNXh2Ql9qLWItUzJuWVpSMFdIajBlWW9mcHdQNkREM0s4bG5YVnkyMHJSc0VpeW5DSEtsWV8tNUdvTzAwWjJIcVN6czBTQ3Q5d1NiYWpDUzh6dkRjZ0otQ0ZYdDJfLTVhX09fLVYxZmcxajFyT1lXcDJaTnQyY3VlbGItM1VFdXVjdEVOVXZybWthV3N1TzhrZFR0alZvR3dYT2hXYlhJQ0QtQTR1RWZfZTh0MWJSOVZhbTVnRXRHaHQwcWLSAaYCQVVfeXFMT2ViOEdQTmIxekY2WDg5M1Y1NmFIaklQRXR1aEx2cUFMUVZkc3lZbVR1eXViaWpyeHk1SFM3cFM5YWlKSGJ1UTMxV0RCTDNrdVV5NHJiTGJNZ2lnc1pMMHVWa0ZiTGdycXNrWlB5T2pBTEo1NkFYemVCRkk0U1N5OUx6SkpBUURVQ05DX2JlNFUxa1ZjTm55c1pKNThMekFiM2ZXSjYwWThCWlNVeEJaZ1pHMTB3d1NNWDFsV2g5cUFZSzJPcVdfNXNSWExjZ2pvWGV2Z0NMVFhqT2lHU1hHZk1NMXgtejVTRXNmRzlheHNrX1JoMTNmdVFPUVMyUHhiMVoyMXBuUWFNcEdHR2JtM2N4VGxiMEtGZzBSSFZtY3VUUXp4Q193?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqbE1OYlRCMnBjM2xiWW5Hakp0a285YmREWkNmbzZTd2tWUnU2SUpWYVVkeW1NZmwwTHpR?oc=5"
+      },
+      {
+        "titel": "If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy.",
+        "quelle": "The Motley Fool",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEdkLXltTE1UY3RxSWRBY0NKTUN2MUo2NXhjR0wzSGR4djhaVVFHLWpodTJjczREQWk3blJyVVdhdU5qXzdfSndLM1VaOGV6eVlrMTNmeWdabC1qX3B1aUg4dXFFUXdpZFNRUVVxTXExUVJJaHNOaHVYZ0RrbGdtemQ4aWphUl9MOWlRbTFRNC05RTNlNjRQaDZycGdzZ3NTSDVNUklkTTJsNkR1N29yNGdIOEh2dw?oc=5"
       }
     ]
   },

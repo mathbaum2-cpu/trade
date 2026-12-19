@@ -2,38 +2,40 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-19T18:57:51+00:00",
-  "price": 55.9,
+  "timestamp": "2026-12-19T22:04:13+00:00",
+  "price": 56.44,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,90 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,99 % und über 7 Tage gestiegen um 4,31 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,43 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 24 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +6,99 %)",
+  "summary": "Solana steht bei 56,44 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 8,02 % und über 7 Tage gestiegen um 5,32 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 24 Std um 8,02 % gestiegen (Grenze: 8,0 %).",
+  "trend": "📈 aufwärts (24 Std: +8,02 %)",
   "changes_pct": {
-    "15 Min": -1.3413342746205401,
-    "1 Std": -1.3413342746205401,
-    "24 Std": 6.985645933014352,
-    "7 Tage": 4.310505691360319
+    "15 Min": 0.9660107334525924,
+    "1 Std": 0.9660107334525924,
+    "24 Std": 8.019138755980856,
+    "7 Tage": 5.318156372457537
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2783268344,
-    "market_cap": 33300380017,
+    "volume_24h": 2480053228,
+    "market_cap": 33661357163,
     "market_cap_rank": 7,
     "high_24h": 56.81,
-    "low_24h": 53.5,
-    "change_1h_pct": -1.0748,
-    "change_24h_pct": 3.33784,
-    "change_7d_pct": 2.7996,
-    "change_30d_pct": -18.7079,
+    "low_24h": 53.96,
+    "change_1h_pct": 0.7906,
+    "change_24h_pct": 3.49786,
+    "change_7d_pct": 4.9224,
+    "change_30d_pct": -17.3559,
     "ath": 285.6,
-    "ath_change_pct": -80.42889
+    "ath_change_pct": -80.23803
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 24 Std um 8,02 % gestiegen (Grenze: 8,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 24,
-    "positiv": 6,
+    "anzahl": 25,
+    "positiv": 5,
     "negativ": 1,
-    "neutral": 17,
+    "neutral": 19,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 1
@@ -43,34 +45,34 @@
     },
     "schlagzeilen": [
       {
+        "titel": "Solana tokenized-stock trading grows 28-fold as its share of DEX turnover falls to 22%",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3ZOd2FpU0F5ekdDSHhoQVp1LTAyeGlUbnBTemRNNm5fOGdMRmVnazBMMkFHcWYxSHBqaFgtdjZqalFHTEVod3BxanZZWkdiSTczQzAzYkhnYUxlbjJqeVotQTY4WG91R1VkbXJON0hJR0RkbDlpT1o3N3JtdEJiYUFFVW9KeklFaHNrWXF4VHljNXdsM1g2cmVidUxNU1dzQ2M1QnVURHdFQQ?oc=5"
+      },
+      {
+        "titel": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+        "quelle": "CryptoSlate",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkRXNm1aMXI2VlM1M2s1MWZkb0dYMEpONC13UnZRM0Jjc3gtVFAzbFFBOVBySlFIc2VKVy13REc5RWNhRkRaSUFGdUczN2hKYTZzUW0xTTU0RS1xcEpYbW1lZFJGejlJaUhWcUV1VUc5YnVJLWpNQXg5eGRoRlN0UVdIX2FTTkF4N0JZVGlvaVplZFVOcHJYeGdodmd4QVNjdVM5YQ?oc=5"
+      },
+      {
+        "titel": "If Stocks Move Onto Blockchains, Do Ethereum, Solana and XRP Benefit?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRk5rU05hSzJ6ai10RV9qQXU3aTl2dEhGNFRXUWNpdHhXeHRtazdTMzNzZXFObW5KYUxjUDd5azVjR3U1dkZlZW90Um9TbTNhd0xnUGxoXzdULWFtVHpQQVlwTmluSzYwdFc3UEVSbTFWQ0FXM0pkYmtWQWsxYVBON0Z5WUZtN1FSek01bWh5MzB2M3dvenFMMVZSRWRYRFNVZF9ZRnBfcE1BNVZlRDhwN3hyX0FrbDkzOTdCd29Va29JMEU?oc=5"
+      },
+      {
+        "titel": "Solana legt zu, während die Erwartungen an die US-Leitzinsen der Federal Reserve im Fokus stehen und die Liquidität am Kryptomarkt knapper wird",
+        "quelle": "Traders Union",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEY2STBYLUtzV3g1U1BDLWFjODlsNW1BM25WM0tMSU16Nkk4ZXp2Vm9tMjBKR3RxamxtRnNieWNNQXpNT1N5eWpiaGctSlZsdndzVHVjYkdZVzVhY3VpYkM2M3FJQnhDVWwyUjdRdXRJOXFWeUs3YlYzSHBmZlhuTWJGR3czaFNMMWxJSmxtQzZtR1lTVHctU2k0UFhsdw?oc=5"
+      },
+      {
         "titel": "Solana President Refutes 'Blockchain Dying', Says Tech Is Evolving",
         "quelle": "TradingView",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTdsYkZrNkNIakpfUlVYcGoyVUNUWUlhcm1XTkdmMlliZmFicHpSWFp0Z2x1QkJpeE1jVHVWZk53OXdjemQyUDQ0R2M2Q1FCOHFfcktuOWVDdkw1Q3N4Tnh4RXJ0bVZIdFM5RWFTeEc4dmFubGhZNFBOUzBLUktKeE9Day0xUzgxUVliVnE1eUR6WjZxaUxGelAwMlRfLWRTNGtMcDdTYkNqeVdKODVvYkNXYWE5OEtXSGlfREZR?oc=5"
-      },
-      {
-        "titel": "Solana Growth Story Strengthens as Technical Signals Hint at a Possible Market Bottom",
-        "quelle": "Coinpedia",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTNDUDZfZE9BaTNZenphWXEyMFpNRW5lREw3VmVNS1ltZW1MSlF4QWhhbllqOEtZeVJSa0lnTVVZR1BzZTExUXlSRHhCYzZoZ1dreGo1WlRESklrVkNLOVQwWVY2dHJyRFd6WnRhRnJPUGw3LUZKRnhmckRLQVBHYkphTkJUTWRBNzVHTTlrME43U2hfUDA3T1doTWJYek5rZjhneWdCU1VtZUMyQkNrelhXUVk3WDZTd2JpZUFUMTTSAcYBQVVfeXFMTkozSmJldFR6a2hnWldzU0Ntazhfd3dZUGhfVy13eFEwQjlzNExSZkpPVGhhV3ExR0VnaEg5Q09VMEkzdjVUZXJiQTVwaC13aHRrWGRqT1RzcnA0NGdQdHVhY3htZUlybVpRZml4VkYybXA1SkJmcFFnZ21sN09mQk0ycGVjZ09peG83ajVQU0VGa3F0d0s3Z2Q5ZHd6SjdwRXhDdnZpLXFXMjVFYWZmcE9jRXc0R2xodEJxeVpJRHRhcnl2bzRn?oc=5"
-      },
-      {
-        "titel": "Solana Eyes Explosive $100 Comeback as Co-Founder Sets Q1 2027 Target for Quantum-Resistant Network Upgrade",
-        "quelle": "ZyCrypto",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTU92V3VPNjRrNmtFenNDXzNDekxDMlNNczdEY2hYWW9lYUZEcTRWdUZ6MEVVRmIycmp2c0pNcHRUWko1Y0RrNkV2UVAyYUxiSDFrRk9wNzB2ZWROTExzUDFmbXNTd1FaTkIzX3lDNmstWDQ?oc=5"
-      },
-      {
-        "titel": "Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdHFPTzNCVVFNMlR4TW9hR0lBU09GcWhIOGlHR0hwQWR6RlpPcEpoMUJOYTJKdmpQUVF4cFljcWpsR09kZ2VEcXZkXzMzMnBNSlFwZnZnWnBLLUhLNU85NWdfdHJvYUtqVm1KaVg0enZsUjJSSGtkQzZZMTZ6UHM0WkZsb3B3bTg0UHVOaXI1Tm01bWVLWUV5cHlXZTcwUjc4SUpBZXBOQTQ3dXY2bG9lYVBKZGc?oc=5"
-      },
-      {
-        "titel": "Crypto market shows signs of recovery as Ethereum and Solana outpace Bitcoin",
-        "quelle": "Latest news from Azerbaijan",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTS1KNjNONFV2R25aenVSVTE1UTQyb29WdDZobWtUREk2bmZuUGY3dkpmODN4dlBBcUxzSmhtTTVQRndBSmVhVGszYndjTW9VMGV5LVFUeXRXT1dTOE9kakJNUE90VHJxd19tMWpzX0FLUnhOM1BfVEFTUE5EYVRFamk5blVGVFRKdmVOYUtZU1FiaFo5aGRMaG5UUktjUQ?oc=5"
       }
     ]
   },

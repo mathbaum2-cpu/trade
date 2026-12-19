@@ -2,77 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-19T18:57:51+00:00",
-  "price": 43920.0,
+  "timestamp": "2026-12-19T22:04:13+00:00",
+  "price": 44113.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.920,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,48 % und über 7 Tage gefallen um 1,12 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 59,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +4,48 %)",
+  "summary": "Bitcoin steht bei 44.113,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,94 % und über 7 Tage gefallen um 0,68 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 59,03 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +4,94 %)",
   "changes_pct": {
-    "15 Min": -0.4961598586284238,
-    "1 Std": -0.4961598586284238,
-    "24 Std": 4.481872680559521,
-    "7 Tage": -1.118940946034176
+    "15 Min": 0.43943533697632053,
+    "1 Std": 0.43943533697632053,
+    "24 Std": 4.941002949852508,
+    "7 Tage": -0.6844226309746269
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21008143739,
-    "market_cap": 883928462393,
+    "volume_24h": 19544657338,
+    "market_cap": 888467527094,
     "market_cap_rank": 1,
     "high_24h": 44427,
-    "low_24h": 42597,
-    "change_1h_pct": -0.7224,
-    "change_24h_pct": 2.62088,
-    "change_7d_pct": -2.423,
-    "change_30d_pct": -25.4239,
+    "low_24h": 42732,
+    "change_1h_pct": 0.463,
+    "change_24h_pct": 2.32837,
+    "change_7d_pct": -1.2812,
+    "change_30d_pct": -23.9668,
     "ath": 107662,
-    "ath_change_pct": -59.20591
+    "ath_change_pct": -59.02635
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 199,
-    "positiv": 27,
-    "negativ": 38,
-    "neutral": 134,
+    "anzahl": 182,
+    "positiv": 26,
+    "negativ": 37,
+    "neutral": 119,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 8,
-      "Regulierung": 17
+      "Regulierung": 17,
+      "schwerer Schaden": 9
     },
     "personen": {
       "Michael Saylor (Strategy)": 5,
-      "Donald Trump": 3
+      "Donald Trump": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Why Is Crypto Going Up Today? Bitcoin Nears $47K",
-        "quelle": "Bitcoin Foundation",
+        "titel": "Tesla Sold Most of Its Bitcoin in 2022. How Much Would It Be Worth Today if It Had Never Sold, and Does the Decision Look Better Now?",
+        "quelle": "The Globe and Mail",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlpsN1ZQanNFcUplUENWY2R0U3FSYVl5cjY3cTFYdWtMZUJKWVZsUXZoemhodzJTNkxIUlZZYUdqNURpbmV5OFpvZHNBVUt3YWtNVWFxdnlYcXIyUkZVbE92V1psOXljd01MWjRiakU5bVZOc2MyNE4yeXBIZjFDQVhMTjlMTG9xM1hFM3ZWcy0xUFJEVFFEcTdDTUMycnEyZVhkSEY0RkVBN1dEb0dKMnZLWDRRVGRZZXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTEFCUXZ6Y2V0aUhWV0tOc2lDU3VRSVhsOTlEekppSXBySEwyWTQzVGo3aGI4MDlUN1JSNkNlaUZ3RkxMLTNUdnE5YlVHQjVDeGl5aDEtQURTTmNqZDUtNXJCcFJoa0hGaUFqN2Q3V3d4bm8zdWRWd2ZvMmYtNElLVzRTN3dlY0RfTzk3Y2VCYk9yS1JWczJRQlNOLThSVWExQTgxRjhXS0xYd1hBdEp5dkxKeUtPR0JwU0U4TU9scDE3U0lxaG5LMDhhS0p3ZmJNRHNpcFdxMF9MTGRvRXBJbkVfUDVjcUdCQllKZTVVblV5ZFluYjB4QWRNanVDS1VlTEZPdmhmMFltYmhaRTIyNHFJOGtFYi1rUUNpZlNtREF3MGFMenB4Z3htekEwc2FHbkplOWVjVXp3WGM?oc=5"
       },
       {
-        "titel": "Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market?",
+        "titel": "Bitcoin Bear Market: Why BTC May Not Have Reached Its Bottom Yet",
         "quelle": "Coinpaper",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5jbnlINlAzY1BFaXBRS0dlN1c4cW1JQm1MSE1PWDYxOXhIU3hBcWVEQ0pOdlZ4TF9fcmFUQ191cDVBVERrTktsd1UyQkR5UjlaeUVCUG1tVTZRMGlfcU1uOERtQXpwY1AyMXY4RVN6RDRCMTBwVmVBR3VEanMtNnliM0E2MVlqVnJmQg?oc=5"
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmdVLW9zUHNvdnFjem4tT3lJSURUYmlOU3NoZ0toV2dJNGRTNDJlNVQ4dnRqUUZETDZYdW5IXzdadllZQ3ZJaUNNMGMwN2ZWZThDSzRBZWFaSHNNLU01bWNGd2pYeHIxV3BLTFc1MUljOTRGWTNMVzNBOVV4UXRNdmpmSXhmZVQ5WWlzckJJd2QyWk5rMkE?oc=5"
       },
       {
-        "titel": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
-        "quelle": "CryptoSlate",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjlUaE9GdDdMQnRrRm9jQS1VeU9sMmlmYTdNQkhYT3BGMVpRTlhUZUtHVU9ETXF4MkhqS3JLLWdxaTVHTHB6V1V3SHFCSWgwWGUxa0J4d3hiS1ZlSERORTZ6bkdkS0xwVHhyTjVqWDhvQ216eXgzSllDRzl6MG9Xb1JTYlVsSVd4SmZqLWQ4N1pPWXRaVlU5aUcyX1l0VmZnZUJDRQ?oc=5"
+        "titel": "Bitcoin Waystone Drops Tripwire, Adds P2MR",
+        "quelle": "Briefs Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMTVQSmxDLV94VUFnNEM0TGI3X1NPaHN5czQ2M3dmTmxzTEI1bUFTWUFURm5QNlp6T2QwVlBvTmhMUW0yenU3WDdFVEEtWXFUbnNmbV9TdHUtc1I1MmZJLVRxRlBOWUNheWsxVzE4bk9CRjdYV1A4bG1RZklLWUJQYWJBUUIzV2F2Q0kycGVVTW00dw?oc=5"
       },
       {
-        "titel": "Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough",
-        "quelle": "Benzinga",
+        "titel": "‘Buy the dip’ going sideways? How traders can survive Bitcoin’s price swings in December!",
+        "quelle": "AMBCrypto",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTVnZUYwVGFxS0pMc25ycFdsMVFIUVFpWnItQzc4alM3YkJyMzktdWZrZGRxa2ZhUnF2b3NzVlFUcDJrUW5CcmNRU3ZPUTFZMi13RlpLNFNfME5kdDQ2bER6QzUyLWd0Zl9zS0FSTjd1U1U4eF9CRVRXeFh6S25LWGthYVVYdFF5Y00zVk5pcmQwMGhoR18wOWVTTVBTTEJYaEtuTjNCQlNaMHlVWUJQc0FEWXZvcXh2ZGRnNG5QMnRYUTNEcTZmRndvcmRyZ1oxT0E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSFpPVVl1M1VhWGozeGswSk1mSVJFMmx3UE5wS0VmTWp6NlQtb3Y0bTRpd041cExnSkp0UHhrSVlKb2g3OXJSQ0ZaYkFlSkV6Qi1ocnprODN0RXAtY1B1bEdmOWxVZHJmMm9Za3NlZDdBRllrdnd0cWpqajRIeC0tYkx1UDNkR3hwR0VJdjFSRndHRTJwODFSNHBXUm5KRXhHN2VobFprYTB3SXlZd2RHNVpMYw?oc=5"
       },
       {
-        "titel": "Bitcoin Is Recovering, but These 5 Cryptocurrencies Have Rebounded Even Higher",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzd5VHNwTzQzMTRrQjVTNUo5Y3dyTW1VaF8ySDJCM2tCVVBTckU1eTdJaFIySTVoWVF4MzVJblNZSlloNFc3Q3dPR0d0MU9xbWN6cHpQMUxzOFI3UlY3aURjUXVHYzdXN2RwMzEtVG1qbDhTWnViNUxHYU9TUGY4VFJLQThTd0Z0aVl3MkFQVHNNOUYxci1qamJ5VmYybVZENmcwbXVmMDlkNVA1ME1KSkNWVEM3NHBuOElTRTdya1BZWENsaTJHRzNqTGludmYxR3c?oc=5"
+        "titel": "Bitcoin Buy Wall Amid ETF Outflows",
+        "quelle": "Briefs Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmJuT3EzcG5MNzFwOFFRQVpURTVZbVR5V1FUcnU1VHRrd0RYMU9fNlhlTk9RNXpZYTBlWTNBRWNWbGROQ2F5Vnp0dXg3U05rYTFNZEJWYlU1b2hLLW03Zm5JMmhjdHJ5RmRYNC1oRURiazczdFF6aDhVcy1abjhDLVNnekt0WFVwV053?oc=5"
       }
     ]
   },

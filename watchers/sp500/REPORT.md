@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **19.12.2026 19:57 Uhr** (deutsche Zeit)
+Stand: **19.12.2026 23:04 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 141 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 115 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 141 (46 positiv, 11 negativ) – eher positiv
-- **Kategorien:** schwerer Schaden (1), Regulierung (7)
-- **Wichtige Personen:** Donald Trump (7), Elon Musk (2), Jensen Huang (Nvidia) (1)
-  - ⚪ [Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market?](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5jbnlINlAzY1BFaXBRS0dlN1c4cW1JQm1MSE1PWDYxOXhIU3hBcWVEQ0pOdlZ4TF9fcmFUQ191cDVBVERrTktsd1UyQkR5UjlaeUVCUG1tVTZRMGlfcU1uOERtQXpwY1AyMXY4RVN6RDRCMTBwVmVBR3VEanMtNnliM0E2MVlqVnJmQg?oc=5) – _Coinpaper_
-  - ⚪ [Weniger Rabatte, mehr Rendite: Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdldIM3RYN2hia0VXYmxWM1hYZ2ZpZjJTc0ZUckt3ejgxalJ0dzZCVFVud1BDdjhWOFNEQnd0RjlkOV9JZkxlTENHX2N0MnA1bndDWXZaaXRYRlVaendLQnpxeWRZd051N0dCMlF3WHJubTRBSUpoVUZodEVUOUdlemhLbjdtdnV0ekxuRzVOeERPa1RJSjBpYVRaSndnLTF0eXFDMVlnT0hRWEUzWG9WV2NCWmN6eDZPcEVKYThHMzNUWGxqY25WMTJVT3JocXk1SkQ0UkFRYTFJdk94dGJNNVdHMkRlRHZRYlJwTG1VQ085QWpvVDdUaXRTMElmQQ?oc=5) – _FinanzNachrichten.de_
-  - ⚪ [The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcUxEaF9fSlRmalZSX2hLN1pmM2YzQVpZcko3VkZKeFo4UDhNV05mVnM4a0YxWklZcHJ6S2pqYUVsc0M2SHhFY1VCS2tIM1A1YUxiRGEyU0Flc0toSjJnSE9wcWFyQTZ4TXowX25tQXpuM0pZNzE2NF9vVnI4SS1ZSlc4RlVXUGlzYW84SHE0US1mOVZJWUlrd2dzLU9WSG4zSXVvQUNHTElmUzdYZWcxQU9KQk0ybk43bUtidGplRWx3Ujl4bDBxS1NJckMtT1pHTFJISFFDa2czd0lfZG96RUlsMFNlZmZTbl9nei1oeFFmUQ?oc=5) – _The Motley Fool_
+- **Meldungen 24 Std:** 115 (32 positiv, 10 negativ) – eher positiv
+- **Kategorien:** schwerer Schaden (2), Regulierung (6)
+- **Wichtige Personen:** Donald Trump (5), Elon Musk (2), Jensen Huang (Nvidia) (1)
+  - ⚪ [Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhIU1lrai1aRl9VUW5VaUZvZFFibENyejU5R3A2OFB5VVpKRnl2MVlHOTNVb2oyS2lacmhVVWZkWUotcFJrZ2NlZy1oandZYTJCUkNFV0Iyc3hxZ3RpUVdCMngzMkFHY1dEdkNpZDd1cXNOM3hyc09ZdWJsSjJZd1FGVldOeUFoNzl3QnVwUWFMXzZBZ0lWMnV6d2tMTE1mTGpuUkJtLTFOOWxaZEMtc3cwb2RoSmlyaElMYXBwZ05keG5ZTGhZcHNRZHVUdno0MDlHajRpazd4ZGJYSHdINTVpZmh4eXFHZm02NE1ibXpzLThFX2c?oc=5) – _The Motley Fool_
+  - 🟢 [Seahawks star QB rises in Fox Sports' latest QB stock market update](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjNOUDF0cEtYOVdMTzdFbjhLX3FkWlZ4TGxjNjlmQWpVUEp0S05fd3NsbE1aQjEyaHBHVGdnQmdtWWVzUjhkUWtqT2I0TW56bVpHd1FSdkR6NnI3bGNTekJKRllZSy1Nc29XWVl3RDEyakdDLTVRSks0aURTa21sdmlGR3RrV0Y4M2hWT0N0ai1CbkN3UV9GVDRSSk1aV0lGYkVybEc2TUhFckNmRXU2TjI3MHlJZzdyZzdxWVJHWjBzMlAwMEMzNzRwTTNMRE9sazRoY1hxT2JxOVV3ZVd5VHBZVl96Zw?oc=5) – _Seahawks Wire_
+  - 🔴 [S&P 500 Technical Analysis: The Weekly Chart Agrees With Our Bearish Call - TalkMarkets](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnbHJqT1ZFRXlOOFFiZkI4cUdJa0h1em1jdDhSRm4xWWhSb1ljbWV0eWMydVZjeGlkZjZN?oc=5) – _Howl.link_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
