@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **19.12.2026 00:48 Uhr** (deutsche Zeit)
+Stand: **19.12.2026 03:47 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 218 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Achtung: S&P 500 ist in 15 Min um 0,60 % gestiegen (Grenze: 0,5 %).
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -16,8 +16,8 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,60 % |
-| 1 Std | 🟢 ▲ +0,60 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🟢 ▲ +1,46 % |
 | 7 Tage | 🟢 ▲ +3,62 % |
 
@@ -32,17 +32,17 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 218 (83 positiv, 18 negativ) – eher positiv
+- **Meldungen 24 Std:** 223 (84 positiv, 19 negativ) – eher positiv
 - **Kategorien:** Regulierung (14), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (7), Elon Musk (2), Jensen Huang (Nvidia) (1)
-  - 🟢 [US stocks surge over 1% as S&P 500 closes above 7,300](https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3pwV05OU1dwaUQ0dldac3FxOEd2ejNURWhwd2dsSFlVcm5TMHVyY1E1TE50ZGFobmlOY1lPS2pTNFNGYjQ0WTRCa1M3elB4QlFoUVdmZmpNMl9Lcl91YXpOa09PenFQY2RtZGFGTmVtdFJkQ0ZoZUItNWdKZVVyci1vS0liSFVrbnNic25PN3MzZw?oc=5) – _Anadolu Ajansı_
-  - ⚪ [Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0cxQnQwTnowQ0c5QVBBTnY3SUoyUnMwQWVaakx4VnZtbU1XZ0JaVnNTdVVVRmJCSWVaZENrQ0hZRE1iRzY5NncwUFE2QUpHQWZ6RUxwZXJvcmZpT3FyMDZ2ajdfQ1kxVk1iR0lFRmFPeHdmd2hYOGhMRmFmZk1JWUNHTHFCYWJqd3BCamlJMGkwSWEzSnRLMHAteUJRNnp5RU5PZzFIbTd0YktVRnVZMERCZERkN2Vtb1d4NWVpeUFTMUZMOTFicnN3MnRTa3Q2VjEwTA?oc=5) – _The Motley Fool_
-  - ⚪ [Wall Street Regulator Scraps Equities Trade-Through Rule](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5) – _Bloomberg_
+- **Wichtige Personen:** Donald Trump (8), Elon Musk (2)
+  - 🟢 [US-Börsen: Schnäppchenjäger treiben Wall Street zum dritten Gewinntag](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNlowZWpFVU1yejcwRWRsSHJmZmF3U2tsYloxMFJGLVRpSEdlaWVOSUVCTHVpbEtuQVk1N0F3aHg4Y3l4NGJlV1Y1TWFoam1lN3NySTVhQUpzWXpMamxBdjlGM0YyZ1RIYzl2UGF1RWhGRVRaV1hweVVkbmhuc2VUdWZfSWtoam9oa2xzT0NCQUdVOTRkQWhDZDNnRzFLNUFuenJlM0kyN2xlSW1sN1ozNzRCOW1meDVWNW9tSFgzbFF6WkdseXhKd2lWcl9FSHhjRFJmV3Vnaw?oc=5) – _FAZ_
+  - ⚪ [Micron-Warnung stoppt Chip-Rallye, während Wall Street ohne Veränderung eröffnet.](https://news.google.com/rss/articles/CBMifkFVX3lxTE96Q2tCTlozUm5NNjBGcUlQZW5LTjNiV1A3UHdMZzZqUzZaNUlYRXJmX2l1X1c2a19yYkJvYllGcXlucDdLZVh6cUJLX0Z0eHJrQ0VFQl9hczVhejZHSWJwX1Q2dGw5S0JoNEJzNjJQYVg1eXZsWlQ4dTNBa01HUQ?oc=5) – _de.qz.com_
+  - ⚪ [S&P-500-Prognosen im Faktencheck Wie oft die Wall Street danebenlag](https://news.google.com/rss/articles/CBMingFBVV95cUxQMGZOMUVLUkFzbFlqRXBDZXRWVHMtRlpfbHNrSmZLREc5MlQ4RkpjS3QyVUpnMGJmcFpwS1cyY0NJenl0WUxUc05VeXdYdDZhczk3QjdTVHJZaWRwUkF1b2ZQX2s3M3A5TWlBbHNMbGRma252TEJyVDZTMm9BcV9DeUFsV0sxeExicXRibnhXOWlYR1JRWmwzVnpQc2tqdw?oc=5) – _AktienCheck.de_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ S&P 500 ist in 15 Min um 0,60 % gestiegen (Grenze: 0,5 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 0,5 %, 1 Std: 1,0 %, 24 Std: 2,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen

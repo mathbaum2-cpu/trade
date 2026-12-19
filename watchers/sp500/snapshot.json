@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-18T23:48:03+00:00",
+  "timestamp": "2026-12-19T02:47:03+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 218 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Achtung: S&P 500 ist in 15 Min um 0,60 % gestiegen (Grenze: 0,5 %).",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "📈 aufwärts (24 Std: +1,46 %)",
   "changes_pct": {
-    "15 Min": 0.6001843541473413,
-    "1 Std": 0.6001843541473413,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": 1.4552705444237495,
     "7 Tage": 3.61537599143981
   },
@@ -26,55 +26,52 @@
     "change_1mo_pct": 1.7489254972407635,
     "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 0,60 % gestiegen (Grenze: 0,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 218,
-    "positiv": 83,
-    "negativ": 18,
-    "neutral": 117,
+    "anzahl": 223,
+    "positiv": 84,
+    "negativ": 19,
+    "neutral": 120,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 14,
       "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 7,
-      "Elon Musk": 2,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 8,
+      "Elon Musk": 2
     },
     "schlagzeilen": [
       {
-        "titel": "US stocks surge over 1% as S&P 500 closes above 7,300",
-        "quelle": "Anadolu Ajansı",
+        "titel": "US-Börsen: Schnäppchenjäger treiben Wall Street zum dritten Gewinntag",
+        "quelle": "FAZ",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3pwV05OU1dwaUQ0dldac3FxOEd2ejNURWhwd2dsSFlVcm5TMHVyY1E1TE50ZGFobmlOY1lPS2pTNFNGYjQ0WTRCa1M3elB4QlFoUVdmZmpNMl9Lcl91YXpOa09PenFQY2RtZGFGTmVtdFJkQ0ZoZUItNWdKZVVyci1vS0liSFVrbnNic25PN3MzZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNlowZWpFVU1yejcwRWRsSHJmZmF3U2tsYloxMFJGLVRpSEdlaWVOSUVCTHVpbEtuQVk1N0F3aHg4Y3l4NGJlV1Y1TWFoam1lN3NySTVhQUpzWXpMamxBdjlGM0YyZ1RIYzl2UGF1RWhGRVRaV1hweVVkbmhuc2VUdWZfSWtoam9oa2xzT0NCQUdVOTRkQWhDZDNnRzFLNUFuenJlM0kyN2xlSW1sN1ozNzRCOW1meDVWNW9tSFgzbFF6WkdseXhKd2lWcl9FSHhjRFJmV3Vnaw?oc=5"
       },
       {
-        "titel": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
-        "quelle": "The Motley Fool",
+        "titel": "Micron-Warnung stoppt Chip-Rallye, während Wall Street ohne Veränderung eröffnet.",
+        "quelle": "de.qz.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0cxQnQwTnowQ0c5QVBBTnY3SUoyUnMwQWVaakx4VnZtbU1XZ0JaVnNTdVVVRmJCSWVaZENrQ0hZRE1iRzY5NncwUFE2QUpHQWZ6RUxwZXJvcmZpT3FyMDZ2ajdfQ1kxVk1iR0lFRmFPeHdmd2hYOGhMRmFmZk1JWUNHTHFCYWJqd3BCamlJMGkwSWEzSnRLMHAteUJRNnp5RU5PZzFIbTd0YktVRnVZMERCZERkN2Vtb1d4NWVpeUFTMUZMOTFicnN3MnRTa3Q2VjEwTA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96Q2tCTlozUm5NNjBGcUlQZW5LTjNiV1A3UHdMZzZqUzZaNUlYRXJmX2l1X1c2a19yYkJvYllGcXlucDdLZVh6cUJLX0Z0eHJrQ0VFQl9hczVhejZHSWJwX1Q2dGw5S0JoNEJzNjJQYVg1eXZsWlQ4dTNBa01HUQ?oc=5"
       },
       {
-        "titel": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-        "quelle": "Bloomberg",
+        "titel": "S&P-500-Prognosen im Faktencheck Wie oft die Wall Street danebenlag",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGZOMUVLUkFzbFlqRXBDZXRWVHMtRlpfbHNrSmZLREc5MlQ4RkpjS3QyVUpnMGJmcFpwS1cyY0NJenl0WUxUc05VeXdYdDZhczk3QjdTVHJZaWRwUkF1b2ZQX2s3M3A5TWlBbHNMbGRma252TEJyVDZTMm9BcV9DeUFsV0sxeExicXRibnhXOWlYR1JRWmwzVnpQc2tqdw?oc=5"
       },
       {
-        "titel": "Friday’s Charts – The S&P 500 and Nasdaq Close the Week Back Above Their 50-Week Averages",
-        "quelle": "RealMoney Pro",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQnUzbnU5X2wyWFEyUUJ6bHB0VVFtNERBTzZDaklSaDEwa3hoT0E0ZVdncUgxQnJsQkx3a00xU1E3TVVBZW1lYnhMS20wUHR2SDF4dFhQODBTVUwwNmxqcE1mZkpGOUFnMl9tbzJDRlNHakRvQlk2bjdSYkc2Nk1mYnotUDR4MDFMSmNaaW9MTnFYaklWLVNzYlctRTRySS1rREJnWTk5RndwWjJaUFp1dnhZUk12OVcxaktCNDJZOUZ3bEJHUUdpd0NTTjRvMXVK?oc=5"
-      },
-      {
-        "titel": "S&P 500 and Nasdaq Composite recorded strongest three-day gains since April 2025",
-        "quelle": "Beinsure",
+        "titel": "Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge",
+        "quelle": "CEO Economy",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWVHYTdrRkhnX1k3bk5ic3hiQ3pEMzdBTVl6enhfMGZxQWVQdzhpOU9ENzBZVDQzbTBiUnNQVXE0NUN3V0U0RUFZZXc2SmpnTHBtMjY4ZXVHVVF2Y0ZYal84cDBMZTRwd1QzaVpoaHY3Tmt2M2RxdzVVb21iUml3bHI1ZE9HeVpiZW13NVh4eEJnbXJOWmk0b1BVeU1SZFA1c1dNVjVFWTF5Zw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5"
+      },
+      {
+        "titel": "S&P 500 im Fokus: Fed-Chef Warsh trotzt Trump und Wall Street",
+        "quelle": "Investor-Verlag",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmhXT09qMmRGRS1IdUR1b1F4WXFMN084YkdqSHU1Q2tVWTFnbWdfdldnTXVqXzZEREg4djFiNDBOb2hJd1h3a1hLb1MwZG1NQ01EWXhZdGZDMm15bjBsQkFIZ2JiRHZCUVZPZTZhbFp6YmlEaVkyTmtXME9VR3pxamxVVjZJcllILXNnbkhZWXB2QXJ0dmZkZVdlOU9IamYydEtmekp4UTBVOC1LUFN5RE1vUzFnbzIzN0JzZlFydjFXTVl1Y3c?oc=5"
       }
     ]
   },

@@ -2,88 +2,89 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-18T23:48:03+00:00",
-  "price": 42898.0,
+  "timestamp": "2026-12-19T02:47:03+00:00",
+  "price": 43936.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 42.898,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,61 % und über 7 Tage gefallen um 0,34 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,15 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 255 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 15 Min um 2,05 % gestiegen (Grenze: 1,5 %).",
-  "trend": "📈 aufwärts (24 Std: +2,61 %)",
+  "summary": "Bitcoin steht bei 43.936,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,43 % und über 7 Tage gestiegen um 2,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 59,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 255 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 15 Min um 2,42 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 6,43 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +6,43 %)",
   "changes_pct": {
-    "15 Min": 2.0506232752878484,
-    "1 Std": 2.0506232752878484,
-    "24 Std": 2.609610830722128,
-    "7 Tage": -0.3368724298956857
+    "15 Min": 2.4196932257914123,
+    "1 Std": 2.4196932257914123,
+    "24 Std": 6.428952085654764,
+    "7 Tage": 2.074669516529982
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 26055050101,
-    "market_cap": 863226094689,
+    "volume_24h": 27337882088,
+    "market_cap": 884198830601,
     "market_cap_rank": 1,
-    "high_24h": 43195,
+    "high_24h": 44202,
     "low_24h": 41082,
-    "change_1h_pct": -0.6907,
-    "change_24h_pct": 3.02547,
-    "change_7d_pct": -2.1489,
-    "change_30d_pct": -26.6094,
+    "change_1h_pct": 1.7596,
+    "change_24h_pct": 6.32083,
+    "change_7d_pct": -0.3035,
+    "change_30d_pct": -25.5343,
     "ath": 107662,
-    "ath_change_pct": -60.15455
+    "ath_change_pct": -59.19061
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 2,05 % gestiegen (Grenze: 1,5 %)"
+    "Bitcoin ist in 15 Min um 2,42 % gestiegen (Grenze: 1,5 %)",
+    "Bitcoin ist in 24 Std um 6,43 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
     "anzahl": 255,
-    "positiv": 24,
-    "negativ": 56,
+    "positiv": 25,
+    "negativ": 55,
     "neutral": 175,
     "tendenz": "eher negativ",
     "kategorien": {
       "schwerer Schaden": 11,
-      "Regulierung": 23
+      "Regulierung": 22
     },
     "personen": {
-      "Donald Trump": 12,
+      "Donald Trump": 13,
       "Michael Saylor (Strategy)": 6,
-      "Changpeng Zhao (Binance)": 3,
       "Elon Musk": 2,
+      "Changpeng Zhao (Binance)": 2,
       "Jamie Dimon (JPMorgan)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin users may need custodians to prove their wallets have quantum protection",
-        "quelle": "CryptoSlate",
+        "titel": "Best Crypto Casinos 2027 | Honest Bitcoin Casino Reviews After Testing 50+ Sites",
+        "quelle": "Houston Press",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0dGQWU1ZHNrRjJESVBFb3l6UldQWmFyY0ZtaFplRUJBTHdteFdITFA2azRzZ0lRMmdYRE5EUk1JOWRhRS1HNWhVenB5VnNPQW1EMmgzbnFDam4xZ0lqLTFJeDNhM2s3LVNiZ0c0RndvblZHOVl0OWhyUVZCcDhIZFF5d1lUWFl6dzRKYUFBNERtNnBNSHE0WmlKSlFKcHA3bHdVaFJ6clA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1c4TEQ1MDRoa2U0QjFoNzdQRi1Ndm9xbVp6Y0YzeFp4akRKTVcwZkN2WXBDWkFDNGNxLTA4SDlVbm1rNHdsd21hS3QxQW01MHlVMmtyV3ROQlZuOTI2T2t4Q1JKNDR4cVZuME54aW41bHJTejdDd1ROdGNZbjM3WmtwRHRJODdyNkJqenZJV3VlWG9YYWtHellNQnZ2b2kwelg1RndwZ3F6MGZrNUZJQ3FrNG9OZ1By?oc=5"
       },
       {
-        "titel": "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
+        "titel": "Bitcoin, Ethereum & Co.: Gewinner und Verlierer - Die Top Flop Kryptowährungen in KW 51/26",
+        "quelle": "Finanzen.net",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DdXJVZXFEVjlSX191b05QT05SUXI0TENseTFVZzhsQ1A2cGhRQXJOWEJnZ3dEVWx3cEI1MHpHWTJyUDdTTHZYVTVXVjJoSWFIaTBz?oc=5"
+      },
+      {
+        "titel": "Bitcoin, Ethereum & Co. in KW 51: Gewinner und Verlierer am Kryptomarkt",
+        "quelle": "Finanzen.net",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNem05SjkwUG9JUWI0MTRoR2NZek9NVVQtX25aeTdGMlN2dTZEbGpDWFk1UU0tcExSVTNycUhRN29VV1RqM1hQOHRBbEZmZkxKakViazkzM1dfQm9rdFBHRjZPMHRvVFczZ1NTNmF4Wk1aRXk3TXVyTTFrZHRNSGpYQjExUU9TMEd3aVlwX2hWdkc2a2ZMVDkwOWhnSk9QbFF2ZWU0ZkFNak4tQmFTRnVPY08xUV8xOFdzSTJidDdySnJXQ2FNOWVpRVNFdmNyb0VseTJ0WG1fcnluTFE?oc=5"
+      },
+      {
+        "titel": "Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain?",
         "quelle": "24/7 Wall St.",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3dkLVdGUmQ0VlBKV2hmcWloLUpxWmNMUWVNdk1xaXZJd1dzWURza0JMSFYtNm1fblE4UEo5WGxGYTE4TlF4NEwxLXFlTjc0MmNWem10ckc4ZVpKajA1U21Ga21DM0NQbjZpclBWY0JwSnFyalNCNXBjLVJaSVNGMUROX3BFbnNBVGdXWk1BUEpPdGZFVF9BUlhIYk9SeGR3cGVfV2dUSlRpR1lOb0lHNXB0dUJEaFlYcEM0S005UkF3Q2E5RG40VHBVNjc0LW94VDV2RUxzY0lxcFhVdi1TMUNKQW1JUnZQYlRr?oc=5"
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG5fTjNndmlxOThCNGtHRXhsYzZkNmxHRXNqbVUxMk40N2xxT0FlV0Y1emUwRjNXT2thamtaODNNNnY3VU9LWHk3ampGcnNmSkdsNjJ2S3JmSFRCMHd5QUpkcEh4bV9xMGJRRWZ5bHZSNE5Yc0E5N2oxWlVGeWV2R1Ewc0FGREhvMktxdUlJaEtIX2EybVEyeTQ3NzA5UVJqWUIzQWhYUl9MdDN5T0ZMR0pyd09BOGNz?oc=5"
       },
       {
-        "titel": "What Bitcoin's Recent Price Swings Show About How the Market Is Built",
-        "quelle": "San Angelo Standard Times",
+        "titel": "Bitcoin’s Bad Year Could Get Worse In 2027",
+        "quelle": "BusinessToday Malaysia",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzk5Z0xKS0FrT1k2Mjl3UGVUc3dCVGRPU0ZCa3QzYWFKdm5ScGFhOURqNTFDM3dlRjNZLUcydEplQUpGVG5FVWtxSVpVZGhybnFma1hFWWZVdXJGVXRkWHJQT2xXSjIycHh2dl9fa2thRGFfVnBrTklMQ0stR1RfV3JQbmdESU90bjR4Wllac3dhT3lqMnhOX1RkaGJIYTdLVW12YjZNeVNmT0h4Ti1aWjZudDF0aUc4YXBxSEZXbUp3WFE1LUhENEFuNXBqeUNhU21JUGJzUEVWMExEa0U2WGM3N2dzT3JFeUE?oc=5"
-      },
-      {
-        "titel": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
-        "quelle": "The Motley Fool",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWExGYUNMVXItVVY2SXJLWDJrQ3cwMmVBZGJVSEh0RGVpbDdvR3JZdHJxR2Y5ME90THJNemRMODJVSzZyWnRrbnQ2d0k2S01iakYyUnRqUDJsR29HRUk0R05qYVR4X0ZMRmlxUmhhVG5RTkxUalF0aVZoU0N1YVNIcXlCS1NCLWVWR080YUFRNXVsMnFoams0RHFfdnB2cnJsaWVTanRxWkNheDFJSVZ4NUQ3TUtxdEROQUxialFtdDNOdEwyaFp4clo5a1ZHdnhYLURocWJRRVBuSnc5TlUzSmU3OHlWcHlVenB0QmZXWQ?oc=5"
-      },
-      {
-        "titel": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
-        "quelle": "CryptoSlate",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3dKWFJoSnFGSWp6SVJFVUd4LTZ2V3BfYnBRcDd4aloyWHN6dWJTcXZBY1M5VTE3N3Z2VGpWcTFSVEo3VkhVWDdPZWZTREswbWhTZlNBN194MWVwcnFkVnBlOTdQcXVxT3psRVYtSjVuRnVHVEZYYmFTQll4clA0N2xROFUtQi1VSEhvZVVQU3dTODRheWg3SldFb00xTHg1cDZLczk2RUxQUDhrU19VaktnYmw5QnE4SlN1NnRWWGJUa1B1?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNakMtZ2JhdE40RDhJWlBONFVsbVlRa1pEZVVoMDk3QlJjQWo4a1VWNGw2MHV3Skh2d1MyaGlYM3NzbDFCV1pJMW9NWVA1N3dXamNFazhKQnpnU1lhVGFCN01LN1dQQTJXU0N3bWZSdHhIOENLU3F2ODV0cHFLSlE4X2xBejJIc1E4SU5oYVJRdw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 10,
+    "wert": 12,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 5
+    "vor_einer_woche": 7
   }
 }
