@@ -2,15 +2,15 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-19T14:48:32+00:00",
+  "timestamp": "2026-12-19T18:57:51+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 126 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +1,46 %)",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 141 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +0,60 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": 1.4552705444237495,
+    "24 Std": 0.6001843541473413,
     "7 Tage": 3.32796974881725
   },
   "market_open": false,
@@ -29,49 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 126,
-    "positiv": 51,
-    "negativ": 12,
-    "neutral": 63,
+    "anzahl": 141,
+    "positiv": 46,
+    "negativ": 11,
+    "neutral": 84,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 5
+      "schwerer Schaden": 1,
+      "Regulierung": 7
     },
     "personen": {
-      "Donald Trump": 4,
+      "Donald Trump": 7,
       "Elon Musk": 2,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Triple Witching: Rekord-Optionsverfall von 7,6 Billionen Dollar an der Wall Street",
-        "quelle": "aktien.news",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczd3TTFZeTc5cGxDUVRxT2M3bm1OQl93MzdOYjQ1ZWFvMXA2Z1dSaE15UTNtZlVkaTZDQWlacmJlSU5CSVVEM1RzbWR3dlczNWQ3NEpDZHN5RGs1RTV0ZVozdWtJYVpOcHRwN2xoOG1GM190djhDYkprbUYzeFVRT0FONVdaLTdHNTdDck5WeWdmbnZkWm5odnI1ZGVTWkdxTlppZXJGcw?oc=5"
-      },
-      {
-        "titel": "8 S&P 500 Stocks Hit 52-Week Highs On Friday",
-        "quelle": "Trefis",
+        "titel": "Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market?",
+        "quelle": "Coinpaper",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUi13TDYtQlYzVW5KSUFSdzAzREp4eEt5SHZRV21xRUp3U2gzbmdlVHdPTXV3UEF1OGRQblE4dTU0QURHRjBUUERGV1d3SkFDc01RbFhpOWVYcHdTUlJENXRoZUsxR19QN1VtWkJmLXItS1ZXeUtMTUpKM3psVG90QUpRYVR4X0xzZXVZTW01U0pDOWxfT0ExTDc3cklHaDlrNDRzUEhR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5jbnlINlAzY1BFaXBRS0dlN1c4cW1JQm1MSE1PWDYxOXhIU3hBcWVEQ0pOdlZ4TF9fcmFUQ191cDVBVERrTktsd1UyQkR5UjlaeUVCUG1tVTZRMGlfcU1uOERtQXpwY1AyMXY4RVN6RDRCMTBwVmVBR3VEanMtNnliM0E2MVlqVnJmQg?oc=5"
       },
       {
-        "titel": "S&P 500 Movers | Winners: APP, RDDT, NCLH | Losers: NKE, MU, TWLO",
-        "quelle": "Trefis",
+        "titel": "Weniger Rabatte, mehr Rendite: Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
+        "quelle": "FinanzNachrichten.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQanR5V3VCaDZSVTV1dlhOOFRTLTNiREVIa2VqaXFYNmZSemZxUmxwVXo3REtDZFRKTi1fWjE3SVZNOWVGWnJTWldGakt5ZzNYelpUQVhIbU5RZVlRV1hpSGRPNGppMkRBY0ZuM3ZvQlVkZmlNYXQ0WVh6dE96VlFBcEt3dnZtNjlXNWZpTUhqNVlJMGxyaE5wMGMtSEotVHkwa09sZnVuLTJMejk3dnVZWWd6c0E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdldIM3RYN2hia0VXYmxWM1hYZ2ZpZjJTc0ZUckt3ejgxalJ0dzZCVFVud1BDdjhWOFNEQnd0RjlkOV9JZkxlTENHX2N0MnA1bndDWXZaaXRYRlVaendLQnpxeWRZd051N0dCMlF3WHJubTRBSUpoVUZodEVUOUdlemhLbjdtdnV0ekxuRzVOeERPa1RJSjBpYVRaSndnLTF0eXFDMVlnT0hRWEUzWG9WV2NCWmN6eDZPcEVKYThHMzNUWGxqY25WMTJVT3JocXk1SkQ0UkFRYTFJdk94dGJNNVdHMkRlRHZRYlJwTG1VQ085QWpvVDdUaXRTMElmQQ?oc=5"
       },
       {
-        "titel": "Wall Street wolves scent record bonuses before ‘Donmaggedon’",
-        "quelle": "The Observer",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNE9sU3VNc1NoNWthaWI3d1B6em1vUmZHbk9sLVA1cHpSRTJLZjB1dXVhS0VoTnVFUXNIc3ZYLVJYVWhWRXNuSlFISHJXMEhlWXVaOXpBYkRSRy1hZ01vMVJvVnZ2a1dMN2h2Skg5Tm1MeHVqbVlrRk13Mkx5bkdRbEdWTkVrS2JtZkRxMzIxcnVXZjJPSWc2V21mbmNxSlNENUNmRWtR?oc=5"
-      },
-      {
-        "titel": "Micron warning stalls chip rally as Wall Street opens flat",
-        "quelle": "qz.com",
+        "titel": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0JJQTBsakZoWDRQRG5Ebzd0MHV1Z2ZRRXlseHY1cDQtUVNxUWhXVkdKWWdvYTBqWmhjY1plOEtDdzdzaXI1S3pIeV9ldWRfV1dwWW1HbDQ1N1lfdGVBRFdWVFBSNVVBZTJXbGZqQUxzeTNaNFlhZlczSThNVW1UaTJYa3ZCT2prTERBMkFoYzJKZUhUV2IzcTZzcmpWUDVOMlU0X0FYRnQxWkthRmV5VnFISDNQcGxHOUlaeUVEOUp6dE9kRDdFcFVkcw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcUxEaF9fSlRmalZSX2hLN1pmM2YzQVpZcko3VkZKeFo4UDhNV05mVnM4a0YxWklZcHJ6S2pqYUVsc0M2SHhFY1VCS2tIM1A1YUxiRGEyU0Flc0toSjJnSE9wcWFyQTZ4TXowX25tQXpuM0pZNzE2NF9vVnI4SS1ZSlc4RlVXUGlzYW84SHE0US1mOVZJWUlrd2dzLU9WSG4zSXVvQUNHTElmUzdYZWcxQU9KQk0ybk43bUtidGplRWx3Ujl4bDBxS1NJckMtT1pHTFJISFFDa2czd0lfZG96RUlsMFNlZmZTbl9nei1oeFFmUQ?oc=5"
+      },
+      {
+        "titel": "Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street",
+        "quelle": "wallstreetONLINE",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM2ZRNzNKMkZMbGVwVGMwSFVHa0R2MEhQV2E1LVlQTHBwMkZGNmlhbWF4SkZreUlzYW5nZDQ4NkZXZHN2RVIwM0F1ZWF1MVZLRVVKWW9fLXVqMVpDMzFJX1JoUlRSa050ZGFZRkYzN29rZkd0X3dxbHJhUWxRamhRZVllRzd0ZEd4ZlIxTUJnRUxhWTUtWko2Q0xpUVdGNUZybUNJc2oxWXZuUmRFT0I2NnJPUjhJQ0czYndzd0F6NDNOZWI3ZXc?oc=5"
+      },
+      {
+        "titel": "Wall Street has only three full trading days next week. Why thin holiday trading can turn small surprises",
+        "quelle": "The Economic Times",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNci05TVNyNFdsWkJ2MUI5WlBQME1rb3d5aFAzbmhQVFA0NmlNUUozY2JOWEFhbk1qeVB0Y3ZDQ2p1TDVlelJKN0wzQWk1RjUyQkQwdVVRUjdpQVBheGVkWks5cGNaNXh2Ql9qLWItUzJuWVpSMFdIajBlWW9mcHdQNkREM0s4bG5YVnkyMHJSc0VpeW5DSEtsWV8tNUdvTzAwWjJIcVN6czBTQ3Q5d1NiYWpDUzh6dkRjZ0otQ0ZYdDJfLTVhX09fLVYxZmcxajFyT1lXcDJaTnQyY3VlbGItM1VFdXVjdEVOVXZybWthV3N1TzhrZFR0alZvR3dYT2hXYlhJQ0QtQTR1RWZfZTh0MWJSOVZhbTVnRXRHaHQwcWLSAaYCQVVfeXFMT2ViOEdQTmIxekY2WDg5M1Y1NmFIaklQRXR1aEx2cUFMUVZkc3lZbVR1eXViaWpyeHk1SFM3cFM5YWlKSGJ1UTMxV0RCTDNrdVV5NHJiTGJNZ2lnc1pMMHVWa0ZiTGdycXNrWlB5T2pBTEo1NkFYemVCRkk0U1N5OUx6SkpBUURVQ05DX2JlNFUxa1ZjTm55c1pKNThMekFiM2ZXSjYwWThCWlNVeEJaZ1pHMTB3d1NNWDFsV2g5cUFZSzJPcVdfNXNSWExjZ2pvWGV2Z0NMVFhqT2lHU1hHZk1NMXgtejVTRXNmRzlheHNrX1JoMTNmdVFPUVMyUHhiMVoyMXBuUWFNcEdHR2JtM2N4VGxiMEtGZzBSSFZtY3VUUXp4Q193?oc=5"
       }
     ]
   },

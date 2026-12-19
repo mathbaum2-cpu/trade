@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **19.12.2026 15:48 Uhr** (deutsche Zeit)
+Stand: **19.12.2026 19:57 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 126 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 141 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
-- **Trend:** 📈 aufwärts (24 Std: +1,46 %)
+- **Trend:** 📈 aufwärts (24 Std: +0,60 %)
 - **Heute:** Hoch 7.317,13 Pkt · Tief 7.181,06 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +1,46 % |
+| 24 Std | 🟢 ▲ +0,60 % |
 | 7 Tage | 🟢 ▲ +3,33 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 126 (51 positiv, 12 negativ) – eher positiv
-- **Kategorien:** Regulierung (5)
-- **Wichtige Personen:** Donald Trump (4), Elon Musk (2), Jensen Huang (Nvidia) (1)
-  - 🟢 [Triple Witching: Rekord-Optionsverfall von 7,6 Billionen Dollar an der Wall Street](https://news.google.com/rss/articles/CBMipwFBVV95cUxQczd3TTFZeTc5cGxDUVRxT2M3bm1OQl93MzdOYjQ1ZWFvMXA2Z1dSaE15UTNtZlVkaTZDQWlacmJlSU5CSVVEM1RzbWR3dlczNWQ3NEpDZHN5RGs1RTV0ZVozdWtJYVpOcHRwN2xoOG1GM190djhDYkprbUYzeFVRT0FONVdaLTdHNTdDck5WeWdmbnZkWm5odnI1ZGVTWkdxTlppZXJGcw?oc=5) – _aktien.news_
-  - ⚪ [8 S&P 500 Stocks Hit 52-Week Highs On Friday](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUi13TDYtQlYzVW5KSUFSdzAzREp4eEt5SHZRV21xRUp3U2gzbmdlVHdPTXV3UEF1OGRQblE4dTU0QURHRjBUUERGV1d3SkFDc01RbFhpOWVYcHdTUlJENXRoZUsxR19QN1VtWkJmLXItS1ZXeUtMTUpKM3psVG90QUpRYVR4X0xzZXVZTW01U0pDOWxfT0ExTDc3cklHaDlrNDRzUEhR?oc=5) – _Trefis_
-  - ⚪ [S&P 500 Movers | Winners: APP, RDDT, NCLH | Losers: NKE, MU, TWLO](https://news.google.com/rss/articles/CBMitAFBVV95cUxQanR5V3VCaDZSVTV1dlhOOFRTLTNiREVIa2VqaXFYNmZSemZxUmxwVXo3REtDZFRKTi1fWjE3SVZNOWVGWnJTWldGakt5ZzNYelpUQVhIbU5RZVlRV1hpSGRPNGppMkRBY0ZuM3ZvQlVkZmlNYXQ0WVh6dE96VlFBcEt3dnZtNjlXNWZpTUhqNVlJMGxyaE5wMGMtSEotVHkwa09sZnVuLTJMejk3dnVZWWd6c0E?oc=5) – _Trefis_
+- **Meldungen 24 Std:** 141 (46 positiv, 11 negativ) – eher positiv
+- **Kategorien:** schwerer Schaden (1), Regulierung (7)
+- **Wichtige Personen:** Donald Trump (7), Elon Musk (2), Jensen Huang (Nvidia) (1)
+  - ⚪ [Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market?](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5jbnlINlAzY1BFaXBRS0dlN1c4cW1JQm1MSE1PWDYxOXhIU3hBcWVEQ0pOdlZ4TF9fcmFUQ191cDVBVERrTktsd1UyQkR5UjlaeUVCUG1tVTZRMGlfcU1uOERtQXpwY1AyMXY4RVN6RDRCMTBwVmVBR3VEanMtNnliM0E2MVlqVnJmQg?oc=5) – _Coinpaper_
+  - ⚪ [Weniger Rabatte, mehr Rendite: Luxuskrise? Dieser Münchner Onlinehändler überrascht die Wall Street](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdldIM3RYN2hia0VXYmxWM1hYZ2ZpZjJTc0ZUckt3ejgxalJ0dzZCVFVud1BDdjhWOFNEQnd0RjlkOV9JZkxlTENHX2N0MnA1bndDWXZaaXRYRlVaendLQnpxeWRZd051N0dCMlF3WHJubTRBSUpoVUZodEVUOUdlemhLbjdtdnV0ekxuRzVOeERPa1RJSjBpYVRaSndnLTF0eXFDMVlnT0hRWEUzWG9WV2NCWmN6eDZPcEVKYThHMzNUWGxqY25WMTJVT3JocXk1SkQ0UkFRYTFJdk94dGJNNVdHMkRlRHZRYlJwTG1VQ085QWpvVDdUaXRTMElmQQ?oc=5) – _FinanzNachrichten.de_
+  - ⚪ [The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcUxEaF9fSlRmalZSX2hLN1pmM2YzQVpZcko3VkZKeFo4UDhNV05mVnM4a0YxWklZcHJ6S2pqYUVsc0M2SHhFY1VCS2tIM1A1YUxiRGEyU0Flc0toSjJnSE9wcWFyQTZ4TXowX25tQXpuM0pZNzE2NF9vVnI4SS1ZSlc4RlVXUGlzYW84SHE0US1mOVZJWUlrd2dzLU9WSG4zSXVvQUNHTElmUzdYZWcxQU9KQk0ybk43bUtidGplRWx3Ujl4bDBxS1NJckMtT1pHTFJISFFDa2czd0lfZG96RUlsMFNlZmZTbl9nei1oeFFmUQ?oc=5) – _The Motley Fool_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

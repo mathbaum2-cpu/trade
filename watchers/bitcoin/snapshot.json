@@ -2,68 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-19T14:48:32+00:00",
-  "price": 44139.0,
+  "timestamp": "2026-12-19T18:57:51+00:00",
+  "price": 43920.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.139,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,92 % und über 7 Tage gestiegen um 0,51 %. In den Medien gab es in den letzten 24 Stunden 131 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +6,92 %)",
+  "summary": "Bitcoin steht bei 43.920,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,48 % und über 7 Tage gefallen um 1,12 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 59,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +4,48 %)",
   "changes_pct": {
-    "15 Min": 0.4620356882738529,
-    "1 Std": 0.4620356882738529,
-    "24 Std": 6.92069182694637,
-    "7 Tage": 0.5054990094951841
+    "15 Min": -0.4961598586284238,
+    "1 Std": -0.4961598586284238,
+    "24 Std": 4.481872680559521,
+    "7 Tage": -1.118940946034176
   },
   "market_open": null,
-  "factors": {},
-  "alerts": [
-    "Bitcoin ist in 24 Std um 6,92 % gestiegen (Grenze: 5,0 %)"
-  ],
+  "factors": {
+    "volume_24h": 21008143739,
+    "market_cap": 883928462393,
+    "market_cap_rank": 1,
+    "high_24h": 44427,
+    "low_24h": 42597,
+    "change_1h_pct": -0.7224,
+    "change_24h_pct": 2.62088,
+    "change_7d_pct": -2.423,
+    "change_30d_pct": -25.4239,
+    "ath": 107662,
+    "ath_change_pct": -59.20591
+  },
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 131,
-    "positiv": 14,
-    "negativ": 28,
-    "neutral": 89,
-    "tendenz": "eher negativ",
+    "anzahl": 199,
+    "positiv": 27,
+    "negativ": 38,
+    "neutral": 134,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 11,
-      "schwerer Schaden": 6
+      "schwerer Schaden": 8,
+      "Regulierung": 17
     },
     "personen": {
       "Michael Saylor (Strategy)": 5,
-      "Donald Trump": 4,
-      "Elon Musk": 1
+      "Donald Trump": 3
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback",
-        "quelle": "Crypto News",
+        "titel": "Why Is Crypto Going Up Today? Bitcoin Nears $47K",
+        "quelle": "Bitcoin Foundation",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZVljd01SZlY4LXFDM1BFdmF5TVlyQzJCeHdCZGxkallrZS1KUFg5N2pRVEMyZnZCSFhPYVREMTItOUNTRERhTDlGWGRmd3ZoYzZmNzNUb0E3R3RJNVZCZlk2TnRESnZKWDMw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlpsN1ZQanNFcUplUENWY2R0U3FSYVl5cjY3cTFYdWtMZUJKWVZsUXZoemhodzJTNkxIUlZZYUdqNURpbmV5OFpvZHNBVUt3YWtNVWFxdnlYcXIyUkZVbE92V1psOXljd01MWjRiakU5bVZOc2MyNE4yeXBIZjFDQVhMTjlMTG9xM1hFM3ZWcy0xUFJEVFFEcTdDTUMycnEyZVhkSEY0RkVBN1dEb0dKMnZLWDRRVGRZZXc?oc=5"
       },
       {
-        "titel": "Bitcoin Price Retakes $47K as Record 14-Day Fear Streak Finally Ends",
-        "quelle": "Bitcoin News",
+        "titel": "Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market?",
+        "quelle": "Coinpaper",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTHd4NmVLUm4wcGp2R1NBNzVCVGVsQkFYSWNiU1lFaXV6alhpb2FRVGVFNm9fajRldjdRSy12MGlhUVgzaXZ5WlFsNVJTRzZPSmZNU0RZRmpFVDBhZ0xhbHBCY256c2NyYUNGRjJKM3UxSmljSHJPcnhERExCNG96Tm93cy1PWUgtYVowc2JuVnF1NVBFTXdJZ3prWlZRdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeG5jbnlINlAzY1BFaXBRS0dlN1c4cW1JQm1MSE1PWDYxOXhIU3hBcWVEQ0pOdlZ4TF9fcmFUQ191cDVBVERrTktsd1UyQkR5UjlaeUVCUG1tVTZRMGlfcU1uOERtQXpwY1AyMXY4RVN6RDRCMTBwVmVBR3VEanMtNnliM0E2MVlqVnJmQg?oc=5"
       },
       {
-        "titel": "Are investors starting to shift from Bitcoin to Ethereum?",
-        "quelle": "Latest news from Azerbaijan",
+        "titel": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+        "quelle": "CryptoSlate",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnh2S2F5NHdnOU1hMldIWnRTSUt4cTZScTV4WUtkbnhNZVd6LW9PVHB6ZVlyeHBsZjcyZUFwYUh2TXkwQU1QSndRWW5ZeDE2dk5hOEVwZV9zUDR2V0pteDQ1RTRwOHQwdEN3TEM0a0ZiWTdveHJOVUNjRldIOXdVSWRpYw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjlUaE9GdDdMQnRrRm9jQS1VeU9sMmlmYTdNQkhYT3BGMVpRTlhUZUtHVU9ETXF4MkhqS3JLLWdxaTVHTHB6V1V3SHFCSWgwWGUxa0J4d3hiS1ZlSERORTZ6bkdkS0xwVHhyTjVqWDhvQ216eXgzSllDRzl6MG9Xb1JTYlVsSVd4SmZqLWQ4N1pPWXRaVlU5aUcyX1l0VmZnZUJDRQ?oc=5"
       },
       {
-        "titel": "BiT Global Moves 115,000 BTC of Wrapped Bitcoin (WBTC) Reserves to Shield Against Quantum Computing Risks",
-        "quelle": "Crowdfund Insider",
+        "titel": "Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough",
+        "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUjl6RjR4Nk12NmozNHdlTC1lTlRYRENJd1RFanNmZDZQWXg2UkVESUl4a2gyQjVhajg1aGlabi1KTTF0MVNOd3BWZk5GLXVTMS1BM3dENnJQMnpPbXBNa1B3anJQdFUxYW9NMHlJWHBoVUNoUjBPRFpPR1VGWG56d2dDT1hmWThDX2NUT2o2XzNwOXFIY0ZFNy03UVRJZnJwdkwzZGJsRDhLbThKYmxiVWJSVzhXMkEwR25KR2RJYWxHSVFBaVdURUtGbjRnbzlJRVFKaFJmWWMwWG1RUG9UZlZLUWhtdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTVnZUYwVGFxS0pMc25ycFdsMVFIUVFpWnItQzc4alM3YkJyMzktdWZrZGRxa2ZhUnF2b3NzVlFUcDJrUW5CcmNRU3ZPUTFZMi13RlpLNFNfME5kdDQ2bER6QzUyLWd0Zl9zS0FSTjd1U1U4eF9CRVRXeFh6S25LWGthYVVYdFF5Y00zVk5pcmQwMGhoR18wOWVTTVBTTEJYaEtuTjNCQlNaMHlVWUJQc0FEWXZvcXh2ZGRnNG5QMnRYUTNEcTZmRndvcmRyZ1oxT0E?oc=5"
       },
       {
-        "titel": "Bitcoin-Kurs: Wie nah ist BTC dem Bärenmarktboden?",
-        "quelle": "Bitcoin2Go",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hblpzcTg3M3J2bzJIUlphRDc4eEdWYXNhN2pnMXplbWhRM21qaFR1cEdhZExkV243RzdsS092MEp5WndaTWsyT3BKUWhHeE9ERTBPaDY2NTY1cU9yMm1hRTlCVlBKQkhCeVMxbmxnd3JWd0NyQVlv?oc=5"
+        "titel": "Bitcoin Is Recovering, but These 5 Cryptocurrencies Have Rebounded Even Higher",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzd5VHNwTzQzMTRrQjVTNUo5Y3dyTW1VaF8ySDJCM2tCVVBTckU1eTdJaFIySTVoWVF4MzVJblNZSlloNFc3Q3dPR0d0MU9xbWN6cHpQMUxzOFI3UlY3aURjUXVHYzdXN2RwMzEtVG1qbDhTWnViNUxHYU9TUGY4VFJLQThTd0Z0aVl3MkFQVHNNOUYxci1qamJ5VmYybVZENmcwbXVmMDlkNVA1ME1KSkNWVEM3NHBuOElTRTdya1BZWENsaTJHRzNqTGludmYxR3c?oc=5"
       }
     ]
   },
