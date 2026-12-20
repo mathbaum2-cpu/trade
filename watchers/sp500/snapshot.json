@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-20T05:52:33+00:00",
+  "timestamp": "2026-12-20T11:27:23+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 100 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, eher positiv. Besonders im Gespräch: Brian Armstrong und Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,50 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 100,
-    "positiv": 25,
-    "negativ": 13,
-    "neutral": 62,
+    "anzahl": 109,
+    "positiv": 28,
+    "negativ": 17,
+    "neutral": 64,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 8,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 4,
+      "Regulierung": 8
     },
     "personen": {
-      "Donald Trump": 4,
       "Brian Armstrong (Coinbase)": 1,
-      "Elon Musk": 1
+      "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin vs S&P 500 vs Gold: Who Won The Last 5 Years?",
-        "quelle": "Stocktwits",
+        "titel": "Berkshire Hathaway’s $5.66 Billion Pharma Bet: Where Wall Street Meets Cancer Care",
+        "quelle": "Oncodaily",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWUFIbFJKOW1WTGlnMEpEdE5nT2w0YzJBMGE3NVNRZVNjbTd1OWF5bnJmdFJzWW5EQ2liV3l4a2pBNEwtM2JQV1VlN3dDOG9CdWliUi00SDhLbTFPTTZtMUZDS05VMmVKMktPYkFlNWFaSnRPQjc1LU4tZXlwQ1Qzb0kzVFNGc0RGZkJiOWxaSS0yZTNqVl80REExdDU1ZWV4WWJBa0hUMjRNcnZqdHQ4Z1dWTzFXbjBzbTdhSGpDZzk0Y1U5czRNajl5R0xmb1I4dldVTmxKbnkwX2cycVZ4VXgtcTh0WlViV2tiWWo4eFVqeWVSZXA5N180UFc1RkdiNmRZ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQ3F4OVQyRUpaTko2TTVUU1NkODlVZnoyZEd2T3VyMS1iR3NubjhleGVIRWZ1a0FFRWt1d0lKNWIydnV5Mk05UjRoWkdlUWE4a21JdlRxZk9GSDhGM1Vhc2Y1QTNVU0Q3S2M1cjhuQUtLRXRuSEE?oc=5"
       },
       {
-        "titel": "National Theatre should try on Wall Street’s methods as well as its money",
-        "quelle": "Financial Times",
+        "titel": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week",
+        "quelle": "The Times of India",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWtnTTJ5RnFxRVdtUExOQk0ybkdLYkI3dkJfY3hLOHdEdDU3eE1BV3FCdEhCbFpYekdxRDlDLWI3ajZzUUl3QUp5bFpuTFZTV182elhBTkNVZVVmWkdOVThUdWxoWkgwQVRKM3VScTJIaW5QV0F2elFDY3g4S1NzdlJKYU8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5"
       },
       {
-        "titel": "Brian Armstrong Shares 3 Ways to Find Startup Ideas - Coinbase Global (NASDAQ:COIN)",
-        "quelle": "Benzinga",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Y1bkRlVnlZeTM3NUJETmtsSk15dVJFVjBpdWhUX1lvZHB2X21hWmo2cFh4MFRKaGoxVnQ3WEhiYjJ6SkhxRG83OGFyRTI4Ymo5VmttbGc2bDJhOWlBOWpnbnBMVG12M3F1OEFYRnE2YUtPb0tGa190RHI1YUZaRk1uME00bUJteUFGRTg1UXhZcVhBM0NMbmtsaTR4OUJTRlBrbHppYkNqRmdTMHl3cHdNRWVfdkxqU3dCU09n?oc=5"
-      },
-      {
-        "titel": "Penguin Solutions Scored A 36,000-GPU Deal, But Wall Street Is Still Disrespecting It",
-        "quelle": "Seeking Alpha",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS3djeUw5ZURMUWl3MVI2em0tMUtBRk1qMlk3WnJDNmpSei04OTE3MEdFX3dRaHpwRE5WM1E1YXNiSUxFRWF0c1RDR19FclFDcl9YbFlzdEhvRnIzTHF4bGt4Q0k3cUtObEEzbmxuVnRLSVFaSFV0alNNTUF5R2RuNHhwOVcxU0RNa1dZQzlQd0hqWFZncWdmVHVlWGI3a1RCY3AtVl9kTHFIdHVWUURweDhHS0JMMDdab2c?oc=5"
-      },
-      {
-        "titel": "Wall Street eyes US inflation data, hopes for a year-end Santa rally",
-        "quelle": "Business Standard",
+        "titel": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+        "quelle": "FXEmpire",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN0I5czMtaUNwalpUcVhNa0JINjFOWDEwU20xWWl2cnBZa1ljdlM1WVBHOERUeGpmRWlJOWRsY1daWF9XaVljU0NpWHZMek1PSWVQWmVZeGZEZE5XcU5aR0dHWjU4NUdzMHc2TTVJXzVuUHlneWtJQzdFQVNTbFUybWR1OWgyS0lRWlRMMU9pcW5fNWo2NkItWFJnUVBQN1NnMnh2SUhPOGR5bVZCRHhVcXR1SkdTUDF2NWRmN3psTENCNmpvM3lXWnRRYXbSAdIBQVVfeXFMUE1oRVNlb29pa0YtcmNIS3pNZFdJUlRBNUNFeDl2bjZVRDZSY3c5MGdXZWhFUWl0U0ItTkVCVk1RajZTX3R5MEhoSmNEM1ItYlUyNmxhVXRzaVMxVGVCZ3p5NDRsTW4tdUNXVGxyb2w3V1lGelgzYk80N2JleFM3RkprZzRIeVFoVHh0WWFxRVVOTERSWG0zVElKMU1od1d1M1V3UFV5ZHU3N2NHNExqNlF4Mk5YUENWMEtmMVgxQlBrLWtFSFh0clBHUGlpM0h5dW5R?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5"
+      },
+      {
+        "titel": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWx1b0I2NG9yVWhCU2h5TmhYYTh1bmdPcFNwZ29jdmdRa2pXdGdUTVVaSTkwY0hHdzRJQTZpNEhNd2dCN2RzdkJKMUdMTWh1TVdWZnd4N241ODV6bGprMDNYc0ZadWlFSzJwNWhHMVllOXlobEJ3SXJpdlBlSFN2TG4tNmJwaW1rSW9PMkVJeWdDOVE?oc=5"
+      },
+      {
+        "titel": "If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make",
+        "quelle": "The Globe and Mail",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMUZyN1hXYW1XY05pVlRYeGh4dTlidWtCMW1lSV9fTnVsbWp1N05IUHJQdXJpZGtXcXFlRGlPVG1LaXp0QXpEM0RMQkxpbWRISzJiaTBsZmFZT2UzbWxweU82dlcxTlRMMWdpZENMeVVyVDhrRm91bGFBc3o2d2NoLURUam9oOVowWmMwSzZwaVZtNXQ2ZFF3cU9JQ1ZEakxsNFpab05tenptUHMxUF84ZjdNbzFNd3Q5NnFYdVpsYTdVT0FIc0R4WmZDaE02RGZHbzJwOGRxS3hhV0FKZXlST3JEbHpFLThTM1Y0emkwYjNkbDZHd3dnc1FTY2hDT2VaR0JGbzhDYWNzV0ZB?oc=5"
       }
     ]
   },

@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **20.12.2026 06:52 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 12:27 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 43.475,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,05 % und über 7 Tage gefallen um 2,12 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,62 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 43.531,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,38 % und über 7 Tage gefallen um 3,18 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,57 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 196 Meldungen, eher negativ. Besonders im Gespräch: Changpeng Zhao und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 43.475,00 €
+## Aktueller Kurs: 43.531,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -1,05 %)
+- **Trend:** 📉 abwärts (24 Std: -1,38 %)
 - **Letzte 24 Std:** Hoch 44.427,00 € · Tief 43.348,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,24 % |
-| 1 Std | 🔴 ▼ -1,24 % |
-| 24 Std | 🔴 ▼ -1,05 % |
-| 7 Tage | 🔴 ▼ -2,12 % |
+| 15 Min | 🟢 ▲ +0,13 % |
+| 1 Std | 🟢 ▲ +0,13 % |
+| 24 Std | 🔴 ▼ -1,38 % |
+| 7 Tage | 🔴 ▼ -3,18 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 15,2 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-41,50 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 874,8 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -59,62 % davon entfernt
-- **30 Tage:** 🔴 ▼ -25,33 %
+- **Handelsvolumen 24 Std:** 13,6 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-47,63 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 876,0 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -59,57 % davon entfernt
+- **30 Tage:** 🔴 ▼ -24,75 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
-- **Meldungen 24 Std:** 186 (24 positiv, 39 negativ) – eher negativ
-- **Kategorien:** Regulierung (24), schwerer Schaden (10)
-- **Wichtige Personen:** Michael Saylor (Strategy) (3), Changpeng Zhao (Binance) (1)
-  - ⚪ [CleanSpark Aktie: Rund 7.442 Bitcoin zu Geld gemacht!](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVZKMGtDb2NxQmRwcXJxUnpPOFI2VHBEQ2FJdTVxQkFGUkxfd2ozTFFjSWVxcWtQWGNHbERjQzY1WGVGaDNPNGswdG9UekU4UVp1U2tHa09NMU1jLWE1NkNUWmFPRExnU3FZeEhYU2NXMUNXUm43ZDR4TnVFc1NVZjRodGxSTkJPcUNsVUdEMk1IRldXa3Z0SXVBM1lyWXdPRXhXYQ?oc=5) – _Börse Express_
-  - 🔴 [Bitcoin: VanEck zählt 67 Milliarden Dollar Verlust](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDNYREYzTjRNa0syWDRiejFXWkZOWTRlN0k0aVRwdk1LSDMwcWxyN3Ywc2ZhWW1ELV9BejlKa1ZQQWlwbHZrNEREUnNVTmdTVW9Lb2xKbGZpSjd6aURQZnl6UXhfTDhYV2ZFSm9FWmZ0RTc2RXFCOVJIWUdUMmlhMGx3ZW9qbF9pMWlocDlnSW4zUlJVMVlEcFRlWmI2WFZBaGRBcQ?oc=5) – _Börse Express_
-  - ⚪ [Changpeng Zhao's daily Bitcoin buys, recalculated](https://news.google.com/rss/articles/CBMidkFVX3lxTE1GSW9MUmdHdVhFUGREUUItb2daeFNEbGdoc19GU3FhNXo0T1FOc3F6ZGlHNkVRRUc5cFhzMDA2ZGtXWW9nSVpmN0RwT0JDOE5iZFIySVJLQll1UnItanRZQ2FnandDOExKNlJ6YWJqUU5oNnYtYlE?oc=5) – _CryptoTicker.io_
+- **Meldungen 24 Std:** 196 (23 positiv, 45 negativ) – eher negativ
+- **Kategorien:** Regulierung (26), schwerer Schaden (10)
+- **Wichtige Personen:** Changpeng Zhao (Binance) (1), Michael Saylor (Strategy) (1)
+  - 🔴 [BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYTUxeE9Od3lpeXloREZCV3gwdVo5QU1Ld19OVjJxR1hTLVUyaVMwbzdlaVhldW0xamY4Yy1KekVTd3NaTnBZMDJYODZmdHI5MnNVTy1GTzQ3RDFFQldzbktWWktWNmljNmlLUk0xSU94RlBiTC1TNWExN0RwV25LRkdfSURjVUFGeTNRdGJYVnBsSVN0cmlldUg3SG5zd0VSbkluRm1OaER4dw?oc=5) – _CryptoSlate_
+  - 🔴 [Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch](https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMlplN2wwbmsxbEh3UkpIMDRhOFJEaDNXRXRmWnZwQXlULVpFTjBZRjc4NEtTOF9yRHdtNjRna3k2aDVMU2g1eHhVUk5BbWlWTjlwekdnS3BVdGp5NFUwaWE0d1F4NjJrRlc5c01MeTNaNFl5ODJJX090RUg?oc=5) – _Crypto News_
+  - ⚪ [Bitcoin vererben: Diese Fehler können Erben teuer zu stehen kommen](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUFJiem1TaFpQamdlME9DeWV4SFlseTFBSXcyaVg2eDBLemc4OWJLQmlXNW9zSGYwUi1kZ2xwWUZwSHhVQlM2RVBuZlV0cTZYaVNSTWZBeExzWEpqNWo3OHlVTjR4R0hXS19wZEZPa2FHU1NCS0dBU1RtZnJ0U2Y4S211cUZVTFZwazl6SnB2c3ZVWHlzRTJpdXhYWlZreDQxMkhfTHVhSGxQeXFmUHNMSHFjVWtSeWVP?oc=5) – _Deutsche Wirtschaftsnachrichten_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **20.12.2026 06:52 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 12:27 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 100 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, eher positiv. Besonders im Gespräch: Brian Armstrong und Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 100 (25 positiv, 13 negativ) – eher positiv
-- **Kategorien:** Regulierung (8), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (4), Brian Armstrong (Coinbase) (1), Elon Musk (1)
-  - ⚪ [Bitcoin vs S&P 500 vs Gold: Who Won The Last 5 Years?](https://news.google.com/rss/articles/CBMigwJBVV95cUxNWUFIbFJKOW1WTGlnMEpEdE5nT2w0YzJBMGE3NVNRZVNjbTd1OWF5bnJmdFJzWW5EQ2liV3l4a2pBNEwtM2JQV1VlN3dDOG9CdWliUi00SDhLbTFPTTZtMUZDS05VMmVKMktPYkFlNWFaSnRPQjc1LU4tZXlwQ1Qzb0kzVFNGc0RGZkJiOWxaSS0yZTNqVl80REExdDU1ZWV4WWJBa0hUMjRNcnZqdHQ4Z1dWTzFXbjBzbTdhSGpDZzk0Y1U5czRNajl5R0xmb1I4dldVTmxKbnkwX2cycVZ4VXgtcTh0WlViV2tiWWo4eFVqeWVSZXA5N180UFc1RkdiNmRZ?oc=5) – _Stocktwits_
-  - ⚪ [National Theatre should try on Wall Street’s methods as well as its money](https://news.google.com/rss/articles/CBMihAFBVV95cUxORWtnTTJ5RnFxRVdtUExOQk0ybkdLYkI3dkJfY3hLOHdEdDU3eE1BV3FCdEhCbFpYekdxRDlDLWI3ajZzUUl3QUp5bFpuTFZTV182elhBTkNVZVVmWkdOVThUdWxoWkgwQVRKM3VScTJIaW5QV0F2elFDY3g4S1NzdlJKYU8?oc=5) – _Financial Times_
-  - ⚪ [Brian Armstrong Shares 3 Ways to Find Startup Ideas - Coinbase Global (NASDAQ:COIN)](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Y1bkRlVnlZeTM3NUJETmtsSk15dVJFVjBpdWhUX1lvZHB2X21hWmo2cFh4MFRKaGoxVnQ3WEhiYjJ6SkhxRG83OGFyRTI4Ymo5VmttbGc2bDJhOWlBOWpnbnBMVG12M3F1OEFYRnE2YUtPb0tGa190RHI1YUZaRk1uME00bUJteUFGRTg1UXhZcVhBM0NMbmtsaTR4OUJTRlBrbHppYkNqRmdTMHl3cHdNRWVfdkxqU3dCU09n?oc=5) – _Benzinga_
+- **Meldungen 24 Std:** 109 (28 positiv, 17 negativ) – eher positiv
+- **Kategorien:** schwerer Schaden (4), Regulierung (8)
+- **Wichtige Personen:** Brian Armstrong (Coinbase) (1), Donald Trump (1)
+  - ⚪ [Berkshire Hathaway’s $5.66 Billion Pharma Bet: Where Wall Street Meets Cancer Care](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQ3F4OVQyRUpaTko2TTVUU1NkODlVZnoyZEd2T3VyMS1iR3NubjhleGVIRWZ1a0FFRWt1d0lKNWIydnV5Mk05UjRoWkdlUWE4a21JdlRxZk9GSDhGM1Vhc2Y1QTNVU0Q3S2M1cjhuQUtLRXRuSEE?oc=5) – _Oncodaily_
+  - ⚪ [Stock market outlook: Crude oil, FII activity and US data to drive trade this week](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5) – _The Times of India_
+  - 🟢 [The Week Ahead: PCE Inflation Test Follows Stock Market Rebound](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5) – _FXEmpire_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
