@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **20.12.2026 12:27 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 17:20 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, eher positiv. Besonders im Gespräch: Brian Armstrong und Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 117 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 109 (28 positiv, 17 negativ) – eher positiv
-- **Kategorien:** schwerer Schaden (4), Regulierung (8)
-- **Wichtige Personen:** Brian Armstrong (Coinbase) (1), Donald Trump (1)
-  - ⚪ [Berkshire Hathaway’s $5.66 Billion Pharma Bet: Where Wall Street Meets Cancer Care](https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQ3F4OVQyRUpaTko2TTVUU1NkODlVZnoyZEd2T3VyMS1iR3NubjhleGVIRWZ1a0FFRWt1d0lKNWIydnV5Mk05UjRoWkdlUWE4a21JdlRxZk9GSDhGM1Vhc2Y1QTNVU0Q3S2M1cjhuQUtLRXRuSEE?oc=5) – _Oncodaily_
-  - ⚪ [Stock market outlook: Crude oil, FII activity and US data to drive trade this week](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5) – _The Times of India_
-  - 🟢 [The Week Ahead: PCE Inflation Test Follows Stock Market Rebound](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5) – _FXEmpire_
+- **Meldungen 24 Std:** 117 (26 positiv, 20 negativ) – gemischt
+- **Kategorien:** Regulierung (8), schwerer Schaden (4)
+- **Wichtige Personen:** Donald Trump (2), Brian Armstrong (Coinbase) (1)
+  - ⚪ [Watch What It Takes to Rebuild Black Wall Street](https://news.google.com/rss/articles/CBMingFBVV95cUxPdE5rQmwzV1FrUmNTcS10cW1id1NiV0R5OThMbEhLaUdSNlI1Qm5BV29rQ2M4aElrXzJpUnZRLXVfcmk1RkFwQi1iOVBPMlVuQUZNaW00cThFVy1feDRlc1hpZE1YZUNUbG4zSUJ0QWoxUWFnQ0JvdS0zMDhUeXlkOVZmQXVWaEkxcS13eFcwTlhhNFRxdDZCMFNPSEtDZw?oc=5) – _Bloomberg_
+  - ⚪ [Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5) – _24/7 Wall St._
+  - ⚪ [A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5) – _The Motley Fool_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

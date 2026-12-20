@@ -2,77 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-20T11:27:23+00:00",
-  "price": 43531.0,
+  "timestamp": "2026-12-20T16:20:11+00:00",
+  "price": 43538.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.531,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,38 % und über 7 Tage gefallen um 3,18 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,57 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 196 Meldungen, eher negativ. Besonders im Gespräch: Changpeng Zhao und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -1,38 %)",
+  "summary": "Bitcoin steht bei 43.538,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,36 % und über 7 Tage gefallen um 3,17 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,56 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 211 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Larry Fink. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -1,36 %)",
   "changes_pct": {
-    "15 Min": 0.12880966072455435,
-    "1 Std": 0.12880966072455435,
-    "24 Std": -1.3774666394798252,
-    "7 Tage": -3.1848408691590864
+    "15 Min": 0.016080494360340907,
+    "1 Std": 0.016080494360340907,
+    "24 Std": -1.3616076485647615,
+    "7 Tage": -3.1692725129550965
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 13608254168,
-    "market_cap": 876030871758,
+    "volume_24h": 15987819343,
+    "market_cap": 876159584588,
     "market_cap_rank": 1,
-    "high_24h": 44427,
-    "low_24h": 43348,
-    "change_1h_pct": -0.2266,
-    "change_24h_pct": -1.56237,
-    "change_7d_pct": -3.8314,
-    "change_30d_pct": -24.7533,
+    "high_24h": 44318,
+    "low_24h": 43172,
+    "change_1h_pct": 0.4487,
+    "change_24h_pct": -1.56123,
+    "change_7d_pct": -3.3299,
+    "change_30d_pct": -24.8455,
     "ath": 107662,
-    "ath_change_pct": -59.56702
+    "ath_change_pct": -59.56012
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 196,
-    "positiv": 23,
-    "negativ": 45,
-    "neutral": 128,
+    "anzahl": 211,
+    "positiv": 20,
+    "negativ": 51,
+    "neutral": 140,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 26,
-      "schwerer Schaden": 10
+      "schwerer Schaden": 12,
+      "Regulierung": 27
     },
     "personen": {
-      "Changpeng Zhao (Binance)": 1,
-      "Michael Saylor (Strategy)": 1
+      "Michael Saylor (Strategy)": 9,
+      "Larry Fink (BlackRock)": 1,
+      "Elon Musk": 1,
+      "Changpeng Zhao (Binance)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
-        "quelle": "CryptoSlate",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYTUxeE9Od3lpeXloREZCV3gwdVo5QU1Ld19OVjJxR1hTLVUyaVMwbzdlaVhldW0xamY4Yy1KekVTd3NaTnBZMDJYODZmdHI5MnNVTy1GTzQ3RDFFQldzbktWWktWNmljNmlLUk0xSU94RlBiTC1TNWExN0RwV25LRkdfSURjVUFGeTNRdGJYVnBsSVN0cmlldUg3SG5zd0VSbkluRm1OaER4dw?oc=5"
-      },
-      {
-        "titel": "Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch",
-        "quelle": "Crypto News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEMlplN2wwbmsxbEh3UkpIMDRhOFJEaDNXRXRmWnZwQXlULVpFTjBZRjc4NEtTOF9yRHdtNjRna3k2aDVMU2g1eHhVUk5BbWlWTjlwekdnS3BVdGp5NFUwaWE0d1F4NjJrRlc5c01MeTNaNFl5ODJJX090RUg?oc=5"
-      },
-      {
-        "titel": "Bitcoin vererben: Diese Fehler können Erben teuer zu stehen kommen",
-        "quelle": "Deutsche Wirtschaftsnachrichten",
+        "titel": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUFJiem1TaFpQamdlME9DeWV4SFlseTFBSXcyaVg2eDBLemc4OWJLQmlXNW9zSGYwUi1kZ2xwWUZwSHhVQlM2RVBuZlV0cTZYaVNSTWZBeExzWEpqNWo3OHlVTjR4R0hXS19wZEZPa2FHU1NCS0dBU1RtZnJ0U2Y4S211cUZVTFZwazl6SnB2c3ZVWHlzRTJpdXhYWlZreDQxMkhfTHVhSGxQeXFmUHNMSHFjVWtSeWVP?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5"
       },
       {
-        "titel": "BTC Price Prediction: 61% Underwater Echoes 2018 Rally",
-        "quelle": "Bitcoin Foundation",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVJ6VzZ4RmVMalI1cmFGNHRmZ0dsNjVZSjZCQ0pVR3RLaFJVWkJxblBQbDZ2OHE2cUlLTUpGV3RZUUNXY1hFZzBrNzhzTm90X29Hd2VWejEySy1YOVZkZGlROHpsd1NZSlp1N3ktMFljd3FHWjhaYTJ3UDZlZE9xNmlpczBRNFZwUnNQcEFHS2VHbGFtRmJhSHI5ZzNFUWVOSWhiNEdqY25mRTlnaFk3Rm9FREhJd0FVNzZELXN3?oc=5"
+        "titel": "BTC price range on Dec 20, 2026 at 12pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmFqWF9rendFNHpGY2JmUUhKNHVzdXUwdFJOY0lNbFNOT1JXUXZwdU5MUGM4NzRIYzZxN3lIQ0dnS1ktVXZZVWJ0NnFUaUpSWHRJd3JFSjA0ODhHRFJFUHktOXNFZkJ2Q0ZqNkx2UXdyUWNqZl8zOXJrTElWRVZVN0tXUEdNclpjOTZTME5GVHFqRjR0bUFjTzBCWVFjdEVxMTY4eGh1TC1UcFZKTDJNLURuZllvM2M?oc=5"
       },
       {
-        "titel": "Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows",
-        "quelle": "Incrypted",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0FMM2Jzcm8zU0RyTjNCLVBKRzhqN0hYM05Ca2p5S3h3Qm9JbGp1d1UwWVBXVzdaeUdqamx0VEYxOE0zX01BWmE1T2RCSnNnaGIxZ19tVVgydkJWU1dZbXB2Z2FiVmU0UFhHcTA1VW5UVUktSEEzQ29KZGVNSndkY2p1ZUlTZWRPOUpYejMzTEN3QVRnSjUxOWlsMGR2M21UaXVGOGprMA?oc=5"
+        "titel": "Rio court orders ‘Bitcoin Pharaoh’ wife to hand over wallet keys",
+        "quelle": "Crypto Briefing",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CLXhEQnYzQ3RxX0FTQ1FFQm9BRC0wMm5GMDZiRURlZlRSU3dpdVF4aFAycGs5YUJubW5LZHd5RDRZb1ZxR1ZyOTFOanJtLTF1WW5KMUZVc0NTUXl4OEFhRTFiMUFJUGhwRDcyMFZiWWpUclV3c0tKUmh3?oc=5"
+      },
+      {
+        "titel": "Bitcoin Derivatives Traders Face $12 Billion in Christmas Day Options Expirations",
+        "quelle": "PrimeXBT",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNi1OcHFTdnJpelU5eTV6emhUMk9CX3BlRnptM0tHbFBiRTM5eGNETkpnSW5FZHBCZ21CRWJJNjNmRE0zME1jTWhOZ01pUVNjNzVkbVRvZV8xOGEza1JqZHlVRmRMWk1JRzhJZEo5aHltSkg5YUJMUVB4TTlhYkVFdi1kTjNvLXhwb203T2ZMTHpOSk9LLTFEdXZrTWdJZlJqYWdhWHJ4S0Nob2c?oc=5"
+      },
+      {
+        "titel": "How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate",
+        "quelle": "Coinpaper",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2JwaGlaT2g2aUhZNWpIWERoVjEtZXJoT1BNcll6dmw5RHZNRndLUVpBalNPaURqMV9BVGYwelJuX3RUaHQzMTVTZF9UTG9aa2tfdW5kMTdYenpKeHc3WW5wdm1JLV81VkN0UV9iMjFfZDYwZVlZUUZKU2ZHX196c052OUwtTy1zdnkzZTlVZkpGU3otV0xQUkFtUExydEVQcnY3ag?oc=5"
       }
     ]
   },

@@ -2,74 +2,76 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-20T11:27:23+00:00",
-  "price": 56.08,
+  "timestamp": "2026-12-20T16:20:11+00:00",
+  "price": 56.05,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,08 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,02 % und über 7 Tage gestiegen um 4,10 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 28 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,02 %)",
+  "summary": "Solana steht bei 56,05 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,08 % und über 7 Tage gestiegen um 4,05 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,08 %)",
   "changes_pct": {
-    "15 Min": 0.9904556095804018,
-    "1 Std": 0.9904556095804018,
-    "24 Std": -1.0236498411577803,
-    "7 Tage": 4.102468906627068
+    "15 Min": -0.05349500713266965,
+    "1 Std": -0.05349500713266965,
+    "24 Std": -1.076597246734909,
+    "7 Tage": 4.0467792834601815
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1465788475,
-    "market_cap": 33413798278,
+    "volume_24h": 1714074933,
+    "market_cap": 33396125938,
     "market_cap_rank": 7,
-    "high_24h": 56.81,
+    "high_24h": 57.58,
     "low_24h": 55.27,
-    "change_1h_pct": -0.0246,
-    "change_24h_pct": -0.37496,
-    "change_7d_pct": 2.8121,
-    "change_30d_pct": -17.1636,
+    "change_1h_pct": 0.0021,
+    "change_24h_pct": -0.76013,
+    "change_7d_pct": 4.0411,
+    "change_30d_pct": -15.5164,
     "ath": 285.6,
-    "ath_change_pct": -80.36531
+    "ath_change_pct": -80.37495
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 28,
-    "positiv": 2,
+    "anzahl": 25,
+    "positiv": 1,
     "negativ": 2,
-    "neutral": 24,
-    "tendenz": "gemischt",
+    "neutral": 22,
+    "tendenz": "eher negativ",
     "kategorien": {
       "Regulierung": 2,
       "schwerer Schaden": 1
     },
-    "personen": {},
+    "personen": {
+      "Elon Musk": 1
+    },
     "schlagzeilen": [
+      {
+        "titel": "Solana: Post-quantum upgrade targets asset security and finality - Feb 2027",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcjJSV1YwLWZ0cmdmVHpwRVVjMTFMdjFJaHpiLU5xbnp2ME0tX3ZienlGNDF2TVMwZTVaeEhrMU9BMk1oWUhXcy1tNTROTVFoai1LQWJVb1EzdVRtMVdsLXEzUmYtMllSZzhMdExRRVBNVGdmQl9GTm5sbi1QS1pFTGdWcHFmLU5sVHIxLXA2dkR2M25HMGEtbWhyZG55aHF1TUZxWU5Wb2RLMnM0T3NLbVd0ZGhwOGxDWHZSWmtqMEdPNmJHM0lnSENQd2JPOFRYOGc?oc=5"
+      },
+      {
+        "titel": "1 MUSK1000 to SOL - Elon Musk 1000 to Solana Live Exchange Rate",
+        "quelle": "Bleap",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwekJzX09NeDkzam4tdk54QWtTRExzTEIxcFBpc0ROc3ZaaU1tOGlYMGFCakJsVkhnZlBlUS1MOHoxQ1lfeURWaW9kaUthQXZFWkVWZmpURGVSR1FSX0pSWQ?oc=5"
+      },
+      {
+        "titel": "Key facts: Solana plans February 2027 quantum upgrade; nyk flags fee flaw, proposes extra fees",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejA5ajRFTzZPZ0lVUnk2UGs3VnBOSUxXUXRnSmpUVVVHSlpOdV9qanYxTFF4bUhXYW1uUzJtUWRZcjMwOFFWS3B5NXUxenZyRXFHS0NJenIyZzBkYmlNd2ZETUxlS0s2Smo1U05Hclp4NW5iQ1o2VFNhbTdPenVTR2dmVThPQktGSDFsOVFDM2RoanRsMXI4RGoxRjBCbDc5RkE1eE9YMFE3ZkM0YlFPQmpNNm81UDN0ejNBMUlhV3RySjhFNm0yOEdPWDhiaHBiSEdKQ0FGTGFIbVF1ZjZucGM1bHV6ejZQ?oc=5"
+      },
+      {
+        "titel": "Anza Launches Public Test of Post-Quantum Transactions on Solana",
+        "quelle": "ForkLog",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGtnWlZhQjlsT25nb3hkRFlQelpKaVpsM1V4bkZVNnhBQVZZTFZ5dXFtY2JGMEgwSkVNQndJY3RVdUlEdnNqNTVITEVkdTFXRGhMZ04ySVowMGFrWUQ5djFZWmhjSk1ZWU9DcHNjTWhFbXRPMGhLbkJfN3dRRFJlMHc3bktBYk5NM3F3LURwTS1Tdw?oc=5"
+      },
       {
         "titel": "MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026",
         "quelle": "BitKE",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9URU96cHlfV1JkNXpzWFZKTlI1elROcU4tTEdEOC1adzhiMFNsei1ITUJJV29EbGkwT3ZKbklnb1RCMklLZ0hYcU9ucnBWS0QwdXE4Qk9OcDI0YWNmMlcxNDc2SkRwdUJ2OFpENHlGYVdNbVZEWlE?oc=5"
-      },
-      {
-        "titel": "Aptos, Solana Founders Clash Over Quantum Defense After Ching Says Solana ‘Has No Path to Survival’",
-        "quelle": "bloomingbit",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93VjVEUkZYNEdUZFZGenB4V25JaWxYV09Sb3pFYjhfLVc3Rk9Wb0ZRaGRkaDRuOG9XRlFXWE5UVVN5cEFfYXRJZ2NUNEFKTnBJaDFibQ?oc=5"
-      },
-      {
-        "titel": "Solana’s LAMPORT Meme Token Market Cap Tops $2.17 Million",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3ZibFVycmNiQS16a3RYWWZLOGlld0dpd0dzQ2NzQlhIX2szb0g5dkRVVmNORWVnWHRKdVZQc0doaVZScVVRcTlCS0UtNmQwNkNsRC1HdVZIZ3BNRUlUTVVxRmZLNmY2UF9sRU80X2ZHZF9QT2sxN29CUDJwVzBpYXhISmllV2tPLVFVWjM4RlRBNGF3M2ZIZHRaZ3F3SUpxamJTYVlpd2RVYU50N2xMNUpHNmdLRDBBRTU4?oc=5"
-      },
-      {
-        "titel": "Solana-Kursausblick: Bärische Struktur hält an, Verkäufer bestimmen den kurzfristigen Trend",
-        "quelle": "Traders Union",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR285Y3lDR3pWVTdUMXB6dDJmVVlwM2RtWEZHYTdJLXB5RXlKWVhuOEFTVzlELXNuWEktREE3VDRLZlhXZVExcE44ZmVZTVJZMXQ3c2Zhc0dfbFBjbjBwcnU1UmwtSTMxLUVnR1UwLVA4SE5YY0FBNXFWbGROSEJ2QlgxWTNmbG9jYm1ScFF6QUFrTmZJb2l1VHItZERXS0hiNEE4NA?oc=5"
-      },
-      {
-        "titel": "Developer Says Solana Post-Quantum Test Version Has Fee Flaw, With 0.041 SOL Enough to Fill Block Data Space",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSHF2dm5xeVJDQ1ZDalo0RlNMaDhYMlZCRmJJQndGSEV2RDNsYllrWVZNbm9QNWpXa2dQWU13dnpzNXU2ZlZpMGx5ZzlWc3BaNlZkMWRUWjJFREZIaDczai1scTlvVlowM0VlYUpVWDBPWUZEbkp2WTAxRFdRQ0tNMjN6QVRnTjdzQnVmRDJJUUtNQWZVV1owNF9kX2ZZWWs4amp6TjdOV2U5YUFMT05yMzE1SEJoR3o2azdCWVd6ZXVrTDROSFZSNEYtemVLXzdSc2VDZk5DaUxFZHcyTWZBZXRZX0c3T044MFFnUDlQcVM2NXFMVGNvMXdRQkZ6V3M?oc=5"
       }
     ]
   },
