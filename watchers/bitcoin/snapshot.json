@@ -2,79 +2,80 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-20T16:20:11+00:00",
-  "price": 43538.0,
+  "timestamp": "2026-12-20T20:14:09+00:00",
+  "price": 43920.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.538,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,36 % und über 7 Tage gefallen um 3,17 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,56 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 211 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Larry Fink. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -1,36 %)",
+  "summary": "Bitcoin steht bei 43.920,00 €. Der Kurs ist in den letzten 24 Stunden fast gleich geblieben und über 7 Tage gefallen um 2,32 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
-    "15 Min": 0.016080494360340907,
-    "1 Std": 0.016080494360340907,
-    "24 Std": -1.3616076485647615,
-    "7 Tage": -3.1692725129550965
+    "15 Min": 0.8773944600119435,
+    "1 Std": 0.8773944600119435,
+    "24 Std": 0.0,
+    "7 Tage": -2.3196850743945023
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 15987819343,
-    "market_cap": 876159584588,
+    "volume_24h": 15399133377,
+    "market_cap": 883869686908,
     "market_cap_rank": 1,
-    "high_24h": 44318,
-    "low_24h": 43172,
-    "change_1h_pct": 0.4487,
-    "change_24h_pct": -1.56123,
-    "change_7d_pct": -3.3299,
-    "change_30d_pct": -24.8455,
+    "high_24h": 44300,
+    "low_24h": 43155,
+    "change_1h_pct": 0.0361,
+    "change_24h_pct": -0.02493,
+    "change_7d_pct": -2.3064,
+    "change_30d_pct": -19.7719,
     "ath": 107662,
-    "ath_change_pct": -59.56012
+    "ath_change_pct": -59.2055
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 211,
-    "positiv": 20,
-    "negativ": 51,
-    "neutral": 140,
+    "anzahl": 199,
+    "positiv": 12,
+    "negativ": 53,
+    "neutral": 134,
     "tendenz": "eher negativ",
     "kategorien": {
       "schwerer Schaden": 12,
-      "Regulierung": 27
+      "Regulierung": 24
     },
     "personen": {
-      "Michael Saylor (Strategy)": 9,
+      "Michael Saylor (Strategy)": 11,
+      "Donald Trump": 1,
       "Larry Fink (BlackRock)": 1,
       "Elon Musk": 1,
       "Changpeng Zhao (Binance)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5"
-      },
-      {
-        "titel": "BTC price range on Dec 20, 2026 at 12pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmFqWF9rendFNHpGY2JmUUhKNHVzdXUwdFJOY0lNbFNOT1JXUXZwdU5MUGM4NzRIYzZxN3lIQ0dnS1ktVXZZVWJ0NnFUaUpSWHRJd3JFSjA0ODhHRFJFUHktOXNFZkJ2Q0ZqNkx2UXdyUWNqZl8zOXJrTElWRVZVN0tXUEdNclpjOTZTME5GVHFqRjR0bUFjTzBCWVFjdEVxMTY4eGh1TC1UcFZKTDJNLURuZllvM2M?oc=5"
-      },
-      {
-        "titel": "Rio court orders ‘Bitcoin Pharaoh’ wife to hand over wallet keys",
-        "quelle": "Crypto Briefing",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CLXhEQnYzQ3RxX0FTQ1FFQm9BRC0wMm5GMDZiRURlZlRSU3dpdVF4aFAycGs5YUJubW5LZHd5RDRZb1ZxR1ZyOTFOanJtLTF1WW5KMUZVc0NTUXl4OEFhRTFiMUFJUGhwRDcyMFZiWWpUclV3c0tKUmh3?oc=5"
-      },
-      {
-        "titel": "Bitcoin Derivatives Traders Face $12 Billion in Christmas Day Options Expirations",
-        "quelle": "PrimeXBT",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNi1OcHFTdnJpelU5eTV6emhUMk9CX3BlRnptM0tHbFBiRTM5eGNETkpnSW5FZHBCZ21CRWJJNjNmRE0zME1jTWhOZ01pUVNjNzVkbVRvZV8xOGEza1JqZHlVRmRMWk1JRzhJZEo5aHltSkg5YUJMUVB4TTlhYkVFdi1kTjNvLXhwb203T2ZMTHpOSk9LLTFEdXZrTWdJZlJqYWdhWHJ4S0Nob2c?oc=5"
-      },
-      {
-        "titel": "How Long Would It Take to Hack Bitcoin? Michael Saylor Reveals His Estimate",
+        "titel": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income?",
         "quelle": "Coinpaper",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTJEWGllQ1FqQnR1OFBDVWkwQVNOR3g4ZE5IbU9RQXVxOEQxQUU3MzhzbG50UVc2OERJQTdxdDlQUWpYYm9JZmJ6Q2lldEtLRGNKeWI1dk5iLUNIcXlGdkNKdWV3TTNrV3p1bHU4c1A0TFM2Rk5BUzZZMHBfQUxGTGZNSGNxaS1yRkNNSjc2TzF5S0p6alk1ZVpqM0lxNFRkRzdVSmxkMjdPUmxGc0E?oc=5"
+      },
+      {
+        "titel": "Jake Paul Says He Sold All His Bitcoin at $82,000, Citing Hacking and Quantum Fears",
+        "quelle": "PrimeXBT",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2JwaGlaT2g2aUhZNWpIWERoVjEtZXJoT1BNcll6dmw5RHZNRndLUVpBalNPaURqMV9BVGYwelJuX3RUaHQzMTVTZF9UTG9aa2tfdW5kMTdYenpKeHc3WW5wdm1JLV81VkN0UV9iMjFfZDYwZVlZUUZKU2ZHX196c052OUwtTy1zdnkzZTlVZkpGU3otV0xQUkFtUExydEVQcnY3ag?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDMzd29qQzU0bWx6OHBacDRNTGlzRmExOXdpS0VZWEs3TUMyN1hGMEhkRUJxRXJDSVd0S3l2UW96SldhWkMxN2FBZEY2c3ozdFJIZnBtNkxRWGxOSGhsTllRaDg3NVB0MTNFUzNwTFJhLVJqSlc5WHZNb0NiZFkwNThwS0FXdmx2X0ZSVnFxSC1aYnYza1dDMnkxNFdGX1lSUWtiUGN3VHBsRlE?oc=5"
+      },
+      {
+        "titel": "Bitcoin: Citi winkt bei Fonds-Zuflüssen für 2027 ab",
+        "quelle": "Börse Express",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2wwWGZ3ZkhzLUNFb0pEX1pDOU9EYnBHSG1UZlNPM3NFbFJhSlpNMlZMeE56ZDRqUVF3NHNIUVdjLWw4RURlN09Tclh6UXJSdmNKM2wxcjZYVlFQR0h6QmRnclhtTC1ISW53b3hYOTRHWVNiSmd2TUVxMjkxWTR6QTRyS250YlFWaC1RMEZfcWNqLXJYeVhVTG93NGMyY1V3LUlwT2wwRQ?oc=5"
+      },
+      {
+        "titel": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027",
+        "quelle": "Bitcoin News",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDNmSHhYMDVHX0lWdFhYYW9SdE9HX2xlMFAxc1daZHFnY2s0c0hub3BBOWg3M21qNl9xb2lqcmtVMXZvX21YNkh5WnM1YVNnS1dESk5McEVuTVhTcTZEdnlxeW9IR2owcWgzc2NJZzRuUlFVVTN0SDR2NVNka3E4R0VZd1RqU21DdV9SU0h4dXdvRHF3czREOWRZZWE?oc=5"
+      },
+      {
+        "titel": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "quelle": "Cointelegraph",
+        "stimmung": "neutral",
+        "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ]
   },

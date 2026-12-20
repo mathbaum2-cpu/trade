@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **20.12.2026 17:20 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 21:14 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 117 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 115 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 117 (26 positiv, 20 negativ) – gemischt
-- **Kategorien:** Regulierung (8), schwerer Schaden (4)
-- **Wichtige Personen:** Donald Trump (2), Brian Armstrong (Coinbase) (1)
-  - ⚪ [Watch What It Takes to Rebuild Black Wall Street](https://news.google.com/rss/articles/CBMingFBVV95cUxPdE5rQmwzV1FrUmNTcS10cW1id1NiV0R5OThMbEhLaUdSNlI1Qm5BV29rQ2M4aElrXzJpUnZRLXVfcmk1RkFwQi1iOVBPMlVuQUZNaW00cThFVy1feDRlc1hpZE1YZUNUbG4zSUJ0QWoxUWFnQ0JvdS0zMDhUeXlkOVZmQXVWaEkxcS13eFcwTlhhNFRxdDZCMFNPSEtDZw?oc=5) – _Bloomberg_
-  - ⚪ [Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5) – _24/7 Wall St._
-  - ⚪ [A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5) – _The Motley Fool_
+- **Meldungen 24 Std:** 115 (24 positiv, 24 negativ) – gemischt
+- **Kategorien:** Regulierung (10), schwerer Schaden (4)
+- **Wichtige Personen:** Donald Trump (1), Brian Armstrong (Coinbase) (1)
+  - ⚪ [Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle](https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlpTem9kcFNRSW1EZkp2bF9xVHNmc0pkMkhhV0YwX2FxRDBPbWNRNG04cG9hNXVRQl9DeS1Xczh5Z2UzTmFVQndwc2pkWExJN1YyTUl0X0h3bVlmckxreHhTVFUzT1J1d3dYY1pJa0VvdmhWNWNLZmFKTGdfZUVsVUhHUzlXY0tTNFY4UGZ6OFhWbE5HZVRSMUxnMnlNcVJmaXZNdUJsajU0SXNqRm9aQWxManRoR0dkUVBzaU1oLWZPbnY4Z1E?oc=5) – _Fortune_
+  - 🔴 [Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVNmTVFRX3QxNGNzVmNseHlUNnpveFhVMDU2S09IcG5lNWM3MmJRUU9HSUZMRlEzcnluZWJDN1NCdlEtZ1M3X1dlZTkxaUZHN2pjTFh4WHpta3pCeGFjeFh0X2hRRTZ1M1hvb3BlaXllVHdiWGxsNXRxOWZYczNFV09sZGtmOHUyYkQwUk5pU2Y?oc=5) – _Yahoo Finance_
+  - 🔴 [Wall Street's Biggest 2027 Fears: Cyberattacks, Sticky Inflation and Geopolitical Risks](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWTNWX1c5eDluX2pPclA2bGRodkpkMnJuQk41N2V5WUh0WTVzbm9LSTFyUnd6RnJzUG9BVGo0VTloX3lDS0FNOUlCZ1p0emROTTVrNkJGWHo3VzhKQXN3OEZpQXpka2xWRHhxX1hfVlRQRkpWbG91aXpKUVY3UEFlU0RFamRRZDE4U045LW5EcHMzUkZSVjJRUktCSUJycGdHUGpzWkNtUE5UUnFUbHZEdkVqM0VSc044Q1RoWXJaMlpxSGdFNTE2Q1hhYWF5NDlQZEdBbmQ0dlAzM3p2TnZz?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

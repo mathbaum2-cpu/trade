@@ -2,38 +2,38 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-20T16:20:11+00:00",
-  "price": 56.05,
+  "timestamp": "2026-12-20T20:14:09+00:00",
+  "price": 56.67,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,05 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,08 % und über 7 Tage gestiegen um 4,05 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,08 %)",
+  "summary": "Solana steht bei 56,67 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,38 % und über 7 Tage gestiegen um 5,20 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,38 %)",
   "changes_pct": {
-    "15 Min": -0.05349500713266965,
-    "1 Std": -0.05349500713266965,
-    "24 Std": -1.076597246734909,
-    "7 Tage": 4.0467792834601815
+    "15 Min": 1.1061552185548698,
+    "1 Std": 1.1061552185548698,
+    "24 Std": 1.3774597495527785,
+    "7 Tage": 5.197698162242443
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1714074933,
-    "market_cap": 33396125938,
+    "volume_24h": 1621553654,
+    "market_cap": 33773094734,
     "market_cap_rank": 7,
-    "high_24h": 57.58,
-    "low_24h": 55.27,
-    "change_1h_pct": 0.0021,
-    "change_24h_pct": -0.76013,
-    "change_7d_pct": 4.0411,
-    "change_30d_pct": -15.5164,
+    "high_24h": 57.56,
+    "low_24h": 55.25,
+    "change_1h_pct": -0.1281,
+    "change_24h_pct": 1.37937,
+    "change_7d_pct": 4.4513,
+    "change_30d_pct": -12.4157,
     "ath": 285.6,
-    "ath_change_pct": -80.37495
+    "ath_change_pct": -80.15612
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 25,
+    "anzahl": 27,
     "positiv": 1,
     "negativ": 2,
-    "neutral": 22,
+    "neutral": 24,
     "tendenz": "eher negativ",
     "kategorien": {
       "Regulierung": 2,
@@ -44,34 +44,34 @@
     },
     "schlagzeilen": [
       {
+        "titel": "Solana leads all chains in tokenized stock holders, adding 194,400 in 30 days",
+        "quelle": "Crypto Briefing",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZYzZ0UGdvbUxsMml4UG01S0IwbGxRa293V3hIc1cwcDIzLS1iMVRhWlNCLUdiUmt1TnY0RGtjejcwTm9TR0tNUlZwZV9aZ0hsc280d3BaNmJlRFhPNVVTY1VPTnd0VjVyWmJvcFYtZFp1Zw?oc=5"
+      },
+      {
+        "titel": "Ethereum Got S&P Global's Best Blockchain Score. Why Does S&P Global Consider Ethereum Less Risky Than Solana for Lending?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNekFmQ1VSR0tGWGhzVElXdHpkd0FHM19wRkRGeGtva2RlWWFKVVpjMFV2bXBnNXdYQ1lBUkp5dXdWUC1qMFNjbElBSURMT1pPQ0dTVWIzQkFzQ01rcjhVOWVOMmV4ZEZtNDVOT05CYU0zQkxfV253YWxKclUydjlNZjNLS2FJSmE4dXVOcnpxc2Z1Vi02SUpHZ2xmYktkblR4RTliNkJTZGRvSXlCT3JQMEMyUzhtZXNzWm56R0V6YzdzdjFCOW1XNC01Ny1EWXBObXRSeldSYnZhUjVkdlg2N3hGR1ZsdVRKUTRPLXZ1V21RM0VvWXpqS1NqUDB6LXFLV3NQTFhYNA?oc=5"
+      },
+      {
+        "titel": "Jupiter leads Solana protocols with $1.4 billion in TVL, per SolanaFloor",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmeV9aVF9HNzJZVUdjT2NWckswTDJGTHVjVGRuMnRSUlNFUjlMVm1hcW4xbm4ycGFTOXpmNEs5LXp1c1MyaUNTRzJzdkwxSlBhZjhXUg?oc=5"
+      },
+      {
+        "titel": "STERLING - SOLANA Nachrichten | GBP-SOL News",
+        "quelle": "Finanzen.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzVoaTBXelh5cEtuZ0lfX0Z3LUhzWldISGRxTHZBR1NKZ3VlNXl6Z2ZIXzhjc3lBc2RDcHc3Z1Y3VVRheVVtMllFd2xIVGIwbzZiQXRyVGRLVzRZNFdjRmRHalhLVVlPYnF3aVBESm1FZnl6WTBrdktwaGJvUzNwZ2VpSQ?oc=5"
+      },
+      {
         "titel": "Solana: Post-quantum upgrade targets asset security and finality - Feb 2027",
         "quelle": "TradingView",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcjJSV1YwLWZ0cmdmVHpwRVVjMTFMdjFJaHpiLU5xbnp2ME0tX3ZienlGNDF2TVMwZTVaeEhrMU9BMk1oWUhXcy1tNTROTVFoai1LQWJVb1EzdVRtMVdsLXEzUmYtMllSZzhMdExRRVBNVGdmQl9GTm5sbi1QS1pFTGdWcHFmLU5sVHIxLXA2dkR2M25HMGEtbWhyZG55aHF1TUZxWU5Wb2RLMnM0T3NLbVd0ZGhwOGxDWHZSWmtqMEdPNmJHM0lnSENQd2JPOFRYOGc?oc=5"
-      },
-      {
-        "titel": "1 MUSK1000 to SOL - Elon Musk 1000 to Solana Live Exchange Rate",
-        "quelle": "Bleap",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwekJzX09NeDkzam4tdk54QWtTRExzTEIxcFBpc0ROc3ZaaU1tOGlYMGFCakJsVkhnZlBlUS1MOHoxQ1lfeURWaW9kaUthQXZFWkVWZmpURGVSR1FSX0pSWQ?oc=5"
-      },
-      {
-        "titel": "Key facts: Solana plans February 2027 quantum upgrade; nyk flags fee flaw, proposes extra fees",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQejA5ajRFTzZPZ0lVUnk2UGs3VnBOSUxXUXRnSmpUVVVHSlpOdV9qanYxTFF4bUhXYW1uUzJtUWRZcjMwOFFWS3B5NXUxenZyRXFHS0NJenIyZzBkYmlNd2ZETUxlS0s2Smo1U05Hclp4NW5iQ1o2VFNhbTdPenVTR2dmVThPQktGSDFsOVFDM2RoanRsMXI4RGoxRjBCbDc5RkE1eE9YMFE3ZkM0YlFPQmpNNm81UDN0ejNBMUlhV3RySjhFNm0yOEdPWDhiaHBiSEdKQ0FGTGFIbVF1ZjZucGM1bHV6ejZQ?oc=5"
-      },
-      {
-        "titel": "Anza Launches Public Test of Post-Quantum Transactions on Solana",
-        "quelle": "ForkLog",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGtnWlZhQjlsT25nb3hkRFlQelpKaVpsM1V4bkZVNnhBQVZZTFZ5dXFtY2JGMEgwSkVNQndJY3RVdUlEdnNqNTVITEVkdTFXRGhMZ04ySVowMGFrWUQ5djFZWmhjSk1ZWU9DcHNjTWhFbXRPMGhLbkJfN3dRRFJlMHc3bktBYk5NM3F3LURwTS1Tdw?oc=5"
-      },
-      {
-        "titel": "MILESTONE | Tokenised Stock Trading on Solana Grew 28x in 2026",
-        "quelle": "BitKE",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9URU96cHlfV1JkNXpzWFZKTlI1elROcU4tTEdEOC1adzhiMFNsei1ITUJJV29EbGkwT3ZKbklnb1RCMklLZ0hYcU9ucnBWS0QwdXE4Qk9OcDI0YWNmMlcxNDc2SkRwdUJ2OFpENHlGYVdNbVZEWlE?oc=5"
       }
     ]
   },

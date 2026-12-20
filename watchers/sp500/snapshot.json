@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-20T16:20:11+00:00",
+  "timestamp": "2026-12-20T20:14:09+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 117 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 115 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 117,
-    "positiv": 26,
-    "negativ": 20,
-    "neutral": 71,
+    "anzahl": 115,
+    "positiv": 24,
+    "negativ": 24,
+    "neutral": 67,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 8,
+      "Regulierung": 10,
       "schwerer Schaden": 4
     },
     "personen": {
-      "Donald Trump": 2,
+      "Donald Trump": 1,
       "Brian Armstrong (Coinbase)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Watch What It Takes to Rebuild Black Wall Street",
-        "quelle": "Bloomberg",
+        "titel": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle",
+        "quelle": "Fortune",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdE5rQmwzV1FrUmNTcS10cW1id1NiV0R5OThMbEhLaUdSNlI1Qm5BV29rQ2M4aElrXzJpUnZRLXVfcmk1RkFwQi1iOVBPMlVuQUZNaW00cThFVy1feDRlc1hpZE1YZUNUbG4zSUJ0QWoxUWFnQ0JvdS0zMDhUeXlkOVZmQXVWaEkxcS13eFcwTlhhNFRxdDZCMFNPSEtDZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlpTem9kcFNRSW1EZkp2bF9xVHNmc0pkMkhhV0YwX2FxRDBPbWNRNG04cG9hNXVRQl9DeS1Xczh5Z2UzTmFVQndwc2pkWExJN1YyTUl0X0h3bVlmckxreHhTVFUzT1J1d3dYY1pJa0VvdmhWNWNLZmFKTGdfZUVsVUhHUzlXY0tTNFY4UGZ6OFhWbE5HZVRSMUxnMnlNcVJmaXZNdUJsajU0SXNqRm9aQWxManRoR0dkUVBzaU1oLWZPbnY4Z1E?oc=5"
       },
       {
-        "titel": "Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMmhNeEpLMVB4YUxnSWlOUi1IMGsza2htV1h2ajNOV2pVY3lCbF8zcGhueGdXOE1FUUdoS1YwV0Z4X2pSUkp0alBUVUt1ZG5xVGVPd1hNQXk2cGtlLXZyOWxVc0dUZUhEdWpLUDRmNkVUMFJ0cTROa21lN3U4aEN4Z3dCSnowQUI0ZlhMMHE2SW1BSDlzZHVJSU5FcV96RGhJbG1YQ0tpdHB3Y0p1U1FIbm1IODdYd0lhYmpWb2tsSDhZUFpwQ0FfS0VYQU51SXpL?oc=5"
+        "titel": "Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal",
+        "quelle": "Yahoo Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVNmTVFRX3QxNGNzVmNseHlUNnpveFhVMDU2S09IcG5lNWM3MmJRUU9HSUZMRlEzcnluZWJDN1NCdlEtZ1M3X1dlZTkxaUZHN2pjTFh4WHpta3pCeGFjeFh0X2hRRTZ1M1hvb3BlaXllVHdiWGxsNXRxOWZYczNFV09sZGtmOHUyYkQwUk5pU2Y?oc=5"
       },
       {
-        "titel": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market",
+        "titel": "Wall Street's Biggest 2027 Fears: Cyberattacks, Sticky Inflation and Geopolitical Risks",
+        "quelle": "Benzinga",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWTNWX1c5eDluX2pPclA2bGRodkpkMnJuQk41N2V5WUh0WTVzbm9LSTFyUnd6RnJzUG9BVGo0VTloX3lDS0FNOUlCZ1p0emROTTVrNkJGWHo3VzhKQXN3OEZpQXpka2xWRHhxX1hfVlRQRkpWbG91aXpKUVY3UEFlU0RFamRRZDE4U045LW5EcHMzUkZSVjJRUktCSUJycGdHUGpzWkNtUE5UUnFUbHZEdkVqM0VSc044Q1RoWXJaMlpxSGdFNTE2Q1hhYWF5NDlQZEdBbmQ0dlAzM3p2TnZz?oc=5"
+      },
+      {
+        "titel": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now.",
         "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFlmQk9rWGZycGl4UWFVMTBaLTNMSkJnNEJ6ZXpRYzlWUVl0ZHpwX1ZGVDl4eGlRUWFtcW82ZlBWUHdJSER5bGI1ZWwwbE12eEVQLW5Qc2ItVmdRd3kzU1VEWVAtSHpHOWhNZS1VdEZ3OTUwUHB3SElHa3ZwOG9jM0ZJR1QwWkR3M0o0d05hemZyNXh1Rk9IU2psSEVEYjhINzVCX2NBSXJ1eW5zanZtdEVGTmxfWTVzNUg4TDAzXzFoMlNrN2FETnhnWE56WURh?oc=5"
       },
       {
-        "titel": "The PCE Report Could Disrupt the Stock Market’s Holiday Calm",
-        "quelle": "Mott Capital Management",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0ZUVzJHT1JUZ2dIRDZCb0NkMHVkSDVRMGZPVzhNci1JUThrUGxrM3VVNnExbmFGMXJQb2VKMTNmbFRkc25DWmVtUFZGZ1FhWl95SDRqeng4dzZyQzdWZTdKTjIwSFhVRC16TVJsVjlZVWdqYk1sNVUxV3ZETkJNMXJLZHpiMktKOTJMU0JrT0FpV25sSkVXRDBB?oc=5"
-      },
-      {
-        "titel": "Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom",
-        "quelle": "Bitcoin News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUZ4UkpabzhGUmd1a3lWdzVOZE1zSGl3WW5ZWVlnTHZSMTc0MWxwNEVDMFMzYVlSUTFiMV9nVkhKcVMtSVNUM01pMVctVFd1VmJNQ0Vma3VwNG10UjJsaTRHTldSVWpnVHF3Qy1jcldnRjBGM0FQVlFWbXJtcy12U054WDFQMFZfODBBMFdZcVlBRDJMMmkycldLalpIZWc0T3FV?oc=5"
+        "titel": "ASX set to rise as Wall Street surges again",
+        "quelle": "SMH.com.au",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXNWQXRDNGJNMThSOVZONUlCazB4a3dzeDNqdFU4T09nbFdLbXF2VXdwWHJuMWo5dXFXY19rdUhWME9oSFdNTDVRajFBTE1tekU4b0NmYWdzc0w4N2o2UkxFQk9DTFFLc3NHSlYtWFd3ZldMdDBubUpXR19XMEdrU25qM3c2UWIxYVB3NHF2ODB6Q3h2MlUxWmlYZVBkLU1DcHVQT3ZDQQ?oc=5"
       }
     ]
   },
