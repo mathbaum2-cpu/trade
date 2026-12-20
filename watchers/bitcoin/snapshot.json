@@ -2,80 +2,80 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-20T20:14:09+00:00",
-  "price": 43920.0,
+  "timestamp": "2026-12-20T23:45:01+00:00",
+  "price": 43369.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.920,00 €. Der Kurs ist in den letzten 24 Stunden fast gleich geblieben und über 7 Tage gefallen um 2,32 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,21 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 199 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,00 %)",
+  "summary": "Bitcoin steht bei 43.369,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,69 % und über 7 Tage gefallen um 2,30 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 201 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -1,69 %)",
   "changes_pct": {
-    "15 Min": 0.8773944600119435,
-    "1 Std": 0.8773944600119435,
-    "24 Std": 0.0,
-    "7 Tage": -2.3196850743945023
+    "15 Min": -1.2545537340619308,
+    "1 Std": -1.2545537340619308,
+    "24 Std": -1.6865776528460996,
+    "7 Tage": -2.304469273743017
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 15399133377,
-    "market_cap": 883869686908,
+    "volume_24h": 16249782970,
+    "market_cap": 872636980502,
     "market_cap_rank": 1,
-    "high_24h": 44300,
-    "low_24h": 43155,
-    "change_1h_pct": 0.0361,
-    "change_24h_pct": -0.02493,
-    "change_7d_pct": -2.3064,
-    "change_30d_pct": -19.7719,
+    "high_24h": 44287,
+    "low_24h": 42903,
+    "change_1h_pct": -0.9671,
+    "change_24h_pct": -1.7733,
+    "change_7d_pct": -4.0411,
+    "change_30d_pct": -22.0317,
     "ath": 107662,
-    "ath_change_pct": -59.2055
+    "ath_change_pct": -59.71728
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 199,
-    "positiv": 12,
-    "negativ": 53,
-    "neutral": 134,
+    "anzahl": 201,
+    "positiv": 11,
+    "negativ": 54,
+    "neutral": 136,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 12,
+      "schwerer Schaden": 10,
       "Regulierung": 24
     },
     "personen": {
-      "Michael Saylor (Strategy)": 11,
-      "Donald Trump": 1,
+      "Michael Saylor (Strategy)": 14,
+      "Donald Trump": 3,
       "Larry Fink (BlackRock)": 1,
       "Elon Musk": 1,
       "Changpeng Zhao (Binance)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income?",
-        "quelle": "Coinpaper",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTJEWGllQ1FqQnR1OFBDVWkwQVNOR3g4ZE5IbU9RQXVxOEQxQUU3MzhzbG50UVc2OERJQTdxdDlQUWpYYm9JZmJ6Q2lldEtLRGNKeWI1dk5iLUNIcXlGdkNKdWV3TTNrV3p1bHU4c1A0TFM2Rk5BUzZZMHBfQUxGTGZNSGNxaS1yRkNNSjc2TzF5S0p6alk1ZVpqM0lxNFRkRzdVSmxkMjdPUmxGc0E?oc=5"
-      },
-      {
-        "titel": "Jake Paul Says He Sold All His Bitcoin at $82,000, Citing Hacking and Quantum Fears",
-        "quelle": "PrimeXBT",
+        "titel": "Bitcoin Futures Leverage Stays Elevated Despite Price Drop as $12 Billion in Options Expire on Christmas",
+        "quelle": "bloomingbit",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDMzd29qQzU0bWx6OHBacDRNTGlzRmExOXdpS0VZWEs3TUMyN1hGMEhkRUJxRXJDSVd0S3l2UW96SldhWkMxN2FBZEY2c3ozdFJIZnBtNkxRWGxOSGhsTllRaDg3NVB0MTNFUzNwTFJhLVJqSlc5WHZNb0NiZFkwNThwS0FXdmx2X0ZSVnFxSC1aYnYza1dDMnkxNFdGX1lSUWtiUGN3VHBsRlE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wMEkyeWVvX2tOblY3cG0tSkRmZUp3WkJ3VnBMUzNBUzRvX2VWelJGelo0MEpRVy03TWkydmVyNlhkdXhJSjJNaW16a1h6a0ExYzlTMw?oc=5"
       },
       {
-        "titel": "Bitcoin: Citi winkt bei Fonds-Zuflüssen für 2027 ab",
-        "quelle": "Börse Express",
+        "titel": "BTC price range on Dec 20, 2026 at 7pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2wwWGZ3ZkhzLUNFb0pEX1pDOU9EYnBHSG1UZlNPM3NFbFJhSlpNMlZMeE56ZDRqUVF3NHNIUVdjLWw4RURlN09Tclh6UXJSdmNKM2wxcjZYVlFQR0h6QmRnclhtTC1ISW53b3hYOTRHWVNiSmd2TUVxMjkxWTR6QTRyS250YlFWaC1RMEZfcWNqLXJYeVhVTG93NGMyY1V3LUlwT2wwRQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0ZWYXRic2hCOGxQNFV5R1hVekE3RS1FZlplYmJnblQtSHNtRHVuUW9XZllJTUJZZDFwa0poWTcxVXJDMjBMamtaZlVZRWQ4Wkg3NFIyaHlqdUJVTUY3YTBmQmhGMVlqRW93bXF4aWQ3TWFXUUxBVERySGkzdGxoMTlMNlU0NGZQMHZHLTJhdWZpOC10QUNVeDdpb3ZicFJCbDcxOXlBV09Rbll2c0ZCWVVxUXN4Zw?oc=5"
       },
       {
-        "titel": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027",
-        "quelle": "Bitcoin News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDNmSHhYMDVHX0lWdFhYYW9SdE9HX2xlMFAxc1daZHFnY2s0c0hub3BBOWg3M21qNl9xb2lqcmtVMXZvX21YNkh5WnM1YVNnS1dESk5McEVuTVhTcTZEdnlxeW9IR2owcWgzc2NJZzRuUlFVVTN0SDR2NVNka3E4R0VZd1RqU21DdV9SU0h4dXdvRHF3czREOWRZZWE?oc=5"
-      },
-      {
-        "titel": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-        "quelle": "Cointelegraph",
+        "titel": "Bitcoin, Ethereum and Solana Race to Go Quantum-Resistant — Solana Moves Rollout Up to February",
+        "quelle": "BigGo Finance",
         "stimmung": "neutral",
-        "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03ZkRNUHFTa196SUMxdmRzTklMWWRGQW1mX1Y4VFBwcDR6a0d4d2lqYW9kVHl5OHNidUo5VXB5NURSWUFaNExDbUtVMUtCcHhlN2Jpb29sbzZTUWtRVUxHT3RIckVBQnR2VnJvSTA0R21GbHBaYXc?oc=5"
+      },
+      {
+        "titel": "Adam Back Thinks Satoshi Will Move His $50B of Bitcoin (BTC)",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83ZVhaRWpnV010a1Y1Wl8xUW5WOWpTa0M3X0pDbTE2c1duQTBPWWFxdVc3Yk83TmM5bjBlM21OY2dxd1NNcW9jUTU0azR4VmoxenhlcERZb0I?oc=5"
+      },
+      {
+        "titel": "Bitcoin likely to remain subdued in 2027",
+        "quelle": "Bangkok Post",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkphM1VfdkktMW9QOW5uc0lOamdSXzlqazdzUTh0RGZGWG5uaG5WLVNlNEVvMVBfcUR1bDdXUmdiVFN6dThkTW1TNlh6aVA2WXJiNmVhZTIzSWxpSnMzeVdnZGpDTWpPUE5vQ0plcE9VYXlrTE85bVU0ZVJoMW9YajNpU3BIVDV5STcxa0MtTVQ2SUMzakM3OA?oc=5"
       }
     ]
   },
