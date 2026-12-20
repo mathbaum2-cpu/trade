@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **19.12.2026 23:04 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 01:53 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 115 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 99 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
-- **Trend:** 📈 aufwärts (24 Std: +0,60 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
 - **Heute:** Hoch 7.317,13 Pkt · Tief 7.181,06 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +0,60 % |
+| 24 Std | ⚪ ■ +0,00 % |
 | 7 Tage | 🟢 ▲ +3,33 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 115 (32 positiv, 10 negativ) – eher positiv
+- **Meldungen 24 Std:** 99 (25 positiv, 11 negativ) – eher positiv
 - **Kategorien:** schwerer Schaden (2), Regulierung (6)
-- **Wichtige Personen:** Donald Trump (5), Elon Musk (2), Jensen Huang (Nvidia) (1)
-  - ⚪ [Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhIU1lrai1aRl9VUW5VaUZvZFFibENyejU5R3A2OFB5VVpKRnl2MVlHOTNVb2oyS2lacmhVVWZkWUotcFJrZ2NlZy1oandZYTJCUkNFV0Iyc3hxZ3RpUVdCMngzMkFHY1dEdkNpZDd1cXNOM3hyc09ZdWJsSjJZd1FGVldOeUFoNzl3QnVwUWFMXzZBZ0lWMnV6d2tMTE1mTGpuUkJtLTFOOWxaZEMtc3cwb2RoSmlyaElMYXBwZ05keG5ZTGhZcHNRZHVUdno0MDlHajRpazd4ZGJYSHdINTVpZmh4eXFHZm02NE1ibXpzLThFX2c?oc=5) – _The Motley Fool_
-  - 🟢 [Seahawks star QB rises in Fox Sports' latest QB stock market update](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMjNOUDF0cEtYOVdMTzdFbjhLX3FkWlZ4TGxjNjlmQWpVUEp0S05fd3NsbE1aQjEyaHBHVGdnQmdtWWVzUjhkUWtqT2I0TW56bVpHd1FSdkR6NnI3bGNTekJKRllZSy1Nc29XWVl3RDEyakdDLTVRSks0aURTa21sdmlGR3RrV0Y4M2hWT0N0ai1CbkN3UV9GVDRSSk1aV0lGYkVybEc2TUhFckNmRXU2TjI3MHlJZzdyZzdxWVJHWjBzMlAwMEMzNzRwTTNMRE9sazRoY1hxT2JxOVV3ZVd5VHBZVl96Zw?oc=5) – _Seahawks Wire_
-  - 🔴 [S&P 500 Technical Analysis: The Weekly Chart Agrees With Our Bearish Call - TalkMarkets](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBnbHJqT1ZFRXlOOFFiZkI4cUdJa0h1em1jdDhSRm4xWWhSb1ljbWV0eWMydVZjeGlkZjZN?oc=5) – _Howl.link_
+- **Wichtige Personen:** Donald Trump (5), Elon Musk (1), Jensen Huang (Nvidia) (1)
+  - ⚪ [Is the Stock Market Open on Christmas Eve 2026? NYSE and Nasdaq Holiday Hours](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMzODVHcnVpTXpWemZUQ3R3RGFlSmU1LWYyZHc2WEdSNEo5ckMwdE1MdU9DdmpTclZRR2syWlZ5UnVSUFAyYmhFUlJQcjFsYlYyaW9melFhbUpnNFpJQlBpLUVXXzBjMzJ5N0I1eFgyN2dHNEF1amhfYm1ueU1qWWxnUEV6eXZjWHJUMEFIZW5welVhRU5wZm5yOVdYSWRUTWQyaGRjMA?oc=5) – _Coinpaper_
+  - 🔴 [S&P 500's Forward P/E Falls to 16.9, 11.5% Below Its 10-Year Average After AI Selloff](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLLXVQQTF0bzBTaVRwRGtDOWEtVG0xNVhrNW1nd3FTdW5pNHh1enVYNTY2ZWtUeHhvLThpWmIyOHFkRUx5b1BQcE1mYlFvYUxmb0ZTcC1TeU1Jc1FvRVRiRWk3UVJEd1ZGRjZBSGZNYzVDdmdSbUE?oc=5) – _BigGo Finance_
+  - ⚪ [Wall Street’s China Stock Bets Go Awry After 20% Market Rout](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5) – _Bloomberg_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

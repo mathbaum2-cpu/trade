@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **19.12.2026 23:04 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 01:53 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 44.113,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,94 % und über 7 Tage gefallen um 0,68 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 59,03 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 44.020,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,62 % und über 7 Tage gefallen um 0,89 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,11 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 44.113,00 €
+## Aktueller Kurs: 44.020,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +4,94 %)
-- **Letzte 24 Std:** Hoch 44.427,00 € · Tief 42.732,00 €
+- **Trend:** 📈 aufwärts (24 Std: +2,62 %)
+- **Letzte 24 Std:** Hoch 44.427,00 € · Tief 43.288,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,44 % |
-| 1 Std | 🟢 ▲ +0,44 % |
-| 24 Std | 🟢 ▲ +4,94 % |
-| 7 Tage | 🔴 ▼ -0,68 % |
+| 15 Min | 🔴 ▼ -0,21 % |
+| 1 Std | 🔴 ▼ -0,21 % |
+| 24 Std | 🟢 ▲ +2,62 % |
+| 7 Tage | 🔴 ▼ -0,89 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 19,5 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-27,03 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 888,5 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -59,03 % davon entfernt
-- **30 Tage:** 🔴 ▼ -23,97 %
+- **Handelsvolumen 24 Std:** 17,6 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-33,49 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 885,9 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -59,11 % davon entfernt
+- **30 Tage:** 🔴 ▼ -24,26 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 182 (26 positiv, 37 negativ) – gemischt
-- **Kategorien:** Regulierung (17), schwerer Schaden (9)
-- **Wichtige Personen:** Michael Saylor (Strategy) (5), Donald Trump (2)
-  - ⚪ [Tesla Sold Most of Its Bitcoin in 2022. How Much Would It Be Worth Today if It Had Never Sold, and Does the Decision Look Better Now?](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTEFCUXZ6Y2V0aUhWV0tOc2lDU3VRSVhsOTlEekppSXBySEwyWTQzVGo3aGI4MDlUN1JSNkNlaUZ3RkxMLTNUdnE5YlVHQjVDeGl5aDEtQURTTmNqZDUtNXJCcFJoa0hGaUFqN2Q3V3d4bm8zdWRWd2ZvMmYtNElLVzRTN3dlY0RfTzk3Y2VCYk9yS1JWczJRQlNOLThSVWExQTgxRjhXS0xYd1hBdEp5dkxKeUtPR0JwU0U4TU9scDE3U0lxaG5LMDhhS0p3ZmJNRHNpcFdxMF9MTGRvRXBJbkVfUDVjcUdCQllKZTVVblV5ZFluYjB4QWRNanVDS1VlTEZPdmhmMFltYmhaRTIyNHFJOGtFYi1rUUNpZlNtREF3MGFMenB4Z3htekEwc2FHbkplOWVjVXp3WGM?oc=5) – _The Globe and Mail_
-  - 🔴 [Bitcoin Bear Market: Why BTC May Not Have Reached Its Bottom Yet](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWmdVLW9zUHNvdnFjem4tT3lJSURUYmlOU3NoZ0toV2dJNGRTNDJlNVQ4dnRqUUZETDZYdW5IXzdadllZQ3ZJaUNNMGMwN2ZWZThDSzRBZWFaSHNNLU01bWNGd2pYeHIxV3BLTFc1MUljOTRGWTNMVzNBOVV4UXRNdmpmSXhmZVQ5WWlzckJJd2QyWk5rMkE?oc=5) – _Coinpaper_
-  - 🔴 [Bitcoin Waystone Drops Tripwire, Adds P2MR](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMTVQSmxDLV94VUFnNEM0TGI3X1NPaHN5czQ2M3dmTmxzTEI1bUFTWUFURm5QNlp6T2QwVlBvTmhMUW0yenU3WDdFVEEtWXFUbnNmbV9TdHUtc1I1MmZJLVRxRlBOWUNheWsxVzE4bk9CRjdYV1A4bG1RZklLWUJQYWJBUUIzV2F2Q0kycGVVTW00dw?oc=5) – _Briefs Finance_
+- **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
+- **Meldungen 24 Std:** 189 (27 positiv, 41 negativ) – eher negativ
+- **Kategorien:** Regulierung (21), schwerer Schaden (10)
+- **Wichtige Personen:** Michael Saylor (Strategy) (5), Donald Trump (1)
+  - ⚪ [Hashstone Challenges Waystone on Bitcoin Wallet Choice](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOU44NkRveFN5V3hSSHZKY2Y5UU9NMzVKNDBEQ1FobVhCNk9mSFlYTmNPaExFY0xxVGd6bF9aQmJrMFNqWG0zdkZUOUVBcERGSW5KQmZoZWhWUWM0QmJwc1AweVhOMjBndW5raDJhem9TX2NxOEhaUmJlN3VjMUE3QlNFNktpLVYtd3RQTllBLXh5WTUt?oc=5) – _The Defiant_
+  - ⚪ [CryptoQuant CEO Ki Young Ju Says Bitcoin Needs More Time to Bottom, Will Buy in Tranches](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pZ0trOEc1TDcyWDRVY1hBY2l5Q215SF95bzFxZDJibkxNMnJUMC1PbTloTUdGZFFUaUVscG54bW0yaVRqcHcxdEE3elpJbjVSeFJjNg?oc=5) – _bloomingbit_
+  - 🔴 [Strategy envisions a crypto central bank built on Bitcoin-backed credit](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hWDJPdUZCT2tHZkZQUE5pdkljYjMzc0xWZnRVQ2luWVdwUFloVWJMX291TndmOUdreHhuSW5KWjJ4bDV4SVlidEp0YU5yclVyYlNaT3pVMDVFZw?oc=5) – _www.tokenpost.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
