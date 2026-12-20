@@ -2,45 +2,45 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-20T00:53:47+00:00",
-  "price": 56.4,
+  "timestamp": "2026-12-20T05:52:33+00:00",
+  "price": 55.53,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,40 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,16 % und über 7 Tage gestiegen um 5,24 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,25 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 31 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +4,16 %)",
+  "summary": "Solana steht bei 55,53 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,22 % und über 7 Tage gestiegen um 3,62 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,56 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,22 %)",
   "changes_pct": {
-    "15 Min": -0.07087172218284754,
-    "1 Std": -0.07087172218284754,
-    "24 Std": 4.1551246537396125,
-    "7 Tage": 5.243515581265152
+    "15 Min": -1.542553191489357,
+    "1 Std": -1.542553191489357,
+    "24 Std": -0.21563342318058842,
+    "7 Tage": 3.6200783728307475
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2143459648,
-    "market_cap": 33610201062,
+    "volume_24h": 1708005747,
+    "market_cap": 33094317198,
     "market_cap_rank": 7,
     "high_24h": 56.81,
-    "low_24h": 55.09,
-    "change_1h_pct": 0.1083,
-    "change_24h_pct": 1.70658,
-    "change_7d_pct": 4.5581,
-    "change_30d_pct": -17.6567,
+    "low_24h": 55.27,
+    "change_1h_pct": -0.2125,
+    "change_24h_pct": -1.60488,
+    "change_7d_pct": 2.9579,
+    "change_30d_pct": -18.6795,
     "ath": 285.6,
-    "ath_change_pct": -80.2523
+    "ath_change_pct": -80.55685
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 31,
+    "anzahl": 27,
     "positiv": 6,
     "negativ": 2,
-    "neutral": 23,
+    "neutral": 19,
     "tendenz": "eher positiv",
     "kategorien": {
       "schwerer Schaden": 1,
       "Regulierung": 1
     },
     "personen": {
-      "Donald Trump": 2
+      "Donald Trump": 1
     },
     "schlagzeilen": [
       {

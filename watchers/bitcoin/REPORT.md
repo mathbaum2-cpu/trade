@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **20.12.2026 01:53 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 06:52 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 44.020,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,62 % und über 7 Tage gefallen um 0,89 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,11 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 43.475,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,05 % und über 7 Tage gefallen um 2,12 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 59,62 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Changpeng Zhao. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 44.020,00 €
+## Aktueller Kurs: 43.475,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +2,62 %)
-- **Letzte 24 Std:** Hoch 44.427,00 € · Tief 43.288,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,05 %)
+- **Letzte 24 Std:** Hoch 44.427,00 € · Tief 43.348,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,21 % |
-| 1 Std | 🔴 ▼ -0,21 % |
-| 24 Std | 🟢 ▲ +2,62 % |
-| 7 Tage | 🔴 ▼ -0,89 % |
+| 15 Min | 🔴 ▼ -1,24 % |
+| 1 Std | 🔴 ▼ -1,24 % |
+| 24 Std | 🔴 ▼ -1,05 % |
+| 7 Tage | 🔴 ▼ -2,12 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 17,6 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-33,49 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 885,9 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -59,11 % davon entfernt
-- **30 Tage:** 🔴 ▼ -24,26 %
+- **Handelsvolumen 24 Std:** 15,2 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-41,50 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 874,8 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -59,62 % davon entfernt
+- **30 Tage:** 🔴 ▼ -25,33 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
-- **Meldungen 24 Std:** 189 (27 positiv, 41 negativ) – eher negativ
-- **Kategorien:** Regulierung (21), schwerer Schaden (10)
-- **Wichtige Personen:** Michael Saylor (Strategy) (5), Donald Trump (1)
-  - ⚪ [Hashstone Challenges Waystone on Bitcoin Wallet Choice](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOU44NkRveFN5V3hSSHZKY2Y5UU9NMzVKNDBEQ1FobVhCNk9mSFlYTmNPaExFY0xxVGd6bF9aQmJrMFNqWG0zdkZUOUVBcERGSW5KQmZoZWhWUWM0QmJwc1AweVhOMjBndW5raDJhem9TX2NxOEhaUmJlN3VjMUE3QlNFNktpLVYtd3RQTllBLXh5WTUt?oc=5) – _The Defiant_
-  - ⚪ [CryptoQuant CEO Ki Young Ju Says Bitcoin Needs More Time to Bottom, Will Buy in Tranches](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pZ0trOEc1TDcyWDRVY1hBY2l5Q215SF95bzFxZDJibkxNMnJUMC1PbTloTUdGZFFUaUVscG54bW0yaVRqcHcxdEE3elpJbjVSeFJjNg?oc=5) – _bloomingbit_
-  - 🔴 [Strategy envisions a crypto central bank built on Bitcoin-backed credit](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hWDJPdUZCT2tHZkZQUE5pdkljYjMzc0xWZnRVQ2luWVdwUFloVWJMX291TndmOUdreHhuSW5KWjJ4bDV4SVlidEp0YU5yclVyYlNaT3pVMDVFZw?oc=5) – _www.tokenpost.com_
+- **Meldungen 24 Std:** 186 (24 positiv, 39 negativ) – eher negativ
+- **Kategorien:** Regulierung (24), schwerer Schaden (10)
+- **Wichtige Personen:** Michael Saylor (Strategy) (3), Changpeng Zhao (Binance) (1)
+  - ⚪ [CleanSpark Aktie: Rund 7.442 Bitcoin zu Geld gemacht!](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVZKMGtDb2NxQmRwcXJxUnpPOFI2VHBEQ2FJdTVxQkFGUkxfd2ozTFFjSWVxcWtQWGNHbERjQzY1WGVGaDNPNGswdG9UekU4UVp1U2tHa09NMU1jLWE1NkNUWmFPRExnU3FZeEhYU2NXMUNXUm43ZDR4TnVFc1NVZjRodGxSTkJPcUNsVUdEMk1IRldXa3Z0SXVBM1lyWXdPRXhXYQ?oc=5) – _Börse Express_
+  - 🔴 [Bitcoin: VanEck zählt 67 Milliarden Dollar Verlust](https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDNYREYzTjRNa0syWDRiejFXWkZOWTRlN0k0aVRwdk1LSDMwcWxyN3Ywc2ZhWW1ELV9BejlKa1ZQQWlwbHZrNEREUnNVTmdTVW9Lb2xKbGZpSjd6aURQZnl6UXhfTDhYV2ZFSm9FWmZ0RTc2RXFCOVJIWUdUMmlhMGx3ZW9qbF9pMWlocDlnSW4zUlJVMVlEcFRlWmI2WFZBaGRBcQ?oc=5) – _Börse Express_
+  - ⚪ [Changpeng Zhao's daily Bitcoin buys, recalculated](https://news.google.com/rss/articles/CBMidkFVX3lxTE1GSW9MUmdHdVhFUGREUUItb2daeFNEbGdoc19GU3FhNXo0T1FOc3F6ZGlHNkVRRUc5cFhzMDA2ZGtXWW9nSVpmN0RwT0JDOE5iZFIySVJLQll1UnItanRZQ2FnandDOExKNlJ6YWJqUU5oNnYtYlE?oc=5) – _CryptoTicker.io_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

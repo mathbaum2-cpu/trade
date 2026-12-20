@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **20.12.2026 01:53 Uhr** (deutsche Zeit)
+Stand: **20.12.2026 06:52 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 99 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 100 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 99 (25 positiv, 11 negativ) – eher positiv
-- **Kategorien:** schwerer Schaden (2), Regulierung (6)
-- **Wichtige Personen:** Donald Trump (5), Elon Musk (1), Jensen Huang (Nvidia) (1)
-  - ⚪ [Is the Stock Market Open on Christmas Eve 2026? NYSE and Nasdaq Holiday Hours](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVMzODVHcnVpTXpWemZUQ3R3RGFlSmU1LWYyZHc2WEdSNEo5ckMwdE1MdU9DdmpTclZRR2syWlZ5UnVSUFAyYmhFUlJQcjFsYlYyaW9melFhbUpnNFpJQlBpLUVXXzBjMzJ5N0I1eFgyN2dHNEF1amhfYm1ueU1qWWxnUEV6eXZjWHJUMEFIZW5welVhRU5wZm5yOVdYSWRUTWQyaGRjMA?oc=5) – _Coinpaper_
-  - 🔴 [S&P 500's Forward P/E Falls to 16.9, 11.5% Below Its 10-Year Average After AI Selloff](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLLXVQQTF0bzBTaVRwRGtDOWEtVG0xNVhrNW1nd3FTdW5pNHh1enVYNTY2ZWtUeHhvLThpWmIyOHFkRUx5b1BQcE1mYlFvYUxmb0ZTcC1TeU1Jc1FvRVRiRWk3UVJEd1ZGRjZBSGZNYzVDdmdSbUE?oc=5) – _BigGo Finance_
-  - ⚪ [Wall Street’s China Stock Bets Go Awry After 20% Market Rout](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5) – _Bloomberg_
+- **Meldungen 24 Std:** 100 (25 positiv, 13 negativ) – eher positiv
+- **Kategorien:** Regulierung (8), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (4), Brian Armstrong (Coinbase) (1), Elon Musk (1)
+  - ⚪ [Bitcoin vs S&P 500 vs Gold: Who Won The Last 5 Years?](https://news.google.com/rss/articles/CBMigwJBVV95cUxNWUFIbFJKOW1WTGlnMEpEdE5nT2w0YzJBMGE3NVNRZVNjbTd1OWF5bnJmdFJzWW5EQ2liV3l4a2pBNEwtM2JQV1VlN3dDOG9CdWliUi00SDhLbTFPTTZtMUZDS05VMmVKMktPYkFlNWFaSnRPQjc1LU4tZXlwQ1Qzb0kzVFNGc0RGZkJiOWxaSS0yZTNqVl80REExdDU1ZWV4WWJBa0hUMjRNcnZqdHQ4Z1dWTzFXbjBzbTdhSGpDZzk0Y1U5czRNajl5R0xmb1I4dldVTmxKbnkwX2cycVZ4VXgtcTh0WlViV2tiWWo4eFVqeWVSZXA5N180UFc1RkdiNmRZ?oc=5) – _Stocktwits_
+  - ⚪ [National Theatre should try on Wall Street’s methods as well as its money](https://news.google.com/rss/articles/CBMihAFBVV95cUxORWtnTTJ5RnFxRVdtUExOQk0ybkdLYkI3dkJfY3hLOHdEdDU3eE1BV3FCdEhCbFpYekdxRDlDLWI3ajZzUUl3QUp5bFpuTFZTV182elhBTkNVZVVmWkdOVThUdWxoWkgwQVRKM3VScTJIaW5QV0F2elFDY3g4S1NzdlJKYU8?oc=5) – _Financial Times_
+  - ⚪ [Brian Armstrong Shares 3 Ways to Find Startup Ideas - Coinbase Global (NASDAQ:COIN)](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Y1bkRlVnlZeTM3NUJETmtsSk15dVJFVjBpdWhUX1lvZHB2X21hWmo2cFh4MFRKaGoxVnQ3WEhiYjJ6SkhxRG83OGFyRTI4Ymo5VmttbGc2bDJhOWlBOWpnbnBMVG12M3F1OEFYRnE2YUtPb0tGa190RHI1YUZaRk1uME00bUJteUFGRTg1UXhZcVhBM0NMbmtsaTR4OUJTRlBrbHppYkNqRmdTMHl3cHdNRWVfdkxqU3dCU09n?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

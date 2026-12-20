@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-20T00:53:47+00:00",
+  "timestamp": "2026-12-20T05:52:33+00:00",
   "prices": {
     "BTC": {
-      "price": 44020.0,
+      "price": 43475.0,
       "currency": "EUR",
       "extra": {
-        "volume_24h": 17575540321,
-        "market_cap": 885889075326,
+        "volume_24h": 15210808413,
+        "market_cap": 874849721522,
         "market_cap_rank": 1,
         "high_24h": 44427,
-        "low_24h": 43288,
-        "change_1h_pct": -0.214,
-        "change_24h_pct": 1.7659,
-        "change_7d_pct": -2.0412,
-        "change_30d_pct": -24.2592,
+        "low_24h": 43348,
+        "change_1h_pct": -0.1765,
+        "change_24h_pct": -1.49867,
+        "change_7d_pct": -3.3077,
+        "change_30d_pct": -25.3343,
         "ath": 107662,
-        "ath_change_pct": -59.11291
+        "ath_change_pct": -59.61929
       }
     },
     "SOL": {
-      "price": 56.4,
+      "price": 55.53,
       "currency": "EUR",
       "extra": {
-        "volume_24h": 2143459648,
-        "market_cap": 33610201062,
+        "volume_24h": 1708005747,
+        "market_cap": 33094317198,
         "market_cap_rank": 7,
         "high_24h": 56.81,
-        "low_24h": 55.09,
-        "change_1h_pct": 0.1083,
-        "change_24h_pct": 1.70658,
-        "change_7d_pct": 4.5581,
-        "change_30d_pct": -17.6567,
+        "low_24h": 55.27,
+        "change_1h_pct": -0.2125,
+        "change_24h_pct": -1.60488,
+        "change_7d_pct": 2.9579,
+        "change_30d_pct": -18.6795,
         "ath": 285.6,
-        "ath_change_pct": -80.2523
+        "ath_change_pct": -80.55685
       }
     },
     "SPX": {
