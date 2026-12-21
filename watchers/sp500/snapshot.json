@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-21T02:47:03+00:00",
+  "timestamp": "2026-12-21T09:50:33+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 135 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 165 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 135,
-    "positiv": 37,
-    "negativ": 25,
-    "neutral": 73,
-    "tendenz": "gemischt",
+    "anzahl": 165,
+    "positiv": 45,
+    "negativ": 27,
+    "neutral": 93,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "schwerer Schaden": 4,
-      "Regulierung": 10
+      "Regulierung": 13,
+      "Social Media": 2,
+      "schwerer Schaden": 4
     },
     "personen": {
-      "Donald Trump": 1,
-      "Brian Armstrong (Coinbase)": 1
+      "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
+        "titel": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh",
+        "quelle": "bloomingbit",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5"
+      },
+      {
+        "titel": "Wall Street: Chancen gibt es immer! Robinhood, Micron, Cisco, Palantir, Palo Alto, Strategy in der Analyse",
+        "quelle": "Der Aktionär",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOTI0MzU2VVQ1b1dRMkFfNHo0RnNIWGxmN241WkE2bUM5MjFNMHpFc2E2T3FoX05nQTBUaGVNV29yTTZCQ2ZJMlRDNG04M21OVV9sNEJwS0VGODE1Wm5ZNlZ5TU11RGR0a1k0LXFlNnQyQ1pkOTVRZGlRNWhYc2xMS1VQcUNJVkdwRnFRZHhxY2RubU9la2tVN0I0WmNqUlZ3eS1kSDFFcVM3bGwwb1NJM0VpYjJ1VTRFZk5XeTlHMXFVb3dqS09nNnh1eFpRY2NaNVhhdnhqM2d0c0NlaVJuS2VBczMzTFN4eFdmaFI1MHpZNlE?oc=5"
+      },
+      {
+        "titel": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?",
         "quelle": "The Motley Fool",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaElEUnlVLWpmSUp1SFluXzlXbWpmcm15cTd6MlZ2T2NOTHA1LVlDdEtWSVRaZUcxRktDbTVYb0VPXzJCV1NNdFRGQjV5R3dkeEwyWlJyYl9XeDRidUlXVmwtMmpmVW9vSmRBSFB6dHRqaWFlYlp3ZzFJMFJRUHhmbUVHMnBoa05CWDBmNWNGMWctWDBlR3BpYTdvSjlkdFBUMXI4b2dsRnhzd3BqRWo0OC1odmJDcTRDWEdmS2JSS2prUFRNTXNINktIbw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5"
       },
       {
-        "titel": "Asian Stocks Rise After Wall Street Rally as US Inflation Data Looms",
-        "quelle": "kaohoon international",
+        "titel": "Nasdaq-Rally, KI-Unfall, USA mit Chip-Gesetz gegen China!",
+        "quelle": "wallstreetONLINE",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSjJ3SXFJNC1KSmI4dU1xMEFtVGJ6OEJfUDJMdFVxbUdZd2s3bFF2ZVh4QUFQcG1jLVRTVXp4a3A5WGtnR2VWdHFzNDJuelhTOXJlbUs4UnhleDJWZDdLYw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhXTWZzMVVnd3EwNndNTWExbWlnQklFQWoyLUdEbHN6UUpBN1lINm5odDZ0bklWU2N3eFBzeTlueHJfTG14aUdqNkFMdnlwMGp4V09HeThSclRmc0llaTFiNVdHbUJCSXpsaEdjd2JTcEtZWGxZWC1FdHc2eGM1TmZBOWQ3SUdpQWJpVTRsTE1UOFVqNGNTVDJGQXZKcTdkaG5aUnYyZ2NMRmFZN1BJ?oc=5"
       },
       {
-        "titel": "Decoding the foreign capital paradox in Vietnam's stock market",
-        "quelle": "Theinvestor",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVM3U2NOdWVfYWZUS0U0Q19ZblU3b1ZtQVJ2Wk9ESFk4VGtrS2RNWDhnczlkUzdqWFg0VmZZem5YQlg0X0RpS0JQZGRTTktzNVBhd0RxLVNKeUw4dXoyaGpaTkZ5U1NzYWswNWNwdmR1d1dLcDE2ekM3azA4Vzg2eDVFeUFkWEhJU2dNY25vY0VwSlk0dkFoSlF1Yy0?oc=5"
-      },
-      {
-        "titel": "AI Stock Buying Returns as S&P 500 Jumps 3.3% for the Week; Santa Rally Hinges on PCE Data",
-        "quelle": "BigGo Finance",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03b0dzWUhSSDFBX3FLM0NDN3BiWm9BMjFJNk9obGFpNGlmajR2c09YWTNSNTVzZkZQZkVwM0dnQXZFLXJfMzRndERRQjh0dXpGV2JLR1ppT0ppMEJqZU5YeExwODI0V0tsd3c2YWxQOVJoLWZyRUE?oc=5"
-      },
-      {
-        "titel": "S&P 500 soll um 13 % steigen, Aktieninvestoren sollten vorsichtig bleiben",
-        "quelle": "IDNFinancials",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemp1dG1MaXFBSGtyUDdUQnlmSTZkeEdYMk5QZ2ZZWlNydHVsX1ZrLUtubDR1VkxpRFFRVWs2bGtuNl9jS3h5Y3VZTzNtUDVJZkZGdVdwaWlicWI3dXVqcXB5VUM3QkpjblB2YXNQMERTSVdfQlNKbXNzbVBoWjMyOVNJWVVRclRZTVpOcGZkeExlQXFpNGU5VmFhS21lWlIySGRRcHRFZHB6UzhlejNBeWVTOA?oc=5"
+        "titel": "Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall?",
+        "quelle": "深潮TechFlow",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekxaX2d1eWFHeTlCSmRKd3g1TlpGWTdFVmV3VlVaR3FaZC16YlREOEZRNXNnUEI5UlptYTVnUUNDT3dPWVJWQUlWdm1qVE10eXpQT3h4OHB6Z1RnckhIUUNOWjM1eTNhd256T2pNX1NBa1hETW9jNURCTkZDb1lkYng2aVJZN3kxU0treGdlN0k2b1UzUDB3WGRUSHc?oc=5"
       }
     ]
   },

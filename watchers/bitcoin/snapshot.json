@@ -2,82 +2,81 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-21T02:47:03+00:00",
-  "price": 42901.0,
+  "timestamp": "2026-12-21T09:50:33+00:00",
+  "price": 42407.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 42.901,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,54 % und über 7 Tage gefallen um 3,36 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 60,15 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 211 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,54 %)",
+  "summary": "Bitcoin steht bei 42.407,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,46 % und über 7 Tage gefallen um 4,47 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 60,61 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 249 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,46 %)",
   "changes_pct": {
-    "15 Min": -1.0791118079734372,
-    "1 Std": -1.0791118079734372,
-    "24 Std": -2.542026351658337,
-    "7 Tage": -3.3587132816723737
+    "15 Min": -1.1514883102957973,
+    "1 Std": -1.1514883102957973,
+    "24 Std": -2.4565842438182863,
+    "7 Tage": -4.471526401153361
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 17196388496,
-    "market_cap": 863543820756,
+    "volume_24h": 18774679131,
+    "market_cap": 853379232561,
     "market_cap_rank": 1,
-    "high_24h": 44264,
-    "low_24h": 42881,
-    "change_1h_pct": 0.229,
-    "change_24h_pct": -1.82977,
-    "change_7d_pct": -3.3493,
-    "change_30d_pct": -21.7991,
+    "high_24h": 44207,
+    "low_24h": 42359,
+    "change_1h_pct": -1.052,
+    "change_24h_pct": -2.67133,
+    "change_7d_pct": -3.9204,
+    "change_30d_pct": -21.474,
     "ath": 107662,
-    "ath_change_pct": -60.15207
+    "ath_change_pct": -60.61073
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 211,
-    "positiv": 12,
-    "negativ": 60,
-    "neutral": 139,
+    "anzahl": 249,
+    "positiv": 19,
+    "negativ": 58,
+    "neutral": 172,
     "tendenz": "eher negativ",
     "kategorien": {
+      "Regulierung": 26,
       "schwerer Schaden": 10,
-      "Social Media": 1,
-      "Regulierung": 20
+      "Social Media": 1
     },
     "personen": {
-      "Michael Saylor (Strategy)": 19,
-      "Donald Trump": 4,
+      "Michael Saylor (Strategy)": 39,
+      "Donald Trump": 3,
       "Brian Armstrong (Coinbase)": 1,
       "Larry Fink (BlackRock)": 1,
-      "Elon Musk": 1,
-      "Changpeng Zhao (Binance)": 1
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach",
-        "quelle": "Cryptonews.net",
+        "titel": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh",
+        "quelle": "bloomingbit",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGc3k1MlBxYk1QcWZUTHU1eXlleVlvTzRnQlFJOE1hNjcycFRrTTBCQXVTQzVzQWN1SE9CRlhqRUhGV2ZZS0lPdFoyemFicWZQTFh0YTNLZ0U?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5"
       },
       {
-        "titel": "Michael Saylor says Bitcoin need not rush quantum-resistant upgrades",
-        "quelle": "Crypto Briefing",
+        "titel": "Beste Bitcoin-Aktien 2026: Miner mit KI-Mietern vorn",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDRFVHFiLS1ZcF9LWXRkbm9ZbTFza1ZLbF83N2Y2cnZXeUllSko3MENmZVJ0cnk1ckFkYmxsc01WRGtCV3dNUUNWTWM5OWNQS3RLNURod05KMFVpM2pEaHN2ejFXTWpndVk0czhNYklmVW5XRGtQTmM1bGdRbFEtRw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tYzY1SlJpNzBEY0tWTi1qdjlnTGJoLXA2N19SemtEQzY2Y2tHekZUMmxHYkZBZTJmUDZKMXU2SlRac1FLU0JFUkh0RE4wWVN6N2lsN0VqUkhNU1NOZUVybG1fUHh0SHM?oc=5"
       },
       {
-        "titel": "Michael Saylor: Why Has No One Cracked Satoshi Nakamoto's $50 Billion Bitcoin in Nearly 18 Years?",
+        "titel": "Bitcoin: Die schlimmsten Bären-Prognosen bis 3.000 Dollar",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1bUpDNXo4NXplUjBuVWl1NktLMElaWWVmVHlmSnRKa29EeTlRdDNmNXlvekJNVTZpOExoZWREbG5GRlBYX0pHckJ6dTBGYzBxMUdLaTNOUXNPbnRaY2JiRzJtTTk?oc=5"
+      },
+      {
+        "titel": "Beste Bitcoin-Aktien 2027: Die Tipps der Analysten",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyc2pVMlM1NFE2cUk3MmlSb0ZVbjFXNldZcEVkRy1aTmF0X0JlRGc4Y1Q1ODlLZDZVSWh2cDhLcnNFYWZkQ2VXRlhSVlgzeVpYTDVoYldSRFhQZWM0emZzeU43MWNZMGs?oc=5"
+      },
+      {
+        "titel": "Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall?",
         "quelle": "深潮TechFlow",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajR1M25TTVNXMlh4VDZkR2g4TjBqUTRPMEJkdF9vYWVGNUVIamt2ZFVWNHpLQ2NfN21BejYzeTJsZV9ZQm5oYjM0WGxad3lHaVA3OEVvd0VFckRjX3BxWEl1ZnEyN0lCNjdLbnlTRjNFc1ZlcTdEZzFaRXZJdEtfdFNRU1llMW0wbmVsRmstMGJydjZ5TXQtYjVKRlRkNXQycUNEc2RSVjdxdEQwTEtmNV9aWnZ1dw?oc=5"
-      },
-      {
-        "titel": "JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says \"most crypto tokens were noise and speculation\" and puts Bitcoin first on what actually works 👀 \"That phase is over.\"",
-        "quelle": "Moomoo",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNMXphVUZ0NnJQVHdPWlJKamVYMHdLcWNYRWN3SlRPM3hkSjF1UnotVS1iVG1tT0tjRXNyRUpqLVBOOGNoWVV4WmpSWFI3WGtVOVpqNG53Vm1pbHBDM3Y3Ry1HTktoeHV2WVNabVR1VUFySExJMUFFVjhabWpZZnlyQ2MwOVNUVUUyaUs3REVZR3o4RllKYkpnN2s5c0tpNjVBMlhPeHVscGRzV3h6NFNELU1Kc1JoOVlUaVhYSFJiMkFZb0hzejR6c3hrUWlsdzRtQ1lhZ0ZBVWNUZUp0YzRObjJJalRmcHItdjByaEI5M3ZiZk4wSjM3RjVidU14NGwweVYwT2pJZDN0elQyVmZrcWE2bGVNM3UwUFRKTXRTUk9RbXZjYVhyMjY0WjFGYW4waVEtTWU4T01heEFaT2d3QV9fc0Z5Qk1GR1B1U3FWbHBMbndvaXBjamdZdm1LODBQdks0ZUY5RzM5dU5HZ0NlWXFCQ3ZmckxBYUgwblJ0UVBTa01yeDNGMWxGWnB1aEpKanp6MDQydERYd19ucXg0WlM0alM1VjNWT204Sl9pcEQxTU1odGNhOXlGN18wOGVwSU92c0ozXzFXeElJLTNDT3Qwdw?oc=5"
-      },
-      {
-        "titel": "Bitcoin Could Surge to $200,000 by 2027: Financial System Faces Shock",
-        "quelle": "Moomoo",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0JaSnNTSVJmU2IzRU5CUUtHaFBoNG5SOTBfVFFpc2JJWFBEM0k1Skt5TlF3bURRangtVV9XV0FYRnFHcFRUc1hidXlSU0JseU5nSWFzRXAtdEhSbGlQcnFIaEloZG1lS056Y0JhM0RiNVZNUUZwZ01RU2J0VUlNVXVSLVBXOUNydnIzb05ENzNPdGd4eFNEV2czZG9YaWFIUENUVkZQUQ?oc=5"
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekxaX2d1eWFHeTlCSmRKd3g1TlpGWTdFVmV3VlVaR3FaZC16YlREOEZRNXNnUEI5UlptYTVnUUNDT3dPWVJWQUlWdm1qVE10eXpQT3h4OHB6Z1RnckhIUUNOWjM1eTNhd256T2pNX1NBa1hETW9jNURCTkZDb1lkYng2aVJZN3kxU0treGdlN0k2b1UzUDB3WGRUSHc?oc=5"
       }
     ]
   },

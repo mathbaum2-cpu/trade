@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **21.12.2026 03:47 Uhr** (deutsche Zeit)
+Stand: **21.12.2026 10:50 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 42.901,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,54 % und über 7 Tage gefallen um 3,36 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 60,15 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 211 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 42.407,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,46 % und über 7 Tage gefallen um 4,47 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 60,61 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 249 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 42.901,00 €
+## Aktueller Kurs: 42.407,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,54 %)
-- **Letzte 24 Std:** Hoch 44.264,00 € · Tief 42.881,00 €
+- **Trend:** 📉 abwärts (24 Std: -2,46 %)
+- **Letzte 24 Std:** Hoch 44.207,00 € · Tief 42.359,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,08 % |
-| 1 Std | 🔴 ▼ -1,08 % |
-| 24 Std | 🔴 ▼ -2,54 % |
-| 7 Tage | 🔴 ▼ -3,36 % |
+| 15 Min | 🔴 ▼ -1,15 % |
+| 1 Std | 🔴 ▼ -1,15 % |
+| 24 Std | 🔴 ▼ -2,46 % |
+| 7 Tage | 🔴 ▼ -4,47 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 17,2 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-30,14 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 863,5 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -60,15 % davon entfernt
-- **30 Tage:** 🔴 ▼ -21,80 %
+- **Handelsvolumen 24 Std:** 18,8 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-22,80 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 853,4 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -60,61 % davon entfernt
+- **30 Tage:** 🔴 ▼ -21,47 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 14/100 – extreme Angst
-- **Meldungen 24 Std:** 211 (12 positiv, 60 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (10), Social Media (1), Regulierung (20)
-- **Wichtige Personen:** Michael Saylor (Strategy) (19), Donald Trump (4), Brian Armstrong (Coinbase) (1), Larry Fink (BlackRock) (1), Elon Musk (1), Changpeng Zhao (Binance) (1)
-  - ⚪ [Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGc3k1MlBxYk1QcWZUTHU1eXlleVlvTzRnQlFJOE1hNjcycFRrTTBCQXVTQzVzQWN1SE9CRlhqRUhGV2ZZS0lPdFoyemFicWZQTFh0YTNLZ0U?oc=5) – _Cryptonews.net_
-  - ⚪ [Michael Saylor says Bitcoin need not rush quantum-resistant upgrades](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDRFVHFiLS1ZcF9LWXRkbm9ZbTFza1ZLbF83N2Y2cnZXeUllSko3MENmZVJ0cnk1ckFkYmxsc01WRGtCV3dNUUNWTWM5OWNQS3RLNURod05KMFVpM2pEaHN2ejFXTWpndVk0czhNYklmVW5XRGtQTmM1bGdRbFEtRw?oc=5) – _Crypto Briefing_
-  - ⚪ [Michael Saylor: Why Has No One Cracked Satoshi Nakamoto's $50 Billion Bitcoin in Nearly 18 Years?](https://news.google.com/rss/articles/CBMitgFBVV95cUxQajR1M25TTVNXMlh4VDZkR2g4TjBqUTRPMEJkdF9vYWVGNUVIamt2ZFVWNHpLQ2NfN21BejYzeTJsZV9ZQm5oYjM0WGxad3lHaVA3OEVvd0VFckRjX3BxWEl1ZnEyN0lCNjdLbnlTRjNFc1ZlcTdEZzFaRXZJdEtfdFNRU1llMW0wbmVsRmstMGJydjZ5TXQtYjVKRlRkNXQycUNEc2RSVjdxdEQwTEtmNV9aWnZ1dw?oc=5) – _深潮TechFlow_
+- **Meldungen 24 Std:** 249 (19 positiv, 58 negativ) – eher negativ
+- **Kategorien:** Regulierung (26), schwerer Schaden (10), Social Media (1)
+- **Wichtige Personen:** Michael Saylor (Strategy) (39), Donald Trump (3), Brian Armstrong (Coinbase) (1), Larry Fink (BlackRock) (1), Elon Musk (1)
+  - ⚪ [Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5) – _bloomingbit_
+  - ⚪ [Beste Bitcoin-Aktien 2026: Miner mit KI-Mietern vorn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tYzY1SlJpNzBEY0tWTi1qdjlnTGJoLXA2N19SemtEQzY2Y2tHekZUMmxHYkZBZTJmUDZKMXU2SlRac1FLU0JFUkh0RE4wWVN6N2lsN0VqUkhNU1NOZUVybG1fUHh0SHM?oc=5) – _AktienCheck.de_
+  - ⚪ [Bitcoin: Die schlimmsten Bären-Prognosen bis 3.000 Dollar](https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1bUpDNXo4NXplUjBuVWl1NktLMElaWWVmVHlmSnRKa29EeTlRdDNmNXlvekJNVTZpOExoZWREbG5GRlBYX0pHckJ6dTBGYzBxMUdLaTNOUXNPbnRaY2JiRzJtTTk?oc=5) – _AktienCheck.de_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

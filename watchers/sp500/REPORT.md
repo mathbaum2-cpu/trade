@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **21.12.2026 03:47 Uhr** (deutsche Zeit)
+Stand: **21.12.2026 10:50 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 135 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 165 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 135 (37 positiv, 25 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (4), Regulierung (10)
-- **Wichtige Personen:** Donald Trump (1), Brian Armstrong (Coinbase) (1)
-  - 🔴 [What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaElEUnlVLWpmSUp1SFluXzlXbWpmcm15cTd6MlZ2T2NOTHA1LVlDdEtWSVRaZUcxRktDbTVYb0VPXzJCV1NNdFRGQjV5R3dkeEwyWlJyYl9XeDRidUlXVmwtMmpmVW9vSmRBSFB6dHRqaWFlYlp3ZzFJMFJRUHhmbUVHMnBoa05CWDBmNWNGMWctWDBlR3BpYTdvSjlkdFBUMXI4b2dsRnhzd3BqRWo0OC1odmJDcTRDWEdmS2JSS2prUFRNTXNINktIbw?oc=5) – _The Motley Fool_
-  - 🟢 [Asian Stocks Rise After Wall Street Rally as US Inflation Data Looms](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSjJ3SXFJNC1KSmI4dU1xMEFtVGJ6OEJfUDJMdFVxbUdZd2s3bFF2ZVh4QUFQcG1jLVRTVXp4a3A5WGtnR2VWdHFzNDJuelhTOXJlbUs4UnhleDJWZDdLYw?oc=5) – _kaohoon international_
-  - ⚪ [Decoding the foreign capital paradox in Vietnam's stock market](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVM3U2NOdWVfYWZUS0U0Q19ZblU3b1ZtQVJ2Wk9ESFk4VGtrS2RNWDhnczlkUzdqWFg0VmZZem5YQlg0X0RpS0JQZGRTTktzNVBhd0RxLVNKeUw4dXoyaGpaTkZ5U1NzYWswNWNwdmR1d1dLcDE2ekM3azA4Vzg2eDVFeUFkWEhJU2dNY25vY0VwSlk0dkFoSlF1Yy0?oc=5) – _Theinvestor_
+- **Meldungen 24 Std:** 165 (45 positiv, 27 negativ) – eher positiv
+- **Kategorien:** Regulierung (13), Social Media (2), schwerer Schaden (4)
+- **Wichtige Personen:** Donald Trump (1)
+  - ⚪ [Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5) – _bloomingbit_
+  - ⚪ [Wall Street: Chancen gibt es immer! Robinhood, Micron, Cisco, Palantir, Palo Alto, Strategy in der Analyse](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOTI0MzU2VVQ1b1dRMkFfNHo0RnNIWGxmN241WkE2bUM5MjFNMHpFc2E2T3FoX05nQTBUaGVNV29yTTZCQ2ZJMlRDNG04M21OVV9sNEJwS0VGODE1Wm5ZNlZ5TU11RGR0a1k0LXFlNnQyQ1pkOTVRZGlRNWhYc2xMS1VQcUNJVkdwRnFRZHhxY2RubU9la2tVN0I0WmNqUlZ3eS1kSDFFcVM3bGwwb1NJM0VpYjJ1VTRFZk5XeTlHMXFVb3dqS09nNnh1eFpRY2NaNVhhdnhqM2d0c0NlaVJuS2VBczMzTFN4eFdmaFI1MHpZNlE?oc=5) – _Der Aktionär_
+  - 🔴 [A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?](https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5) – _The Motley Fool_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

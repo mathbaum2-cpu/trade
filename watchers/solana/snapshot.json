@@ -2,76 +2,76 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-21T02:47:03+00:00",
-  "price": 55.1,
+  "timestamp": "2026-12-21T09:50:33+00:00",
+  "price": 54.27,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,10 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,30 % und über 7 Tage gestiegen um 2,99 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,71 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 21 Meldungen, gemischt. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,30 %)",
+  "summary": "Solana steht bei 54,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,27 % und über 7 Tage gestiegen um 1,44 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 24 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,27 %)",
   "changes_pct": {
-    "15 Min": -0.7743562038537722,
-    "1 Std": -0.7743562038537722,
-    "24 Std": -2.304964539007087,
-    "7 Tage": 2.990654205607479
+    "15 Min": -1.5063520871143343,
+    "1 Std": -1.5063520871143343,
+    "24 Std": -2.269043760129656,
+    "7 Tage": 1.4392523364486038
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1800925228,
-    "market_cap": 32833302433,
+    "volume_24h": 1828632200,
+    "market_cap": 32339217913,
     "market_cap_rank": 7,
-    "high_24h": 57.51,
-    "low_24h": 54.8,
-    "change_1h_pct": 0.5,
-    "change_24h_pct": -1.26814,
-    "change_7d_pct": 2.6301,
-    "change_30d_pct": -14.2264,
+    "high_24h": 57.44,
+    "low_24h": 54.18,
+    "change_1h_pct": -1.7538,
+    "change_24h_pct": -2.94205,
+    "change_7d_pct": 0.5485,
+    "change_30d_pct": -13.7082,
     "ath": 285.6,
-    "ath_change_pct": -80.70622
+    "ath_change_pct": -80.99956
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 21,
-    "positiv": 0,
-    "negativ": 1,
+    "anzahl": 24,
+    "positiv": 1,
+    "negativ": 3,
     "neutral": 20,
-    "tendenz": "gemischt",
+    "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 1,
-      "Regulierung": 2
+      "Regulierung": 5,
+      "schwerer Schaden": 1
     },
     "personen": {
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Are DeFi Audits Enough? Inside Solana's $9.9 Million Hylo Exploit",
-        "quelle": "Coinpaper",
+        "titel": "Open End Turbos Short auf Solana (USD) 59,40",
+        "quelle": "CMC Markets",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1udTFPNkdsR3VjQ205ZHNlTGMtOTRHeDlialEyY1A4VFctTHJBb2tfZU9pNFFZbHc0N3dKZEZSVy12Ym83dDdILU5XZHV1SU9RVmxjVkVrUjBYTURPaDFjcWNMSWhlczdhRDFIU0NsYmYyUQ?oc=5"
+      },
+      {
+        "titel": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows",
+        "quelle": "bloomingbit",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWktZdGh4WjdmY0RkdDJlUjZzdHVxdHZ1RUdhSEV5X29hNk83LXpIVWVkdVB5VnN6ZHBrM3J6eWF3bmtrWHowMXlXWmFpVGJia2x3cw?oc=5"
+      },
+      {
+        "titel": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
+        "quelle": "CryptoRank",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWpKdE5BLTlCNkcwR21NNWdxUGY0Nkp0ZV9KQUhkVk9QTGdJSjNJNGhZSy1wRjFOZUVYNENWX3BNUXVUdktSM0hkUnptYnVncC1sMWVGY3dxc3lpTW1VYTNBZm8yaWxNd2VpSk5VUFZKd1RfUTFxMWJkU19hRWwwMEV4Qk1GbjFYd2tVLXR0TGJCZ1YtdGthdEpNRkJmZVVTOEZvXzdXMDMxZFNuVHJ4Qy0xaWE1Y1N2bFlV?oc=5"
+      },
+      {
+        "titel": "Solana developer proposes blocking Ed25519 signatures with post-quantum asset recovery",
+        "quelle": "PrimeXBT",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR001enYtTDdrV1dzbFAxOUZPT3lTLXRSZjJoNU1rUlRvTE9ZbkpDbHZQSTRubnJnZEE3QzA5NGplUFctWWllWWtZWG5yMFIzVXBFdWgwMVZRcWpGSnlHdmtVUVY1Uy1nZVVmeU01bnVIQzJ4NnI3ZHlKNFpHOGItNHJQdFJKZ1NvVU1DM1ZheVN2SlROZjU5d3FrQVdoczNYN19MVEdUNDFyNXM?oc=5"
+      },
+      {
+        "titel": "Solana developer proposes Ed25519 ban and quantum-resistant asset recovery",
+        "quelle": "Crypto News",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHl2SmluMDFVOHB5bUFiMEtXaUFQbTBkQTRMX0YzQjlkWVRFWko4X2tXaVB5ajNfRFlOTnBEUEZPem56djRWbVVESjBMOHVrNElGbzVSZlo0ektVdThuR1JWSy1IOUgzaHNuNWx6UDJEVWE4VDdqMHRGUXNaejJSLXpfZTVhWUFVUklJN1hMbkl1dEh2UVdr?oc=5"
-      },
-      {
-        "titel": "Zelle’s Solana Demo Previewed Cross-Border Payments",
-        "quelle": "The Defiant",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkpETDk2RlZoTFVLSmxBeDRZcEJoZENWbXhma1BLaVA0Q3lYS1NlNWp5RmtuVUVvUHF3X0Q5T2N5QkNST21lMEFaTHgzaVFaSjRaaUNBVndjTlAwVWh2Y0tIUHZDYm1FX29BZGdjM201S3QzaHF2Z0R2SmEzWTJ3ejc2NmlmRW5WOTZiQ2FEbVFsVEkzTlJxLVdNVTJYY21LWUxF?oc=5"
-      },
-      {
-        "titel": "Bitcoin, Ethereum and Solana Race to Go Quantum-Resistant — Solana Moves Rollout Up to February",
-        "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03ZkRNUHFTa196SUMxdmRzTklMWWRGQW1mX1Y4VFBwcDR6a0d4d2lqYW9kVHl5OHNidUo5VXB5NURSWUFaNExDbUtVMUtCcHhlN2Jpb29sbzZTUWtRVUxHT3RIckVBQnR2VnJvSTA0R21GbHBaYXc?oc=5"
-      },
-      {
-        "titel": "Post Quantum Transaction Signing Solana",
-        "quelle": "App Developer Magazine",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtMjFqUDdERnZpX01hYS1jTDFWXzlvNjBmZzAtd24zNmxoVzlmTU8tanprX0pDOFV3ZjR5RlJibkF2VzloY1FXanZtSlJnak5lMS1uOUl1bTNyTms2Z0s1TXl4dE5OcGFvT0VLei14YXlzcWdZcGxjQzV2SU5CQQ?oc=5"
-      },
-      {
-        "titel": "What Could XRP, Ethereum and Solana Be Worth if Bitcoin Doubles in 2027?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDhxWnFMT0FOaklnWjlMOV9TWFBhbUc3aEMxVEtKZG9sVTRDdXRQTmhyYnpZanRUU3N6bjd3TW03WHlIWkJEX0k2V3FZSkpKZEh5TzJSRk9sMjVFTmg2cnlCRWVfVWQtcEhFUFpfZFpCS1VVd0k2Z0FXd0M5SEpmYUhHS0plSWZ5YXZLV1FoNkVtSVVkU19NZnVxTS12aldod2p4czBBaVVOMFN2TW8yenJDQ0JkSGhnMGZKTjZSMjUtR0dNWjU0TA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DYkpKdElIVjVLQ1RuMzFqNEpGQ1gwakwweEg2UXpkRlBvcXM4MS01UXgtc0stSDNYQWswc1JReDZOVHl6MWUwZktId2VfdXVJSktkTGN3N0dFVzN3ckdvb1BrQTFzTzVpc3E0eG1scXVJQ0ZEZUFNUmtHUWQ?oc=5"
       }
     ]
   },
