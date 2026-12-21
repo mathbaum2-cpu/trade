@@ -2,46 +2,53 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-20T23:45:01+00:00",
-  "price": 55.53,
+  "timestamp": "2026-12-21T02:47:03+00:00",
+  "price": 55.1,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,53 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,61 % und über 7 Tage gestiegen um 3,79 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,56 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 22 Meldungen, gemischt. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,61 %)",
+  "summary": "Solana steht bei 55,10 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,30 % und über 7 Tage gestiegen um 2,99 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,71 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 21 Meldungen, gemischt. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,30 %)",
   "changes_pct": {
-    "15 Min": -2.011646373742722,
-    "1 Std": -2.011646373742722,
-    "24 Std": -1.61233167965981,
-    "7 Tage": 3.794392523364488
+    "15 Min": -0.7743562038537722,
+    "1 Std": -0.7743562038537722,
+    "24 Std": -2.304964539007087,
+    "7 Tage": 2.990654205607479
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1712614518,
-    "market_cap": 33084596442,
+    "volume_24h": 1800925228,
+    "market_cap": 32833302433,
     "market_cap_rank": 7,
-    "high_24h": 57.54,
-    "low_24h": 54.83,
-    "change_1h_pct": -1.4679,
-    "change_24h_pct": -1.92242,
-    "change_7d_pct": 1.6323,
-    "change_30d_pct": -14.9584,
+    "high_24h": 57.51,
+    "low_24h": 54.8,
+    "change_1h_pct": 0.5,
+    "change_24h_pct": -1.26814,
+    "change_7d_pct": 2.6301,
+    "change_30d_pct": -14.2264,
     "ath": 285.6,
-    "ath_change_pct": -80.55803
+    "ath_change_pct": -80.70622
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 22,
+    "anzahl": 21,
     "positiv": 0,
-    "negativ": 0,
-    "neutral": 22,
+    "negativ": 1,
+    "neutral": 20,
     "tendenz": "gemischt",
     "kategorien": {
+      "schwerer Schaden": 1,
       "Regulierung": 2
     },
     "personen": {
       "Elon Musk": 1
     },
     "schlagzeilen": [
+      {
+        "titel": "Are DeFi Audits Enough? Inside Solana's $9.9 Million Hylo Exploit",
+        "quelle": "Coinpaper",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeHl2SmluMDFVOHB5bUFiMEtXaUFQbTBkQTRMX0YzQjlkWVRFWko4X2tXaVB5ajNfRFlOTnBEUEZPem56djRWbVVESjBMOHVrNElGbzVSZlo0ektVdThuR1JWSy1IOUgzaHNuNWx6UDJEVWE4VDdqMHRGUXNaejJSLXpfZTVhWUFVUklJN1hMbkl1dEh2UVdr?oc=5"
+      },
       {
         "titel": "Zelle’s Solana Demo Previewed Cross-Border Payments",
         "quelle": "The Defiant",
@@ -65,18 +72,12 @@
         "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDhxWnFMT0FOaklnWjlMOV9TWFBhbUc3aEMxVEtKZG9sVTRDdXRQTmhyYnpZanRUU3N6bjd3TW03WHlIWkJEX0k2V3FZSkpKZEh5TzJSRk9sMjVFTmg2cnlCRWVfVWQtcEhFUFpfZFpCS1VVd0k2Z0FXd0M5SEpmYUhHS0plSWZ5YXZLV1FoNkVtSVVkU19NZnVxTS12aldod2p4czBBaVVOMFN2TW8yenJDQ0JkSGhnMGZKTjZSMjUtR0dNWjU0TA?oc=5"
-      },
-      {
-        "titel": "Solana’s $59.53 rebound remains capped by a bearish daily trend",
-        "quelle": "Cryptonews.net",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQaUFLLTRVcm5mWUJzbF9teUhpLWZ4bUtwZUgtb0lpWmk0QnY0ZndrdDFnUUwxc25UVGV6bTVFeWkwbktCT2JPOWZoUmwyamk1VDJhUmhZWDdvVGM?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 13,
+    "wert": 14,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 7
+    "vor_einer_woche": 6
   }
 }

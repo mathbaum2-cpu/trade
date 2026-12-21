@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **21.12.2026 00:45 Uhr** (deutsche Zeit)
+Stand: **21.12.2026 03:47 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 118 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 135 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.301,33 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1
 
 ## Medien
 
-- **Meldungen 24 Std:** 118 (29 positiv, 21 negativ) – gemischt
+- **Meldungen 24 Std:** 135 (37 positiv, 25 negativ) – gemischt
 - **Kategorien:** schwerer Schaden (4), Regulierung (10)
 - **Wichtige Personen:** Donald Trump (1), Brian Armstrong (Coinbase) (1)
-  - 🔴 [S&P 500 Could Drop as Much as 30% by End-2027 on Slowing AI Investment, Strategist Says](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeWpxRGZjSnJxU1VEZDNPYVI3eVByZkl3TmZteHF0QWNSTTlMLTdJVDlYZlMyOFFhcDY4blpmVVkwTVlpSDhjbzZMSV9SMWVLVXltbg?oc=5) – _bloomingbit_
-  - 🟢 [Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zOVJQRXhrb2NNOFBZdnlCZ3V0X29vMktlRWtKWU9zQVR4alQxMW5UcnRfUk9VbGowUFpnVEY5dGY4RE9zWUJhdm5kSGFON2hVeDFZS2dtT1I5RE12bzJwdURDMFVIdjNPTGQtd1RHZTZLeURzT2c?oc=5) – _BigGo Finance_
-  - 🔴 [If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHVPZWJUSmdwNkhxaTN6SlhFeUZLcVdiZ1NNeHVGSDk2VGZULWJJdG03cEt1b3BLcXE2N1AzMTJlR251N3kwUEZmbXlGZGFHMjdrb0I1R0JXTGxoYTVMU2NRdnJOVHZMWVpVaHl3WVJOU1hjSmdncVdxajB6TTBPWVUweDNnNmlTY1hybFRFY2RVVm1vM3A2VGs5YmxkLTdjVEYxQUJZTzJNdFloX18zOThNdWVRdVRiZ2J3dFUwcno5MVJMOXJHM0tsZUlqWEdOYU9RRUhoYTA?oc=5) – _The Motley Fool_
+  - 🔴 [What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaElEUnlVLWpmSUp1SFluXzlXbWpmcm15cTd6MlZ2T2NOTHA1LVlDdEtWSVRaZUcxRktDbTVYb0VPXzJCV1NNdFRGQjV5R3dkeEwyWlJyYl9XeDRidUlXVmwtMmpmVW9vSmRBSFB6dHRqaWFlYlp3ZzFJMFJRUHhmbUVHMnBoa05CWDBmNWNGMWctWDBlR3BpYTdvSjlkdFBUMXI4b2dsRnhzd3BqRWo0OC1odmJDcTRDWEdmS2JSS2prUFRNTXNINktIbw?oc=5) – _The Motley Fool_
+  - 🟢 [Asian Stocks Rise After Wall Street Rally as US Inflation Data Looms](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSjJ3SXFJNC1KSmI4dU1xMEFtVGJ6OEJfUDJMdFVxbUdZd2s3bFF2ZVh4QUFQcG1jLVRTVXp4a3A5WGtnR2VWdHFzNDJuelhTOXJlbUs4UnhleDJWZDdLYw?oc=5) – _kaohoon international_
+  - ⚪ [Decoding the foreign capital paradox in Vietnam's stock market](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVM3U2NOdWVfYWZUS0U0Q19ZblU3b1ZtQVJ2Wk9ESFk4VGtrS2RNWDhnczlkUzdqWFg0VmZZem5YQlg0X0RpS0JQZGRTTktzNVBhd0RxLVNKeUw4dXoyaGpaTkZ5U1NzYWswNWNwdmR1d1dLcDE2ekM3azA4Vzg2eDVFeUFkWEhJU2dNY25vY0VwSlk0dkFoSlF1Yy0?oc=5) – _Theinvestor_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-20T23:45:01+00:00",
+  "timestamp": "2026-12-21T02:47:03+00:00",
   "price": 7301.33,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 118 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 135 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,10 +29,10 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 118,
-    "positiv": 29,
-    "negativ": 21,
-    "neutral": 68,
+    "anzahl": 135,
+    "positiv": 37,
+    "negativ": 25,
+    "neutral": 73,
     "tendenz": "gemischt",
     "kategorien": {
       "schwerer Schaden": 4,
@@ -44,34 +44,34 @@
     },
     "schlagzeilen": [
       {
-        "titel": "S&P 500 Could Drop as Much as 30% by End-2027 on Slowing AI Investment, Strategist Says",
-        "quelle": "bloomingbit",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeWpxRGZjSnJxU1VEZDNPYVI3eVByZkl3TmZteHF0QWNSTTlMLTdJVDlYZlMyOFFhcDY4blpmVVkwTVlpSDhjbzZMSV9SMWVLVXltbg?oc=5"
-      },
-      {
-        "titel": "Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years",
-        "quelle": "BigGo Finance",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zOVJQRXhrb2NNOFBZdnlCZ3V0X29vMktlRWtKWU9zQVR4alQxMW5UcnRfUk9VbGowUFpnVEY5dGY4RE9zWUJhdm5kSGFON2hVeDFZS2dtT1I5RE12bzJwdURDMFVIdjNPTGQtd1RHZTZLeURzT2c?oc=5"
-      },
-      {
-        "titel": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
+        "titel": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
         "quelle": "The Motley Fool",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHVPZWJUSmdwNkhxaTN6SlhFeUZLcVdiZ1NNeHVGSDk2VGZULWJJdG03cEt1b3BLcXE2N1AzMTJlR251N3kwUEZmbXlGZGFHMjdrb0I1R0JXTGxoYTVMU2NRdnJOVHZMWVpVaHl3WVJOU1hjSmdncVdxajB6TTBPWVUweDNnNmlTY1hybFRFY2RVVm1vM3A2VGs5YmxkLTdjVEYxQUJZTzJNdFloX18zOThNdWVRdVRiZ2J3dFUwcno5MVJMOXJHM0tsZUlqWEdOYU9RRUhoYTA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaElEUnlVLWpmSUp1SFluXzlXbWpmcm15cTd6MlZ2T2NOTHA1LVlDdEtWSVRaZUcxRktDbTVYb0VPXzJCV1NNdFRGQjV5R3dkeEwyWlJyYl9XeDRidUlXVmwtMmpmVW9vSmRBSFB6dHRqaWFlYlp3ZzFJMFJRUHhmbUVHMnBoa05CWDBmNWNGMWctWDBlR3BpYTdvSjlkdFBUMXI4b2dsRnhzd3BqRWo0OC1odmJDcTRDWEdmS2JSS2prUFRNTXNINktIbw?oc=5"
       },
       {
-        "titel": "AI Funding Jitters and a Tightening Fed: Is Wall Street's 2027 Stock Market Optimism Overheated?",
+        "titel": "Asian Stocks Rise After Wall Street Rally as US Inflation Data Looms",
+        "quelle": "kaohoon international",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSjJ3SXFJNC1KSmI4dU1xMEFtVGJ6OEJfUDJMdFVxbUdZd2s3bFF2ZVh4QUFQcG1jLVRTVXp4a3A5WGtnR2VWdHFzNDJuelhTOXJlbUs4UnhleDJWZDdLYw?oc=5"
+      },
+      {
+        "titel": "Decoding the foreign capital paradox in Vietnam's stock market",
+        "quelle": "Theinvestor",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVM3U2NOdWVfYWZUS0U0Q19ZblU3b1ZtQVJ2Wk9ESFk4VGtrS2RNWDhnczlkUzdqWFg0VmZZem5YQlg0X0RpS0JQZGRTTktzNVBhd0RxLVNKeUw4dXoyaGpaTkZ5U1NzYWswNWNwdmR1d1dLcDE2ekM3azA4Vzg2eDVFeUFkWEhJU2dNY25vY0VwSlk0dkFoSlF1Yy0?oc=5"
+      },
+      {
+        "titel": "AI Stock Buying Returns as S&P 500 Jumps 3.3% for the Week; Santa Rally Hinges on PCE Data",
         "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kbDFkdjNkdnU2UnczdmxYSUtwb2JtSDMwSUJReFhBb1dzTFRVODZ2djNMSy1JM2g4WTdLcG1Rby1rNHlYUmdSWXJmWF85RkJhRUZySy1vMWRDV0did0N4SDdZbzVvb05ITklEX05SbVB1alZyTWc?oc=5"
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03b0dzWUhSSDFBX3FLM0NDN3BiWm9BMjFJNk9obGFpNGlmajR2c09YWTNSNTVzZkZQZkVwM0dnQXZFLXJfMzRndERRQjh0dXpGV2JLR1ppT0ppMEJqZU5YeExwODI0V0tsd3c2YWxQOVJoLWZyRUE?oc=5"
       },
       {
-        "titel": "Wall Street watches for U.S. inflation figures",
-        "quelle": "Ticker News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QbWphUUhzYngydzlBUFc0VVRZcUNiVnlFMkFoWlUzMkoydEJLWWZuSl9HczgtUXdZd2tLcDJkel9OQUpwLTZhX1hyYXVXRVY3TS12WDBHT1VFYVpGUi1RQnRRUUVhaVZWYWhsYU96NU8tZVlKR1FR?oc=5"
+        "titel": "S&P 500 soll um 13 % steigen, Aktieninvestoren sollten vorsichtig bleiben",
+        "quelle": "IDNFinancials",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemp1dG1MaXFBSGtyUDdUQnlmSTZkeEdYMk5QZ2ZZWlNydHVsX1ZrLUtubDR1VkxpRFFRVWs2bGtuNl9jS3h5Y3VZTzNtUDVJZkZGdVdwaWlicWI3dXVqcXB5VUM3QkpjblB2YXNQMERTSVdfQlNKbXNzbVBoWjMyOVNJWVVRclRZTVpOcGZkeExlQXFpNGU5VmFhS21lWlIySGRRcHRFZHB6UzhlejNBeWVTOA?oc=5"
       }
     ]
   },
