@@ -2,76 +2,77 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-21T09:50:33+00:00",
-  "price": 7301.33,
+  "timestamp": "2026-12-21T19:36:12+00:00",
+  "price": 7335.99,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 165 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,00 %)",
+  "summary": "Der S&P 500 steht bei 7.336 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,47 %, über einen Monat gestiegen um 1,37 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,93 %. In den Medien gab es in den letzten 24 Stunden 209 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,47 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 0.0,
-    "7 Tage": 3.32796974881725
+    "15 Min": 0.474708032646105,
+    "1 Std": 0.474708032646105,
+    "24 Std": 0.474708032646105,
+    "7 Tage": 3.8184759211850223
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 6803049000,
-    "volume_avg_1mo": 5520846500.0,
-    "day_high": 7317.13,
-    "day_low": 7181.06,
+    "volume_day": 1602719000,
+    "volume_avg_1mo": 5627752631.578947,
+    "day_high": 7366.67,
+    "day_low": 7316.62,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 1.4552691676984775,
-    "change_5d_pct": 3.3279708912321273,
-    "change_1mo_pct": 1.7489254972407635,
-    "market_open": false
+    "change_day_pct": 0.4747069575561572,
+    "change_5d_pct": 5.031224754306708,
+    "change_1mo_pct": 1.3654519541721297,
+    "market_open": true
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 165,
-    "positiv": 45,
-    "negativ": 27,
-    "neutral": 93,
+    "anzahl": 209,
+    "positiv": 68,
+    "negativ": 20,
+    "neutral": 121,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 13,
+      "Regulierung": 8,
       "Social Media": 2,
-      "schwerer Schaden": 4
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 1
+      "Donald Trump": 10,
+      "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh",
-        "quelle": "bloomingbit",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5"
-      },
-      {
-        "titel": "Wall Street: Chancen gibt es immer! Robinhood, Micron, Cisco, Palantir, Palo Alto, Strategy in der Analyse",
-        "quelle": "Der Aktionär",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOTI0MzU2VVQ1b1dRMkFfNHo0RnNIWGxmN241WkE2bUM5MjFNMHpFc2E2T3FoX05nQTBUaGVNV29yTTZCQ2ZJMlRDNG04M21OVV9sNEJwS0VGODE1Wm5ZNlZ5TU11RGR0a1k0LXFlNnQyQ1pkOTVRZGlRNWhYc2xMS1VQcUNJVkdwRnFRZHhxY2RubU9la2tVN0I0WmNqUlZ3eS1kSDFFcVM3bGwwb1NJM0VpYjJ1VTRFZk5XeTlHMXFVb3dqS09nNnh1eFpRY2NaNVhhdnhqM2d0c0NlaVJuS2VBczMzTFN4eFdmaFI1MHpZNlE?oc=5"
-      },
-      {
-        "titel": "A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?",
-        "quelle": "The Motley Fool",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5"
-      },
-      {
-        "titel": "Nasdaq-Rally, KI-Unfall, USA mit Chip-Gesetz gegen China!",
-        "quelle": "wallstreetONLINE",
+        "titel": "Congo approves stock market regulator ahead of planned 2027 launch",
+        "quelle": "Mining.com",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhXTWZzMVVnd3EwNndNTWExbWlnQklFQWoyLUdEbHN6UUpBN1lINm5odDZ0bklWU2N3eFBzeTlueHJfTG14aUdqNkFMdnlwMGp4V09HeThSclRmc0llaTFiNVdHbUJCSXpsaEdjd2JTcEtZWGxZWC1FdHc2eGM1TmZBOWQ3SUdpQWJpVTRsTE1UOFVqNGNTVDJGQXZKcTdkaG5aUnYyZ2NMRmFZN1BJ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5"
       },
       {
-        "titel": "Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall?",
-        "quelle": "深潮TechFlow",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekxaX2d1eWFHeTlCSmRKd3g1TlpGWTdFVmV3VlVaR3FaZC16YlREOEZRNXNnUEI5UlptYTVnUUNDT3dPWVJWQUlWdm1qVE10eXpQT3h4OHB6Z1RnckhIUUNOWjM1eTNhd256T2pNX1NBa1hETW9jNURCTkZDb1lkYng2aVJZN3kxU0treGdlN0k2b1UzUDB3WGRUSHc?oc=5"
+        "titel": "Börse heute an der Wall Street: US Indizes steigen, Brent Öl Richtung 88,50 US Dollar",
+        "quelle": "XTB.com",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanExN2R5azhhdkFPbTQxWENWcnlBQlZiS0k1VDhfUUJqbHlBbW84SGxkX2QybkRqZjhTYm1USkdIVzFGSEx4OW1fQnI0dmtJbHdpMFM5bGNzM1BkZlpFcXprU1VpSXFIRUxxdGE4OWtPVXhUU0tCSmlOazd3OFdhUkdIMUhneW4wamhjQkFueDlZMV9KRHZpa1NzY0t3WjA0NnBtMTV0NHZFLV95LTU4Y2x3SWJCTldPQ0oyT1lmekR6SF9kYkRrbXhVY1o4dmdh?oc=5"
+      },
+      {
+        "titel": "The S&P 500 fell nearly 12% from its October record, then rebounded",
+        "quelle": "qz.com",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5"
+      },
+      {
+        "titel": "Bitcoin Kurs: Nasdaq 100 legt in einer Woche 5,75 Prozent zu, Bitcoin verliert 2 Prozent – wann folgt der Bitcoin Kurs den Aktien?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWtyTnQ3NVJCYUpWYnJtTjY0bE1vSHVmRDBmUmpGQ2VLNTRJdnJSWjZ0T2NrLVY4Z2hFUGdiNmtKMFFod2VKZFhfa0pDMmJmaG9RWGRjNlFaUmFLMnF0MzJfWVRvZkQ5RGhaSkcybEs1TlpFWmFFaVpZdDBDSE9DRHdmemhHcjVLY1RyUmxFdHloT1RLaEE?oc=5"
+      },
+      {
+        "titel": "Wall Street: Weihnachtswoche mit Trump-Zinsforderung – Wie dünn wird der Handel bis Freitag?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHdGbkNZM29SdkRVNVc3RU0tOWN2SjlqRU9MVExtZHFQSEptUGFQZm00RUZGVk1CVjR6ekQ2bHBMZHJwV0ExbUNyZWpvOHBPeDdYUFRfbG9SX1N5QVdFUjJmVUNObzJDTEYwMVo1ekRNbmtZclF2MEdFNXlDRU11UlhrUU80a2pwUW1vQkdScDhCTTE1QjFBRA?oc=5"
       }
     ]
   },

@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **21.12.2026 10:50 Uhr** (deutsche Zeit)
+Stand: **21.12.2026 20:36 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gestiegen um 1,46 %, über einen Monat gestiegen um 1,75 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist etwas höher als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 165 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.336 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,47 %, über einen Monat gestiegen um 1,37 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,93 %. In den Medien gab es in den letzten 24 Stunden 209 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.301,33 Pkt
+## Aktueller Kurs: 7.335,99 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
-- **Heute:** Hoch 7.317,13 Pkt · Tief 7.181,06 Pkt
-- **Börse:** geschlossen
+- **Trend:** ➡️ seitwärts (24 Std: +0,47 %)
+- **Heute:** Hoch 7.366,67 Pkt · Tief 7.316,62 Pkt
+- **Börse:** geöffnet
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | ⚪ ■ +0,00 % |
-| 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | ⚪ ■ +0,00 % |
-| 7 Tage | 🟢 ▲ +3,33 % |
+| 15 Min | 🟢 ▲ +0,47 % |
+| 1 Std | 🟢 ▲ +0,47 % |
+| 24 Std | 🟢 ▲ +0,47 % |
+| 7 Tage | 🟢 ▲ +3,82 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 6,8 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** etwas höher als üblich (+23,22 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 1,6 Mrd. Stück (Monatsschnitt 5,6 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-71,52 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🟢 ▲ +1,46 %
-- **5 Handelstage:** 🟢 ▲ +3,33 %
-- **1 Monat:** 🟢 ▲ +1,75 %
+- **Heute (ggü. Vortag):** 🟢 ▲ +0,47 %
+- **5 Handelstage:** 🟢 ▲ +5,03 %
+- **1 Monat:** 🟢 ▲ +1,37 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 165 (45 positiv, 27 negativ) – eher positiv
-- **Kategorien:** Regulierung (13), Social Media (2), schwerer Schaden (4)
-- **Wichtige Personen:** Donald Trump (1)
-  - ⚪ [Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5) – _bloomingbit_
-  - ⚪ [Wall Street: Chancen gibt es immer! Robinhood, Micron, Cisco, Palantir, Palo Alto, Strategy in der Analyse](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOTI0MzU2VVQ1b1dRMkFfNHo0RnNIWGxmN241WkE2bUM5MjFNMHpFc2E2T3FoX05nQTBUaGVNV29yTTZCQ2ZJMlRDNG04M21OVV9sNEJwS0VGODE1Wm5ZNlZ5TU11RGR0a1k0LXFlNnQyQ1pkOTVRZGlRNWhYc2xMS1VQcUNJVkdwRnFRZHhxY2RubU9la2tVN0I0WmNqUlZ3eS1kSDFFcVM3bGwwb1NJM0VpYjJ1VTRFZk5XeTlHMXFVb3dqS09nNnh1eFpRY2NaNVhhdnhqM2d0c0NlaVJuS2VBczMzTFN4eFdmaFI1MHpZNlE?oc=5) – _Der Aktionär_
-  - 🔴 [A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell?](https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5) – _The Motley Fool_
+- **Meldungen 24 Std:** 209 (68 positiv, 20 negativ) – eher positiv
+- **Kategorien:** Regulierung (8), Social Media (2), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (10), Michael Saylor (Strategy) (1)
+  - 🟢 [Congo approves stock market regulator ahead of planned 2027 launch](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5) – _Mining.com_
+  - 🟢 [Börse heute an der Wall Street: US Indizes steigen, Brent Öl Richtung 88,50 US Dollar](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanExN2R5azhhdkFPbTQxWENWcnlBQlZiS0k1VDhfUUJqbHlBbW84SGxkX2QybkRqZjhTYm1USkdIVzFGSEx4OW1fQnI0dmtJbHdpMFM5bGNzM1BkZlpFcXprU1VpSXFIRUxxdGE4OWtPVXhUU0tCSmlOazd3OFdhUkdIMUhneW4wamhjQkFueDlZMV9KRHZpa1NzY0t3WjA0NnBtMTV0NHZFLV95LTU4Y2x3SWJCTldPQ0oyT1lmekR6SF9kYkRrbXhVY1o4dmdh?oc=5) – _XTB.com_
+  - 🟢 [The S&P 500 fell nearly 12% from its October record, then rebounded](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5) – _qz.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

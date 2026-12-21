@@ -2,76 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-21T09:50:33+00:00",
-  "price": 54.27,
+  "timestamp": "2026-12-21T19:36:12+00:00",
+  "price": 53.41,
   "currency": "EUR",
-  "summary": "Solana steht bei 54,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,27 % und über 7 Tage gestiegen um 1,44 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 24 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,27 %)",
+  "summary": "Solana steht bei 53,41 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,71 % und über 7 Tage gestiegen um 0,26 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -4,71 %)",
   "changes_pct": {
-    "15 Min": -1.5063520871143343,
-    "1 Std": -1.5063520871143343,
-    "24 Std": -2.269043760129656,
-    "7 Tage": 1.4392523364486038
+    "15 Min": -1.5846692463608005,
+    "1 Std": -1.5846692463608005,
+    "24 Std": -4.710080285459412,
+    "7 Tage": 0.2628120893560981
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1828632200,
-    "market_cap": 32339217913,
+    "volume_24h": 1683035721,
+    "market_cap": 31832341876,
     "market_cap_rank": 7,
-    "high_24h": 57.44,
-    "low_24h": 54.18,
-    "change_1h_pct": -1.7538,
-    "change_24h_pct": -2.94205,
-    "change_7d_pct": 0.5485,
-    "change_30d_pct": -13.7082,
+    "high_24h": 56.6,
+    "low_24h": 53.43,
+    "change_1h_pct": 0.1068,
+    "change_24h_pct": -5.51743,
+    "change_7d_pct": 1.0737,
+    "change_30d_pct": -18.7971,
     "ath": 285.6,
-    "ath_change_pct": -80.99956
+    "ath_change_pct": -81.29807
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 24,
+    "anzahl": 25,
     "positiv": 1,
-    "negativ": 3,
+    "negativ": 4,
     "neutral": 20,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 5,
+      "Regulierung": 4,
       "schwerer Schaden": 1
     },
-    "personen": {
-      "Elon Musk": 1
-    },
+    "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Open End Turbos Short auf Solana (USD) 59,40",
-        "quelle": "CMC Markets",
+        "titel": "BlackRock- und VanEck-Fonds führen bei der Risikobewertung von Solana-Token",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1udTFPNkdsR3VjQ205ZHNlTGMtOTRHeDlialEyY1A4VFctTHJBb2tfZU9pNFFZbHc0N3dKZEZSVy12Ym83dDdILU5XZHV1SU9RVmxjVkVrUjBYTURPaDFjcWNMSWhlczdhRDFIU0NsYmYyUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vOWRwRFE1cGY4R2RRRkJyV2pUSG9PVVZ2bkN0Z0lKTTROM1RaX2JUdHBSdUFQdGN6S2Y5MnpZRTZKd0pfX2N5QkZNc0xveVhYQk5JZGJlV0NUWHd3RXdxY3A2cWUxUGwzTXQ2YU9tdw?oc=5"
       },
       {
-        "titel": "U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows",
-        "quelle": "bloomingbit",
+        "titel": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+        "quelle": "Cointelegraph",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWktZdGh4WjdmY0RkdDJlUjZzdHVxdHZ1RUdhSEV5X29hNk83LXpIVWVkdVB5VnN6ZHBrM3J6eWF3bmtrWHowMXlXWmFpVGJia2x3cw?oc=5"
+        "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
-        "titel": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
-        "quelle": "CryptoRank",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWpKdE5BLTlCNkcwR21NNWdxUGY0Nkp0ZV9KQUhkVk9QTGdJSjNJNGhZSy1wRjFOZUVYNENWX3BNUXVUdktSM0hkUnptYnVncC1sMWVGY3dxc3lpTW1VYTNBZm8yaWxNd2VpSk5VUFZKd1RfUTFxMWJkU19hRWwwMEV4Qk1GbjFYd2tVLXR0TGJCZ1YtdGthdEpNRkJmZVVTOEZvXzdXMDMxZFNuVHJ4Qy0xaWE1Y1N2bFlV?oc=5"
-      },
-      {
-        "titel": "Solana developer proposes blocking Ed25519 signatures with post-quantum asset recovery",
+        "titel": "Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time",
         "quelle": "PrimeXBT",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR001enYtTDdrV1dzbFAxOUZPT3lTLXRSZjJoNU1rUlRvTE9ZbkpDbHZQSTRubnJnZEE3QzA5NGplUFctWWllWWtZWG5yMFIzVXBFdWgwMVZRcWpGSnlHdmtVUVY1Uy1nZVVmeU01bnVIQzJ4NnI3ZHlKNFpHOGItNHJQdFJKZ1NvVU1DM1ZheVN2SlROZjU5d3FrQVdoczNYN19MVEdUNDFyNXM?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzhHTkxGLV9jYXRycmlhWUFyWEhBamZkeDVqNzhuWkZvQzZwbFJrVldFeUlRT2lMaktkUW9aUWhWUXpCQnBKdEhJNUh4S0c3Wm1jeGE0WW15Z2Y5TUFQU0VnWHBJNjZDSGlnbTNXNXFUODV3NTBYXzNELWc2OWU0d21yNF9TZmZDZi1KcjBsTDFycVp2X1VmbC0xaGFRWnkx?oc=5"
       },
       {
-        "titel": "Solana developer proposes Ed25519 ban and quantum-resistant asset recovery",
-        "quelle": "Crypto News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DYkpKdElIVjVLQ1RuMzFqNEpGQ1gwakwweEg2UXpkRlBvcXM4MS01UXgtc0stSDNYQWswc1JReDZOVHl6MWUwZktId2VfdXVJSktkTGN3N0dFVzN3ckdvb1BrQTFzTzVpc3E0eG1scXVJQ0ZEZUFNUmtHUWQ?oc=5"
+        "titel": "Solana Plans a Quantum-Safe Upgrade for February. How Far Behind Is Ethereum?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZXBfMFN0TWJ6RUFLUkhtZWVSSVVlWHUtLWh5YTh6VVJkZFFCSVdMUHdCcDN1RUwtM2JXUFZ6aG0tTzBCZEVWZHIwNlNqU0FDOEZOSVN5UXJuUEMtM0RDbWpOVmxvRmkwTFBzN0xhNTFnN3g2dy0tc1FOVHY1YWx3bkg1Y1ppc09tZHoyZlI0U2VJLU13QU1MMVdPQTlRYy1lYVlTdHJRNnFWMlU0ZW8xOU85bXFpb3lWWml3SExSNVJaV1ZBeEJFLWhlSzE1MnM?oc=5"
+      },
+      {
+        "titel": "These Solana-Based Projects Top the Development Activity Charts to Close Out 2026!",
+        "quelle": "Sanbase",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUS1yQ2E4TkUyRjdRSEQ0aHV4cUVhakRMOE8wT18zWVQ2cmtWNGZnT2pLSjI0ck9jWHBobzJVNF9UV3YwdHlWRlBlWFltNmItcUR1YlgzdWpQM2hubjByV2NKeUFEdXItUUxjY25WNGoyaVVnNGU4VmF2Rm5IUXYyUFZZMjVoc1AzQWE2VVZCdWtJVldSSHdobS1OWWVZS1FKZEJLQ2R0RE9JemRQaGt0ajFmVFdjN0VmRDBCRnM1eXJtb3RUdXc?oc=5"
       }
     ]
   },

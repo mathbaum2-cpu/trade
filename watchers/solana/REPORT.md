@@ -1,42 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **21.12.2026 10:50 Uhr** (deutsche Zeit)
+Stand: **21.12.2026 20:36 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 54,27 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,27 % und über 7 Tage gestiegen um 1,44 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 24 Meldungen, eher negativ. Besonders im Gespräch: Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 53,41 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,71 % und über 7 Tage gestiegen um 0,26 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 54,27 €
+## Aktueller Kurs: 53,41 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,27 %)
-- **Letzte 24 Std:** Hoch 57,44 € · Tief 54,18 €
+- **Trend:** 📉 abwärts (24 Std: -4,71 %)
+- **Letzte 24 Std:** Hoch 56,60 € · Tief 53,43 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,51 % |
-| 1 Std | 🔴 ▼ -1,51 % |
-| 24 Std | 🔴 ▼ -2,27 % |
-| 7 Tage | 🟢 ▲ +1,44 % |
+| 15 Min | 🔴 ▼ -1,58 % |
+| 1 Std | 🔴 ▼ -1,58 % |
+| 24 Std | 🔴 ▼ -4,71 % |
+| 7 Tage | 🟢 ▲ +0,26 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,8 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-15,66 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 32,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,00 % davon entfernt
-- **30 Tage:** 🔴 ▼ -13,71 %
+- **Handelsvolumen 24 Std:** 1,7 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-22,72 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 31,8 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,30 % davon entfernt
+- **30 Tage:** 🔴 ▼ -18,80 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 14/100 – extreme Angst
-- **Meldungen 24 Std:** 24 (1 positiv, 3 negativ) – eher negativ
-- **Kategorien:** Regulierung (5), schwerer Schaden (1)
-- **Wichtige Personen:** Elon Musk (1)
-  - ⚪ [Open End Turbos Short auf Solana (USD) 59,40](https://news.google.com/rss/articles/CBMickFVX3lxTE1udTFPNkdsR3VjQ205ZHNlTGMtOTRHeDlialEyY1A4VFctTHJBb2tfZU9pNFFZbHc0N3dKZEZSVy12Ym83dDdILU5XZHV1SU9RVmxjVkVrUjBYTURPaDFjcWNMSWhlczdhRDFIU0NsYmYyUQ?oc=5) – _CMC Markets_
-  - ⚪ [U.S. Spot Bitcoin ETFs Post $902.33 Million in Weekly Outflows; Ethereum, Solana See Inflows](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWktZdGh4WjdmY0RkdDJlUjZzdHVxdHZ1RUdhSEV5X29hNk83LXpIVWVkdVB5VnN6ZHBrM3J6eWF3bmtrWHowMXlXWmFpVGJia2x3cw?oc=5) – _bloomingbit_
-  - 🟢 [Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWpKdE5BLTlCNkcwR21NNWdxUGY0Nkp0ZV9KQUhkVk9QTGdJSjNJNGhZSy1wRjFOZUVYNENWX3BNUXVUdktSM0hkUnptYnVncC1sMWVGY3dxc3lpTW1VYTNBZm8yaWxNd2VpSk5VUFZKd1RfUTFxMWJkU19hRWwwMEV4Qk1GbjFYd2tVLXR0TGJCZ1YtdGthdEpNRkJmZVVTOEZvXzdXMDMxZFNuVHJ4Qy0xaWE1Y1N2bFlV?oc=5) – _CryptoRank_
+- **Meldungen 24 Std:** 25 (1 positiv, 4 negativ) – eher negativ
+- **Kategorien:** Regulierung (4), schwerer Schaden (1)
+  - ⚪ [BlackRock- und VanEck-Fonds führen bei der Risikobewertung von Solana-Token](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vOWRwRFE1cGY4R2RRRkJyV2pUSG9PVVZ2bkN0Z0lKTTROM1RaX2JUdHBSdUFQdGN6S2Y5MnpZRTZKd0pfX2N5QkZNc0xveVhYQk5JZGJlV0NUWHd3RXdxY3A2cWUxUGwzTXQ2YU9tdw?oc=5) – _TradingView_
+  - ⚪ [BlackRock, VanEck funds rank highest in Solana token risk assessment](https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) – _Cointelegraph_
+  - ⚪ [Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzhHTkxGLV9jYXRycmlhWUFyWEhBamZkeDVqNzhuWkZvQzZwbFJrVldFeUlRT2lMaktkUW9aUWhWUXpCQnBKdEhJNUh4S0c3Wm1jeGE0WW15Z2Y5TUFQU0VnWHBJNjZDSGlnbTNXNXFUODV3NTBYXzNELWc2OWU0d21yNF9TZmZDZi1KcjBsTDFycVp2X1VmbC0xaGFRWnkx?oc=5) – _PrimeXBT_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

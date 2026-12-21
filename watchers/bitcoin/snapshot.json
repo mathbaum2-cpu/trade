@@ -2,81 +2,80 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-21T09:50:33+00:00",
-  "price": 42407.0,
+  "timestamp": "2026-12-21T19:36:12+00:00",
+  "price": 41841.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 42.407,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,46 % und über 7 Tage gefallen um 4,47 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 60,61 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 249 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,46 %)",
+  "summary": "Bitcoin steht bei 41.841,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,90 % und über 7 Tage gefallen um 4,02 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 61,14 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 290 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -3,90 %)",
   "changes_pct": {
-    "15 Min": -1.1514883102957973,
-    "1 Std": -1.1514883102957973,
-    "24 Std": -2.4565842438182863,
-    "7 Tage": -4.471526401153361
+    "15 Min": -1.334685311387271,
+    "1 Std": -1.334685311387271,
+    "24 Std": -3.897744499058294,
+    "7 Tage": -4.018993875163444
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 18774679131,
-    "market_cap": 853379232561,
+    "volume_24h": 20694228126,
+    "market_cap": 842026528682,
     "market_cap_rank": 1,
-    "high_24h": 44207,
-    "low_24h": 42359,
-    "change_1h_pct": -1.052,
-    "change_24h_pct": -2.67133,
-    "change_7d_pct": -3.9204,
-    "change_30d_pct": -21.474,
+    "high_24h": 43855,
+    "low_24h": 41763,
+    "change_1h_pct": -0.0368,
+    "change_24h_pct": -4.61039,
+    "change_7d_pct": -3.6754,
+    "change_30d_pct": -25.2818,
     "ath": 107662,
-    "ath_change_pct": -60.61073
+    "ath_change_pct": -61.13649
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 249,
-    "positiv": 19,
-    "negativ": 58,
-    "neutral": 172,
+    "anzahl": 290,
+    "positiv": 20,
+    "negativ": 51,
+    "neutral": 219,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 26,
-      "schwerer Schaden": 10,
+      "Regulierung": 23,
+      "schwerer Schaden": 9,
       "Social Media": 1
     },
     "personen": {
-      "Michael Saylor (Strategy)": 39,
+      "Michael Saylor (Strategy)": 72,
       "Donald Trump": 3,
-      "Brian Armstrong (Coinbase)": 1,
-      "Larry Fink (BlackRock)": 1,
-      "Elon Musk": 1
+      "Elon Musk": 1,
+      "Brian Armstrong (Coinbase)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Weakens Despite 8.65% Rebound in Nasdaq 100 Futures as ETF Outflows Weigh",
+        "titel": "IREN Aktie: Bitcoin-Mining soll bis 31. Dezember enden, Hashprice auf Rekordtief – gelingt der Wechsel zur KI-Cloud?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmlJbWd4c2M1YmEzLWNqdzNyamt2Vkh6R1o0cmlPXzZwa2RvN2ZXcGhGRjU3QXFxVG1CRnpKaE52Q0RtN1hVVTVVWktZRzZ2TE01S2stUzJhMjNOVG51eUlVRlZtU2FfVk1qc0ZSeUdEV0xvQ1R3U2hkTWFtZDJlZ1RUVmZjVTVUR0hwQUc0QzZ5Z2tv?oc=5"
+      },
+      {
+        "titel": "Hyperliquid Kurs: HYPE testet Post-Quanten-Signaturen im Testnetz, während Bitcoin schwächelt – wie robust ist der Ausbruch?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUxFOHpDbDM2SENkOUZ3Zk0tdEZUcXYyMjVpcFVPXzBwSGJfSVFCakxDZ3Z2czNNMy1FQ2FzdlNaNkdIVlV1aEZMLUQ2V25BTmllRDlqOTNTUlQtUlJ0OWtCSThGUDBDV0FtcHFfVVZDdWN3Q1NaZHB3ZWZhc3lTcEhFMDhHcFQzekl3M2tZV0JxaWs2cDJ5SzROajE?oc=5"
+      },
+      {
+        "titel": "Bitcoin Kurs: Nasdaq 100 legt in einer Woche 5,75 Prozent zu, Bitcoin verliert 2 Prozent – wann folgt der Bitcoin Kurs den Aktien?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWtyTnQ3NVJCYUpWYnJtTjY0bE1vSHVmRDBmUmpGQ2VLNTRJdnJSWjZ0T2NrLVY4Z2hFUGdiNmtKMFFod2VKZFhfa0pDMmJmaG9RWGRjNlFaUmFLMnF0MzJfWVRvZkQ5RGhaSkcybEs1TlpFWmFFaVpZdDBDSE9DRHdmemhHcjVLY1RyUmxFdHloT1RLaEE?oc=5"
+      },
+      {
+        "titel": "Krypto-Korrektur: Bitcoin: Das sieht nach wie vor nicht gut aus!",
+        "quelle": "FinanzNachrichten.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU01Uc0hENUhKaWZVUVpnUXZBWE9XZzlQLV9zV0cwRU1hSjluOUtNWDhLLTdMMTY1aTVaUUpTSnBKMXZoZkIzX2tReDZmdUtZTF8yMm53bE5GdHVTOG15dWkzOHBoQUFZbFozZlhMOFdnNkt4UGF1R3RIY1otbkVzUjJPSlVWLVloVjVJdkY4UmYzUGRCWGE5ZU1QN3VGcTFCeTN1VWRod19OTGV3alk2RC0tYm91TldxZXphdm1pRUVkTEt3VWk5cHE4Yw?oc=5"
+      },
+      {
+        "titel": "Adam Back Says Satoshi Would Move Bitcoin if Quantum Threat Becomes Reality",
         "quelle": "bloomingbit",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XZjZRbGpObG4zd1VFOXdTWi1hMTNoak84VHRkUHYtak5vZXdoUDBjR1FLS095X3M5bGwzTU55amZWc1IyLUtsWXI2ZjlMVTRJcFByeg?oc=5"
-      },
-      {
-        "titel": "Beste Bitcoin-Aktien 2026: Miner mit KI-Mietern vorn",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tYzY1SlJpNzBEY0tWTi1qdjlnTGJoLXA2N19SemtEQzY2Y2tHekZUMmxHYkZBZTJmUDZKMXU2SlRac1FLU0JFUkh0RE4wWVN6N2lsN0VqUkhNU1NOZUVybG1fUHh0SHM?oc=5"
-      },
-      {
-        "titel": "Bitcoin: Die schlimmsten Bären-Prognosen bis 3.000 Dollar",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1bUpDNXo4NXplUjBuVWl1NktLMElaWWVmVHlmSnRKa29EeTlRdDNmNXlvekJNVTZpOExoZWREbG5GRlBYX0pHckJ6dTBGYzBxMUdLaTNOUXNPbnRaY2JiRzJtTTk?oc=5"
-      },
-      {
-        "titel": "Beste Bitcoin-Aktien 2027: Die Tipps der Analysten",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyc2pVMlM1NFE2cUk3MmlSb0ZVbjFXNldZcEVkRy1aTmF0X0JlRGc4Y1Q1ODlLZDZVSWh2cDhLcnNFYWZkQ2VXRlhSVlgzeVpYTDVoYldSRFhQZWM0emZzeU43MWNZMGs?oc=5"
-      },
-      {
-        "titel": "Wall Street Sees Coalition of Short Sellers, How Long Will Bitcoin Continue to Fall?",
-        "quelle": "深潮TechFlow",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQekxaX2d1eWFHeTlCSmRKd3g1TlpGWTdFVmV3VlVaR3FaZC16YlREOEZRNXNnUEI5UlptYTVnUUNDT3dPWVJWQUlWdm1qVE10eXpQT3h4OHB6Z1RnckhIUUNOWjM1eTNhd256T2pNX1NBa1hETW9jNURCTkZDb1lkYng2aVJZN3kxU0treGdlN0k2b1UzUDB3WGRUSHc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44TnNHTVFJNy01MkJWNlhhb19LNG9nR1FjNkI0S0VFWXBaQUpTWWZyT1NPR1l3NldRQ1lJV3Zkdzc2cnFxWTc0SFNvUHlUVjlVd1A5dA?oc=5"
       }
     ]
   },
