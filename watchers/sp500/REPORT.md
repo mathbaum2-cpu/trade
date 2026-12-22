@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **22.12.2026 02:53 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 09:24 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 225 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.349,16 Pkt
 
@@ -16,10 +16,10 @@ Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,18 % |
-| 1 Std | 🟢 ▲ +0,18 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🟢 ▲ +0,66 % |
-| 7 Tage | 🟢 ▲ +4,00 % |
+| 7 Tage | 🟢 ▲ +5,22 % |
 
 ## Markt & Faktoren
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 229 (80 positiv, 16 negativ) – eher positiv
-- **Kategorien:** schwerer Schaden (2), Regulierung (10), Social Media (2)
-- **Wichtige Personen:** Donald Trump (11), Elon Musk (1), Michael Saylor (Strategy) (1)
-  - 🟢 [Hong Kong Stock Market May Extend Its Gains](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2J0aE0tTWlOVUdoWjJNYzNTQzFNTnFMREFSNTR3STJGdU5fMlVwX2R2RFltdlpWWFhnUmRwSFJrYzR2SThUWHRzbDk2TGFDQWVGTWFIeWlIRXhIYnRLdDNxYlg4NVY2WGdxU1RoV0NUcHkySWZRellmZFRkaUhqdA?oc=5) – _Nasdaq_
-  - ⚪ [Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5) – _Investor's Business Daily_
-  - 🟢 [Die Wall Street erholt sich, der S&P 500 und der Nasdaq steigen den vierten Handelstag in Folge.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZUOVFaX3VqbkZLM1luQ3JlUGU3aS16TF9TenlGT3F0RVN6bTV2V3E0RVdXZllRc3ZSNHA4aFVMUll4OXRsT05HWVZJLUZqU2VPbzAtUnZMQWFRaGVOVUdpRHF3bG50Y1F2QkU1bjZLNURwYzNyc3Fjd0VQSURXSG5iQXlBMC1lZTlOODdzbGgxRU0?oc=5) – _Vietnam.vn_
+- **Meldungen 24 Std:** 225 (74 positiv, 14 negativ) – eher positiv
+- **Kategorien:** Regulierung (9), schwerer Schaden (1)
+- **Wichtige Personen:** Donald Trump (12), Elon Musk (1), Michael Saylor (Strategy) (1)
+  - 🟢 [S&P 500 Rally 2027: Morgan Stanley sieht den Weg frei](https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZHNoQ3BhQS13aS05ckEwZUVJWmZ3cm1famJCTFhEc0VWaWZfSkQ1NHNpZVNRYldRM2N0OGZ4RlJqa3BDVThmS0FSYlB6MGFTcDhueFlHSTZzOWFaUmhtcFNKWUU2LXhDRG1NbnROSUQ?oc=5) – _AktienCheck.de_
+  - 🟢 [Wall Street setzt Erholung fort, Kongress bremst Halbleiter](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1lOQlU3UEtwWmRkeFFhMkI2RjF5VWp5TFpKZGtPZGxMblZfZTZad2xEX0oxazc4VzJCcTR4YmtRYTBLRDd1dWdaVnNGMEhmdWd0YTNHcktLQnBoT3JHZEU5MnlzSUIyZ1JsdVBsdEpfaGxfZklLbGZOMy1oT09leEt2VXpPY2pHdk84bDJEOWFIcU1uU3ByM3FlMFRvbzl2T3lPWmloUUZjZHhkZzdPcVFMMUVTMGw5R2xaYkRxZ1JyZw?oc=5) – _MarketScreener Schweiz_
+  - ⚪ [Cramer nennt Auslöser für die Wende an der Wall Street](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnp5Qm1WWHI1NGw3OVRNc1o2OS1HbVZqeU5HcWhRMmxqTmhHMVh1RVlHS3FIRmJOMnRyWXI4dHBqXzI0Ny1QME4xR19NbjVXMUpzcGxra0twR3NSUXdNZkFEU1p3TG83bUFULTd1eXZNQTNiU0h4OU1CbnBac2l3c3ZHNU4?oc=5) – _aktien.news_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

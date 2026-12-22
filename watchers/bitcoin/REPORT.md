@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **22.12.2026 02:53 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 09:24 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 42.107,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,91 % und über 7 Tage gefallen um 3,41 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 60,89 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 285 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 42.031,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,03 % und über 7 Tage gestiegen um 2,33 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,96 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 291 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 42.107,00 €
+## Aktueller Kurs: 42.031,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,91 %)
-- **Letzte 24 Std:** Hoch 43.199,00 € · Tief 41.670,00 €
+- **Trend:** 📉 abwärts (24 Std: -2,03 %)
+- **Letzte 24 Std:** Hoch 42.837,00 € · Tief 41.618,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,64 % |
-| 1 Std | 🟢 ▲ +0,64 % |
-| 24 Std | 🔴 ▼ -2,91 % |
-| 7 Tage | 🔴 ▼ -3,41 % |
+| 15 Min | 🔴 ▼ -0,18 % |
+| 1 Std | 🔴 ▼ -0,18 % |
+| 24 Std | 🔴 ▼ -2,03 % |
+| 7 Tage | 🟢 ▲ +2,33 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 20,9 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-13,73 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 847,6 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -60,89 % davon entfernt
-- **30 Tage:** 🔴 ▼ -25,14 %
+- **Handelsvolumen 24 Std:** 22,2 Mrd. €
+- **Volumen ist** im üblichen Bereich (-7,18 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 845,5 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -60,96 % davon entfernt
+- **30 Tage:** 🔴 ▼ -23,95 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 285 (18 positiv, 48 negativ) – eher negativ
-- **Kategorien:** Regulierung (24), schwerer Schaden (6)
-- **Wichtige Personen:** Michael Saylor (Strategy) (68), Brian Armstrong (Coinbase) (4), Donald Trump (2), Elon Musk (1)
-  - ⚪ [BTC price range on Dec 21, 2026 at 9pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitgFBVV95cUxQelRhSXJDWmotSGptbzVmeFA0enJZQ1FvOUxEREU0aGh2cG0xQW5Hakk1S1VDQXQwdFpsOEVIYXgwbDdnd2gzcTZNRVdjRV9CTjlpZVdjRmJVQU9NcjBZX0pQMlR2dEVQSEFsMW5SbHg2VEVfNXhVS0ZQd21mdGEyX2JSbVBmaFVaNWR0R2J0bGN0d1VfRnBjNncwancxZHpxaC1CeE45RndiWVJSNmFVbGoxOWxadw?oc=5) – _Robinhood_
-  - 🔴 [Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen](https://news.google.com/rss/articles/CBMidEFVX3lxTE5BQl9tT0JVSTR3RTRPT0FiUWVuRlZ1YW8taHJacEpraGlHbmRuODYtME85UmZQc01uU0J5UDM4Nk5hTDd1bzdkMVFDSTlVUEFRTU1ZVk9JR04zS0pDcEhtU080VzBBSDZVV2QtTG1DRENSc3Zf?oc=5) – _Businesskorea_
-  - ⚪ [Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tTy1UV1RwelAwWFQ1Q3k4VEpVWkl0WUc1M2Eyb3hNLXVhRl9EYWtRRk9fRFZsazNtMDFucWVRRWh6LU9EUGU5UUNnajdpMG5Va2xBWjBEZWdZcHJoYVhDMk8yT085ZjJfOHF3RUFKRWZEOWZFYUo1WGdrR2hTcWM?oc=5) – _Bitcoin Magazine_
+- **Meldungen 24 Std:** 291 (20 positiv, 66 negativ) – eher negativ
+- **Kategorien:** Regulierung (29), schwerer Schaden (7)
+- **Wichtige Personen:** Michael Saylor (Strategy) (53), Brian Armstrong (Coinbase) (4), Donald Trump (2), Elon Musk (1)
+  - ⚪ [Bitcoin slips under $45,000, ether down 4.6% before PCE](https://news.google.com/rss/articles/CBMickFVX3lxTE9waF9Zb193TmNVVUFUS0wxeVIwWVpkY25mV29MRUtNX0JfaUVlblJtanlNVmlFeWl4WnEwSUZ6WWdCTGxQNVo1eDA0dm1naElpQi0yT0Q3S3hDVjFKWmFpVkZGV0s1UEt6cFJjcUJBS18xdw?oc=5) – _Cryptonews_
+  - ⚪ [JPMorgan flags record Bitcoin shorts on quantum fears as smart money eyes SNRG](https://news.google.com/rss/articles/CBMioAFBVV95cUxORFB6SkZERUFJX2FNUl9VWTI1SkhJVnBmaENRUG43SW1jWE1uU1pTOXBzaVlQYlBVUEJiSlhRa0JSTUN4UWJKUGlzMkdpYjRxVHBuY200cm43M0lpN19TZHhQMGhLNzB2QXhubEVjNWN0YXBQV3NZMEowUlVQcTdYZWJjMVdsTnYzQnBfeUV0VVBkMUg1VWZWM09HSmlnbUVn?oc=5) – _Crypto News_
+  - ⚪ [BTC price range on Dec 22, 2026 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0FqX0J3RTI3dWxNMERfSktyTzVnUjVvRnJ1dm5FU1ljUG5OR2trZW9kQklNQnJMRWF5MTh5ckVmUXlDNG1RMG5aR1h4NUd4U3JPbnZPa2ZNZmgwSDA3c2x2SFptNU80REI1WVVlaXZMR1l6MGFuYUp3YXdkVmhIdGpQa2JHbkJSX3MyaFNFZl9qNWlIZEdwZU9HelJpakxNcWRSNmFqajFRTVV3elNQLTAzRUxHZw?oc=5) – _Robinhood_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **22.12.2026 02:53 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 09:24 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 53,99 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,77 % und über 7 Tage gestiegen um 1,35 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,09 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 22 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 53,15 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,54 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,39 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 53,99 €
+## Aktueller Kurs: 53,15 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,77 %)
-- **Letzte 24 Std:** Hoch 55,60 € · Tief 53,09 €
+- **Trend:** 📉 abwärts (24 Std: -3,54 %)
+- **Letzte 24 Std:** Hoch 54,40 € · Tief 52,79 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,09 % |
-| 1 Std | 🟢 ▲ +1,09 % |
-| 24 Std | 🔴 ▼ -2,77 % |
-| 7 Tage | 🟢 ▲ +1,35 % |
+| 15 Min | 🔴 ▼ -1,56 % |
+| 1 Std | 🔴 ▼ -1,56 % |
+| 24 Std | 🔴 ▼ -3,54 % |
+| 7 Tage | 🟢 ▲ +3,67 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,7 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-22,82 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 32,2 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,09 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,65 %
+- **Handelsvolumen 24 Std:** 1,8 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-15,78 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 31,7 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,39 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,52 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 22 (1 positiv, 5 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (2), Regulierung (4)
+- **Meldungen 24 Std:** 18 (0 positiv, 2 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (1), Regulierung (1)
+  - ⚪ [Solana Kurs: Wal schickt 540.000 SOL an vier Börsen – Verkauf oder nur Umzug?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJTWFJRZzVpSWdNYXZZLXFJWVpLYnVsTFZQTDRDS0NkUG1iclh4MzZJcmQ5TE5qLV91NkM1QTQxT1lVSEVMZUJXX3hYY0p2RkhHZC1keDdpZ0RLQ0xBd1pLRmhxSmhQdXhyQjJkM2ptZV9YcEhDRGpSSXVuZlhVbmJhaXo4SE5UNkE?oc=5) – _AktienCheck.de_
+  - ⚪ [Can Ripple, Cardano, and Solana break below their December lows?](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlZSeW83MTZ6NmZ0RC1xdWZOVk1OMDlTSXRnc1JtNHFGUzkyNnJXZ21nNEhHTk4yY0RiX2FOVm4zcUF0RnBkU3JFWkl1UkZFeFhtdFFXWlJmLXhWR3RjcHczMWpMMXFnTlVxcjFwTnF3eVdjRWhwT1dxbjF4Z3R5X3ZlWFlodnZXM1hzcjVxbGdFbGFnMlFkZ1k4dWp3SG12VkdQcU9jcGZuZXpmcnlBRzhycUU1ZXhUVWNxSy0ta0J4M1hYUVhCN3RQNTNENVpRcktpc1VWcUU2dndw?oc=5) – _FXStreet_
   - ⚪ [Solana validators need 108,000 SOL in stake to cover annual voting fees](https://news.google.com/rss/articles/CBMingFBVV95cUxNX1ZTRGxRSER4QlhFcW9BOWVJRGlWY2dXdUhPOUF6UGZ3QmQzZkNHY0xDblhTemljV2JnVnBhX3EyUEhKV0hyT0R5cVVTMDBvUlI5UndpNjUxYWs4VlgwdE52d05Ja2hCa29SdFIyN3ZFam85SDFpU2dYLXg5aS1BTTI4SFJzcnZZZkFOOUwzWE5ORjFQb3haNXhUU08xUQ?oc=5) – _PrimeXBT_
-  - ⚪ [BlackRock- und VanEck-Fonds erhalten AAA im Solana-Risikotest](https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1owc25WZHR5SFcxVm9YeTQ0ZkVfN1dZeTZidzR0UXJlZ0NDS2pGTkpZZDdTQi1yREFSMTdMcHdMWGtYeDdpWUFydE1fRWczMXJidUdzVFFScHNiSkJyTDY2WU5iVzRPMzRyTlVpZTNLWFV0RC1Pdkg1RU5JWGxzSkZ4S1k?oc=5) – _Cryptopolitan_
-  - 🔴 [Gala Games bestätigt Bridge-Hack und warnt Nutzer vor GALA auf Solana](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0Z2MktHd2RTNWVZQzN4OWFBUVRaakJuM0hfWEJBZmdJbnJIOEVwWndNRDNwZE54YWZ1Y1RQNFhocmlRNzlJZlRnN2NPZllZVFFpYWI5TXV2WjFxUFRoN21lOC1ob2J3NnBONVV5WWlMSXlKYndMTXk2T2I2cmNrcVFqQmN4cTVUR1AxaFhIWVQ4bE1haGNybXN3?oc=5) – _CoinMarketCap_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

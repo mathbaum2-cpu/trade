@@ -2,45 +2,57 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-22T01:53:42+00:00",
-  "price": 53.99,
+  "timestamp": "2026-12-22T08:24:29+00:00",
+  "price": 53.15,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,99 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,77 % und über 7 Tage gestiegen um 1,35 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,09 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 22 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,77 %)",
+  "summary": "Solana steht bei 53,15 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,54 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,39 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -3,54 %)",
   "changes_pct": {
-    "15 Min": 1.0859389627410698,
-    "1 Std": 1.0859389627410698,
-    "24 Std": -2.773275706825138,
-    "7 Tage": 1.3516050309742798
+    "15 Min": -1.5558436747545903,
+    "1 Std": -1.5558436747545903,
+    "24 Std": -3.5390199637023647,
+    "7 Tage": 3.666861712502429
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1666226720,
-    "market_cap": 32177689441,
+    "volume_24h": 1792064538,
+    "market_cap": 31665026976,
     "market_cap_rank": 7,
-    "high_24h": 55.6,
-    "low_24h": 53.09,
-    "change_1h_pct": -0.2796,
-    "change_24h_pct": -2.21602,
-    "change_7d_pct": 3.5065,
-    "change_30d_pct": -17.6549,
+    "high_24h": 54.4,
+    "low_24h": 52.79,
+    "change_1h_pct": 0.536,
+    "change_24h_pct": -2.83031,
+    "change_7d_pct": 3.9474,
+    "change_30d_pct": -17.525,
     "ath": 285.6,
-    "ath_change_pct": -81.09448
+    "ath_change_pct": -81.39089
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 22,
-    "positiv": 1,
-    "negativ": 5,
+    "anzahl": 18,
+    "positiv": 0,
+    "negativ": 2,
     "neutral": 16,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 2,
-      "Regulierung": 4
+      "schwerer Schaden": 1,
+      "Regulierung": 1
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana Kurs: Wal schickt 540.000 SOL an vier Börsen – Verkauf oder nur Umzug?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJTWFJRZzVpSWdNYXZZLXFJWVpLYnVsTFZQTDRDS0NkUG1iclh4MzZJcmQ5TE5qLV91NkM1QTQxT1lVSEVMZUJXX3hYY0p2RkhHZC1keDdpZ0RLQ0xBd1pLRmhxSmhQdXhyQjJkM2ptZV9YcEhDRGpSSXVuZlhVbmJhaXo4SE5UNkE?oc=5"
+      },
+      {
+        "titel": "Can Ripple, Cardano, and Solana break below their December lows?",
+        "quelle": "FXStreet",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlZSeW83MTZ6NmZ0RC1xdWZOVk1OMDlTSXRnc1JtNHFGUzkyNnJXZ21nNEhHTk4yY0RiX2FOVm4zcUF0RnBkU3JFWkl1UkZFeFhtdFFXWlJmLXhWR3RjcHczMWpMMXFnTlVxcjFwTnF3eVdjRWhwT1dxbjF4Z3R5X3ZlWFlodnZXM1hzcjVxbGdFbGFnMlFkZ1k4dWp3SG12VkdQcU9jcGZuZXpmcnlBRzhycUU1ZXhUVWNxSy0ta0J4M1hYUVhCN3RQNTNENVpRcktpc1VWcUU2dndw?oc=5"
+      },
       {
         "titel": "Solana validators need 108,000 SOL in stake to cover annual voting fees",
         "quelle": "PrimeXBT",
@@ -58,18 +70,6 @@
         "quelle": "CoinMarketCap",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0Z2MktHd2RTNWVZQzN4OWFBUVRaakJuM0hfWEJBZmdJbnJIOEVwWndNRDNwZE54YWZ1Y1RQNFhocmlRNzlJZlRnN2NPZllZVFFpYWI5TXV2WjFxUFRoN21lOC1ob2J3NnBONVV5WWlMSXlKYndMTXk2T2I2cmNrcVFqQmN4cTVUR1AxaFhIWVQ4bE1haGNybXN3?oc=5"
-      },
-      {
-        "titel": "Solana: Standard Chartered kappt Ziel auf 250 Dollar",
-        "quelle": "Börse Express",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVnFkRTlfTWM2U1ZlQWN6clUydzgyWlJiYkRQcVliOWdUdWFROERuOEJvdE1oSUpnRzBRbTFPdktkb1hEVnBDVHU2a20xTHVhYVg4aDdOV2hvZ3locjE3WmwwMmNRblhLanR0cmM4NzlqcEdFeU1DbUpuVHczcEt2am9vZ2I0eGs3bUpXZEhWa2dnci1mY2NsTEZxSmY1TTZsQ3JsOE5B?oc=5"
-      },
-      {
-        "titel": "BlackRock- und VanEck-Fonds führen bei der Risikobewertung von Solana-Token",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vOWRwRFE1cGY4R2RRRkJyV2pUSG9PVVZ2bkN0Z0lKTTROM1RaX2JUdHBSdUFQdGN6S2Y5MnpZRTZKd0pfX2N5QkZNc0xveVhYQk5JZGJlV0NUWHd3RXdxY3A2cWUxUGwzTXQ2YU9tdw?oc=5"
       }
     ]
   },

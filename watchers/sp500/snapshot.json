@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-22T01:53:42+00:00",
+  "timestamp": "2026-12-22T08:24:29+00:00",
   "price": 7349.16,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 225 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "📈 aufwärts (24 Std: +0,66 %)",
   "changes_pct": {
-    "15 Min": 0.17952587176373022,
-    "1 Std": 0.17952587176373022,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": 0.6550861281437755,
-    "7 Tage": 4.004856945134348
+    "7 Tage": 5.219784153091524
   },
   "market_open": false,
   "factors": {
@@ -29,51 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 229,
-    "positiv": 80,
-    "negativ": 16,
-    "neutral": 133,
+    "anzahl": 225,
+    "positiv": 74,
+    "negativ": 14,
+    "neutral": 137,
     "tendenz": "eher positiv",
     "kategorien": {
-      "schwerer Schaden": 2,
-      "Regulierung": 10,
-      "Social Media": 2
+      "Regulierung": 9,
+      "schwerer Schaden": 1
     },
     "personen": {
-      "Donald Trump": 11,
+      "Donald Trump": 12,
       "Elon Musk": 1,
       "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Hong Kong Stock Market May Extend Its Gains",
-        "quelle": "Nasdaq",
+        "titel": "S&P 500 Rally 2027: Morgan Stanley sieht den Weg frei",
+        "quelle": "AktienCheck.de",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2J0aE0tTWlOVUdoWjJNYzNTQzFNTnFMREFSNTR3STJGdU5fMlVwX2R2RFltdlpWWFhnUmRwSFJrYzR2SThUWHRzbDk2TGFDQWVGTWFIeWlIRXhIYnRLdDNxYlg4NVY2WGdxU1RoV0NUcHkySWZRellmZFRkaUhqdA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZHNoQ3BhQS13aS05ckEwZUVJWmZ3cm1famJCTFhEc0VWaWZfSkQ1NHNpZVNRYldRM2N0OGZ4RlJqa3BDVThmS0FSYlB6MGFTcDhueFlHSTZzOWFaUmhtcFNKWUU2LXhDRG1NbnROSUQ?oc=5"
       },
       {
-        "titel": "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points",
-        "quelle": "Investor's Business Daily",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5"
-      },
-      {
-        "titel": "Die Wall Street erholt sich, der S&P 500 und der Nasdaq steigen den vierten Handelstag in Folge.",
-        "quelle": "Vietnam.vn",
+        "titel": "Wall Street setzt Erholung fort, Kongress bremst Halbleiter",
+        "quelle": "MarketScreener Schweiz",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZUOVFaX3VqbkZLM1luQ3JlUGU3aS16TF9TenlGT3F0RVN6bTV2V3E0RVdXZllRc3ZSNHA4aFVMUll4OXRsT05HWVZJLUZqU2VPbzAtUnZMQWFRaGVOVUdpRHF3bG50Y1F2QkU1bjZLNURwYzNyc3Fjd0VQSURXSG5iQXlBMC1lZTlOODdzbGgxRU0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1lOQlU3UEtwWmRkeFFhMkI2RjF5VWp5TFpKZGtPZGxMblZfZTZad2xEX0oxazc4VzJCcTR4YmtRYTBLRDd1dWdaVnNGMEhmdWd0YTNHcktLQnBoT3JHZEU5MnlzSUIyZ1JsdVBsdEpfaGxfZklLbGZOMy1oT09leEt2VXpPY2pHdk84bDJEOWFIcU1uU3ByM3FlMFRvbzl2T3lPWmloUUZjZHhkZzdPcVFMMUVTMGw5R2xaYkRxZ1JyZw?oc=5"
       },
       {
-        "titel": "How can a wild S&P 500 morning end in a quiet day? for OANDA:SPX500USD by Chartically",
-        "quelle": "TradingView",
+        "titel": "Cramer nennt Auslöser für die Wende an der Wall Street",
+        "quelle": "aktien.news",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW5ScW5Hb096dUdrSmxMNXhMQ2wxLUZWMVQ2OFN2OXhHTWdBdDFoOFR4c3JLdXRlMDkwd3BFbTEzZnRmQzhrYnhBcTR6dW9DZXlxb3ZYYmxwRmZQV0Jyd3NDNmljclR3dEs4YUI1dExKajNsT2JFZTQzUU1MUGJaWlpLQW1aUVgtQmFMWU1QVXlvaFhtLXhST3h6bFB6cGdzemZ3ejVn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnp5Qm1WWHI1NGw3OVRNc1o2OS1HbVZqeU5HcWhRMmxqTmhHMVh1RVlHS3FIRmJOMnRyWXI4dHBqXzI0Ny1QME4xR19NbjVXMUpzcGxra0twR3NSUXdNZkFEU1p3TG83bUFULTd1eXZNQTNiU0h4OU1CbnBac2l3c3ZHNU4?oc=5"
       },
       {
-        "titel": "S&P 500 futures trade ideas today: How one small change cut my planned risk by 47%",
-        "quelle": "investingLive",
+        "titel": "S&P 500 Movers | Winners: CSGP, GM, TWLO | Losers: HAS, CHTR, TGT",
+        "quelle": "Trefis",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT3dRelRRcnducXdmNWZ4RV8xSElSZGt4bDBoQWFOTjUzRWxSRDUxbGpuY1JYY2tEQ0M5Ql9Bdmh3YldhcFh0WGVtQThfLU4tdkFvOG10UzlKNV9EQVJvaHE0bjY4blp2RWhMSUM5cnVWQVUwQnRkU3doN1h3aExfRWdKSlpSMWJ0NmZPX3VsY1JJQzBXRmhhTDRMMHphSll0aG1BZTRURXQydVdFRWRjTlZ4MnFvZjg0VTUyVlNnQVFNbng0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdEZNT1YxMTRkaGwwclU5RnQtbEY2RWF5cDJIeGpXcUlXN2NQZ3hUdjI3ZmkwZmVWLUtIbWpibEJvWjVEQzZ0M1B6S2Y2aUZWcmlDNWlPcmdQbjFKTFg4dVdNcG5fU1J1UmxHQWtNejEwRVJwbnNDWnZMMFBicE5KR1Y2TlFHYkxyenQzb21zckphd1p6WnBsVUVHMmEtYzM5UjItZlg2dnBGS3F4QzZHMjd6enQ?oc=5"
+      },
+      {
+        "titel": "Der Weihnachtsrallye an der Wall Street: Haben Anleger sie bereits verpasst?",
+        "quelle": "BeInCrypto",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QMndBODBHdWdVTmVKb0xZY3RxZXlfSWxFdUg3Yll6RFhKRW84ci1JZnZlRlU1NmY5TTNlSzJtYnl3RFZGLV8zdTVTRWtYa05hc01NUU4zcTFmVGtaU29YRDdNUmNkU2NCdEQ4?oc=5"
       }
     ]
   },
