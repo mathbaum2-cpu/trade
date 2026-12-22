@@ -2,77 +2,79 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-22T08:24:29+00:00",
-  "price": 7349.16,
+  "timestamp": "2026-12-22T16:09:59+00:00",
+  "price": 7301.14,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 225 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +0,66 %)",
+  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gefallen um 0,65 %, über einen Monat gestiegen um 0,88 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 241 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Achtung: S&P 500 ist in 15 Min um 0,65 % gefallen (Grenze: 0,5 %).",
+  "trend": "➡️ seitwärts (24 Std: -0,00 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 0.6550861281437755,
-    "7 Tage": 5.219784153091524
+    "15 Min": -0.6534080085343023,
+    "1 Std": -0.6534080085343023,
+    "24 Std": -0.002602265614615417,
+    "7 Tage": 4.5322696568727165
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 2973489000,
-    "volume_avg_1mo": 5627752631.578947,
-    "day_high": 7366.67,
-    "day_low": 7316.62,
+    "volume_day": 659155152,
+    "volume_avg_1mo": 5609154000.0,
+    "day_high": 7319.7,
+    "day_low": 7290.52,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.6550850511237631,
-    "change_5d_pct": 5.2197829761709995,
-    "change_1mo_pct": 1.5474291654601025,
-    "market_open": false
+    "change_day_pct": -0.6534101207355175,
+    "change_5d_pct": 5.914011851416578,
+    "change_1mo_pct": 0.8839101308322883,
+    "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 0,65 % gefallen (Grenze: 0,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 225,
-    "positiv": 74,
-    "negativ": 14,
-    "neutral": 137,
+    "anzahl": 241,
+    "positiv": 70,
+    "negativ": 18,
+    "neutral": 153,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 9,
-      "schwerer Schaden": 1
+      "Regulierung": 8,
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 12,
-      "Elon Musk": 1,
-      "Michael Saylor (Strategy)": 1
+      "Donald Trump": 8,
+      "Jerome Powell (Fed)": 1,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "S&P 500 Rally 2027: Morgan Stanley sieht den Weg frei",
-        "quelle": "AktienCheck.de",
+        "titel": "Apple’s Next Big Move Could Catch Wall Street Off Guard",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzRFQlBKbWtDdDF2ckNxcjFoSUlZbDRvZUxNRGV5OXF4MXN6Z3RzY1gtRmVqc1dUWnVjM0pGUGg4R21JUGswQ0RhWElYcVBSZzRGcExadDZsQ091UE9aeHkzekVoZGhTb3UwOUtnMzBFdHZOV1pHb3RhcTQwNTE3Q25nMV9sVUtTNEVRdm5hbzQ2cmNyYU1GWm9sSmJGNWM?oc=5"
+      },
+      {
+        "titel": "Here’s the S&P 500’s Bull Case for 2027",
+        "quelle": "Bloomberg.com",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZHNoQ3BhQS13aS05ckEwZUVJWmZ3cm1famJCTFhEc0VWaWZfSkQ1NHNpZVNRYldRM2N0OGZ4RlJqa3BDVThmS0FSYlB6MGFTcDhueFlHSTZzOWFaUmhtcFNKWUU2LXhDRG1NbnROSUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY2pEU1ZVUFh1TWFjUHpYRVBrb0J6bUZIUDQycmxISmxXcEhhRVJZRm1WaURXQnBvazA4NDJVbFBVVmRrUDVmS000a3BxT3dyOEVvVFJmNmdKaXZtOEw3TlBVYnNYWHd4WHhJNVRvMGpjSTcxVG5MblZ2VkYwZENEUFQya0o5R09lbWFBQ0xSbHZYbVNlMjdjblFzWUpmcGxVQnd3?oc=5"
       },
       {
-        "titel": "Wall Street setzt Erholung fort, Kongress bremst Halbleiter",
-        "quelle": "MarketScreener Schweiz",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1lOQlU3UEtwWmRkeFFhMkI2RjF5VWp5TFpKZGtPZGxMblZfZTZad2xEX0oxazc4VzJCcTR4YmtRYTBLRDd1dWdaVnNGMEhmdWd0YTNHcktLQnBoT3JHZEU5MnlzSUIyZ1JsdVBsdEpfaGxfZklLbGZOMy1oT09leEt2VXpPY2pHdk84bDJEOWFIcU1uU3ByM3FlMFRvbzl2T3lPWmloUUZjZHhkZzdPcVFMMUVTMGw5R2xaYkRxZ1JyZw?oc=5"
-      },
-      {
-        "titel": "Cramer nennt Auslöser für die Wende an der Wall Street",
-        "quelle": "aktien.news",
+        "titel": "Prediction: This Vanguard ETF Will Beat the S&P 500 in 2027",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnp5Qm1WWHI1NGw3OVRNc1o2OS1HbVZqeU5HcWhRMmxqTmhHMVh1RVlHS3FIRmJOMnRyWXI4dHBqXzI0Ny1QME4xR19NbjVXMUpzcGxra0twR3NSUXdNZkFEU1p3TG83bUFULTd1eXZNQTNiU0h4OU1CbnBac2l3c3ZHNU4?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFM1eDNaYkpQWHI0U2dudnFHdXZoaXByYjZlUnBoTWZCZGJJQlpITmJrZ3ljMmdYaG5ITmEtQmxTM3ZONU51LWRJWHMxYzdhM1FsMl9BWjBkMXJwNWNtWGptU2VaTEN6cHJfbDRuUkRjTDJuRjlkMTk3ZDNHSnBGZVcyUjZKaWN6eTF0ZldzUldhdW5FMHdBYTFIYW9DTEdiTkE?oc=5"
       },
       {
-        "titel": "S&P 500 Movers | Winners: CSGP, GM, TWLO | Losers: HAS, CHTR, TGT",
-        "quelle": "Trefis",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdEZNT1YxMTRkaGwwclU5RnQtbEY2RWF5cDJIeGpXcUlXN2NQZ3hUdjI3ZmkwZmVWLUtIbWpibEJvWjVEQzZ0M1B6S2Y2aUZWcmlDNWlPcmdQbjFKTFg4dVdNcG5fU1J1UmxHQWtNejEwRVJwbnNDWnZMMFBicE5KR1Y2TlFHYkxyenQzb21zckphd1p6WnBsVUVHMmEtYzM5UjItZlg2dnBGS3F4QzZHMjd6enQ?oc=5"
+        "titel": "Analysts Warn 6 “Once-in-a-Decade” Shocks Could All Haunt Wall Street in 2027",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUpRbXNkdkpZVUpldjVWVElraGRtdXRqMEVEWHp5SnYtRVpOcmNJQVdWTV8xMXBfeUVoRk1pX0JRQTd0enVaeEVXdjhUTWJER0FrUGFlNnVCREJBcEdwVGN3RTVrallmS0hWWjh1ZXpfVzIyaXNsZmNiSC1VR3BQb2VLTWVab3Y2SW9EdV9ZSUIyNEUzSjkxWTZPRndQeVdPZnM0N3Atb1NZYk5wMWUtSWFZOG8zVnQ0QzdB?oc=5"
       },
       {
-        "titel": "Der Weihnachtsrallye an der Wall Street: Haben Anleger sie bereits verpasst?",
-        "quelle": "BeInCrypto",
+        "titel": "Wall Street gibt nach, da Beschränkungen bei Chipexporten den KI-Handel erschüttern",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QMndBODBHdWdVTmVKb0xZY3RxZXlfSWxFdUg3Yll6RFhKRW84ci1JZnZlRlU1NmY5TTNlSzJtYnl3RFZGLV8zdTVTRWtYa05hc01NUU4zcTFmVGtaU29YRDdNUmNkU2NCdEQ4?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NRHZYTVIyNEN6TU45b1IzNTRidUkxTmY0TERiRzdLSGdOVmdVZDc4ZE5Od2V5ZDZZZGppVXRMYUc5TVViN3hHdUVWMDAtUUpUckVTbFN2NDFmT1RYRnp4d1hNQUU0VnhSNmx4LUVYQWdkblViZU93?oc=5"
       }
     ]
   },

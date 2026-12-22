@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **22.12.2026 09:24 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 17:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 42.031,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,03 % und über 7 Tage gestiegen um 2,33 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,96 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 291 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 42.489,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,19 % und über 7 Tage gestiegen um 3,45 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 290 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 42.031,00 €
+## Aktueller Kurs: 42.489,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,03 %)
-- **Letzte 24 Std:** Hoch 42.837,00 € · Tief 41.618,00 €
+- **Trend:** ➡️ seitwärts (24 Std: +0,19 %)
+- **Letzte 24 Std:** Hoch 42.860,00 € · Tief 41.639,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,18 % |
-| 1 Std | 🔴 ▼ -0,18 % |
-| 24 Std | 🔴 ▼ -2,03 % |
-| 7 Tage | 🟢 ▲ +2,33 % |
+| 15 Min | 🟢 ▲ +1,09 % |
+| 1 Std | 🟢 ▲ +1,09 % |
+| 24 Std | 🟢 ▲ +0,19 % |
+| 7 Tage | 🟢 ▲ +3,45 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 22,2 Mrd. €
-- **Volumen ist** im üblichen Bereich (-7,18 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 845,5 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -60,96 % davon entfernt
-- **30 Tage:** 🔴 ▼ -23,95 %
+- **Handelsvolumen 24 Std:** 21,7 Mrd. €
+- **Volumen ist** im üblichen Bereich (-8,88 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 855,3 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -60,53 % davon entfernt
+- **30 Tage:** 🔴 ▼ -25,22 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 291 (20 positiv, 66 negativ) – eher negativ
-- **Kategorien:** Regulierung (29), schwerer Schaden (7)
-- **Wichtige Personen:** Michael Saylor (Strategy) (53), Brian Armstrong (Coinbase) (4), Donald Trump (2), Elon Musk (1)
-  - ⚪ [Bitcoin slips under $45,000, ether down 4.6% before PCE](https://news.google.com/rss/articles/CBMickFVX3lxTE9waF9Zb193TmNVVUFUS0wxeVIwWVpkY25mV29MRUtNX0JfaUVlblJtanlNVmlFeWl4WnEwSUZ6WWdCTGxQNVo1eDA0dm1naElpQi0yT0Q3S3hDVjFKWmFpVkZGV0s1UEt6cFJjcUJBS18xdw?oc=5) – _Cryptonews_
-  - ⚪ [JPMorgan flags record Bitcoin shorts on quantum fears as smart money eyes SNRG](https://news.google.com/rss/articles/CBMioAFBVV95cUxORFB6SkZERUFJX2FNUl9VWTI1SkhJVnBmaENRUG43SW1jWE1uU1pTOXBzaVlQYlBVUEJiSlhRa0JSTUN4UWJKUGlzMkdpYjRxVHBuY200cm43M0lpN19TZHhQMGhLNzB2QXhubEVjNWN0YXBQV3NZMEowUlVQcTdYZWJjMVdsTnYzQnBfeUV0VVBkMUg1VWZWM09HSmlnbUVn?oc=5) – _Crypto News_
-  - ⚪ [BTC price range on Dec 22, 2026 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0FqX0J3RTI3dWxNMERfSktyTzVnUjVvRnJ1dm5FU1ljUG5OR2trZW9kQklNQnJMRWF5MTh5ckVmUXlDNG1RMG5aR1h4NUd4U3JPbnZPa2ZNZmgwSDA3c2x2SFptNU80REI1WVVlaXZMR1l6MGFuYUp3YXdkVmhIdGpQa2JHbkJSX3MyaFNFZl9qNWlIZEdwZU9HelJpakxNcWRSNmFqajFRTVV3elNQLTAzRUxHZw?oc=5) – _Robinhood_
+- **Meldungen 24 Std:** 290 (23 positiv, 64 negativ) – eher negativ
+- **Kategorien:** Regulierung (30), schwerer Schaden (9)
+- **Wichtige Personen:** Michael Saylor (Strategy) (26), Brian Armstrong (Coinbase) (4), Donald Trump (2)
+  - ⚪ [Bitcoin ETF Holders Need a Rally of About 67% to Erase a 40% Average Loss](https://news.google.com/rss/articles/CBMinwFBVV95cUxQM19nUmN3QndCZXF3UmVfc3NzV2xmNFhhY1ZmRUJCSEhQNk1mdml5SWt6UER6OUptXzYzQTRDcWExamdjNGJORTQyTWtXaEUxTUZ2bmFzRmUyMUpIOTJIZ19QVVZfV0ZwNE9WclNUMzd1ZEhYZDBRVFRnZXZPR1RzenZEakIwTmJMbXJpQXcyajZHeGRuYWZEMHV4RG41R1k?oc=5) – _PrimeXBT_
+  - ⚪ [Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWHZnZ21zUnEzQW1JaGRDUXNKTjZnQjkwZGZDWjhVNUpid25WLU92NEN6ampFT2tRdEJPdlZCSFVsU0sxNXFCVlJrRjBFSkhDRmZCcFJLN1BmTklibFFNN1g1Yk9yVUlfUFNDU1ptUExOcFZnNHo3VjRtMll2NXQ4NjB5djZMRDdQTG9rTzl4Vm05RkJoRTYzMEpWcktab2p2Z3dV?oc=5) – _CryptoSlate_
+  - ⚪ [What's next as Bitcoin holds $45,000?](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVZLZHY3bnlCeWJXZzNMdFdpTzFDQzhwVVhuSTQzVmxLTDU2YlVmOThhSHQ5SV9HbGcxUjhtbGY2bVVCTlhEbFNJc2lJOVVXSXloekRiSUFXNDYzeTJoMjFsNzdkbG9GdkdNaFZ0MnFfLU4zM3hoUGt1RHRZVkhhbzdlcHJLaWFTaTJaQlJRdUxLRTUwTFA5RHVlaTdkLWdaQ1lNMzBObmJQSnlhdVVCajlsTUtWVXBoRWhHZDlHU015RXNKb0E?oc=5) – _FXStreet_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

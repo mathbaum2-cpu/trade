@@ -2,74 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-22T08:24:29+00:00",
-  "price": 53.15,
+  "timestamp": "2026-12-22T16:09:59+00:00",
+  "price": 53.71,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,15 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,54 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,39 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -3,54 %)",
+  "summary": "Solana steht bei 53,71 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,03 % und über 7 Tage gestiegen um 4,76 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,03 %)",
   "changes_pct": {
-    "15 Min": -1.5558436747545903,
-    "1 Std": -1.5558436747545903,
-    "24 Std": -3.5390199637023647,
-    "7 Tage": 3.666861712502429
+    "15 Min": 1.0536218250235228,
+    "1 Std": 1.0536218250235228,
+    "24 Std": -1.0318776487930759,
+    "7 Tage": 4.759118392822308
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1792064538,
-    "market_cap": 31665026976,
+    "volume_24h": 2035914608,
+    "market_cap": 32022504566,
     "market_cap_rank": 7,
-    "high_24h": 54.4,
-    "low_24h": 52.79,
-    "change_1h_pct": 0.536,
-    "change_24h_pct": -2.83031,
-    "change_7d_pct": 3.9474,
-    "change_30d_pct": -17.525,
+    "high_24h": 54.43,
+    "low_24h": 52.82,
+    "change_1h_pct": 0.0226,
+    "change_24h_pct": -0.5214,
+    "change_7d_pct": 3.2874,
+    "change_30d_pct": -18.009,
     "ath": 285.6,
-    "ath_change_pct": -81.39089
+    "ath_change_pct": -81.1926
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 18,
+    "anzahl": 26,
     "positiv": 0,
-    "negativ": 2,
-    "neutral": 16,
-    "tendenz": "eher negativ",
+    "negativ": 1,
+    "neutral": 25,
+    "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 1,
-      "Regulierung": 1
+      "Regulierung": 1,
+      "schwerer Schaden": 1
     },
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Solana Kurs: Wal schickt 540.000 SOL an vier Börsen – Verkauf oder nur Umzug?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJTWFJRZzVpSWdNYXZZLXFJWVpLYnVsTFZQTDRDS0NkUG1iclh4MzZJcmQ5TE5qLV91NkM1QTQxT1lVSEVMZUJXX3hYY0p2RkhHZC1keDdpZ0RLQ0xBd1pLRmhxSmhQdXhyQjJkM2ptZV9YcEhDRGpSSXVuZlhVbmJhaXo4SE5UNkE?oc=5"
-      },
-      {
-        "titel": "Can Ripple, Cardano, and Solana break below their December lows?",
-        "quelle": "FXStreet",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlZSeW83MTZ6NmZ0RC1xdWZOVk1OMDlTSXRnc1JtNHFGUzkyNnJXZ21nNEhHTk4yY0RiX2FOVm4zcUF0RnBkU3JFWkl1UkZFeFhtdFFXWlJmLXhWR3RjcHczMWpMMXFnTlVxcjFwTnF3eVdjRWhwT1dxbjF4Z3R5X3ZlWFlodnZXM1hzcjVxbGdFbGFnMlFkZ1k4dWp3SG12VkdQcU9jcGZuZXpmcnlBRzhycUU1ZXhUVWNxSy0ta0J4M1hYUVhCN3RQNTNENVpRcktpc1VWcUU2dndw?oc=5"
-      },
-      {
-        "titel": "Solana validators need 108,000 SOL in stake to cover annual voting fees",
+        "titel": "Solana and Stage Five plan blockchain services for South Korean mobile plans",
         "quelle": "PrimeXBT",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1ZTRGxRSER4QlhFcW9BOWVJRGlWY2dXdUhPOUF6UGZ3QmQzZkNHY0xDblhTemljV2JnVnBhX3EyUEhKV0hyT0R5cVVTMDBvUlI5UndpNjUxYWs4VlgwdE52d05Ja2hCa29SdFIyN3ZFam85SDFpU2dYLXg5aS1BTTI4SFJzcnZZZkFOOUwzWE5ORjFQb3haNXhUU08xUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjM3a3EyX1N5ZHlXQUpGalV2NXJjSmZpWHNkYUF1UEE0Y280YUpHdllCdnlIWkFWeWJwT0tGU1FxTGM0ZmlSRko4bkUxek90UHZWRFpoSGdQUF92WW5MSUQzM2dwanAxZG1YeXQ3TVlvUlNtTUdUcUE0RzM1cDNkWmhncFdTSkVKc0U1Rm1DNklGSWxnTnhmXzVzY2dDcWgzRmRHUW53?oc=5"
       },
       {
-        "titel": "BlackRock- und VanEck-Fonds erhalten AAA im Solana-Risikotest",
-        "quelle": "Cryptopolitan",
+        "titel": "Ether Kurs, XRP, Solana: Altcoins legen seit 15. Dezember bis zu 6 Prozent zu – holen sie Bitcoin ein?",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1owc25WZHR5SFcxVm9YeTQ0ZkVfN1dZeTZidzR0UXJlZ0NDS2pGTkpZZDdTQi1yREFSMTdMcHdMWGtYeDdpWUFydE1fRWczMXJidUdzVFFScHNiSkJyTDY2WU5iVzRPMzRyTlVpZTNLWFV0RC1Pdkg1RU5JWGxzSkZ4S1k?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkg2TENhVl93aXZyTXBEVmlWOWhJNUJLRGdlMEs1cEZHNUhKOVJ3UEZZMFY3Z28yWXdydkpkWDZMMk1XS3p5bHN5ZUZfQ0wzS0xQWks3QWYxT1J5Zk1hV0dtZkdwWDZYWDZncWM2NVo4Q09ESHJJSnFoUE1KazBFRWRTeEhPZUZuNTVhRVpMLXFzdEJxdWloTXVNd0phcEZhU2c?oc=5"
       },
       {
-        "titel": "Gala Games bestätigt Bridge-Hack und warnt Nutzer vor GALA auf Solana",
-        "quelle": "CoinMarketCap",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0Z2MktHd2RTNWVZQzN4OWFBUVRaakJuM0hfWEJBZmdJbnJIOEVwWndNRDNwZE54YWZ1Y1RQNFhocmlRNzlJZlRnN2NPZllZVFFpYWI5TXV2WjFxUFRoN21lOC1ob2J3NnBONVV5WWlMSXlKYndMTXk2T2I2cmNrcVFqQmN4cTVUR1AxaFhIWVQ4bE1haGNybXN3?oc=5"
+        "titel": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027?",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQV80N3QwOGV3SElSaDdUVWdmVUdVY0VLNnpobXlTSFNFSzV6MHU0X3RyM3BJWERLcE9wU0RqMzI1OEVOLUllMXV1eTRJUGtTYks2b1FwWlVxYzJYVnpnSy1EYWNKWTdJdTJuaTR0M3dGc0l5RUkxWTEyRUduaEpvaEdnbWlCSy1RellSVGYyd3JybDlFZFk0ZkxyYVBFZzFvX3JiQTlsMzVJVUUzdHhLbXBWTTZPVVdUYko4U2hZR3U?oc=5"
+      },
+      {
+        "titel": "Formation Securities LLC Plans Solana Trading and Collateral Access for fJX",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXY3T2xzemtfeThXem8yM0g3QzJibVItLWFEMjFrbU5EVkVCek9GdXhOQ2tmZmpiTmI1REt3Q20wcFR4RnU2REdZV1lXakdDNHJDUWt1blZXRkpkOGp2amk5WENfR3VUQWxpN05fVVM1aVdoVzFuWVRtWEVPa3VIR2tSVzJ0RnFPLTkxbGU1V0pfR3NNZGlVR3E4aVFSNzFBb3Q3YWZKWFAzcVA3bUdNOG1DcXpGSmd4eFByZHcyaTVVdEdtcTlXcEVqZWt3dWNOekVV?oc=5"
+      },
+      {
+        "titel": "What Could 1 Ethereum or 25 Solana Be Worth in 2030?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNNeWUyaksyZnpMVVBONzAzOUlWVlJVRS1vRXBPNGxhZTQtWnMtc0Rtb2xpMzVqSE1kWTNXZ1hGVno1WGs4UnBXUjdVOTBuRnFrckpnelpIZmw3SkplYUtudFNkdmFFbDZxWXpkWk5CeU9EMy00Y2dCX3VMLTRVUVFHT2pFZDF4SzlvbExVVWtJVFpxTHFMTEVuclVtZG5uVTZhLUo1Mk1tNURuM1A0?oc=5"
       }
     ]
   },

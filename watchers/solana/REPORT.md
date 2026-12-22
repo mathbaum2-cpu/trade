@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **22.12.2026 09:24 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 17:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 53,15 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,54 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,39 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 53,71 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,03 % und über 7 Tage gestiegen um 4,76 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 53,15 €
+## Aktueller Kurs: 53,71 €
 
-- **Trend:** 📉 abwärts (24 Std: -3,54 %)
-- **Letzte 24 Std:** Hoch 54,40 € · Tief 52,79 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,03 %)
+- **Letzte 24 Std:** Hoch 54,43 € · Tief 52,82 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,56 % |
-| 1 Std | 🔴 ▼ -1,56 % |
-| 24 Std | 🔴 ▼ -3,54 % |
-| 7 Tage | 🟢 ▲ +3,67 % |
+| 15 Min | 🟢 ▲ +1,05 % |
+| 1 Std | 🟢 ▲ +1,05 % |
+| 24 Std | 🔴 ▼ -1,03 % |
+| 7 Tage | 🟢 ▲ +4,76 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,8 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-15,78 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 31,7 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,39 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,52 %
+- **Handelsvolumen 24 Std:** 2,0 Mrd. €
+- **Volumen ist** im üblichen Bereich (-3,75 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 32,0 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,19 % davon entfernt
+- **30 Tage:** 🔴 ▼ -18,01 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 18 (0 positiv, 2 negativ) – eher negativ
-- **Kategorien:** schwerer Schaden (1), Regulierung (1)
-  - ⚪ [Solana Kurs: Wal schickt 540.000 SOL an vier Börsen – Verkauf oder nur Umzug?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkJTWFJRZzVpSWdNYXZZLXFJWVpLYnVsTFZQTDRDS0NkUG1iclh4MzZJcmQ5TE5qLV91NkM1QTQxT1lVSEVMZUJXX3hYY0p2RkhHZC1keDdpZ0RLQ0xBd1pLRmhxSmhQdXhyQjJkM2ptZV9YcEhDRGpSSXVuZlhVbmJhaXo4SE5UNkE?oc=5) – _AktienCheck.de_
-  - ⚪ [Can Ripple, Cardano, and Solana break below their December lows?](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTlZSeW83MTZ6NmZ0RC1xdWZOVk1OMDlTSXRnc1JtNHFGUzkyNnJXZ21nNEhHTk4yY0RiX2FOVm4zcUF0RnBkU3JFWkl1UkZFeFhtdFFXWlJmLXhWR3RjcHczMWpMMXFnTlVxcjFwTnF3eVdjRWhwT1dxbjF4Z3R5X3ZlWFlodnZXM1hzcjVxbGdFbGFnMlFkZ1k4dWp3SG12VkdQcU9jcGZuZXpmcnlBRzhycUU1ZXhUVWNxSy0ta0J4M1hYUVhCN3RQNTNENVpRcktpc1VWcUU2dndw?oc=5) – _FXStreet_
-  - ⚪ [Solana validators need 108,000 SOL in stake to cover annual voting fees](https://news.google.com/rss/articles/CBMingFBVV95cUxNX1ZTRGxRSER4QlhFcW9BOWVJRGlWY2dXdUhPOUF6UGZ3QmQzZkNHY0xDblhTemljV2JnVnBhX3EyUEhKV0hyT0R5cVVTMDBvUlI5UndpNjUxYWs4VlgwdE52d05Ja2hCa29SdFIyN3ZFam85SDFpU2dYLXg5aS1BTTI4SFJzcnZZZkFOOUwzWE5ORjFQb3haNXhUU08xUQ?oc=5) – _PrimeXBT_
+- **Meldungen 24 Std:** 26 (0 positiv, 1 negativ) – gemischt
+- **Kategorien:** Regulierung (1), schwerer Schaden (1)
+  - ⚪ [Solana and Stage Five plan blockchain services for South Korean mobile plans](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjM3a3EyX1N5ZHlXQUpGalV2NXJjSmZpWHNkYUF1UEE0Y280YUpHdllCdnlIWkFWeWJwT0tGU1FxTGM0ZmlSRko4bkUxek90UHZWRFpoSGdQUF92WW5MSUQzM2dwanAxZG1YeXQ3TVlvUlNtTUdUcUE0RzM1cDNkWmhncFdTSkVKc0U1Rm1DNklGSWxnTnhmXzVzY2dDcWgzRmRHUW53?oc=5) – _PrimeXBT_
+  - ⚪ [Ether Kurs, XRP, Solana: Altcoins legen seit 15. Dezember bis zu 6 Prozent zu – holen sie Bitcoin ein?](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkg2TENhVl93aXZyTXBEVmlWOWhJNUJLRGdlMEs1cEZHNUhKOVJ3UEZZMFY3Z28yWXdydkpkWDZMMk1XS3p5bHN5ZUZfQ0wzS0xQWks3QWYxT1J5Zk1hV0dtZkdwWDZYWDZncWM2NVo4Q09ESHJJSnFoUE1KazBFRWRTeEhPZUZuNTVhRVpMLXFzdEJxdWloTXVNd0phcEZhU2c?oc=5) – _AktienCheck.de_
+  - ⚪ [Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027?](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQV80N3QwOGV3SElSaDdUVWdmVUdVY0VLNnpobXlTSFNFSzV6MHU0X3RyM3BJWERLcE9wU0RqMzI1OEVOLUllMXV1eTRJUGtTYks2b1FwWlVxYzJYVnpnSy1EYWNKWTdJdTJuaTR0M3dGc0l5RUkxWTEyRUduaEpvaEdnbWlCSy1RellSVGYyd3JybDlFZFk0ZkxyYVBFZzFvX3JiQTlsMzVJVUUzdHhLbXBWTTZPVVdUYko4U2hZR3U?oc=5) – _TradingView_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
