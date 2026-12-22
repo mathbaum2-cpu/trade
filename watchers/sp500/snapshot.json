@@ -2,77 +2,78 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-21T19:36:12+00:00",
-  "price": 7335.99,
+  "timestamp": "2026-12-22T01:53:42+00:00",
+  "price": 7349.16,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.336 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,47 %, über einen Monat gestiegen um 1,37 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,93 %. In den Medien gab es in den letzten 24 Stunden 209 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,47 %)",
+  "summary": "Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +0,66 %)",
   "changes_pct": {
-    "15 Min": 0.474708032646105,
-    "1 Std": 0.474708032646105,
-    "24 Std": 0.474708032646105,
-    "7 Tage": 3.8184759211850223
+    "15 Min": 0.17952587176373022,
+    "1 Std": 0.17952587176373022,
+    "24 Std": 0.6550861281437755,
+    "7 Tage": 4.004856945134348
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 1602719000,
+    "volume_day": 2973489000,
     "volume_avg_1mo": 5627752631.578947,
     "day_high": 7366.67,
     "day_low": 7316.62,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.4747069575561572,
-    "change_5d_pct": 5.031224754306708,
-    "change_1mo_pct": 1.3654519541721297,
-    "market_open": true
+    "change_day_pct": 0.6550850511237631,
+    "change_5d_pct": 5.2197829761709995,
+    "change_1mo_pct": 1.5474291654601025,
+    "market_open": false
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 209,
-    "positiv": 68,
-    "negativ": 20,
-    "neutral": 121,
+    "anzahl": 229,
+    "positiv": 80,
+    "negativ": 16,
+    "neutral": 133,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 8,
-      "Social Media": 2,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 2,
+      "Regulierung": 10,
+      "Social Media": 2
     },
     "personen": {
-      "Donald Trump": 10,
+      "Donald Trump": 11,
+      "Elon Musk": 1,
       "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Congo approves stock market regulator ahead of planned 2027 launch",
-        "quelle": "Mining.com",
+        "titel": "Hong Kong Stock Market May Extend Its Gains",
+        "quelle": "Nasdaq",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2J0aE0tTWlOVUdoWjJNYzNTQzFNTnFMREFSNTR3STJGdU5fMlVwX2R2RFltdlpWWFhnUmRwSFJrYzR2SThUWHRzbDk2TGFDQWVGTWFIeWlIRXhIYnRLdDNxYlg4NVY2WGdxU1RoV0NUcHkySWZRellmZFRkaUhqdA?oc=5"
       },
       {
-        "titel": "Börse heute an der Wall Street: US Indizes steigen, Brent Öl Richtung 88,50 US Dollar",
-        "quelle": "XTB.com",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanExN2R5azhhdkFPbTQxWENWcnlBQlZiS0k1VDhfUUJqbHlBbW84SGxkX2QybkRqZjhTYm1USkdIVzFGSEx4OW1fQnI0dmtJbHdpMFM5bGNzM1BkZlpFcXprU1VpSXFIRUxxdGE4OWtPVXhUU0tCSmlOazd3OFdhUkdIMUhneW4wamhjQkFueDlZMV9KRHZpa1NzY0t3WjA0NnBtMTV0NHZFLV95LTU4Y2x3SWJCTldPQ0oyT1lmekR6SF9kYkRrbXhVY1o4dmdh?oc=5"
-      },
-      {
-        "titel": "The S&P 500 fell nearly 12% from its October record, then rebounded",
-        "quelle": "qz.com",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5"
-      },
-      {
-        "titel": "Bitcoin Kurs: Nasdaq 100 legt in einer Woche 5,75 Prozent zu, Bitcoin verliert 2 Prozent – wann folgt der Bitcoin Kurs den Aktien?",
-        "quelle": "AktienCheck.de",
+        "titel": "Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points",
+        "quelle": "Investor's Business Daily",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWtyTnQ3NVJCYUpWYnJtTjY0bE1vSHVmRDBmUmpGQ2VLNTRJdnJSWjZ0T2NrLVY4Z2hFUGdiNmtKMFFod2VKZFhfa0pDMmJmaG9RWGRjNlFaUmFLMnF0MzJfWVRvZkQ5RGhaSkcybEs1TlpFWmFFaVpZdDBDSE9DRHdmemhHcjVLY1RyUmxFdHloT1RLaEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5"
       },
       {
-        "titel": "Wall Street: Weihnachtswoche mit Trump-Zinsforderung – Wie dünn wird der Handel bis Freitag?",
-        "quelle": "AktienCheck.de",
+        "titel": "Die Wall Street erholt sich, der S&P 500 und der Nasdaq steigen den vierten Handelstag in Folge.",
+        "quelle": "Vietnam.vn",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZUOVFaX3VqbkZLM1luQ3JlUGU3aS16TF9TenlGT3F0RVN6bTV2V3E0RVdXZllRc3ZSNHA4aFVMUll4OXRsT05HWVZJLUZqU2VPbzAtUnZMQWFRaGVOVUdpRHF3bG50Y1F2QkU1bjZLNURwYzNyc3Fjd0VQSURXSG5iQXlBMC1lZTlOODdzbGgxRU0?oc=5"
+      },
+      {
+        "titel": "How can a wild S&P 500 morning end in a quiet day? for OANDA:SPX500USD by Chartically",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHdGbkNZM29SdkRVNVc3RU0tOWN2SjlqRU9MVExtZHFQSEptUGFQZm00RUZGVk1CVjR6ekQ2bHBMZHJwV0ExbUNyZWpvOHBPeDdYUFRfbG9SX1N5QVdFUjJmVUNObzJDTEYwMVo1ekRNbmtZclF2MEdFNXlDRU11UlhrUU80a2pwUW1vQkdScDhCTTE1QjFBRA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW5ScW5Hb096dUdrSmxMNXhMQ2wxLUZWMVQ2OFN2OXhHTWdBdDFoOFR4c3JLdXRlMDkwd3BFbTEzZnRmQzhrYnhBcTR6dW9DZXlxb3ZYYmxwRmZQV0Jyd3NDNmljclR3dEs4YUI1dExKajNsT2JFZTQzUU1MUGJaWlpLQW1aUVgtQmFMWU1QVXlvaFhtLXhST3h6bFB6cGdzemZ3ejVn?oc=5"
+      },
+      {
+        "titel": "S&P 500 futures trade ideas today: How one small change cut my planned risk by 47%",
+        "quelle": "investingLive",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT3dRelRRcnducXdmNWZ4RV8xSElSZGt4bDBoQWFOTjUzRWxSRDUxbGpuY1JYY2tEQ0M5Ql9Bdmh3YldhcFh0WGVtQThfLU4tdkFvOG10UzlKNV9EQVJvaHE0bjY4blp2RWhMSUM5cnVWQVUwQnRkU3doN1h3aExfRWdKSlpSMWJ0NmZPX3VsY1JJQzBXRmhhTDRMMHphSll0aG1BZTRURXQydVdFRWRjTlZ4MnFvZjg0VTUyVlNnQVFNbng0?oc=5"
       }
     ]
   },

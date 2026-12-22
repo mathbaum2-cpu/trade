@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **21.12.2026 20:36 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 02:53 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 41.841,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,90 % und über 7 Tage gefallen um 4,02 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 61,14 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 290 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 42.107,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,91 % und über 7 Tage gefallen um 3,41 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 60,89 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 285 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 41.841,00 €
+## Aktueller Kurs: 42.107,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -3,90 %)
-- **Letzte 24 Std:** Hoch 43.855,00 € · Tief 41.763,00 €
+- **Trend:** 📉 abwärts (24 Std: -2,91 %)
+- **Letzte 24 Std:** Hoch 43.199,00 € · Tief 41.670,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,33 % |
-| 1 Std | 🔴 ▼ -1,33 % |
-| 24 Std | 🔴 ▼ -3,90 % |
-| 7 Tage | 🔴 ▼ -4,02 % |
+| 15 Min | 🟢 ▲ +0,64 % |
+| 1 Std | 🟢 ▲ +0,64 % |
+| 24 Std | 🔴 ▼ -2,91 % |
+| 7 Tage | 🔴 ▼ -3,41 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 20,7 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-15,09 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 842,0 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -61,14 % davon entfernt
-- **30 Tage:** 🔴 ▼ -25,28 %
+- **Handelsvolumen 24 Std:** 20,9 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-13,73 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 847,6 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -60,89 % davon entfernt
+- **30 Tage:** 🔴 ▼ -25,14 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 14/100 – extreme Angst
-- **Meldungen 24 Std:** 290 (20 positiv, 51 negativ) – eher negativ
-- **Kategorien:** Regulierung (23), schwerer Schaden (9), Social Media (1)
-- **Wichtige Personen:** Michael Saylor (Strategy) (72), Donald Trump (3), Elon Musk (1), Brian Armstrong (Coinbase) (1)
-  - 🟢 [IREN Aktie: Bitcoin-Mining soll bis 31. Dezember enden, Hashprice auf Rekordtief – gelingt der Wechsel zur KI-Cloud?](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmlJbWd4c2M1YmEzLWNqdzNyamt2Vkh6R1o0cmlPXzZwa2RvN2ZXcGhGRjU3QXFxVG1CRnpKaE52Q0RtN1hVVTVVWktZRzZ2TE01S2stUzJhMjNOVG51eUlVRlZtU2FfVk1qc0ZSeUdEV0xvQ1R3U2hkTWFtZDJlZ1RUVmZjVTVUR0hwQUc0QzZ5Z2tv?oc=5) – _AktienCheck.de_
-  - ⚪ [Hyperliquid Kurs: HYPE testet Post-Quanten-Signaturen im Testnetz, während Bitcoin schwächelt – wie robust ist der Ausbruch?](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUxFOHpDbDM2SENkOUZ3Zk0tdEZUcXYyMjVpcFVPXzBwSGJfSVFCakxDZ3Z2czNNMy1FQ2FzdlNaNkdIVlV1aEZMLUQ2V25BTmllRDlqOTNTUlQtUlJ0OWtCSThGUDBDV0FtcHFfVVZDdWN3Q1NaZHB3ZWZhc3lTcEhFMDhHcFQzekl3M2tZV0JxaWs2cDJ5SzROajE?oc=5) – _AktienCheck.de_
-  - ⚪ [Bitcoin Kurs: Nasdaq 100 legt in einer Woche 5,75 Prozent zu, Bitcoin verliert 2 Prozent – wann folgt der Bitcoin Kurs den Aktien?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWtyTnQ3NVJCYUpWYnJtTjY0bE1vSHVmRDBmUmpGQ2VLNTRJdnJSWjZ0T2NrLVY4Z2hFUGdiNmtKMFFod2VKZFhfa0pDMmJmaG9RWGRjNlFaUmFLMnF0MzJfWVRvZkQ5RGhaSkcybEs1TlpFWmFFaVpZdDBDSE9DRHdmemhHcjVLY1RyUmxFdHloT1RLaEE?oc=5) – _AktienCheck.de_
+- **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
+- **Meldungen 24 Std:** 285 (18 positiv, 48 negativ) – eher negativ
+- **Kategorien:** Regulierung (24), schwerer Schaden (6)
+- **Wichtige Personen:** Michael Saylor (Strategy) (68), Brian Armstrong (Coinbase) (4), Donald Trump (2), Elon Musk (1)
+  - ⚪ [BTC price range on Dec 21, 2026 at 9pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitgFBVV95cUxQelRhSXJDWmotSGptbzVmeFA0enJZQ1FvOUxEREU0aGh2cG0xQW5Hakk1S1VDQXQwdFpsOEVIYXgwbDdnd2gzcTZNRVdjRV9CTjlpZVdjRmJVQU9NcjBZX0pQMlR2dEVQSEFsMW5SbHg2VEVfNXhVS0ZQd21mdGEyX2JSbVBmaFVaNWR0R2J0bGN0d1VfRnBjNncwancxZHpxaC1CeE45RndiWVJSNmFVbGoxOWxadw?oc=5) – _Robinhood_
+  - 🔴 [Bitcoin Falls Below $45,000 as Quantum-Security Fears Deepen](https://news.google.com/rss/articles/CBMidEFVX3lxTE5BQl9tT0JVSTR3RTRPT0FiUWVuRlZ1YW8taHJacEpraGlHbmRuODYtME85UmZQc01uU0J5UDM4Nk5hTDd1bzdkMVFDSTlVUEFRTU1ZVk9JR04zS0pDcEhtU080VzBBSDZVV2QtTG1DRENSc3Zf?oc=5) – _Businesskorea_
+  - ⚪ [Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’](https://news.google.com/rss/articles/CBMif0FVX3lxTE8tTy1UV1RwelAwWFQ1Q3k4VEpVWkl0WUc1M2Eyb3hNLXVhRl9EYWtRRk9fRFZsazNtMDFucWVRRWh6LU9EUGU5UUNnajdpMG5Va2xBWjBEZWdZcHJoYVhDMk8yT085ZjJfOHF3RUFKRWZEOWZFYUo1WGdrR2hTcWM?oc=5) – _Bitcoin Magazine_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

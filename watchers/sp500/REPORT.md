@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **21.12.2026 20:36 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 02:53 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.336 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,47 %, über einen Monat gestiegen um 1,37 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,93 %. In den Medien gab es in den letzten 24 Stunden 209 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.349 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,66 %, über einen Monat gestiegen um 1,55 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,74 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.335,99 Pkt
+## Aktueller Kurs: 7.349,16 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,47 %)
+- **Trend:** 📈 aufwärts (24 Std: +0,66 %)
 - **Heute:** Hoch 7.366,67 Pkt · Tief 7.316,62 Pkt
-- **Börse:** geöffnet
+- **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,47 % |
-| 1 Std | 🟢 ▲ +0,47 % |
-| 24 Std | 🟢 ▲ +0,47 % |
-| 7 Tage | 🟢 ▲ +3,82 % |
+| 15 Min | 🟢 ▲ +0,18 % |
+| 1 Std | 🟢 ▲ +0,18 % |
+| 24 Std | 🟢 ▲ +0,66 % |
+| 7 Tage | 🟢 ▲ +4,00 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 1,6 Mrd. Stück (Monatsschnitt 5,6 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-71,52 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 3,0 Mrd. Stück (Monatsschnitt 5,6 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-47,16 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🟢 ▲ +0,47 %
-- **5 Handelstage:** 🟢 ▲ +5,03 %
-- **1 Monat:** 🟢 ▲ +1,37 %
+- **Heute (ggü. Vortag):** 🟢 ▲ +0,66 %
+- **5 Handelstage:** 🟢 ▲ +5,22 %
+- **1 Monat:** 🟢 ▲ +1,55 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 209 (68 positiv, 20 negativ) – eher positiv
-- **Kategorien:** Regulierung (8), Social Media (2), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (10), Michael Saylor (Strategy) (1)
-  - 🟢 [Congo approves stock market regulator ahead of planned 2027 launch](https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjYzenNvWV83X3p3V21Bcmh4d3VUaDYxZTBuRWhSMVhDU3JmbG9KbEV4OW5QRllzaEtSc3FhV1hFN0FHUlJEa09lUUdTMHktbmhuSEtnU2lhNDRKWFBKQ1RiTnRjWDJVTUp4T1JEZjkwV1dYMU1DN1ZGSTVnSkoxc1ZGd1lYY2U2alcxX2llX2FiT3UwN3pHSDFn?oc=5) – _Mining.com_
-  - 🟢 [Börse heute an der Wall Street: US Indizes steigen, Brent Öl Richtung 88,50 US Dollar](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanExN2R5azhhdkFPbTQxWENWcnlBQlZiS0k1VDhfUUJqbHlBbW84SGxkX2QybkRqZjhTYm1USkdIVzFGSEx4OW1fQnI0dmtJbHdpMFM5bGNzM1BkZlpFcXprU1VpSXFIRUxxdGE4OWtPVXhUU0tCSmlOazd3OFdhUkdIMUhneW4wamhjQkFueDlZMV9KRHZpa1NzY0t3WjA0NnBtMTV0NHZFLV95LTU4Y2x3SWJCTldPQ0oyT1lmekR6SF9kYkRrbXhVY1o4dmdh?oc=5) – _XTB.com_
-  - 🟢 [The S&P 500 fell nearly 12% from its October record, then rebounded](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5) – _qz.com_
+- **Meldungen 24 Std:** 229 (80 positiv, 16 negativ) – eher positiv
+- **Kategorien:** schwerer Schaden (2), Regulierung (10), Social Media (2)
+- **Wichtige Personen:** Donald Trump (11), Elon Musk (1), Michael Saylor (Strategy) (1)
+  - 🟢 [Hong Kong Stock Market May Extend Its Gains](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2J0aE0tTWlOVUdoWjJNYzNTQzFNTnFMREFSNTR3STJGdU5fMlVwX2R2RFltdlpWWFhnUmRwSFJrYzR2SThUWHRzbDk2TGFDQWVGTWFIeWlIRXhIYnRLdDNxYlg4NVY2WGdxU1RoV0NUcHkySWZRellmZFRkaUhqdA?oc=5) – _Nasdaq_
+  - ⚪ [Dow Jones Futures: Stocks Extend Winning Streaks As Elon Musk-Led SpaceX, Tesla, Rubrik Eye Latest Buy Points](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5) – _Investor's Business Daily_
+  - 🟢 [Die Wall Street erholt sich, der S&P 500 und der Nasdaq steigen den vierten Handelstag in Folge.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzZUOVFaX3VqbkZLM1luQ3JlUGU3aS16TF9TenlGT3F0RVN6bTV2V3E0RVdXZllRc3ZSNHA4aFVMUll4OXRsT05HWVZJLUZqU2VPbzAtUnZMQWFRaGVOVUdpRHF3bG50Y1F2QkU1bjZLNURwYzNyc3Fjd0VQSURXSG5iQXlBMC1lZTlOODdzbGgxRU0?oc=5) – _Vietnam.vn_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **21.12.2026 20:36 Uhr** (deutsche Zeit)
+Stand: **22.12.2026 02:53 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 53,41 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,71 % und über 7 Tage gestiegen um 0,26 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 25 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (14 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 53,99 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,77 % und über 7 Tage gestiegen um 1,35 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 81,09 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 22 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 53,41 €
+## Aktueller Kurs: 53,99 €
 
-- **Trend:** 📉 abwärts (24 Std: -4,71 %)
-- **Letzte 24 Std:** Hoch 56,60 € · Tief 53,43 €
+- **Trend:** 📉 abwärts (24 Std: -2,77 %)
+- **Letzte 24 Std:** Hoch 55,60 € · Tief 53,09 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,58 % |
-| 1 Std | 🔴 ▼ -1,58 % |
-| 24 Std | 🔴 ▼ -4,71 % |
-| 7 Tage | 🟢 ▲ +0,26 % |
+| 15 Min | 🟢 ▲ +1,09 % |
+| 1 Std | 🟢 ▲ +1,09 % |
+| 24 Std | 🔴 ▼ -2,77 % |
+| 7 Tage | 🟢 ▲ +1,35 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 1,7 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-22,72 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 31,8 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -81,30 % davon entfernt
-- **30 Tage:** 🔴 ▼ -18,80 %
+- **Volumen ist** etwas niedriger als üblich (-22,82 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 32,2 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -81,09 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,65 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 14/100 – extreme Angst
-- **Meldungen 24 Std:** 25 (1 positiv, 4 negativ) – eher negativ
-- **Kategorien:** Regulierung (4), schwerer Schaden (1)
-  - ⚪ [BlackRock- und VanEck-Fonds führen bei der Risikobewertung von Solana-Token](https://news.google.com/rss/articles/CBMib0FVX3lxTE9vOWRwRFE1cGY4R2RRRkJyV2pUSG9PVVZ2bkN0Z0lKTTROM1RaX2JUdHBSdUFQdGN6S2Y5MnpZRTZKd0pfX2N5QkZNc0xveVhYQk5JZGJlV0NUWHd3RXdxY3A2cWUxUGwzTXQ2YU9tdw?oc=5) – _TradingView_
-  - ⚪ [BlackRock, VanEck funds rank highest in Solana token risk assessment](https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) – _Cointelegraph_
-  - ⚪ [Solana Closes Above $60 Three Times Since December 6, Then Slips Each Time](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzhHTkxGLV9jYXRycmlhWUFyWEhBamZkeDVqNzhuWkZvQzZwbFJrVldFeUlRT2lMaktkUW9aUWhWUXpCQnBKdEhJNUh4S0c3Wm1jeGE0WW15Z2Y5TUFQU0VnWHBJNjZDSGlnbTNXNXFUODV3NTBYXzNELWc2OWU0d21yNF9TZmZDZi1KcjBsTDFycVp2X1VmbC0xaGFRWnkx?oc=5) – _PrimeXBT_
+- **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
+- **Meldungen 24 Std:** 22 (1 positiv, 5 negativ) – eher negativ
+- **Kategorien:** schwerer Schaden (2), Regulierung (4)
+  - ⚪ [Solana validators need 108,000 SOL in stake to cover annual voting fees](https://news.google.com/rss/articles/CBMingFBVV95cUxNX1ZTRGxRSER4QlhFcW9BOWVJRGlWY2dXdUhPOUF6UGZ3QmQzZkNHY0xDblhTemljV2JnVnBhX3EyUEhKV0hyT0R5cVVTMDBvUlI5UndpNjUxYWs4VlgwdE52d05Ja2hCa29SdFIyN3ZFam85SDFpU2dYLXg5aS1BTTI4SFJzcnZZZkFOOUwzWE5ORjFQb3haNXhUU08xUQ?oc=5) – _PrimeXBT_
+  - ⚪ [BlackRock- und VanEck-Fonds erhalten AAA im Solana-Risikotest](https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1owc25WZHR5SFcxVm9YeTQ0ZkVfN1dZeTZidzR0UXJlZ0NDS2pGTkpZZDdTQi1yREFSMTdMcHdMWGtYeDdpWUFydE1fRWczMXJidUdzVFFScHNiSkJyTDY2WU5iVzRPMzRyTlVpZTNLWFV0RC1Pdkg1RU5JWGxzSkZ4S1k?oc=5) – _Cryptopolitan_
+  - 🔴 [Gala Games bestätigt Bridge-Hack und warnt Nutzer vor GALA auf Solana](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0Z2MktHd2RTNWVZQzN4OWFBUVRaakJuM0hfWEJBZmdJbnJIOEVwWndNRDNwZE54YWZ1Y1RQNFhocmlRNzlJZlRnN2NPZllZVFFpYWI5TXV2WjFxUFRoN21lOC1ob2J3NnBONVV5WWlMSXlKYndMTXk2T2I2cmNrcVFqQmN4cTVUR1AxaFhIWVQ4bE1haGNybXN3?oc=5) – _CoinMarketCap_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
