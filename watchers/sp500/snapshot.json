@@ -2,79 +2,78 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-22T16:09:59+00:00",
-  "price": 7301.14,
+  "timestamp": "2026-12-22T21:37:21+00:00",
+  "price": 7318.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.301 Punkten. Gegenüber dem Vortag ist er gefallen um 0,65 %, über einen Monat gestiegen um 0,88 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,44 %. In den Medien gab es in den letzten 24 Stunden 241 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Achtung: S&P 500 ist in 15 Min um 0,65 % gefallen (Grenze: 0,5 %).",
-  "trend": "➡️ seitwärts (24 Std: -0,00 %)",
+  "summary": "Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 230 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,24 %)",
   "changes_pct": {
-    "15 Min": -0.6534080085343023,
-    "1 Std": -0.6534080085343023,
-    "24 Std": -0.002602265614615417,
-    "7 Tage": 4.5322696568727165
+    "15 Min": 0.23188159657258153,
+    "1 Std": 0.23188159657258153,
+    "24 Std": -0.24427514214168874,
+    "7 Tage": 4.774660752686629
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 659155152,
+    "volume_day": 2678926000,
     "volume_avg_1mo": 5609154000.0,
-    "day_high": 7319.7,
-    "day_low": 7290.52,
+    "day_high": 7322.54,
+    "day_low": 7277.36,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -0.6534101207355175,
-    "change_5d_pct": 5.914011851416578,
-    "change_1mo_pct": 0.8839101308322883,
-    "market_open": true
+    "change_day_pct": -0.4230436619830643,
+    "change_5d_pct": 6.159606953091715,
+    "change_1mo_pct": 1.1178413523285107,
+    "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 0,65 % gefallen (Grenze: 0,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 241,
-    "positiv": 70,
-    "negativ": 18,
-    "neutral": 153,
+    "anzahl": 230,
+    "positiv": 62,
+    "negativ": 27,
+    "neutral": 141,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 8,
+      "Regulierung": 7,
       "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 8,
+      "Donald Trump": 10,
+      "Elon Musk": 2,
       "Jerome Powell (Fed)": 1,
-      "Elon Musk": 1
+      "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Apple’s Next Big Move Could Catch Wall Street Off Guard",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzRFQlBKbWtDdDF2ckNxcjFoSUlZbDRvZUxNRGV5OXF4MXN6Z3RzY1gtRmVqc1dUWnVjM0pGUGg4R21JUGswQ0RhWElYcVBSZzRGcExadDZsQ091UE9aeHkzekVoZGhTb3UwOUtnMzBFdHZOV1pHb3RhcTQwNTE3Q25nMV9sVUtTNEVRdm5hbzQ2cmNyYU1GWm9sSmJGNWM?oc=5"
-      },
-      {
-        "titel": "Here’s the S&P 500’s Bull Case for 2027",
-        "quelle": "Bloomberg.com",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY2pEU1ZVUFh1TWFjUHpYRVBrb0J6bUZIUDQycmxISmxXcEhhRVJZRm1WaURXQnBvazA4NDJVbFBVVmRrUDVmS000a3BxT3dyOEVvVFJmNmdKaXZtOEw3TlBVYnNYWHd4WHhJNVRvMGpjSTcxVG5MblZ2VkYwZENEUFQya0o5R09lbWFBQ0xSbHZYbVNlMjdjblFzWUpmcGxVQnd3?oc=5"
-      },
-      {
-        "titel": "Prediction: This Vanguard ETF Will Beat the S&P 500 in 2027",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFM1eDNaYkpQWHI0U2dudnFHdXZoaXByYjZlUnBoTWZCZGJJQlpITmJrZ3ljMmdYaG5ITmEtQmxTM3ZONU51LWRJWHMxYzdhM1FsMl9BWjBkMXJwNWNtWGptU2VaTEN6cHJfbDRuUkRjTDJuRjlkMTk3ZDNHSnBGZVcyUjZKaWN6eTF0ZldzUldhdW5FMHdBYTFIYW9DTEdiTkE?oc=5"
-      },
-      {
-        "titel": "Analysts Warn 6 “Once-in-a-Decade” Shocks Could All Haunt Wall Street in 2027",
-        "quelle": "24/7 Wall St.",
+        "titel": "Dow Drops 19, Nasdaq Sinks 271, S&P 500 Loses 31",
+        "quelle": "TV News Check",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYUpRbXNkdkpZVUpldjVWVElraGRtdXRqMEVEWHp5SnYtRVpOcmNJQVdWTV8xMXBfeUVoRk1pX0JRQTd0enVaeEVXdjhUTWJER0FrUGFlNnVCREJBcEdwVGN3RTVrallmS0hWWjh1ZXpfVzIyaXNsZmNiSC1VR3BQb2VLTWVab3Y2SW9EdV9ZSUIyNEUzSjkxWTZPRndQeVdPZnM0N3Atb1NZYk5wMWUtSWFZOG8zVnQ0QzdB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnByN1NaSzBQUWJ5LUlZc3Jrb1NUVFA4bTQ4Mm5JcTV3OE5ZNVZyNU1pWXZ3bFk3NG9sQm1INm12QjlPMVJFM1VIdkJsYnR4Nlc4ZFpGTmFjMUFkSU5lQW9nNnd4QkNRSUhmTE5CY2Z3Znd3LUdoenNCVVNrNmc3VFM3UndUNjVNLUhvNlJjZmU?oc=5"
       },
       {
-        "titel": "Wall Street gibt nach, da Beschränkungen bei Chipexporten den KI-Handel erschüttern",
-        "quelle": "TradingView",
+        "titel": "Wall Street Schluss: US-Chipregeln drücken Techwerte – Dow hält stand",
+        "quelle": "www.ntg24.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NRHZYTVIyNEN6TU45b1IzNTRidUkxTmY0TERiRzdLSGdOVmdVZDc4ZE5Od2V5ZDZZZGppVXRMYUc5TVViN3hHdUVWMDAtUUpUckVTbFN2NDFmT1RYRnp4d1hNQUU0VnhSNmx4LUVYQWdkblViZU93?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekpDS3k2TXVXVE1VSmlydUVLbmhVR3VjUkd5Sl96VVFjVDBRX1p1UXplZFRhTnc1S0hrUTJqMmhXbmdPWEp0TWhlWjZTZzBUaUNJeVcwNU1JV29xb081ZWluSDFWZkNlMHRjN01Bcnh4Qk9QNWR6QjVsNlg5V1VtOUlYQ0tkSTk3clNsM0J0VTV6eXZNUzAyWEwwQk9vT2NLTDJJ?oc=5"
+      },
+      {
+        "titel": "Wall Street weighs the fallout from new AI chip restrictions",
+        "quelle": "Yahoo Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3h1OWctUm8yYTZ4SmFJNXlmcGNZNnJnSFhlR1NDSWh2REFKSDZQS2NLeWJGU1ljYWNGbnZZUEl5NWJEY2pFa3pKMlNveVkydG1fbmttYTJoU3pnWnBOdFlrZGJGTURwMi1EUHdmbjdEQUU1UC16UU5pcFdMUjk0MFpKNUVLdmVDeVE1WmZqaWJVWFFvbGo1eGl1dVF1QjktUHJvQzFzb0J2VGs?oc=5"
+      },
+      {
+        "titel": "JMS students win statewide Stock Market Game competition",
+        "quelle": "Daily Jefferson County Union",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd2E3ZVRyRktiZGt0OW9vWWtSb0tlTlY0M0xaeHpNLWJUeFB4SDRQOUNzbnQ5NWhyNTFqMldwX3U1X2pkTW8ybWNzbGsxelhmck4wb184Y2k1UUVDWUxpNHFHN0ptc2RnT2VyZmRQUndVVFJjZFB2ZHl0eTlONVJaT3A0RFl5QXhPMmQ3Zjg5TU1MU3pFcW5vU1VnNUJ6Uy1jVVpObzlwUDdTaWNQV0QwVFVJQTB3UnFjblcwNE1BbTNBVVFVYnRNeElNMW1MZHNYem1GUDYyTXZEem8?oc=5"
+      },
+      {
+        "titel": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+        "quelle": "Kiplinger",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnhHaDE4RlZxekQybHducmE0Z3lMQlR0enRWZjhSU0dLOWxiRWtTQjJ1bzRVRXNDWDdKWEsyOWtMNWR3Rk9iT3JJOEtDZ1pJTW1kMl92akgyT0FBNGlLN01xSzM2bGdlTVliQjdGNU1yNTNsWlZRVmNMckdsNUxLV3dyYkV0ckkwRTEwUHZhNWpKeTlGU004TTFkZlJhaENIa0JfSlUzdw?oc=5"
       }
     ]
   },

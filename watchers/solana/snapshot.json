@@ -2,45 +2,65 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-22T16:09:59+00:00",
-  "price": 53.71,
+  "timestamp": "2026-12-22T21:37:21+00:00",
+  "price": 56.58,
   "currency": "EUR",
-  "summary": "Solana steht bei 53,71 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,03 % und über 7 Tage gestiegen um 4,76 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 81,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,03 %)",
+  "summary": "Solana steht bei 56,58 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,94 % und über 7 Tage gestiegen um 10,36 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 15 Min um 5,34 % gestiegen (Grenze: 2,5 %); Solana ist in 1 Std um 5,34 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +5,94 %)",
   "changes_pct": {
-    "15 Min": 1.0536218250235228,
-    "1 Std": 1.0536218250235228,
-    "24 Std": -1.0318776487930759,
-    "7 Tage": 4.759118392822308
+    "15 Min": 5.3435114503816745,
+    "1 Std": 5.3435114503816745,
+    "24 Std": 5.9352181239468305,
+    "7 Tage": 10.356933879461664
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2035914608,
-    "market_cap": 32022504566,
+    "volume_24h": 2484875271,
+    "market_cap": 33745613867,
     "market_cap_rank": 7,
-    "high_24h": 54.43,
-    "low_24h": 52.82,
-    "change_1h_pct": 0.0226,
-    "change_24h_pct": -0.5214,
-    "change_7d_pct": 3.2874,
-    "change_30d_pct": -18.009,
+    "high_24h": 55.84,
+    "low_24h": 52.81,
+    "change_1h_pct": 3.1016,
+    "change_24h_pct": 5.65342,
+    "change_7d_pct": 6.3383,
+    "change_30d_pct": -15.0463,
     "ath": 285.6,
-    "ath_change_pct": -81.1926
+    "ath_change_pct": -80.19077
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 5,34 % gestiegen (Grenze: 2,5 %)",
+    "Solana ist in 1 Std um 5,34 % gestiegen (Grenze: 5,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 26,
+    "anzahl": 19,
     "positiv": 0,
     "negativ": 1,
-    "neutral": 25,
+    "neutral": 18,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 1,
-      "schwerer Schaden": 1
+      "Regulierung": 3
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix",
+        "quelle": "TradingNEWS",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdXRWY3Fhb0ctbnRqUmxYc2tqQTFFd1RNSEZ5VU1jejJGNjV4Mm5MS1VKVTlvWEVYRGh5cDhQMW1vU2R1Mjd0TW95alE0T0l3STRpdHd1aGdxZHBzVHRpRXhMSlF1ZXZLeDJmQlJjdFNTVjRyM1RVWGRIdGMwTXZGMzRKazJlbkk0eHE1Z3RTRXJMMi1WaDBUMEtBNGprU1pPcW9aRnA2bWZIemdBUnJMbkd5QmwtZmxERWUwdUZNRFY?oc=5"
+      },
+      {
+        "titel": "Solana Kurs: ETFs halten 798 Millionen Dollar, 71 Prozent in einem Fonds – trägt das den Kurs über 58 Dollar?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamJoV2ZSWEF1Y25sbG1GcXltd0VpS2ZoYWpmYlpZVUs0dmpnNGZRSG03RHVLalFGdlZhcUM4ZWdPdDFTTWtybFpfOVNKeEhhMVMxQ21Lamp1bGRHcGpmRTV6U1hYcmhISmE3eGltbWhkVlA5U1hvSlJqbFFCRE5iZEt0RjM4SS0yeGJzQnlQZmxkcUFRRGtBcFhkTWhhNEc1aV9pSVhBX1FtX1Fp?oc=5"
+      },
+      {
+        "titel": "SOL price on Dec 22, 2026 at 4pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVHZ6ZGp3V0pnTVhud202S3MxV1Y4cmxseEYzNnJVLUpoRXV1czU5Nk9CMnBxZ0JqSEJ4YURHOWt3OU5McGRHcGdxcFB1ODhDQkNVcXRjNjlCRkdvNTF0MkotOWMyMEYxbVI4eWZ5UEhtT1o5QnRTaS1LR2xiNE5CQlJ1b0NrdDlIVXFlTGFfeHdxaTB0TjVYMVZtVEZTTVhlWUtOaHpTZjFCcFRESVE?oc=5"
+      },
       {
         "titel": "Solana and Stage Five plan blockchain services for South Korean mobile plans",
         "quelle": "PrimeXBT",
@@ -52,24 +72,6 @@
         "quelle": "AktienCheck.de",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkg2TENhVl93aXZyTXBEVmlWOWhJNUJLRGdlMEs1cEZHNUhKOVJ3UEZZMFY3Z28yWXdydkpkWDZMMk1XS3p5bHN5ZUZfQ0wzS0xQWks3QWYxT1J5Zk1hV0dtZkdwWDZYWDZncWM2NVo4Q09ESHJJSnFoUE1KazBFRWRTeEhPZUZuNTVhRVpMLXFzdEJxdWloTXVNd0phcEZhU2c?oc=5"
-      },
-      {
-        "titel": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027?",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQV80N3QwOGV3SElSaDdUVWdmVUdVY0VLNnpobXlTSFNFSzV6MHU0X3RyM3BJWERLcE9wU0RqMzI1OEVOLUllMXV1eTRJUGtTYks2b1FwWlVxYzJYVnpnSy1EYWNKWTdJdTJuaTR0M3dGc0l5RUkxWTEyRUduaEpvaEdnbWlCSy1RellSVGYyd3JybDlFZFk0ZkxyYVBFZzFvX3JiQTlsMzVJVUUzdHhLbXBWTTZPVVdUYko4U2hZR3U?oc=5"
-      },
-      {
-        "titel": "Formation Securities LLC Plans Solana Trading and Collateral Access for fJX",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXY3T2xzemtfeThXem8yM0g3QzJibVItLWFEMjFrbU5EVkVCek9GdXhOQ2tmZmpiTmI1REt3Q20wcFR4RnU2REdZV1lXakdDNHJDUWt1blZXRkpkOGp2amk5WENfR3VUQWxpN05fVVM1aVdoVzFuWVRtWEVPa3VIR2tSVzJ0RnFPLTkxbGU1V0pfR3NNZGlVR3E4aVFSNzFBb3Q3YWZKWFAzcVA3bUdNOG1DcXpGSmd4eFByZHcyaTVVdEdtcTlXcEVqZWt3dWNOekVV?oc=5"
-      },
-      {
-        "titel": "What Could 1 Ethereum or 25 Solana Be Worth in 2030?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlNNeWUyaksyZnpMVVBONzAzOUlWVlJVRS1vRXBPNGxhZTQtWnMtc0Rtb2xpMzVqSE1kWTNXZ1hGVno1WGs4UnBXUjdVOTBuRnFrckpnelpIZmw3SkplYUtudFNkdmFFbDZxWXpkWk5CeU9EMy00Y2dCX3VMLTRVUVFHT2pFZDF4SzlvbExVVWtJVFpxTHFMTEVuclVtZG5uVTZhLUo1Mk1tNURuM1A0?oc=5"
       }
     ]
   },

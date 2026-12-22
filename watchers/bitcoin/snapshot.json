@@ -2,78 +2,82 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-22T16:09:59+00:00",
-  "price": 42489.0,
+  "timestamp": "2026-12-22T21:37:21+00:00",
+  "price": 44637.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 42.489,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,19 % und über 7 Tage gestiegen um 3,45 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 60,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 290 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,19 %)",
+  "summary": "Bitcoin steht bei 44.637,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,68 % und über 7 Tage gestiegen um 8,68 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 58,54 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 269 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 15 Min um 5,06 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 5,06 % gestiegen (Grenze: 3,0 %); Bitcoin ist in 24 Std um 6,68 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +6,68 %)",
   "changes_pct": {
-    "15 Min": 1.0896719088291975,
-    "1 Std": 1.0896719088291975,
-    "24 Std": 0.19336430306317354,
-    "7 Tage": 3.450038955979743
+    "15 Min": 5.055426110287368,
+    "1 Std": 5.055426110287368,
+    "24 Std": 6.682440668244066,
+    "7 Tage": 8.679879236462797
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21711725440,
-    "market_cap": 855266455019,
+    "volume_24h": 26718337834,
+    "market_cap": 898295060885,
     "market_cap_rank": 1,
-    "high_24h": 42860,
-    "low_24h": 41639,
-    "change_1h_pct": 0.1726,
-    "change_24h_pct": 0.62038,
-    "change_7d_pct": 1.1087,
-    "change_30d_pct": -25.2238,
+    "high_24h": 43924,
+    "low_24h": 41746,
+    "change_1h_pct": 3.3034,
+    "change_24h_pct": 6.66628,
+    "change_7d_pct": 3.2467,
+    "change_30d_pct": -22.6968,
     "ath": 107662,
-    "ath_change_pct": -60.53469
+    "ath_change_pct": -58.53943
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 5,06 % gestiegen (Grenze: 1,5 %)",
+    "Bitcoin ist in 1 Std um 5,06 % gestiegen (Grenze: 3,0 %)",
+    "Bitcoin ist in 24 Std um 6,68 % gestiegen (Grenze: 5,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 290,
-    "positiv": 23,
+    "anzahl": 269,
+    "positiv": 28,
     "negativ": 64,
-    "neutral": 203,
+    "neutral": 177,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 30,
-      "schwerer Schaden": 9
+      "Regulierung": 35,
+      "schwerer Schaden": 11
     },
     "personen": {
-      "Michael Saylor (Strategy)": 26,
-      "Brian Armstrong (Coinbase)": 4,
-      "Donald Trump": 2
+      "Michael Saylor (Strategy)": 12,
+      "Brian Armstrong (Coinbase)": 5,
+      "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin ETF Holders Need a Rally of About 67% to Erase a 40% Average Loss",
-        "quelle": "PrimeXBT",
+        "titel": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
+        "quelle": "Forex.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM19nUmN3QndCZXF3UmVfc3NzV2xmNFhhY1ZmRUJCSEhQNk1mdml5SWt6UER6OUptXzYzQTRDcWExamdjNGJORTQyTWtXaEUxTUZ2bmFzRmUyMUpIOTJIZ19QVVZfV0ZwNE9WclNUMzd1ZEhYZDBRVFRnZXZPR1RzenZEakIwTmJMbXJpQXcyajZHeGRuYWZEMHV4RG41R1k?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQXhTaGpJZXJGRG8tTU9oa0V1eVFCdW5GOW1OUFNZOEtxc2FVajRhVFJMWHBpbURnSnQ3UmUxcEkwaXY1blpYbUpjOVk5S1l1NWFUc21sVURSdWVlcEZhUmx6V1FsaU5UeDBySUNUUGFvNURiREdzb0hvVjB3c1JZV2JvWEZOOUEwN3hWRHQ3ajY0X3BxYXBKekRUbGRTZWwyWU04bkpCbTFJRXp5aXZ6N0pTZ2pXRUk?oc=5"
       },
       {
-        "titel": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
-        "quelle": "CryptoSlate",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWHZnZ21zUnEzQW1JaGRDUXNKTjZnQjkwZGZDWjhVNUpid25WLU92NEN6ampFT2tRdEJPdlZCSFVsU0sxNXFCVlJrRjBFSkhDRmZCcFJLN1BmTklibFFNN1g1Yk9yVUlfUFNDU1ptUExOcFZnNHo3VjRtMll2NXQ4NjB5djZMRDdQTG9rTzl4Vm05RkJoRTYzMEpWcktab2p2Z3dV?oc=5"
-      },
-      {
-        "titel": "What's next as Bitcoin holds $45,000?",
-        "quelle": "FXStreet",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVZLZHY3bnlCeWJXZzNMdFdpTzFDQzhwVVhuSTQzVmxLTDU2YlVmOThhSHQ5SV9HbGcxUjhtbGY2bVVCTlhEbFNJc2lJOVVXSXloekRiSUFXNDYzeTJoMjFsNzdkbG9GdkdNaFZ0MnFfLU4zM3hoUGt1RHRZVkhhbzdlcHJLaWFTaTJaQlJRdUxLRTUwTFA5RHVlaTdkLWdaQ1lNMzBObmJQSnlhdVVCajlsTUtWVXBoRWhHZDlHU015RXNKb0E?oc=5"
-      },
-      {
-        "titel": "Bitcoin's Santa Rally: Three Good Years Out of Fourteen for BITSTAMP:BTCUSD by realtrademaster",
-        "quelle": "TradingView",
+        "titel": "Strategy Aktie: Bitcoin über 47.000 Dollar zieht den Kurs hoch",
+        "quelle": "AktienCheck.de",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRHNpVjBJMVdFdVNqYUcyblVFLUZyeVNqb2tMZU9TVDJYcWxCMmdLbDRTcnJVbWtGY29fS1BjSUU4QWc2QzZnZ29CeTlvVXZiMGdUdGNhUEVrYkhqbHZvYl95ZHlwZmNHLTBqeXpmWWtISXk5T0NWajIxNDJDWlhQaEVpZmtqdzlJMDNDSFBmNnAxc2dtWWo1TXpndnUzYlIyc2xmZldxM0c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXdkWTU0VXFJNWZBOEwtZXlkZFBMdFpnZWxzVjg2R0RLMXI0anc2SFBaNWFaT0ZjdHN5QUl1dFF0TUZCSWxhNk1vaXM4b3ZaODRPVElOWGdmdm1BMlZtTXRNakItUW9IRkxWNlRZQy14RlpYSXVfbXg3dUp1MThUamZQdWhnZ3Na?oc=5"
       },
       {
-        "titel": "Bitcoin: Hebel bleibt im Markt",
-        "quelle": "Börse Express",
+        "titel": "Bitcoin steigt um 6 % auf 47.580 USD",
+        "quelle": "MarketScreener Deutschland",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkFHUmE1MFEyYmRxZ1I2X2dDNEV5ajJqbzZ2X0tKQXRQYWg4UkpXdXB6bmp0YWtwbElTeWxhemhlR2xZaFZtWTdnUVJKUTctLXY5NjJ5UTNJYmJUZGNYcGdmSmExM01UNGlKY01NNzBZUlVXazFwSmlWcGRKLW9ad3kxTUtXQjlZQXQ0eXlyU1lodHZHeEsxMjg3Z2pYdUFfR2c?oc=5"
+      },
+      {
+        "titel": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+        "quelle": "The Block",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5"
+      },
+      {
+        "titel": "Krypto-Tagesbilanz: Bitcoin bei 45.400 Dollar, Angstindex bei 7, ETFs verlieren 902 Millionen – was bringt die Weihnachtswoche?",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejNkNUxkNG03UDhmLS1ENzBOTHU1Qnkxcm1qdjVPSm9xQkxXNXZ2cVp5T0c3MEx5UmY2aEJ6elNQV3A2X1lidlhIRWFWdzhYUFVzRWszTDAzNHVwQThzaTlxYUNSamlRNFpqM1dCNEl1S1lWd1J6VHNnNTBXTk12X1pZVWVycXNi?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ19xV2NPV2FCRTdHMmtTVS1Mc203MmR5Ry15em81a2h0bnVfbEFUYnFVQVVGX3hld2lpRWlOTG5TOFRmdnp6OEtFaGdqcXdSeXNUeHVRZDdxWWhHOWNvUTJQTnFhZE0yUVdyVDZaTnhHbEktSm9XSWRzOERmaDNkLS1wd3NtcE1wdWtDT01ubkNoWGxhbVBDYXlFVE1sLTVoMlU5MUhjbXdfeVRjd21Z?oc=5"
       }
     ]
   },
