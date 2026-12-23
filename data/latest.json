@@ -1,38 +1,38 @@
 {
-  "timestamp": "2026-12-23T01:46:19+00:00",
+  "timestamp": "2026-12-23T07:58:47+00:00",
   "prices": {
     "BTC": {
-      "price": 44118.0,
+      "price": 44306.0,
       "currency": "EUR",
       "extra": {
-        "volume_24h": 32732380096,
-        "market_cap": 887852339566,
+        "volume_24h": 32257136284,
+        "market_cap": 891627065461,
         "market_cap_rank": 1,
-        "high_24h": 46064,
-        "low_24h": 41760,
-        "change_1h_pct": -1.0896,
-        "change_24h_pct": 5.31162,
-        "change_7d_pct": 7.309,
-        "change_30d_pct": -22.372,
+        "high_24h": 46113,
+        "low_24h": 41942,
+        "change_1h_pct": 0.3738,
+        "change_24h_pct": 5.45021,
+        "change_7d_pct": 5.608,
+        "change_30d_pct": -23.3414,
         "ath": 107662,
-        "ath_change_pct": -59.02141
+        "ath_change_pct": -58.84719
       }
     },
     "SOL": {
-      "price": 55.05,
+      "price": 55.29,
       "currency": "EUR",
       "extra": {
-        "volume_24h": 3081370156,
-        "market_cap": 32836131372,
+        "volume_24h": 3382054991,
+        "market_cap": 32980175498,
         "market_cap_rank": 7,
-        "high_24h": 58.19,
-        "low_24h": 52.83,
-        "change_1h_pct": -1.5348,
-        "change_24h_pct": 2.56636,
-        "change_7d_pct": 8.3447,
-        "change_30d_pct": -15.8428,
+        "high_24h": 58.25,
+        "low_24h": 53.07,
+        "change_1h_pct": 0.308,
+        "change_24h_pct": 3.75077,
+        "change_7d_pct": 5.0076,
+        "change_30d_pct": -18.5053,
         "ath": 285.6,
-        "ath_change_pct": -80.72465
+        "ath_change_pct": -80.64009
       }
     },
     "SPX": {
@@ -45,8 +45,8 @@
         "day_low": 7277.36,
         "high_52w": 7844.52,
         "low_52w": 6316.91,
-        "change_day_pct": -0.4230436619830643,
-        "change_5d_pct": 6.159606953091715,
+        "change_day_pct": 0.22927222431914163,
+        "change_5d_pct": 4.774659580744968,
         "change_1mo_pct": 1.1178413523285107,
         "market_open": false
       }

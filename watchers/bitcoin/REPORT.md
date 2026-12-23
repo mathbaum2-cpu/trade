@@ -1,47 +1,47 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **23.12.2026 02:46 Uhr** (deutsche Zeit)
+Stand: **23.12.2026 08:58 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 44.118,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,44 % und über 7 Tage gestiegen um 7,42 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 59,02 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 286 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 24 Std um 5,44 % gestiegen (Grenze: 5,0 %).
+Bitcoin steht bei 44.306,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,22 % und über 7 Tage gestiegen um 6,33 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 58,85 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 293 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 24 Std um 5,22 % gestiegen (Grenze: 5,0 %).
 
-## Aktueller Kurs: 44.118,00 €
+## Aktueller Kurs: 44.306,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +5,44 %)
-- **Letzte 24 Std:** Hoch 46.064,00 € · Tief 41.760,00 €
+- **Trend:** 📈 aufwärts (24 Std: +5,22 %)
+- **Letzte 24 Std:** Hoch 46.113,00 € · Tief 41.942,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,16 % |
-| 1 Std | 🔴 ▼ -1,16 % |
-| 24 Std | 🟢 ▲ +5,44 % |
-| 7 Tage | 🟢 ▲ +7,42 % |
+| 15 Min | 🟢 ▲ +0,43 % |
+| 1 Std | 🟢 ▲ +0,43 % |
+| 24 Std | 🟢 ▲ +5,22 % |
+| 7 Tage | 🟢 ▲ +6,33 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 32,7 Mrd. €
-- **Volumen ist** deutlich höher als üblich (+37,21 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 887,9 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -59,02 % davon entfernt
-- **30 Tage:** 🔴 ▼ -22,37 %
+- **Handelsvolumen 24 Std:** 32,3 Mrd. €
+- **Volumen ist** deutlich höher als üblich (+36,05 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 891,6 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -58,85 % davon entfernt
+- **30 Tage:** 🔴 ▼ -23,34 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
-- **Meldungen 24 Std:** 286 (48 positiv, 55 negativ) – gemischt
-- **Kategorien:** Regulierung (34), schwerer Schaden (11)
-- **Wichtige Personen:** Michael Saylor (Strategy) (11), Brian Armstrong (Coinbase) (3), Donald Trump (1)
-  - 🔴 [Bitcoin rallies above $49,000 as Anthropic research eases quantum fears](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5) – _Yahoo Finance_
-  - 🔴 [Bitcoin Falls Back But Holds Ground Above Key Level -- Market Talk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFFzQTBUZkxUaXY1Q1RhaWMtY2dqVkFNRUdjamZCTVlvbnl2NHJwLVlYRjI0ekhuYnkyRFBSRnlaRmxxWkRucXJGVTNiQ252MVJBSUdRYzdqdGV6Y0p3WVVLQ3I2SVNjdEwtTUFhWXNHTFJWd1lpLXRyRE5QOXVoQUNTWlNvS2kxSVNqbmVmdFJyS2NmLXhheEU5OXNCUFVKVDlTRg?oc=5) – _Moomoo_
-  - ⚪ [Bitcoin klettert über 49.000 US-Dollar: Anthropic-Studie dämpft Sorgen vor Quantencomputern](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVDk1STUzZXotclVYZWU4UFpGWmFMZVF2QWdzUzBhYUxBRFVfZV9MNGxUbGZBVld3NjRCVVRZRDc5aWluOFdsVWFXQWFEZzdRRkhSOE9Ud0YzTGhXdDZyaHZERjkxOGNoeU9wcFd2S3hVR1dfaTIyazl6dVJvcFNlOE1ZSWxuSXpLVjZlYzBPX3UwVHJySEJ0ejlPSGhTSUpndUw4OHJvRldZS1h3MmNuc1ByeGI1VEFxOThLQzZEeS1PekhxNTZOWFpBOEN5dE8tZm4xOXdmLUhfcElKTnc?oc=5) – _Investing.com Deutsch_
+- **Meldungen 24 Std:** 293 (57 positiv, 40 negativ) – gemischt
+- **Kategorien:** Regulierung (29), schwerer Schaden (10)
+- **Wichtige Personen:** Michael Saylor (Strategy) (11), Donald Trump (5), Changpeng Zhao (Binance) (2), Brian Armstrong (Coinbase) (2)
+  - ⚪ [Bitmax Bitcoin Sale: 551.5 BTC, 40% of Korea's Holdings](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeDYybGVTODhUSmdMUmhsUzlvdmJ3NUxmeFB5V3EyUGR2OUpPY2NWT2hmbUJBR3FTel9HelZJTkk2OW5sOU5UWkJXYkVqN1VvTGxtckZJOEg3SUdHQmxUSDV6TWtFbFVfSGJOZFRvXzFHbkI4VFdPd0I0TmNuY2lKckR5dWYxSVBySEk1YzBBY29HV0E?oc=5) – _shattered.io_
+  - ⚪ [Trump Media's Sixth Exchange Deposit in Two Weeks Lands on Bybit as Hut 8 Moves 1,623 BTC](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGdWUWl5M0J0czc3VnpvYWd2Qk9kU3BJamFYQXNvWmVuOENIQjdYNV9fQm1xNks4SUhEcmpzUnUyNEZOUUl4eDdyb3RFLW9USm50dmk2VXRQbkhZOHVWeks2eGJTNnhrYnUtV2Y3b2V2ajFwcmlnMzJYLXB0Qm9CX2Y3YkxuRmc3UHdaN1RqNFFROWhWcU5JcDBaYUpRdWxWTENuV2Via25iOHJ3QnU3VG9YOA?oc=5) – _CryptoPotato_
+  - 🟢 [Krypto-News am Morgen, 23. Dezember 2026: Bitcoin steigt auf 44.200 Euro](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JS2k3SU5CUlpVSTZoXy1mM0h4YW9aZHdGTl91VjIzM0szZDg2RkY0TFJDLUtDaDdTbmdBUWV0TGFwQ2FxWW5BZ1RibzM5SmMxbHlNU1hBYTRtenZBN2JN?oc=5) – _Cryptonews.net_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 24 Std um 5,44 % gestiegen (Grenze: 5,0 %)
+- ⚠️ Bitcoin ist in 24 Std um 5,22 % gestiegen (Grenze: 5,0 %)
 - _Grenzen (15 Min: 1,5 %, 1 Std: 3,0 %, 24 Std: 5,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen

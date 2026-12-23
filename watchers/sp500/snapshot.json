@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-23T01:46:19+00:00",
+  "timestamp": "2026-12-23T07:58:47+00:00",
   "price": 7318.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 226 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,24 %)",
+  "summary": "Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,23 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,42 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": -0.24427514214168874,
-    "7 Tage": 4.774660752686629
+    "24 Std": -0.4230415448840431,
+    "7 Tage": 6.159606351527385
   },
   "market_open": false,
   "factors": {
@@ -21,17 +21,17 @@
     "day_low": 7277.36,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -0.4230436619830643,
-    "change_5d_pct": 6.159606953091715,
+    "change_day_pct": 0.22927222431914163,
+    "change_5d_pct": 4.774659580744968,
     "change_1mo_pct": 1.1178413523285107,
     "market_open": false
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 226,
-    "positiv": 43,
-    "negativ": 29,
+    "anzahl": 229,
+    "positiv": 44,
+    "negativ": 31,
     "neutral": 154,
     "tendenz": "gemischt",
     "kategorien": {
@@ -46,34 +46,34 @@
     },
     "schlagzeilen": [
       {
-        "titel": "Hong Kong Stock Market May Run Out Of Steam On Wednesday",
-        "quelle": "Nasdaq",
+        "titel": "UK Stock Market Today: FTSE 100 Futures Lift On Softer GDP And US Data Focus",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05uYWdYZFI2TFowTXNYNmxya0JFZ041WUFEdzI3WXF6OXdMQUk3ajdzYlh6RnRKcHlrYVo1eGl0R3I4SXdpaXBycGV4Ym83R1dSSzFnYTFORDNEblY4cWdRMDBDOFhsYThodWc3MlVwZkNwRjAzMjRBV3dYVDFBdDNiS29WazBnMVE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPajBxcGJnQmxCMlQ0WmVuWDc3SHNnbE44RWNMdWZKWkNaME1KLVBFSnZGcU1jTURUUjlVUnFMcmNkcE1LOFBNUXB0b0FSZVFyVkNLQVJCU3ZSdmswUkdTUlFvM1lqenZ3cDhqLVR1cThLVEFuVWtYam1hUnZWVmxfc0MtNXZoZ3FwSWFzQlluY1lFWlJncHc?oc=5"
       },
       {
-        "titel": "Morning Wrap | Wall Street Snaps Rally on Chip Export Curbs; Sembcorp Signs S$660M Gas Deal",
-        "quelle": "Moomoo",
+        "titel": "DAX vor 26.000 Punkten, Nasdaq unter Druck: Platzt heute die Weihnachtsrally?",
+        "quelle": "wallstreetONLINE",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHBNTmRxeWJuOGpBUnZXVjUzVkZrSENzcXBmSVl0c3N3N25NVXIzS0dRaDczN0dtMlJPc1VWYXQ2bDBrYUFMbnBuTnVaVnRDeUxvSVpLTk9aRWlyN19SOWFVNlJHb1M5LW5KVjRPamdWX2NuaUN2MllucnVsQ2hRSlpZLVc0UXc3bTAyRFo0VDdqMU1mM2NybVIyeHBvLWlSald1SkM0RHFFUQ?oc=5"
+      },
+      {
+        "titel": "S&P 500 Movers | Winners: EXE, EQT, GILD | Losers: CDNS, COHR, SNPS",
+        "quelle": "Trefis",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjQzOGNud3lTZWRvQ1BNOXhIUU5VZDZBSGxRal90X3NvWXVuaUNBMm0zRGRJVGdkYWw1SWxIeTZuSWlUXzJNWFI3a3M1OWtvbVYwYU5oLVU4X0RqWlJ4emZwX1I5b2VIanNBUjV0ZnV3ZmZ2MG4zYVkyUmVhMmhnbnNlcm94QnlVZlA5Q0E0RUhXc3BhZXBOWVlzSGJjV3NSUEdlNVp0MGg3cDFJTDZzenN0amMwcUk?oc=5"
+      },
+      {
+        "titel": "Will the S&P 500 Rise in 2027? History and the Fed Disagree",
+        "quelle": "Yahoo Finance",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlBMTUwtWG9kcTAwRUdZMm1xQ25TYlladjlhYVM4bjNvTlpoOXRMeVNJU1NJM1VRRHNTdldVNDRvaXhKM0ZIMG9JOEN0UmNnZERQcm5zTmZkWk9ZLXBsYnlWV0oza3c0RGpfdmdtZldVcDdfVXc2T3J5a0FJVm1BN3J6RTIwOE5QdkNnc3B5Qk95ekVMbm56QXZhMENxWDJDQTNnenZtRXVid2JrZEd2WQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckZ6aXhBWWdOX0tzcnZHVXhPT2gycFA3Z3JreEtzMFc1TnBKYUE0dmQzUVdlbUZIMlJZLUI5WGRLdkZjOVBPWE1IdWdmaGFLLWh1UEd3eG9OeF94cVByWTZQcXdQc2dvNy1SUllLYk1FX1NoaWtWQWdBMk9HNjZTUm5CTVZMd0RjNHpvVmRxa3RZZw?oc=5"
       },
       {
-        "titel": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
-        "quelle": "Yahoo Finance",
+        "titel": "US Stock Market Holiday for Christmas 2026; Nasdaq and NYSE to Observe Shortened Trading Session on December 24, No Trading on December 25 – Check Timings in India",
+        "quelle": "Kotak Neo",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2RBUHpTelR4X3pNeEZmNURpdmI2OFBjMC12T2xDa2c3eHcwcTJSV3BZUmFoQzJDWWFLZDRuVUoyV3pwajMxcDlKUThNSWxFYjl0ZWh6R0w2c2FMcnkwNFZ4NEhKaFYzeF9ubHlVM1hnQVpVRUN2Nm16YkZnak1mcGRoNzJjZHc2NXJhcTdTdnJzSGc?oc=5"
-      },
-      {
-        "titel": "Citizens Financial (CFG) Just Hit a 52-Week Low. Is Wall Street Missing Something?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmRVLTZDdzRZZ2JBSlhaY0ctUkltYXlMRVJVZ2ZUSEZYWWdxMkhUOWY3SlFyS1EwVzVaZjA3U3ZXUFBJbGpta2hRYktHRWxNNF9ZWTB4Nzl6OG5BUjFaMGs4c3JNaTR3V29kY0NzSW5fb1RzT1pSYVhVNUVXNmFCZ1k1ak0yUW1TTWZrNlltRGFMV1gwWDFMd0RSUlo?oc=5"
-      },
-      {
-        "titel": "Trump Delays Signing 'Bill Restricting AI Chip Sales to China,' Weighs Stock Market and Xi Ties",
-        "quelle": "뉴스1",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BczhvYUNMcWp2d1BSTXN0QlJqZU40c1RGZkxPU29nSzB5WTFPMlRhd1p5cmZxeFUteVhvVHlsM2ZCV0FMWU1jQ2U4aVRET0lfSlE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNHRIdFdKUlpjZ2g0bXNjUGx1OWFKUmcxSnFxSUotQ3BlU3VhY1l6ZVVObG1PbWJzQXppT3NoWDNOdlF4cnd2c0ttdHNackdxZGItUEEyTVYwOXlkbzFCLXU0X0JIWTVmWlJpLTk0SlJmaWdJS184NGk2MWZFeXpwYTRIUjM0WEN3TnFoV0JrRFdUZlhURGNrQUJOR0NNQUNlMUJFZkpIT0llbldqbzB0cEkxcjhySWVkVkl2bG9QR1VpT3hkT1lBaVlOLWdhM2pGNlNOb24tMzlORlJrTTM4Y0U5R2Q4NEdyd3FCLWp6c1dWbVp3ZXR3MUpUYmxhZDVweE9fNnI1VDNBUThWODJZenktNjBFWmJoM3hBX3hZaVBNMmN4UURqVmxDM1A?oc=5"
       }
     ]
   },

@@ -2,34 +2,32 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-23T01:46:19+00:00",
-  "price": 55.05,
+  "timestamp": "2026-12-23T07:58:47+00:00",
+  "price": 55.29,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,05 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,07 % und über 7 Tage gestiegen um 7,37 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Solana ist in 15 Min um 2,70 % gefallen (Grenze: 2,5 %).",
-  "trend": "📈 aufwärts (24 Std: +3,07 %)",
+  "summary": "Solana steht bei 55,29 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,41 % und über 7 Tage gestiegen um 6,41 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,41 %)",
   "changes_pct": {
-    "15 Min": -2.704135737009546,
-    "1 Std": -2.704135737009546,
-    "24 Std": 3.07058603257817,
-    "7 Tage": 7.372732592159145
+    "15 Min": 0.43596730245231974,
+    "1 Std": 0.43596730245231974,
+    "24 Std": 2.4078533061678034,
+    "7 Tage": 6.408775981524246
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 3081370156,
-    "market_cap": 32836131372,
+    "volume_24h": 3382054991,
+    "market_cap": 32980175498,
     "market_cap_rank": 7,
-    "high_24h": 58.19,
-    "low_24h": 52.83,
-    "change_1h_pct": -1.5348,
-    "change_24h_pct": 2.56636,
-    "change_7d_pct": 8.3447,
-    "change_30d_pct": -15.8428,
+    "high_24h": 58.25,
+    "low_24h": 53.07,
+    "change_1h_pct": 0.308,
+    "change_24h_pct": 3.75077,
+    "change_7d_pct": 5.0076,
+    "change_30d_pct": -18.5053,
     "ath": 285.6,
-    "ath_change_pct": -80.72465
+    "ath_change_pct": -80.64009
   },
-  "alerts": [
-    "Solana ist in 15 Min um 2,70 % gefallen (Grenze: 2,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
     "anzahl": 18,
@@ -42,6 +40,18 @@
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana Kurs: 58,55 Dollar, Quantenschutz schon im Februar 2027 – was müssen SOL-Halter bis dahin tun?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0VGelVSczBrV2ExS1hoUGVFME9jWGVhM3RRendpSjE2eGc3dGlGd19kLTBSLUR5WnBScTJnRVNaS0otMGF0ZUFsNWtINHkyVWFJYU4tV05UQThOMk1uc0lUTk9tRjFiYkR5dk1iU1AtRzRGZXV2ak1XQTZPT3l3TDlJRzk3c05TbjROV2ZxWm43VXFwcjhJYjl6TlVjZw?oc=5"
+      },
+      {
+        "titel": "Coinbase Aktie: Quantenschutz für Bitcoin, Ether und Solana ab 6. Januar – wie viel Vertrauen bringt das der Krypto-Börse?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlRWTFl2WUtVRzlTVzJIVTlMZHJvNlhkLXhvMzdsMERpVnViSEdELVdUNjQzdmkwdVA0T0EzVm9EOGdnWjJBRm1PUDhzekYzSXlyOUNHejRnMzNsUWFLbVdqVE85QXZoSzhWRHFuRVlFQ3NDVmpDM21MRlYyLUV0TFNZbFJkaFRCQ2doTXFjcG9hblJPQnRaWHljY2E4eW1LcS1FbjlPeUVkdw?oc=5"
+      },
       {
         "titel": "Solana legt nach starkem Stundenanstieg und überkauften technischen Indikatoren rund 6,5 % zu",
         "quelle": "Traders Union",
@@ -59,18 +69,6 @@
         "quelle": "AktienCheck.de",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamJoV2ZSWEF1Y25sbG1GcXltd0VpS2ZoYWpmYlpZVUs0dmpnNGZRSG03RHVLalFGdlZhcUM4ZWdPdDFTTWtybFpfOVNKeEhhMVMxQ21Lamp1bGRHcGpmRTV6U1hYcmhISmE3eGltbWhkVlA5U1hvSlJqbFFCRE5iZEt0RjM4SS0yeGJzQnlQZmxkcUFRRGtBcFhkTWhhNEc1aV9pSVhBX1FtX1Fp?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 22, 2026 at 4pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVHZ6ZGp3V0pnTVhud202S3MxV1Y4cmxseEYzNnJVLUpoRXV1czU5Nk9CMnBxZ0JqSEJ4YURHOWt3OU5McGRHcGdxcFB1ODhDQkNVcXRjNjlCRkdvNTF0MkotOWMyMEYxbVI4eWZ5UEhtT1o5QnRTaS1LR2xiNE5CQlJ1b0NrdDlIVXFlTGFfeHdxaTB0TjVYMVZtVEZTTVhlWUtOaHpTZjFCcFRESVE?oc=5"
-      },
-      {
-        "titel": "Solana and Stage Five plan blockchain services for South Korean mobile plans",
-        "quelle": "PrimeXBT",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjM3a3EyX1N5ZHlXQUpGalV2NXJjSmZpWHNkYUF1UEE0Y280YUpHdllCdnlIWkFWeWJwT0tGU1FxTGM0ZmlSRko4bkUxek90UHZWRFpoSGdQUF92WW5MSUQzM2dwanAxZG1YeXQ3TVlvUlNtTUdUcUE0RzM1cDNkWmhncFdTSkVKc0U1Rm1DNklGSWxnTnhmXzVzY2dDcWgzRmRHUW53?oc=5"
       }
     ]
   },

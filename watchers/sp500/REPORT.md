@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **23.12.2026 02:46 Uhr** (deutsche Zeit)
+Stand: **23.12.2026 08:58 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 226 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,23 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.318,07 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,24 %)
+- **Trend:** ➡️ seitwärts (24 Std: -0,42 %)
 - **Heute:** Hoch 7.322,54 Pkt · Tief 7.277,36 Pkt
 - **Börse:** geschlossen
 
@@ -18,26 +18,26 @@ Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🔴 ▼ -0,24 % |
-| 7 Tage | 🟢 ▲ +4,77 % |
+| 24 Std | 🔴 ▼ -0,42 % |
+| 7 Tage | 🟢 ▲ +6,16 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen heute:** 2,7 Mrd. Stück (Monatsschnitt 5,6 Mrd.)
 - **Volumen ist** deutlich niedriger als üblich (-52,24 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🔴 ▼ -0,42 %
-- **5 Handelstage:** 🟢 ▲ +6,16 %
+- **Heute (ggü. Vortag):** 🟢 ▲ +0,23 %
+- **5 Handelstage:** 🟢 ▲ +4,77 %
 - **1 Monat:** 🟢 ▲ +1,12 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 226 (43 positiv, 29 negativ) – gemischt
+- **Meldungen 24 Std:** 229 (44 positiv, 31 negativ) – gemischt
 - **Kategorien:** Regulierung (6), schwerer Schaden (1)
 - **Wichtige Personen:** Donald Trump (11), Elon Musk (1), Jerome Powell (Fed) (1), Jensen Huang (Nvidia) (1)
-  - ⚪ [Hong Kong Stock Market May Run Out Of Steam On Wednesday](https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05uYWdYZFI2TFowTXNYNmxya0JFZ041WUFEdzI3WXF6OXdMQUk3ajdzYlh6RnRKcHlrYVo1eGl0R3I4SXdpaXBycGV4Ym83R1dSSzFnYTFORDNEblY4cWdRMDBDOFhsYThodWc3MlVwZkNwRjAzMjRBV3dYVDFBdDNiS29WazBnMVE?oc=5) – _Nasdaq_
-  - 🟢 [Morning Wrap | Wall Street Snaps Rally on Chip Export Curbs; Sembcorp Signs S$660M Gas Deal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlBMTUwtWG9kcTAwRUdZMm1xQ25TYlladjlhYVM4bjNvTlpoOXRMeVNJU1NJM1VRRHNTdldVNDRvaXhKM0ZIMG9JOEN0UmNnZERQcm5zTmZkWk9ZLXBsYnlWV0oza3c0RGpfdmdtZldVcDdfVXc2T3J5a0FJVm1BN3J6RTIwOE5QdkNnc3B5Qk95ekVMbm56QXZhMENxWDJDQTNnenZtRXVid2JrZEd2WQ?oc=5) – _Moomoo_
-  - ⚪ [Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2RBUHpTelR4X3pNeEZmNURpdmI2OFBjMC12T2xDa2c3eHcwcTJSV3BZUmFoQzJDWWFLZDRuVUoyV3pwajMxcDlKUThNSWxFYjl0ZWh6R0w2c2FMcnkwNFZ4NEhKaFYzeF9ubHlVM1hnQVpVRUN2Nm16YkZnak1mcGRoNzJjZHc2NXJhcTdTdnJzSGc?oc=5) – _Yahoo Finance_
+  - ⚪ [UK Stock Market Today: FTSE 100 Futures Lift On Softer GDP And US Data Focus](https://news.google.com/rss/articles/CBMilgFBVV95cUxPajBxcGJnQmxCMlQ0WmVuWDc3SHNnbE44RWNMdWZKWkNaME1KLVBFSnZGcU1jTURUUjlVUnFMcmNkcE1LOFBNUXB0b0FSZVFyVkNLQVJCU3ZSdmswUkdTUlFvM1lqenZ3cDhqLVR1cThLVEFuVWtYam1hUnZWVmxfc0MtNXZoZ3FwSWFzQlluY1lFWlJncHc?oc=5) – _Yahoo Finance_
+  - ⚪ [DAX vor 26.000 Punkten, Nasdaq unter Druck: Platzt heute die Weihnachtsrally?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHBNTmRxeWJuOGpBUnZXVjUzVkZrSENzcXBmSVl0c3N3N25NVXIzS0dRaDczN0dtMlJPc1VWYXQ2bDBrYUFMbnBuTnVaVnRDeUxvSVpLTk9aRWlyN19SOWFVNlJHb1M5LW5KVjRPamdWX2NuaUN2MllucnVsQ2hRSlpZLVc0UXc3bTAyRFo0VDdqMU1mM2NybVIyeHBvLWlSald1SkM0RHFFUQ?oc=5) – _wallstreetONLINE_
+  - ⚪ [S&P 500 Movers | Winners: EXE, EQT, GILD | Losers: CDNS, COHR, SNPS](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjQzOGNud3lTZWRvQ1BNOXhIUU5VZDZBSGxRal90X3NvWXVuaUNBMm0zRGRJVGdkYWw1SWxIeTZuSWlUXzJNWFI3a3M1OWtvbVYwYU5oLVU4X0RqWlJ4emZwX1I5b2VIanNBUjV0ZnV3ZmZ2MG4zYVkyUmVhMmhnbnNlcm94QnlVZlA5Q0E0RUhXc3BhZXBOWVlzSGJjV3NSUEdlNVp0MGg3cDFJTDZzenN0amMwcUk?oc=5) – _Trefis_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
