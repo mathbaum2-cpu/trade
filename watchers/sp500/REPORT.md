@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **22.12.2026 22:37 Uhr** (deutsche Zeit)
+Stand: **23.12.2026 02:46 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 230 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 226 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.318,07 Pkt
 
@@ -16,8 +16,8 @@ Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,23 % |
-| 1 Std | 🟢 ▲ +0,23 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🔴 ▼ -0,24 % |
 | 7 Tage | 🟢 ▲ +4,77 % |
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 230 (62 positiv, 27 negativ) – eher positiv
-- **Kategorien:** Regulierung (7), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (10), Elon Musk (2), Jerome Powell (Fed) (1), Jensen Huang (Nvidia) (1)
-  - 🔴 [Dow Drops 19, Nasdaq Sinks 271, S&P 500 Loses 31](https://news.google.com/rss/articles/CBMikAFBVV95cUxONnByN1NaSzBQUWJ5LUlZc3Jrb1NUVFA4bTQ4Mm5JcTV3OE5ZNVZyNU1pWXZ3bFk3NG9sQm1INm12QjlPMVJFM1VIdkJsYnR4Nlc4ZFpGTmFjMUFkSU5lQW9nNnd4QkNRSUhmTE5CY2Z3Znd3LUdoenNCVVNrNmc3VFM3UndUNjVNLUhvNlJjZmU?oc=5) – _TV News Check_
-  - ⚪ [Wall Street Schluss: US-Chipregeln drücken Techwerte – Dow hält stand](https://news.google.com/rss/articles/CBMiowFBVV95cUxNekpDS3k2TXVXVE1VSmlydUVLbmhVR3VjUkd5Sl96VVFjVDBRX1p1UXplZFRhTnc1S0hrUTJqMmhXbmdPWEp0TWhlWjZTZzBUaUNJeVcwNU1JV29xb081ZWluSDFWZkNlMHRjN01Bcnh4Qk9QNWR6QjVsNlg5V1VtOUlYQ0tkSTk3clNsM0J0VTV6eXZNUzAyWEwwQk9vT2NLTDJJ?oc=5) – _www.ntg24.de_
-  - 🔴 [Wall Street weighs the fallout from new AI chip restrictions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3h1OWctUm8yYTZ4SmFJNXlmcGNZNnJnSFhlR1NDSWh2REFKSDZQS2NLeWJGU1ljYWNGbnZZUEl5NWJEY2pFa3pKMlNveVkydG1fbmttYTJoU3pnWnBOdFlrZGJGTURwMi1EUHdmbjdEQUU1UC16UU5pcFdMUjk0MFpKNUVLdmVDeVE1WmZqaWJVWFFvbGo1eGl1dVF1QjktUHJvQzFzb0J2VGs?oc=5) – _Yahoo Finance_
+- **Meldungen 24 Std:** 226 (43 positiv, 29 negativ) – gemischt
+- **Kategorien:** Regulierung (6), schwerer Schaden (1)
+- **Wichtige Personen:** Donald Trump (11), Elon Musk (1), Jerome Powell (Fed) (1), Jensen Huang (Nvidia) (1)
+  - ⚪ [Hong Kong Stock Market May Run Out Of Steam On Wednesday](https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05uYWdYZFI2TFowTXNYNmxya0JFZ041WUFEdzI3WXF6OXdMQUk3ajdzYlh6RnRKcHlrYVo1eGl0R3I4SXdpaXBycGV4Ym83R1dSSzFnYTFORDNEblY4cWdRMDBDOFhsYThodWc3MlVwZkNwRjAzMjRBV3dYVDFBdDNiS29WazBnMVE?oc=5) – _Nasdaq_
+  - 🟢 [Morning Wrap | Wall Street Snaps Rally on Chip Export Curbs; Sembcorp Signs S$660M Gas Deal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlBMTUwtWG9kcTAwRUdZMm1xQ25TYlladjlhYVM4bjNvTlpoOXRMeVNJU1NJM1VRRHNTdldVNDRvaXhKM0ZIMG9JOEN0UmNnZERQcm5zTmZkWk9ZLXBsYnlWV0oza3c0RGpfdmdtZldVcDdfVXc2T3J5a0FJVm1BN3J6RTIwOE5QdkNnc3B5Qk95ekVMbm56QXZhMENxWDJDQTNnenZtRXVid2JrZEd2WQ?oc=5) – _Moomoo_
+  - ⚪ [Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2RBUHpTelR4X3pNeEZmNURpdmI2OFBjMC12T2xDa2c3eHcwcTJSV3BZUmFoQzJDWWFLZDRuVUoyV3pwajMxcDlKUThNSWxFYjl0ZWh6R0w2c2FMcnkwNFZ4NEhKaFYzeF9ubHlVM1hnQVpVRUN2Nm16YkZnak1mcGRoNzJjZHc2NXJhcTdTdnJzSGc?oc=5) – _Yahoo Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

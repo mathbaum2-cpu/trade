@@ -2,88 +2,86 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-22T21:37:21+00:00",
-  "price": 44637.0,
+  "timestamp": "2026-12-23T01:46:19+00:00",
+  "price": 44118.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.637,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,68 % und über 7 Tage gestiegen um 8,68 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 58,54 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 269 Meldungen, eher negativ. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Bitcoin ist in 15 Min um 5,06 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 5,06 % gestiegen (Grenze: 3,0 %); Bitcoin ist in 24 Std um 6,68 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +6,68 %)",
+  "summary": "Bitcoin steht bei 44.118,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,44 % und über 7 Tage gestiegen um 7,42 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 59,02 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 286 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 24 Std um 5,44 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +5,44 %)",
   "changes_pct": {
-    "15 Min": 5.055426110287368,
-    "1 Std": 5.055426110287368,
-    "24 Std": 6.682440668244066,
-    "7 Tage": 8.679879236462797
+    "15 Min": -1.1627125478862825,
+    "1 Std": -1.1627125478862825,
+    "24 Std": 5.442030544203055,
+    "7 Tage": 7.416244643552786
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 26718337834,
-    "market_cap": 898295060885,
+    "volume_24h": 32732380096,
+    "market_cap": 887852339566,
     "market_cap_rank": 1,
-    "high_24h": 43924,
-    "low_24h": 41746,
-    "change_1h_pct": 3.3034,
-    "change_24h_pct": 6.66628,
-    "change_7d_pct": 3.2467,
-    "change_30d_pct": -22.6968,
+    "high_24h": 46064,
+    "low_24h": 41760,
+    "change_1h_pct": -1.0896,
+    "change_24h_pct": 5.31162,
+    "change_7d_pct": 7.309,
+    "change_30d_pct": -22.372,
     "ath": 107662,
-    "ath_change_pct": -58.53943
+    "ath_change_pct": -59.02141
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 5,06 % gestiegen (Grenze: 1,5 %)",
-    "Bitcoin ist in 1 Std um 5,06 % gestiegen (Grenze: 3,0 %)",
-    "Bitcoin ist in 24 Std um 6,68 % gestiegen (Grenze: 5,0 %)"
+    "Bitcoin ist in 24 Std um 5,44 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 269,
-    "positiv": 28,
-    "negativ": 64,
-    "neutral": 177,
-    "tendenz": "eher negativ",
+    "anzahl": 286,
+    "positiv": 48,
+    "negativ": 55,
+    "neutral": 183,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 35,
+      "Regulierung": 34,
       "schwerer Schaden": 11
     },
     "personen": {
-      "Michael Saylor (Strategy)": 12,
-      "Brian Armstrong (Coinbase)": 5,
+      "Michael Saylor (Strategy)": 11,
+      "Brian Armstrong (Coinbase)": 3,
       "Donald Trump": 1
     },
     "schlagzeilen": [
       {
-        "titel": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
-        "quelle": "Forex.com",
+        "titel": "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+        "quelle": "Yahoo Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGFIM0xQNThROHlHUklUYzJJa3U3VlhMWElXaW1fc0FucVRoVDlIeFNlMUJ4TDEtd3lmenRtbXo2Z09yMVl1OFFpaUhHUC1QY0c1TUplQk1Yck4yZlBHTEVxT1FjcUVQcWJxVVJkbW5ZdTA4RTFmUWQyWHVNMmx2RUM1bXV1VGwxVnhrSGUyWVViRGYxR2ZXbg?oc=5"
+      },
+      {
+        "titel": "Bitcoin Falls Back But Holds Ground Above Key Level -- Market Talk",
+        "quelle": "Moomoo",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFFzQTBUZkxUaXY1Q1RhaWMtY2dqVkFNRUdjamZCTVlvbnl2NHJwLVlYRjI0ekhuYnkyRFBSRnlaRmxxWkRucXJGVTNiQ252MVJBSUdRYzdqdGV6Y0p3WVVLQ3I2SVNjdEwtTUFhWXNHTFJWd1lpLXRyRE5QOXVoQUNTWlNvS2kxSVNqbmVmdFJyS2NmLXhheEU5OXNCUFVKVDlTRg?oc=5"
+      },
+      {
+        "titel": "Bitcoin klettert über 49.000 US-Dollar: Anthropic-Studie dämpft Sorgen vor Quantencomputern",
+        "quelle": "Investing.com Deutsch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQXhTaGpJZXJGRG8tTU9oa0V1eVFCdW5GOW1OUFNZOEtxc2FVajRhVFJMWHBpbURnSnQ3UmUxcEkwaXY1blpYbUpjOVk5S1l1NWFUc21sVURSdWVlcEZhUmx6V1FsaU5UeDBySUNUUGFvNURiREdzb0hvVjB3c1JZV2JvWEZOOUEwN3hWRHQ3ajY0X3BxYXBKekRUbGRTZWwyWU04bkpCbTFJRXp5aXZ6N0pTZ2pXRUk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVDk1STUzZXotclVYZWU4UFpGWmFMZVF2QWdzUzBhYUxBRFVfZV9MNGxUbGZBVld3NjRCVVRZRDc5aWluOFdsVWFXQWFEZzdRRkhSOE9Ud0YzTGhXdDZyaHZERjkxOGNoeU9wcFd2S3hVR1dfaTIyazl6dVJvcFNlOE1ZSWxuSXpLVjZlYzBPX3UwVHJySEJ0ejlPSGhTSUpndUw4OHJvRldZS1h3MmNuc1ByeGI1VEFxOThLQzZEeS1PekhxNTZOWFpBOEN5dE8tZm4xOXdmLUhfcElKTnc?oc=5"
       },
       {
-        "titel": "Strategy Aktie: Bitcoin über 47.000 Dollar zieht den Kurs hoch",
-        "quelle": "AktienCheck.de",
+        "titel": "Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface",
+        "quelle": "The Defiant",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXdkWTU0VXFJNWZBOEwtZXlkZFBMdFpnZWxzVjg2R0RLMXI0anc2SFBaNWFaT0ZjdHN5QUl1dFF0TUZCSWxhNk1vaXM4b3ZaODRPVElOWGdmdm1BMlZtTXRNakItUW9IRkxWNlRZQy14RlpYSXVfbXg3dUp1MThUamZQdWhnZ3Na?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0w5LTNlb1lxYnBKYkRCYUowOTVEb3l0N0tkSXVhcW9nOHJBQ3djYXVKX1oteUdpZ0NUOHdOSldEUDFISXhORFdDM1lESFFFcmlURG8xcFMwX0JoNHk0dUd1Sl96UGtUM3N5dWJidWdTMzB6VEFKYlEzY2NiZFQ3ODZnWDBKTEhOZlJ4eU9rZ2Y?oc=5"
       },
       {
-        "titel": "Bitcoin steigt um 6 % auf 47.580 USD",
-        "quelle": "MarketScreener Deutschland",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkFHUmE1MFEyYmRxZ1I2X2dDNEV5ajJqbzZ2X0tKQXRQYWg4UkpXdXB6bmp0YWtwbElTeWxhemhlR2xZaFZtWTdnUVJKUTctLXY5NjJ5UTNJYmJUZGNYcGdmSmExM01UNGlKY01NNzBZUlVXazFwSmlWcGRKLW9ad3kxTUtXQjlZQXQ0eXlyU1lodHZHeEsxMjg3Z2pYdUFfR2c?oc=5"
-      },
-      {
-        "titel": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-        "quelle": "The Block",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5"
-      },
-      {
-        "titel": "Krypto-Tagesbilanz: Bitcoin bei 45.400 Dollar, Angstindex bei 7, ETFs verlieren 902 Millionen – was bringt die Weihnachtswoche?",
-        "quelle": "AktienCheck.de",
+        "titel": "Anthropic veröffentlicht Claudes Post-Quanten-Notizen zu Bitcoin und Zcash",
+        "quelle": "Unite.AI",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ19xV2NPV2FCRTdHMmtTVS1Mc203MmR5Ry15em81a2h0bnVfbEFUYnFVQVVGX3hld2lpRWlOTG5TOFRmdnp6OEtFaGdqcXdSeXNUeHVRZDdxWWhHOWNvUTJQTnFhZE0yUVdyVDZaTnhHbEktSm9XSWRzOERmaDNkLS1wd3NtcE1wdWtDT01ubkNoWGxhbVBDYXlFVE1sLTVoMlU5MUhjbXdfeVRjd21Z?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUpSTHNULWNRZFpmRGYyVXFBc3djQ2tOeUFudm82andzd0haNUtzd0ZJNkFFVFdxaUxCNTZlTnVjUGtTeTc1SVdaRUxzX3NUUWcyQl9fb3ZCeE1SZlNidXdKeW1TRHZScnpPRTk1MUo1cUUxNWJNX09DNnF5NEZLU3E2bmtHMFhhN1UzS0V0Um9LUG1kWUE?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 12,
+    "wert": 10,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 5
+    "vor_einer_woche": 6
   }
 }

@@ -2,14 +2,14 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-22T21:37:21+00:00",
+  "timestamp": "2026-12-23T01:46:19+00:00",
   "price": 7318.07,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 230 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gefallen um 0,42 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 226 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: -0,24 %)",
   "changes_pct": {
-    "15 Min": 0.23188159657258153,
-    "1 Std": 0.23188159657258153,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": -0.24427514214168874,
     "7 Tage": 4.774660752686629
   },
@@ -29,51 +29,51 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 230,
-    "positiv": 62,
-    "negativ": 27,
-    "neutral": 141,
-    "tendenz": "eher positiv",
+    "anzahl": 226,
+    "positiv": 43,
+    "negativ": 29,
+    "neutral": 154,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 7,
-      "schwerer Schaden": 2
+      "Regulierung": 6,
+      "schwerer Schaden": 1
     },
     "personen": {
-      "Donald Trump": 10,
-      "Elon Musk": 2,
+      "Donald Trump": 11,
+      "Elon Musk": 1,
       "Jerome Powell (Fed)": 1,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Dow Drops 19, Nasdaq Sinks 271, S&P 500 Loses 31",
-        "quelle": "TV News Check",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnByN1NaSzBQUWJ5LUlZc3Jrb1NUVFA4bTQ4Mm5JcTV3OE5ZNVZyNU1pWXZ3bFk3NG9sQm1INm12QjlPMVJFM1VIdkJsYnR4Nlc4ZFpGTmFjMUFkSU5lQW9nNnd4QkNRSUhmTE5CY2Z3Znd3LUdoenNCVVNrNmc3VFM3UndUNjVNLUhvNlJjZmU?oc=5"
-      },
-      {
-        "titel": "Wall Street Schluss: US-Chipregeln drücken Techwerte – Dow hält stand",
-        "quelle": "www.ntg24.de",
+        "titel": "Hong Kong Stock Market May Run Out Of Steam On Wednesday",
+        "quelle": "Nasdaq",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekpDS3k2TXVXVE1VSmlydUVLbmhVR3VjUkd5Sl96VVFjVDBRX1p1UXplZFRhTnc1S0hrUTJqMmhXbmdPWEp0TWhlWjZTZzBUaUNJeVcwNU1JV29xb081ZWluSDFWZkNlMHRjN01Bcnh4Qk9QNWR6QjVsNlg5V1VtOUlYQ0tkSTk3clNsM0J0VTV6eXZNUzAyWEwwQk9vT2NLTDJJ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb05uYWdYZFI2TFowTXNYNmxya0JFZ041WUFEdzI3WXF6OXdMQUk3ajdzYlh6RnRKcHlrYVo1eGl0R3I4SXdpaXBycGV4Ym83R1dSSzFnYTFORDNEblY4cWdRMDBDOFhsYThodWc3MlVwZkNwRjAzMjRBV3dYVDFBdDNiS29WazBnMVE?oc=5"
       },
       {
-        "titel": "Wall Street weighs the fallout from new AI chip restrictions",
+        "titel": "Morning Wrap | Wall Street Snaps Rally on Chip Export Curbs; Sembcorp Signs S$660M Gas Deal",
+        "quelle": "Moomoo",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUlBMTUwtWG9kcTAwRUdZMm1xQ25TYlladjlhYVM4bjNvTlpoOXRMeVNJU1NJM1VRRHNTdldVNDRvaXhKM0ZIMG9JOEN0UmNnZERQcm5zTmZkWk9ZLXBsYnlWV0oza3c0RGpfdmdtZldVcDdfVXc2T3J5a0FJVm1BN3J6RTIwOE5QdkNnc3B5Qk95ekVMbm56QXZhMENxWDJDQTNnenZtRXVid2JrZEd2WQ?oc=5"
+      },
+      {
+        "titel": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
         "quelle": "Yahoo Finance",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3h1OWctUm8yYTZ4SmFJNXlmcGNZNnJnSFhlR1NDSWh2REFKSDZQS2NLeWJGU1ljYWNGbnZZUEl5NWJEY2pFa3pKMlNveVkydG1fbmttYTJoU3pnWnBOdFlrZGJGTURwMi1EUHdmbjdEQUU1UC16UU5pcFdMUjk0MFpKNUVLdmVDeVE1WmZqaWJVWFFvbGo1eGl1dVF1QjktUHJvQzFzb0J2VGs?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2RBUHpTelR4X3pNeEZmNURpdmI2OFBjMC12T2xDa2c3eHcwcTJSV3BZUmFoQzJDWWFLZDRuVUoyV3pwajMxcDlKUThNSWxFYjl0ZWh6R0w2c2FMcnkwNFZ4NEhKaFYzeF9ubHlVM1hnQVpVRUN2Nm16YkZnak1mcGRoNzJjZHc2NXJhcTdTdnJzSGc?oc=5"
       },
       {
-        "titel": "JMS students win statewide Stock Market Game competition",
-        "quelle": "Daily Jefferson County Union",
+        "titel": "Citizens Financial (CFG) Just Hit a 52-Week Low. Is Wall Street Missing Something?",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd2E3ZVRyRktiZGt0OW9vWWtSb0tlTlY0M0xaeHpNLWJUeFB4SDRQOUNzbnQ5NWhyNTFqMldwX3U1X2pkTW8ybWNzbGsxelhmck4wb184Y2k1UUVDWUxpNHFHN0ptc2RnT2VyZmRQUndVVFJjZFB2ZHl0eTlONVJaT3A0RFl5QXhPMmQ3Zjg5TU1MU3pFcW5vU1VnNUJ6Uy1jVVpObzlwUDdTaWNQV0QwVFVJQTB3UnFjblcwNE1BbTNBVVFVYnRNeElNMW1MZHNYem1GUDYyTXZEem8?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmRVLTZDdzRZZ2JBSlhaY0ctUkltYXlMRVJVZ2ZUSEZYWWdxMkhUOWY3SlFyS1EwVzVaZjA3U3ZXUFBJbGpta2hRYktHRWxNNF9ZWTB4Nzl6OG5BUjFaMGs4c3JNaTR3V29kY0NzSW5fb1RzT1pSYVhVNUVXNmFCZ1k1ak0yUW1TTWZrNlltRGFMV1gwWDFMd0RSUlo?oc=5"
       },
       {
-        "titel": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
-        "quelle": "Kiplinger",
+        "titel": "Trump Delays Signing 'Bill Restricting AI Chip Sales to China,' Weighs Stock Market and Xi Ties",
+        "quelle": "뉴스1",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnhHaDE4RlZxekQybHducmE0Z3lMQlR0enRWZjhSU0dLOWxiRWtTQjJ1bzRVRXNDWDdKWEsyOWtMNWR3Rk9iT3JJOEtDZ1pJTW1kMl92akgyT0FBNGlLN01xSzM2bGdlTVliQjdGNU1yNTNsWlZRVmNMckdsNUxLV3dyYkV0ckkwRTEwUHZhNWpKeTlGU004TTFkZlJhaENIa0JfSlUzdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BczhvYUNMcWp2d1BSTXN0QlJqZU40c1RGZkxPU29nSzB5WTFPMlRhd1p5cmZxeFUteVhvVHlsM2ZCV0FMWU1jQ2U4aVRET0lfSlE?oc=5"
       }
     ]
   },

@@ -2,47 +2,52 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-22T21:37:21+00:00",
-  "price": 56.58,
+  "timestamp": "2026-12-23T01:46:19+00:00",
+  "price": 55.05,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,58 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,94 % und über 7 Tage gestiegen um 10,36 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 15 Min um 5,34 % gestiegen (Grenze: 2,5 %); Solana ist in 1 Std um 5,34 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +5,94 %)",
+  "summary": "Solana steht bei 55,05 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,07 % und über 7 Tage gestiegen um 7,37 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Solana ist in 15 Min um 2,70 % gefallen (Grenze: 2,5 %).",
+  "trend": "📈 aufwärts (24 Std: +3,07 %)",
   "changes_pct": {
-    "15 Min": 5.3435114503816745,
-    "1 Std": 5.3435114503816745,
-    "24 Std": 5.9352181239468305,
-    "7 Tage": 10.356933879461664
+    "15 Min": -2.704135737009546,
+    "1 Std": -2.704135737009546,
+    "24 Std": 3.07058603257817,
+    "7 Tage": 7.372732592159145
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2484875271,
-    "market_cap": 33745613867,
+    "volume_24h": 3081370156,
+    "market_cap": 32836131372,
     "market_cap_rank": 7,
-    "high_24h": 55.84,
-    "low_24h": 52.81,
-    "change_1h_pct": 3.1016,
-    "change_24h_pct": 5.65342,
-    "change_7d_pct": 6.3383,
-    "change_30d_pct": -15.0463,
+    "high_24h": 58.19,
+    "low_24h": 52.83,
+    "change_1h_pct": -1.5348,
+    "change_24h_pct": 2.56636,
+    "change_7d_pct": 8.3447,
+    "change_30d_pct": -15.8428,
     "ath": 285.6,
-    "ath_change_pct": -80.19077
+    "ath_change_pct": -80.72465
   },
   "alerts": [
-    "Solana ist in 15 Min um 5,34 % gestiegen (Grenze: 2,5 %)",
-    "Solana ist in 1 Std um 5,34 % gestiegen (Grenze: 5,0 %)"
+    "Solana ist in 15 Min um 2,70 % gefallen (Grenze: 2,5 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 19,
+    "anzahl": 18,
     "positiv": 0,
     "negativ": 1,
-    "neutral": 18,
+    "neutral": 17,
     "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 3
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana legt nach starkem Stundenanstieg und überkauften technischen Indikatoren rund 6,5 % zu",
+        "quelle": "Traders Union",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTJ0S0NnREtuQVVwS2JIOUJxbTlkUURac3luWEZ1RGR1RFBCS1Ftc0pmUVZKUUJ0MElDM1c1UWdqaTVfaGF3dHdHZmRXZ2RVUTM3aDk0YlE0LWtxYnByekJVbTRPSVRyTE9WdllsNjc2ZmJ2cTN0NmpzZGYxekVScnJDRXZ3V040LW11TzZVMWlhaUtrVWhKVzdOOFBET1FVVGc?oc=5"
+      },
       {
         "titel": "Solana Price Forecast — SOL-USD ($56.94) $64.76 Upside Target on Slower ETF Outflows and Feb. Quantum Fix",
         "quelle": "TradingNEWS",
@@ -66,18 +71,12 @@
         "quelle": "PrimeXBT",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjM3a3EyX1N5ZHlXQUpGalV2NXJjSmZpWHNkYUF1UEE0Y280YUpHdllCdnlIWkFWeWJwT0tGU1FxTGM0ZmlSRko4bkUxek90UHZWRFpoSGdQUF92WW5MSUQzM2dwanAxZG1YeXQ3TVlvUlNtTUdUcUE0RzM1cDNkWmhncFdTSkVKc0U1Rm1DNklGSWxnTnhmXzVzY2dDcWgzRmRHUW53?oc=5"
-      },
-      {
-        "titel": "Ether Kurs, XRP, Solana: Altcoins legen seit 15. Dezember bis zu 6 Prozent zu – holen sie Bitcoin ein?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbkg2TENhVl93aXZyTXBEVmlWOWhJNUJLRGdlMEs1cEZHNUhKOVJ3UEZZMFY3Z28yWXdydkpkWDZMMk1XS3p5bHN5ZUZfQ0wzS0xQWks3QWYxT1J5Zk1hV0dtZkdwWDZYWDZncWM2NVo4Q09ESHJJSnFoUE1KazBFRWRTeEhPZUZuNTVhRVpMLXFzdEJxdWloTXVNd0phcEZhU2c?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 12,
+    "wert": 10,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 5
+    "vor_einer_woche": 6
   }
 }
