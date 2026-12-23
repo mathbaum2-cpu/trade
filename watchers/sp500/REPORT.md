@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **23.12.2026 08:58 Uhr** (deutsche Zeit)
+Stand: **23.12.2026 16:46 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.318 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,23 %, über einen Monat gestiegen um 1,12 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,19 %. In den Medien gab es in den letzten 24 Stunden 229 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.330 Punkten. Gegenüber dem Vortag ist er gefallen um 0,26 %, über einen Monat gestiegen um 1,29 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,01 %. In den Medien gab es in den letzten 24 Stunden 192 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.318,07 Pkt
+## Aktueller Kurs: 7.330,39 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,42 %)
-- **Heute:** Hoch 7.322,54 Pkt · Tief 7.277,36 Pkt
-- **Börse:** geschlossen
+- **Trend:** ➡️ seitwärts (24 Std: -0,26 %)
+- **Heute:** Hoch 7.347,93 Pkt · Tief 7.301,82 Pkt
+- **Börse:** geöffnet
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | ⚪ ■ +0,00 % |
-| 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🔴 ▼ -0,42 % |
-| 7 Tage | 🟢 ▲ +6,16 % |
+| 15 Min | 🟢 ▲ +0,17 % |
+| 1 Std | 🟢 ▲ +0,17 % |
+| 24 Std | 🔴 ▼ -0,26 % |
+| 7 Tage | 🟢 ▲ +6,33 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 2,7 Mrd. Stück (Monatsschnitt 5,6 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-52,24 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 412,3 Mio. Stück (Monatsschnitt 5,6 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-92,65 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🟢 ▲ +0,23 %
-- **5 Handelstage:** 🟢 ▲ +4,77 %
-- **1 Monat:** 🟢 ▲ +1,12 %
+- **Heute (ggü. Vortag):** 🔴 ▼ -0,26 %
+- **5 Handelstage:** 🟢 ▲ +6,34 %
+- **1 Monat:** 🟢 ▲ +1,29 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 229 (44 positiv, 31 negativ) – gemischt
-- **Kategorien:** Regulierung (6), schwerer Schaden (1)
-- **Wichtige Personen:** Donald Trump (11), Elon Musk (1), Jerome Powell (Fed) (1), Jensen Huang (Nvidia) (1)
-  - ⚪ [UK Stock Market Today: FTSE 100 Futures Lift On Softer GDP And US Data Focus](https://news.google.com/rss/articles/CBMilgFBVV95cUxPajBxcGJnQmxCMlQ0WmVuWDc3SHNnbE44RWNMdWZKWkNaME1KLVBFSnZGcU1jTURUUjlVUnFMcmNkcE1LOFBNUXB0b0FSZVFyVkNLQVJCU3ZSdmswUkdTUlFvM1lqenZ3cDhqLVR1cThLVEFuVWtYam1hUnZWVmxfc0MtNXZoZ3FwSWFzQlluY1lFWlJncHc?oc=5) – _Yahoo Finance_
-  - ⚪ [DAX vor 26.000 Punkten, Nasdaq unter Druck: Platzt heute die Weihnachtsrally?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHBNTmRxeWJuOGpBUnZXVjUzVkZrSENzcXBmSVl0c3N3N25NVXIzS0dRaDczN0dtMlJPc1VWYXQ2bDBrYUFMbnBuTnVaVnRDeUxvSVpLTk9aRWlyN19SOWFVNlJHb1M5LW5KVjRPamdWX2NuaUN2MllucnVsQ2hRSlpZLVc0UXc3bTAyRFo0VDdqMU1mM2NybVIyeHBvLWlSald1SkM0RHFFUQ?oc=5) – _wallstreetONLINE_
-  - ⚪ [S&P 500 Movers | Winners: EXE, EQT, GILD | Losers: CDNS, COHR, SNPS](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjQzOGNud3lTZWRvQ1BNOXhIUU5VZDZBSGxRal90X3NvWXVuaUNBMm0zRGRJVGdkYWw1SWxIeTZuSWlUXzJNWFI3a3M1OWtvbVYwYU5oLVU4X0RqWlJ4emZwX1I5b2VIanNBUjV0ZnV3ZmZ2MG4zYVkyUmVhMmhnbnNlcm94QnlVZlA5Q0E0RUhXc3BhZXBOWVlzSGJjV3NSUEdlNVp0MGg3cDFJTDZzenN0amMwcUk?oc=5) – _Trefis_
+- **Meldungen 24 Std:** 192 (24 positiv, 29 negativ) – gemischt
+- **Kategorien:** Regulierung (5), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (8), Elon Musk (2)
+  - ⚪ [The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazdVVjFjdXItc1lfUkgyNmpKTV9SZzFEc0xLWmh5RjE5N3pvdmtnYUxVSDN2aW1ocHBjbHA3bk5wTzdaTmZldG9MdXF2QlViaEJmcTdnOTdmaHNkZjJOQ0M5MUZmWEU1UWRkNjNwM1V4QmVSc1hQbzM5dU5fQmpjOGhEV2RteFhmVEg4dXlKRzdfOFhDb3BWQnB6RU1YdzREeHRFQTd5ZEVEVjFRWFRqX25MQ01LaHIzZHdfeGhjYVg?oc=5) – _Yahoo Finance_
+  - ⚪ [Warren Buffett Once Recommended Putting 90% of Your Money in the S&P 500. Here's Why I'd Make 1 Change.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWFlbFVGZ25GeXdsOS03elU1Y1hNZ2ctZm9XM25HLUdJQ3Bub2M1TDRLQnNYeUxoM1VxUURIRGljLTRLQzlfcUc5T0owUVE4NjBRNUZ1X2hkS2cxcE82MXF1MUx2dUZGeEhub1M1emVCSXVrSEg2aldYNzBZOFBXM0hPTEdCRGM4eXl2YnNOTVNucVg5NVBrSTgyUEJzbDNJRWZCNHp4VXpjd01TdTAwVWgzM3E?oc=5) – _The Motley Fool_
+  - ⚪ [Wall Street tracks higher as traders digest numerous economic releases](https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1EwMXpyMkdmcmx4Uk15ZndZeTgyLUFnVHVBVDV4RWd1YkpFYVc4UkViU0ZOOWxfY0ZIREc2VVhNVEN4Z3NfRW11b1ZLTTRuaTRzMmpVQXU3dm04X0RVNEFLd0s4enVGQlFiYU9tYWFIN2pSdVl3a1ZvdTdpTk4wQ2FZeXNUVFIwa1JnZ1hLREJiZFlHTGN4SlBzQ3MxczZKSHVob2toMV9GV2tm?oc=5) – _Seeking Alpha_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

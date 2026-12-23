@@ -1,41 +1,42 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **23.12.2026 08:58 Uhr** (deutsche Zeit)
+Stand: **23.12.2026 16:46 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,29 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,41 % und über 7 Tage gestiegen um 6,41 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,64 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 18 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 54,56 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,65 % und über 7 Tage gestiegen um 7,36 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,90 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,29 €
+## Aktueller Kurs: 54,56 €
 
-- **Trend:** 📈 aufwärts (24 Std: +2,41 %)
-- **Letzte 24 Std:** Hoch 58,25 € · Tief 53,07 €
+- **Trend:** 📈 aufwärts (24 Std: +2,65 %)
+- **Letzte 24 Std:** Hoch 58,34 € · Tief 53,28 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,44 % |
-| 1 Std | 🟢 ▲ +0,44 % |
-| 24 Std | 🟢 ▲ +2,41 % |
-| 7 Tage | 🟢 ▲ +6,41 % |
+| 15 Min | 🔴 ▼ -1,32 % |
+| 1 Std | 🔴 ▼ -1,32 % |
+| 24 Std | 🟢 ▲ +2,65 % |
+| 7 Tage | 🟢 ▲ +7,36 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 3,4 Mrd. €
-- **Volumen ist** deutlich höher als üblich (+58,17 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,0 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,64 % davon entfernt
-- **30 Tage:** 🔴 ▼ -18,51 %
+- **Handelsvolumen 24 Std:** 3,6 Mrd. €
+- **Volumen ist** deutlich höher als üblich (+62,93 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 32,5 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,90 % davon entfernt
+- **30 Tage:** 🔴 ▼ -23,59 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
-- **Meldungen 24 Std:** 18 (0 positiv, 1 negativ) – gemischt
-- **Kategorien:** Regulierung (3)
-  - ⚪ [Solana Kurs: 58,55 Dollar, Quantenschutz schon im Februar 2027 – was müssen SOL-Halter bis dahin tun?](https://news.google.com/rss/articles/CBMingFBVV95cUxOY0VGelVSczBrV2ExS1hoUGVFME9jWGVhM3RRendpSjE2eGc3dGlGd19kLTBSLUR5WnBScTJnRVNaS0otMGF0ZUFsNWtINHkyVWFJYU4tV05UQThOMk1uc0lUTk9tRjFiYkR5dk1iU1AtRzRGZXV2ak1XQTZPT3l3TDlJRzk3c05TbjROV2ZxWm43VXFwcjhJYjl6TlVjZw?oc=5) – _AktienCheck.de_
-  - ⚪ [Coinbase Aktie: Quantenschutz für Bitcoin, Ether und Solana ab 6. Januar – wie viel Vertrauen bringt das der Krypto-Börse?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlRWTFl2WUtVRzlTVzJIVTlMZHJvNlhkLXhvMzdsMERpVnViSEdELVdUNjQzdmkwdVA0T0EzVm9EOGdnWjJBRm1PUDhzekYzSXlyOUNHejRnMzNsUWFLbVdqVE85QXZoSzhWRHFuRVlFQ3NDVmpDM21MRlYyLUV0TFNZbFJkaFRCQ2doTXFjcG9hblJPQnRaWHljY2E4eW1LcS1FbjlPeUVkdw?oc=5) – _AktienCheck.de_
-  - ⚪ [Solana legt nach starkem Stundenanstieg und überkauften technischen Indikatoren rund 6,5 % zu](https://news.google.com/rss/articles/CBMiogFBVV95cUxNLTJ0S0NnREtuQVVwS2JIOUJxbTlkUURac3luWEZ1RGR1RFBCS1Ftc0pmUVZKUUJ0MElDM1c1UWdqaTVfaGF3dHdHZmRXZ2RVUTM3aDk0YlE0LWtxYnByekJVbTRPSVRyTE9WdllsNjc2ZmJ2cTN0NmpzZGYxekVScnJDRXZ3V040LW11TzZVMWlhaUtrVWhKVzdOOFBET1FVVGc?oc=5) – _Traders Union_
+- **Meldungen 24 Std:** 15 (2 positiv, 2 negativ) – gemischt
+- **Kategorien:** Regulierung (2)
+- **Wichtige Personen:** Donald Trump (1)
+  - 🟢 [Solana slips below $60 as Binance open interest rises by nearly 354,000 SOL](https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNCczRVcmxjWUxuT1lJT3NCRTQ2TVkxTmNuZTl0VVVEQnNlUV9HdVZrdU1ZaVZaTDF0OG9hWkV0TGQyNFF4eEpNb2Izb290VjduOWgxUW12VmhQY0dSTGllX3ozUDgyZkhtRkd2bFh0clQzZ0x1MXY4cENod0FBbmswV2hLNzBsT0VFUUtZUXhhR2dPX3AyZU1ia1d5WkNGYkE?oc=5) – _PrimeXBT_
+  - ⚪ [Solana Price Slips Below $60 With 354,000 More SOL in Open Bets](https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3p1UXNwT1k4dF9XNkRvRXRIV2U3YW8waW01cXIwV0VmTUo5MXByWDI2YlV5cmFnODlvYWtfN3R2ZlNRY2Y1d0RYZFpycWhmX2dCbTdmLVNUNTR3eEFKUHdjdWFNZW5LQnF6dG1Ga1dfbDJnU3B3UUpLdG0xYllVZm5uMzdCSmxfNjRlQ2EzMWN2a1JhZ2dkNVEyUUZMRjlFancwdXVnSkNDV3N5OGUxdExsWDVORVM2ci0wdw?oc=5) – _TradingView_
+  - 🔴 [Exclusive: Solana’s SOL falls 54% in 2026, but institutional investment grows](https://news.google.com/rss/articles/CBMie0FVX3lxTE9xeFF4QVRmX3dDX0xja2x1TkdLQkdhT0ZqUTdqbTRpNzZxSEpZbEZ6eEFmZnloM3hGdHdUM1FwbmoyZnNVZGdLejN3eF9YcXdDdEhDMUhybno0RngxMFlaNUZOdURyRWNaME1GSDRkYjlCY0lNcGlnYjNLMA?oc=5) – _Crypto News_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
