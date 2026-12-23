@@ -2,81 +2,81 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-23T15:46:33+00:00",
-  "price": 43439.0,
+  "timestamp": "2026-12-23T20:58:41+00:00",
+  "price": 44102.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 43.439,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,35 % und über 7 Tage gestiegen um 7,31 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 59,65 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 298 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 15 Min um 1,96 % gefallen (Grenze: 1,5 %).",
-  "trend": "📈 aufwärts (24 Std: +3,35 %)",
+  "summary": "Bitcoin steht bei 44.102,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,80 % und über 7 Tage gestiegen um 8,95 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 59,04 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 287 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 15 Min um 1,53 % gestiegen (Grenze: 1,5 %).",
+  "trend": "📈 aufwärts (24 Std: +3,80 %)",
   "changes_pct": {
-    "15 Min": -1.9568455739628943,
-    "1 Std": -1.9568455739628943,
-    "24 Std": 3.3499084009421614,
-    "7 Tage": 7.312433607549594
+    "15 Min": 1.5262782292410046,
+    "1 Std": 1.5262782292410046,
+    "24 Std": 3.7962766833768744,
+    "7 Tage": 8.95031991897033
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 31731292485,
-    "market_cap": 874184156114,
+    "volume_24h": 29985892109,
+    "market_cap": 887531558334,
     "market_cap_rank": 1,
-    "high_24h": 46185,
-    "low_24h": 42125,
-    "change_1h_pct": -0.7041,
-    "change_24h_pct": 2.10996,
-    "change_7d_pct": 6.303,
-    "change_30d_pct": -26.9867,
+    "high_24h": 46146,
+    "low_24h": 43222,
+    "change_1h_pct": 0.2849,
+    "change_24h_pct": 0.74745,
+    "change_7d_pct": 8.4803,
+    "change_30d_pct": -23.3105,
     "ath": 107662,
-    "ath_change_pct": -59.65226
+    "ath_change_pct": -59.03621
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 1,96 % gefallen (Grenze: 1,5 %)"
+    "Bitcoin ist in 15 Min um 1,53 % gestiegen (Grenze: 1,5 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 298,
+    "anzahl": 287,
     "positiv": 62,
-    "negativ": 35,
-    "neutral": 201,
+    "negativ": 28,
+    "neutral": 197,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 25,
-      "schwerer Schaden": 7
+      "Regulierung": 22,
+      "schwerer Schaden": 3,
+      "Social Media": 1
     },
     "personen": {
       "Donald Trump": 11,
-      "Michael Saylor (Strategy)": 11,
-      "Changpeng Zhao (Binance)": 2,
-      "Brian Armstrong (Coinbase)": 2
+      "Michael Saylor (Strategy)": 8,
+      "Changpeng Zhao (Binance)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWE9nQjFWc3k1UnZoVjVWU24zdzVuTnN4NjJ0WnlBWU1vQlFabnNWYWVOWERDdGlRSkV0M2JhVDNZel9CcnE5LXA4cktUSXQ3ZmExY2tpTUNucHZJeUJyQkFUTjNSV1IwblNsblA5TURFMFkyR3RMMWRjNzJiSFRfVFRaMW4wWUpicGlEQzlJaFJkaWxRSkoxTmlSTzR3S1Z5YWtuc0txNGg5Y0RlV2JxUUREWlI5dw?oc=5"
+        "titel": "Bitcoin Faces First Back-To-Back Annual Losses: What’s Different This Time?",
+        "quelle": "Benzinga",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY1Q3WlpVSlZYTERqakdmVm5BSjdpNHMyUVU4MzZZWnZQd1R1Ul9Vd0lPWUFjVTVDTWhWUDQtb1M5aUZCZHVuOGoybVM4cndtdjN1X2UzRVRaZFQ4ejJnbVB1UlVuUEtDSURub3hadWpsLTJmTjNndWwyemw4YllhQm9hM0JheVVMUExiUHVZRGR0T0pRR3FGc28wYkdIX0xtcE5HLWlsWUUxeWVUNGpkSy1KVG05bXJtSFp6TE1JcUQ4X0x5ek0tenRUYnZzbTA?oc=5"
       },
       {
-        "titel": "Bitcoin, Aktien, Anleihen: Devere-Chef erwartet 2027 die Zinswende",
-        "quelle": "Bitcoin News",
+        "titel": "BTC price range on Dec 23, 2026 at 4pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUFNN0c2U2R0T0cwOVZMLWswWmMtS181TkNoRmlkN21wWk9XTU9RYnktc3V5M2E3SVJ0VW0zN09CbWhDVF9haGU4Y0U2MmVOR2c1eHhsb1Vib0t6akQzOEFLV3ZhSEw3QnNIOW5Ibm5jUjBnWXN1SEZoMW9hMVUyTEZFZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYVFIVHhuMXYzOXE2N094Q0ZzSkxqRm5sVGZGQmlzSGRTR3c4Z0U3X0ZqZlhtUHJ3Tzh0ZzRFajVvTjFmeGoyM2QwT0toYUdKTHRzVmdSbmJDdzBDZGpyYWlwbEJyc2hOV2N0eFdOSk8xSThDd243UEhXYWw5bzl5NzFaUnJyQmFnLVZDWjhnNFRkNEJFWFBxVUgxX0lyYnVQMnVFVjNmcGdHZ09vRm9IMnhjaXh4dw?oc=5"
       },
       {
-        "titel": "Bitcoin Kurs nach den PCE-Daten: 3,8 Prozent Inflation, 83 Prozent für eine Zinserhöhung im Januar – trägt die Rally vom Dienstag?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0FkYThrSEs2MlpWZFpLeHBpQ0pHREs3OWd2aXdUZTFEYVVPal9pV1BHa2JXRjVfNEF6V1ZzTkdxdUJKYThRUWEwREJLZFVBUFY2blRzdzc0RjlBWG14eVpHN083cTVibFp2eXNTTE1JN0F6TEt4YTM1N2wwYWJaQjR2N1FQNEhqMmdBUnN2TXN4ZXJKYWRuUDhxajg3eTlmMFUxY1ZyX2hvN0k?oc=5"
+        "titel": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head",
+        "quelle": "TradingView",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSlBOM0kwcVhIbHlDZDZFclpEWHVOZXVMVXk5a19QM0hsT2U1VjNBcFNCOHgyTmVXNU5meXdaTDhIRTNIemJFRGNwNDdhdFBfLUtfYzdaQ2JTRmh5ZzdTR0l6RHFZTnZIUkFBTF9na0tacEhBS3dkVWtQVThhSHE5Y2R0VFc2cmhWV0dveXpYTUhaMzNWY2Z2bk5tS0pnOFQ1RWkteUE3M2Y4N09mSFppUkdyaTY4eGxyUmc?oc=5"
       },
       {
-        "titel": "IREN Aktie: Vom Bitcoin-Miner zum Sanierungsfall?",
-        "quelle": "Finanztrends",
+        "titel": "Claude model puts Bitcoin’s quantum backup at just over 300 payments per block",
+        "quelle": "PrimeXBT",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHNDd19VN0hKQmZQU0toYjF0Tlh0RzdzekJiTm1yajl5X3o5WC1Qby1id05mQTE1TnBVS2xYTGhxRDRNdzNkM0pRZnF0VW82UEFpbDd0Z1k1M0x6RDNZNjBlcklob0Z4OXpKdTI4XzM3eVh4emdkdFI2elN1eDEyTWU1UXJpSUZD?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYlAwV1JEX3B0bi1qYzVvbXB5U1BHVXNzS01ndUhCczBQeDFCTVpST0d1TlJoUWo3d2hCYmNDMGhuVHUteExQRU1ESmdXQzJLQkl1MkY5Q0o2V2lJZHVLRk9GSmY0Y0VaUnlmQlVVSWpLS05rNXNUWjdNQ0Nma29aMk9xczFFZHNHMVhobDN5NmVQd1owQ19DekRSUWkxQkhvTjE5RE9jZw?oc=5"
       },
       {
-        "titel": "Bitcoin quantum scare: Sell the rallies and look to stocks",
-        "quelle": "Yahoo Finance",
+        "titel": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+        "quelle": "Decrypt",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMUhSTjVuTnhLMXVGNzRBVVN6dzhiaHlrQnBEbHZUd3Z5cUFJVHhENG9saGg2MlRidXk4TGh4eFdOalRRdlI4WG9PdWxoSExWZ2VfdjYxWHFBN0VDQm5yQU11VVVNYlJSYXQ1c3Y5Z3lLVFJDRXU4ZzVoa0pwTjEtd2FCVFVQWXBKeGloVVgyeTl6NnhBaVp1N0MzWkczSDNxaXJ5V2xuNA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUxDVzBjdkJGLVFieWRySzZvUzk2VEZ1bTJCVTJza1hnWEpIbERmeVNsOGZkNno5c3EwdU5TMDhNTHZkc1pFTkNTZ3NrU1NQRkFMSmxlc2VhdFdOS2JwWDExbnFaQzVkeDdnT3AzSWVTcVB2UUswQzRDa0NiakczZUhGajh1cVNjU3F3eDA0MFU0a0JGb00xOHNrZw?oc=5"
       }
     ]
   },

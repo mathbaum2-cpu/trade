@@ -2,76 +2,78 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-23T15:46:33+00:00",
-  "price": 7330.39,
+  "timestamp": "2026-12-23T20:58:41+00:00",
+  "price": 7376.62,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.330 Punkten. Gegenüber dem Vortag ist er gefallen um 0,26 %, über einen Monat gestiegen um 1,29 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,01 %. In den Medien gab es in den letzten 24 Stunden 192 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,26 %)",
+  "summary": "Der S&P 500 steht bei 7.377 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,37 %, über einen Monat gestiegen um 1,93 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,34 %. In den Medien gab es in den letzten 24 Stunden 198 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Achtung: S&P 500 ist in 15 Min um 0,63 % gestiegen (Grenze: 0,5 %).",
+  "trend": "📈 aufwärts (24 Std: +1,03 %)",
   "changes_pct": {
-    "15 Min": 0.16835039839740013,
-    "1 Std": 0.16835039839740013,
-    "24 Std": -0.25540333861284187,
-    "7 Tage": 6.3316937171901495
+    "15 Min": 0.6306622157893312,
+    "1 Std": 0.6306622157893312,
+    "24 Std": 1.0338111582574716,
+    "7 Tage": 7.002287532873305
   },
   "market_open": true,
   "factors": {
-    "volume_day": 412253165,
+    "volume_day": 1483347000,
     "volume_avg_1mo": 5609154000.0,
-    "day_high": 7347.93,
+    "day_high": 7377.92,
     "day_low": 7301.82,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -0.2554054592760076,
-    "change_5d_pct": 6.3383270743343605,
-    "change_1mo_pct": 1.2880736410960067,
+    "change_day_pct": 0.3736460107846067,
+    "change_5d_pct": 7.008962724094663,
+    "change_1mo_pct": 1.926859250651272,
     "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 0,63 % gestiegen (Grenze: 0,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 192,
-    "positiv": 24,
-    "negativ": 29,
-    "neutral": 139,
+    "anzahl": 198,
+    "positiv": 28,
+    "negativ": 30,
+    "neutral": 140,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 5,
-      "schwerer Schaden": 2
+      "Regulierung": 7,
+      "schwerer Schaden": 4
     },
     "personen": {
       "Donald Trump": 8,
-      "Elon Musk": 2
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "The S&P 500 could hit 8,300 in 2027 — and your portfolio could still get 'smoked'",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazdVVjFjdXItc1lfUkgyNmpKTV9SZzFEc0xLWmh5RjE5N3pvdmtnYUxVSDN2aW1ocHBjbHA3bk5wTzdaTmZldG9MdXF2QlViaEJmcTdnOTdmaHNkZjJOQ0M5MUZmWEU1UWRkNjNwM1V4QmVSc1hQbzM5dU5fQmpjOGhEV2RteFhmVEg4dXlKRzdfOFhDb3BWQnB6RU1YdzREeHRFQTd5ZEVEVjFRWFRqX25MQ01LaHIzZHdfeGhjYVg?oc=5"
-      },
-      {
-        "titel": "Warren Buffett Once Recommended Putting 90% of Your Money in the S&P 500. Here's Why I'd Make 1 Change.",
+        "titel": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
         "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWFlbFVGZ25GeXdsOS03elU1Y1hNZ2ctZm9XM25HLUdJQ3Bub2M1TDRLQnNYeUxoM1VxUURIRGljLTRLQzlfcUc5T0owUVE4NjBRNUZ1X2hkS2cxcE82MXF1MUx2dUZGeEhub1M1emVCSXVrSEg2aldYNzBZOFBXM0hPTEdCRGM4eXl2YnNOTVNucVg5NVBrSTgyUEJzbDNJRWZCNHp4VXpjd01TdTAwVWgzM3E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnNfYkdvWldzdl9NV0wzQnZGb0tNdkQyNFNsYzgzZW5XSWRLV2trWjgtRFE3OXV4X1BkUk96amN6NkdGZl9lY3hxT1Qxdlp4aTVxR1hPcEpWV2Q5bDduZWJJbWRYaUdTN2FSTlB0SFRqcTQ5cmpSSkJfeWxpdG9TNXR2UFlkX1NCNUNIbDV5Umd6WGVpSTZrUEI4WmpLengya2JCdUJabUZYck5YVTE4RkJDSkZwU3c4WlpnXzdVNTMtdzdi?oc=5"
       },
       {
-        "titel": "Wall Street tracks higher as traders digest numerous economic releases",
-        "quelle": "Seeking Alpha",
+        "titel": "DAX und Dow Jones: Handelszeiten an Weihnachten und Neujahr",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1EwMXpyMkdmcmx4Uk15ZndZeTgyLUFnVHVBVDV4RWd1YkpFYVc4UkViU0ZOOWxfY0ZIREc2VVhNVEN4Z3NfRW11b1ZLTTRuaTRzMmpVQXU3dm04X0RVNEFLd0s4enVGQlFiYU9tYWFIN2pSdVl3a1ZvdTdpTk4wQ2FZeXNUVFIwa1JnZ1hLREJiZFlHTGN4SlBzQ3MxczZKSHVob2toMV9GV2tm?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSDlzd3Z3ak5GbE9YYkdwXzhJNWRYTmdZdDVUX2RQUDhHMEZialZqSnBRbmF6Q2lmVXJBWmZ6bWVDYTlUc19aTzFZWHN5MW5Ecld6aU02Q01iQVo1UHZ2NU1EWVpJT0JGS1IweDNqMVBzMTRqeDV5U1QtbVV1bkdVcGN2VUE?oc=5"
       },
       {
-        "titel": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors Today",
-        "quelle": "Yahoo Finance",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXNqMWhwdDZXeWxvcldQenFkN0ZPWWU5Tk8zWHhDYnJpX2RRUUtpS2N1TmI1NXRsSklHaWxSWHFTVUhqX3lKSWM1X2h0RS1yVUR6QTlKeUNIVFBYRGIwVnNmUkJ5QXBzdzFhNGxwWnpsZXFHamRMZlpFOEc2dVBTQ1lZdE9FeUZkMXpDU2ZSNFhrZ0Z6RjN3?oc=5"
-      },
-      {
-        "titel": "Wall Street und Dollar legen nach US-Inflationsbericht zu, während Zweifel an KI anhalten",
-        "quelle": "TradingView",
+        "titel": "Are Nvidia and CoreWeave Too Cheap to Ignore? Wall Street Is Divided.",
+        "quelle": "Barron's",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IWndKZnRSMUtBcW92blE4bTJMOUJUQUNSS0t6THBnNDVFVTFJWENBcWpxN1VsTUEwSHBLMnJ5ZU1DQm9nQlV3a3B6cEZhVXNxV1BIUFpMTThWMVZ0SWYwbXFCT2p1Zkd0NkNVakkxRVEtVDFFTnZr?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazZKLWgyelNEQ284OWF1WTNCcWtLc1pGbnU3WXFSVVF0QnJueGlnMm1TVl8wMm5BZ2p3dEtkb3lFaUNZMkliMHBlSE9ZaWlyc0Q5ZkFhdFBJdlU2aVVEUXY4SGhYNmdNUUNDYzVXbF9pYTFZMHp5Mnlfa1UzQmRWcUVwLTY?oc=5"
+      },
+      {
+        "titel": "S&P 500 Kursziel 9.000: Die höchste Wette der Wall Street",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0M2JmMUZJV0dhS1Y0UTRPSzdwY2pYWk9Ob3NRUGhDSU1lZ2ZxQzZkRTNzWklmTW1ZRjZUWEhaem5CZjJZcUJxY3hTSEhxYUJObzIwam9aVVZhT19VS2FfTUFRc1N0cVFFZUpfVE53?oc=5"
+      },
+      {
+        "titel": "Wall Street Is Open All Night. Financial Advisors Aren’t Staying Up.",
+        "quelle": "Barron's",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUxGSlZNRlBjcldwa1gySXRWUm5TSFhrZW8wOGR6V2RnMVlISWptOEVpRWNBaHpiVTNwOXVWMm1DM1ZkbTM1UzNCVjFGOWktUWRxS2kycUs2YlRmQmJEZWhaM21pMzJWYUdxYTNlam5jZGE3VlNRRVpDeGliY0dNcmJzcE8tNUZPanFOX3Nocw?oc=5"
       }
     ]
   },
