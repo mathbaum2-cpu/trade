@@ -2,47 +2,53 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-23T20:58:41+00:00",
-  "price": 55.49,
+  "timestamp": "2026-12-24T01:24:56+00:00",
+  "price": 55.33,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,49 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,31 % und über 7 Tage gestiegen um 9,19 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,57 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +3,31 %)",
+  "summary": "Solana steht bei 55,33 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,21 % und über 7 Tage gestiegen um 8,38 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,21 %)",
   "changes_pct": {
-    "15 Min": 1.7045454545454541,
-    "1 Std": 1.7045454545454541,
-    "24 Std": 3.314094209644389,
-    "7 Tage": 9.18929555293192
+    "15 Min": -0.2883402414849589,
+    "1 Std": -0.2883402414849589,
+    "24 Std": -2.209261223047013,
+    "7 Tage": 8.383937316356516
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 3426178646,
-    "market_cap": 33103779075,
+    "volume_24h": 2785554818,
+    "market_cap": 33005839253,
     "market_cap_rank": 7,
-    "high_24h": 58.29,
+    "high_24h": 55.98,
     "low_24h": 54.32,
-    "change_1h_pct": -0.3454,
-    "change_24h_pct": -0.39285,
-    "change_7d_pct": 9.9548,
-    "change_30d_pct": -18.8996,
+    "change_1h_pct": -0.4453,
+    "change_24h_pct": -0.18648,
+    "change_7d_pct": 8.6888,
+    "change_30d_pct": -18.2273,
     "ath": 285.6,
-    "ath_change_pct": -80.56933
+    "ath_change_pct": -80.62681
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 16,
+    "anzahl": 14,
     "positiv": 2,
-    "negativ": 2,
-    "neutral": 12,
-    "tendenz": "gemischt",
+    "negativ": 1,
+    "neutral": 11,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 4,
+      "Regulierung": 2,
       "Social Media": 1
     },
     "personen": {
       "Donald Trump": 1
     },
     "schlagzeilen": [
+      {
+        "titel": "Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXpkLVRLaWlJWWI5RHI5V19ocmVYNEVKRy1lcVB6eWpHT3BhMHkyTXVORUR5Vm5iUDU1TWR2Sm9wNzFDWV9iN0JwMG95VktyYlAxUzNXVXJKS0hZOGVKY1d5bk8zUjU2Q0Y5UWZnTURoYTh6ZHJ2TVlVRDkxNTlUR0lYMVp3Y3NsQUtLN2tRRlRqdlRNQXZ4OUJiOVRDWUxFOVFVLVF0VC1kOFdOdzBzU25Fa3VxREdkaUREdzBfdmxjUQ?oc=5"
+      },
       {
         "titel": "Krypto-Hebel-ETFs: Acht Fonds auf XRP, Bitcoin, Ether und Solana ab 23. Dezember registriert – wer braucht doppelte Schwankung?",
         "quelle": "AktienCheck.de",
@@ -66,18 +72,12 @@
         "quelle": "PrimeXBT",
         "stimmung": "positiv",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemNCczRVcmxjWUxuT1lJT3NCRTQ2TVkxTmNuZTl0VVVEQnNlUV9HdVZrdU1ZaVZaTDF0OG9hWkV0TGQyNFF4eEpNb2Izb290VjduOWgxUW12VmhQY0dSTGllX3ozUDgyZkhtRkd2bFh0clQzZ0x1MXY4cENod0FBbmswV2hLNzBsT0VFUUtZUXhhR2dPX3AyZU1ia1d5WkNGYkE?oc=5"
-      },
-      {
-        "titel": "Solana Price Slips Below $60 With 354,000 More SOL in Open Bets",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3p1UXNwT1k4dF9XNkRvRXRIV2U3YW8waW01cXIwV0VmTUo5MXByWDI2YlV5cmFnODlvYWtfN3R2ZlNRY2Y1d0RYZFpycWhmX2dCbTdmLVNUNTR3eEFKUHdjdWFNZW5LQnF6dG1Ga1dfbDJnU3B3UUpLdG0xYllVZm5uMzdCSmxfNjRlQ2EzMWN2a1JhZ2dkNVEyUUZMRjlFancwdXVnSkNDV3N5OGUxdExsWDVORVM2ci0wdw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 10,
+    "wert": 13,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 6
+    "vor_einer_woche": 8
   }
 }
