@@ -1,42 +1,42 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **24.12.2026 02:24 Uhr** (deutsche Zeit)
+Stand: **24.12.2026 08:52 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,33 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,21 % und über 7 Tage gestiegen um 8,38 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 14 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,86 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,47 % und über 7 Tage gestiegen um 8,11 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,33 €
+## Aktueller Kurs: 55,86 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,21 %)
-- **Letzte 24 Std:** Hoch 55,98 € · Tief 54,32 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,47 %)
+- **Letzte 24 Std:** Hoch 55,93 € · Tief 54,27 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,29 % |
-| 1 Std | 🔴 ▼ -0,29 % |
-| 24 Std | 🔴 ▼ -2,21 % |
-| 7 Tage | 🟢 ▲ +8,38 % |
+| 15 Min | 🟢 ▲ +0,96 % |
+| 1 Std | 🟢 ▲ +0,96 % |
+| 24 Std | 🟢 ▲ +1,47 % |
+| 7 Tage | 🟢 ▲ +8,11 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,8 Mrd. €
-- **Volumen ist** etwas höher als üblich (+22,26 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,0 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,63 % davon entfernt
-- **30 Tage:** 🔴 ▼ -18,23 %
+- **Handelsvolumen 24 Std:** 2,5 Mrd. €
+- **Volumen ist** im üblichen Bereich (+7,57 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,3 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,44 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,10 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
-- **Meldungen 24 Std:** 14 (2 positiv, 1 negativ) – eher positiv
+- **Meldungen 24 Std:** 19 (2 positiv, 1 negativ) – eher positiv
 - **Kategorien:** Regulierung (2), Social Media (1)
 - **Wichtige Personen:** Donald Trump (1)
-  - ⚪ [Ethereum vs. Solana: Could $10,000 Generate Meaningful Staking Income?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXpkLVRLaWlJWWI5RHI5V19ocmVYNEVKRy1lcVB6eWpHT3BhMHkyTXVORUR5Vm5iUDU1TWR2Sm9wNzFDWV9iN0JwMG95VktyYlAxUzNXVXJKS0hZOGVKY1d5bk8zUjU2Q0Y5UWZnTURoYTh6ZHJ2TVlVRDkxNTlUR0lYMVp3Y3NsQUtLN2tRRlRqdlRNQXZ4OUJiOVRDWUxFOVFVLVF0VC1kOFdOdzBzU25Fa3VxREdkaUREdzBfdmxjUQ?oc=5) – _24/7 Wall St._
-  - ⚪ [Krypto-Hebel-ETFs: Acht Fonds auf XRP, Bitcoin, Ether und Solana ab 23. Dezember registriert – wer braucht doppelte Schwankung?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVlFDX2RQajRXTmVpM2VxeFVxUWZiMDh4aU9EczRaOC1wcWJqWjYwRjMyQUJOTmJmUS1vVGZqU2luZ1ExVmlldTdndXE4c1JXUWZ4cHBuazlIRVU0NWN3eEZhc0pXU0s3YS0zY01xRXZQdDRsNjVzVU03ZWozWXBJUzBiVkZ0WXIzaWZhdHNFdDhwbGNXZE9iSjlENjZybnpEWWJncGoxcGs4a1k?oc=5) – _AktienCheck.de_
-  - ⚪ [Solana: Börsenfirma trennt sich von 70.000 Coins – was steckt dahinter?](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXZweE54dERyQ3dlSkk0WEc5a2JFM0U0VzlSaEJWZDY2SEN3M0xpakZPbDRHMnduRlUybTVJRHBQcGRfMmhiSlpRQTJaMnliVmpnZzRoWE9vSDRDMjJkWTQ5U2JzaTBEZTlhenc1a1dPeWN0RkVKTVg4YTRPSG9MOGhvUDJnekJUT3g4emhfa005Y3RoTF9jWEUwMA?oc=5) – _sharedeals.de_
+  - ⚪ [SOL Strategies sells 35% of its Solana holdings as debt pressures mount](https://news.google.com/rss/articles/CBMid0FVX3lxTE04c3hzTVYxYzlrVDFibUtibEdOallWdlZwMjB0QkFudndPRFNfS1o4dzdUcEJiYmJrQ040NmZ5WjFDRU1zRFFRNzNYMXdTOXdYN3h1UGxlaEkzLVBzSDFUZmlHSUVuYjJBOGJDVnlmdDM1QWpfc1ZF?oc=5) – _Crypto News_
+  - ⚪ [Solana Kurs: 59,60 Dollar, 11 Solana-Fonds mit Bestnoten, Start des ersten xPO-Tokens am 12. Januar – trägt die Tokenisierung den SOL-Kurs?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVFCWnJ3ME1XTEh2TnB0ZmpjdVRJRExWZmtjVFJKT2FzbXV2emZPLXJGc2E0OEZhT2drZ0tNNkpMMzhXQm1TaV9ZU2ZiWk40SDZ4S002aDh1OURkZzR0bURvOFdyRXBlTTRBQ0Vhd0U0NnJJbVR5T1FyZl9jSHRrbE40MjhpMjcyYjFkTGZyZmxVRFJ0X1c3Z0N1bTJETzkzTnNv?oc=5) – _AktienCheck.de_
+  - ⚪ [SOL Strategies hat seit September 35 % seiner Solana-Token verkauft, um seine Kredite weiter zu bedienen](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PQkFGc2x6SGFVaC1UZ2p5QnI5WUtPWkxpWTdERG43TFotVmdXRC1PbjRER0o1cUE5ak5VQ2dreTE4eDRCNzVTelREblo5SHFobFc1TUg3WEwtME5Ma1E?oc=5) – _Cryptonews.net_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

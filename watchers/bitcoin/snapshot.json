@@ -2,79 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-24T01:24:56+00:00",
-  "price": 44156.0,
+  "timestamp": "2026-12-24T07:52:49+00:00",
+  "price": 44714.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.156,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,08 % und über 7 Tage gestiegen um 6,63 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,99 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 257 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,08 %)",
+  "summary": "Bitcoin steht bei 44.714,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,35 % und über 7 Tage gestiegen um 6,69 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,47 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 220 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +1,35 %)",
   "changes_pct": {
-    "15 Min": 0.12244342660196816,
-    "1 Std": 0.12244342660196816,
-    "24 Std": -1.0775813786768824,
-    "7 Tage": 6.628673540846634
+    "15 Min": 1.2637014222302745,
+    "1 Std": 1.2637014222302745,
+    "24 Std": 1.3509225259531257,
+    "7 Tage": 6.693073086926436
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 22189837312,
-    "market_cap": 888619998150,
+    "volume_24h": 21628691472,
+    "market_cap": 899679078773,
     "market_cap_rank": 1,
-    "high_24h": 44421,
-    "low_24h": 43228,
-    "change_1h_pct": -0.1071,
-    "change_24h_pct": -0.51936,
-    "change_7d_pct": 6.703,
-    "change_30d_pct": -23.3239,
+    "high_24h": 44819,
+    "low_24h": 43187,
+    "change_1h_pct": -0.3185,
+    "change_24h_pct": 0.97525,
+    "change_7d_pct": 5.6562,
+    "change_30d_pct": -21.4071,
     "ath": 107662,
-    "ath_change_pct": -58.98598
+    "ath_change_pct": -58.46766
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 257,
-    "positiv": 39,
-    "negativ": 35,
-    "neutral": 183,
+    "anzahl": 220,
+    "positiv": 29,
+    "negativ": 34,
+    "neutral": 157,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 22,
+      "Regulierung": 25,
       "schwerer Schaden": 4,
       "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 12,
-      "Michael Saylor (Strategy)": 8,
-      "Changpeng Zhao (Binance)": 3
+      "Donald Trump": 9,
+      "Michael Saylor (Strategy)": 6,
+      "Changpeng Zhao (Binance)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "BTC price range on Dec 23, 2026 at 9pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkhWZmlseV9LdEcyS3I4dnFtOUstNkZDZThIc3JQZElsU0gwZW01ZEhWd1gxS1d3TVU0WVRObjJ1S0NvTGU5VHphOTZpZWc3UEVlQzN2LTkxU1dnSENyd3BJRGRWTmVhOVZTcUExc0k2R21WMEZMYllRd09HR2o5UVJsXzBnWGpQQmtWbFd1Y1pyU1luZzNyZDZhejhoX1JFQjdDeGlwOElkaXR3SlhXZVp6V1g1Zw?oc=5"
-      },
-      {
-        "titel": "Crypto Shakeout: $611M Liquidated Ahead of $9B BTC Options",
-        "quelle": "Briefs Finance",
+        "titel": "Bitcoin Coils in a 'Tight Triangle' After Its Plunge From $60,000. Here's What Happens Next",
+        "quelle": "Moomoo",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRC0zeUNWbVNmTWV1eXFiYTBDV1hsM3VacGNCYUk1ZWFRRURFcTBhU2JJNkoxa3hYWEFTZkE4Z0xzNlNOVV94RGFtUVhzLTQyYlQ1SGVqdm1MT3R2d1l1TUowRGp0aTJaWUJpeGhmNDZ4QTlMU0dZQnJDZ3liUktzdnRuYUNDYzg5emdFb0E5SGxRUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDF4b0VuY2FYOVJVUEoxVTc3NjRKTWZmVmJBblB2QWEzMVNFYUx6TUVGd3VzcXNuSjdJNUU0d0h6R3ZPZUZHdjdqN2RvcWNIaUlCZGNOQnpRekI0SE9WbmstVHhHX0E0c2hyaFkza09vaG5uV0dvcWR4LTRIN3d0YkxYWFFSZmFtcFVzbEVMMEh2MGVIMTRLNHRqX0JHbV96?oc=5"
       },
       {
-        "titel": "Bitcoin Rebounds After Anthropic Quantum Security Study but Faces $9 Billion Options Expiry",
-        "quelle": "Businesskorea",
+        "titel": "BTC price analysis: Focus on triangular pattern",
+        "quelle": "CoinDesk",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5"
+      },
+      {
+        "titel": "Bitcoin-Prognose 2027: Wie hoch der Kurs laut Experten steigen könnte",
+        "quelle": "Berliner Morgenpost",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pbERWQml1WlJCbU1LVkd4Y3lmYzV6TGlHWmgyZ2xHdkNqUGtMZHRSSHhTOC0tRkNKQUpSdktQM0ttcjJ0T0JXZjg1M2pwSTBWRXlVNFdKZ0I0NXFFS09YMnZlTm8wS1pMRW1FS21Sa2prelNN?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVVFZnlnVURCWTR6d2N2N3Y0QkRQYy1hZmRvbTlzQUR3Q2c5YVE5eE5JMnliZ25EZGlqLU83bHFzLTNDWG9iVmdxYmVzLUROOVk0NFM2WEk3WTZrdXRKa1lLMTktYVNaN19oeGNKbjZzZDhsYktQcGhlRHFRUy0yN3FQNWtKUHEwSkwzaXk4dVJuZ1U2bzdvTGk3WklHcll4NmI5WUpnaGl2NnloT1lDUnU2YWFBdmR5dHc3c19WVGVnbkc1U01PeWZ2SEJLNFotSlF0RW1TSGdHUQ?oc=5"
       },
       {
-        "titel": "Sold Bitcoin or XRP in 2026? What to Know About the New Crypto Tax Rules",
-        "quelle": "24/7 Wall St.",
+        "titel": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcWYxbExOR3ZLS3dHSGNVOHU2OWhjWE9KWlUtOEpnNXlSRE9NVXZrZVNtMFRtakNuOXVxeGROOV92VlNCQjhKNTcwY0dIN0hQM2gtNEFqVjlIV1VkMlI3RGlnYlhnM3hpSGRqTGM1NXZmdVVpUmJ1cnBfZmxuU3R2aEx6aGlZcFNYUXVTdFlPczBOeC1nelc2dDBmVTd2NmYzUG5Yc0hlSkp4X1NmN2dHM0VpY3JlWWtpaGJWam51VWtYMlA3cExLVHpR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2ZIbWdUWmNlczBock45RnVQV0hCUVRhN196WGNIbVpoSHU4VzN6U3R1dWNuczZpWk9IYml0d3NMcjBla05UMXZCeHVyaEdkT2RoaGtTOUxYVDgyNGZkeXhDMFB6ZExfOGVWd3NMM0ozV3ZCNmVlVGRpTDB1LW9Hb0ZteDMtdHNqVks3X09UemtmV1NOOWk2d1ZMWXRfNzlyLWRGWQ?oc=5"
       },
       {
-        "titel": "Heavy Outflows Hit US Spot Bitcoin ETFs as Ether Sees Mixed Flows",
-        "quelle": "Briefs Finance",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnoyNWluNUhWbmRWR2RrWmV5ay1rOV9lckRjbkxMbjd1MU9FWDVzSlhianZ2d3ZYX3lxbnUwSldpVjdTUUxVcFVsZ3lPNVNRVW51N1RZMlFORkdHeUdMaVZJcFZtOUZtTDVSNjE1bDFnZ19xNGpaSFNKMDVJRlZiSkhlZlhQQVZDNEZTT3M2dWw?oc=5"
+        "titel": "Bitcoin Kurs: 47.720 Dollar und minus 45 Prozent im Jahr – Bitwise hält 2027 eine schnelle Erholung für möglich – was spricht dagegen?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ01RaUJnREVvT3FjSExMdHRkX3FhNjhCTDl2NGlOaWc5d1Jia2JsMmVYc0FJbXVVWEw5dTY0VzlQakkzX3NELXgwSXpBTXJwcThYbXp4cHlzQkttWEdvZVg3bHZBYm1vZGNGWkFMZmEyNXdiUnk3RTI5SFZhTTZPSnZRckdrZFZycGdMOEtSLWxGd0k1S1E2Ri1OUQ?oc=5"
       }
     ]
   },

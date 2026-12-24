@@ -1,14 +1,14 @@
 # 📈 Kurs-Übersicht
 
-Stand: **24.12.2026 02:24 Uhr** (deutsche Zeit)
+Stand: **24.12.2026 08:52 Uhr** (deutsche Zeit)
 
 | Watcher | Kurs | 15 Min | 1 Std | 24 Std | 7 Tage | Trend |
 |---|---:|---:|---:|---:|---:|---|
-| [Bitcoin](watchers/bitcoin/REPORT.md) | 44.156,00 € | 🟢 ▲ +0,12 % | 🟢 ▲ +0,12 % | 🔴 ▼ -1,08 % | 🟢 ▲ +6,63 % | ➡️ seitwärts (24 Std: -1,08 %) |
-| [Solana](watchers/solana/REPORT.md) | 55,33 € | 🔴 ▼ -0,29 % | 🔴 ▼ -0,29 % | 🔴 ▼ -2,21 % | 🟢 ▲ +8,38 % | 📉 abwärts (24 Std: -2,21 %) |
-| [S&P 500](watchers/sp500/REPORT.md) | 7.378,44 Pkt | 🟢 ▲ +0,02 % | 🟢 ▲ +0,02 % | 🟢 ▲ +0,82 % | 🟢 ▲ +5,80 % | 📈 aufwärts (24 Std: +0,82 %) |
+| [Bitcoin](watchers/bitcoin/REPORT.md) | 44.714,00 € | 🟢 ▲ +1,26 % | 🟢 ▲ +1,26 % | 🟢 ▲ +1,35 % | 🟢 ▲ +6,69 % | 📈 aufwärts (24 Std: +1,35 %) |
+| [Solana](watchers/solana/REPORT.md) | 55,86 € | 🟢 ▲ +0,96 % | 🟢 ▲ +0,96 % | 🟢 ▲ +1,47 % | 🟢 ▲ +8,11 % | ➡️ seitwärts (24 Std: +1,47 %) |
+| [S&P 500](watchers/sp500/REPORT.md) | 7.378,44 Pkt | ⚪ ■ +0,00 % | ⚪ ■ +0,00 % | 🟢 ▲ +0,82 % | 🟢 ▲ +5,80 % | 📈 aufwärts (24 Std: +0,82 %) |
 
-**Seit dem letzten Lauf:** am stärksten gestiegen: Bitcoin (+0,12 %), am stärksten gefallen: Solana (-0,29 %).
+**Seit dem letzten Lauf:** am stärksten gestiegen: Bitcoin (+1,26 %).
 
 ## Warnungen
 
@@ -17,10 +17,10 @@ Stand: **24.12.2026 02:24 Uhr** (deutsche Zeit)
 ## [Medien](media/REPORT.md)
 
 - Krypto-Stimmung (Fear & Greed): **13/100 – extreme Angst**
-- Bitcoin: 257 Meldungen in 24 Std, gemischt
-- Solana: 14 Meldungen in 24 Std, eher positiv
-- S&P 500: 167 Meldungen in 24 Std, gemischt
-- Allgemeiner Markt: 474 Meldungen in 24 Std, gemischt
+- Bitcoin: 220 Meldungen in 24 Std, gemischt
+- Solana: 19 Meldungen in 24 Std, eher positiv
+- S&P 500: 190 Meldungen in 24 Std, eher positiv
+- Allgemeiner Markt: 469 Meldungen in 24 Std, eher negativ
 
 _Details zu jedem Asset: auf den Namen in der Tabelle klicken._  
 _– bedeutet: noch nicht genug Verlauf für diesen Zeitraum._
