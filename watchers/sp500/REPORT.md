@@ -1,48 +1,48 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **24.12.2026 16:19 Uhr** (deutsche Zeit)
+Stand: **24.12.2026 21:45 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.429 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,69 %, über einen Monat gestiegen um 3,17 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,59 %. In den Medien gab es in den letzten 24 Stunden 178 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Achtung: S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %).
+Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.429,14 Pkt
+## Aktueller Kurs: 7.430,93 Pkt
 
-- **Trend:** 📈 aufwärts (24 Std: +1,52 %)
-- **Heute:** Hoch 7.431,88 Pkt · Tief 7.393,87 Pkt
-- **Börse:** geöffnet
+- **Trend:** 📈 aufwärts (24 Std: +1,37 %)
+- **Heute:** Hoch 7.436,59 Pkt · Tief 7.393,87 Pkt
+- **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,69 % |
-| 1 Std | 🟢 ▲ +0,69 % |
-| 24 Std | 🟢 ▲ +1,52 % |
-| 7 Tage | 🟢 ▲ +6,53 % |
+| 15 Min | 🟢 ▲ +0,02 % |
+| 1 Std | 🟢 ▲ +0,02 % |
+| 24 Std | 🟢 ▲ +1,37 % |
+| 7 Tage | 🟢 ▲ +3,31 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 268,0 Mio. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-95,13 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 1,1 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-79,93 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🟢 ▲ +0,69 %
-- **5 Handelstage:** 🟢 ▲ +3,23 %
-- **1 Monat:** 🟢 ▲ +3,17 %
+- **Heute (ggü. Vortag):** 🟢 ▲ +0,71 %
+- **5 Handelstage:** 🟢 ▲ +3,26 %
+- **1 Monat:** 🟢 ▲ +3,45 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 178 (47 positiv, 14 negativ) – eher positiv
-- **Kategorien:** Regulierung (7), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (9)
-  - ⚪ [S&P 500 edges higher as tech recovery rolls on](https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVQ5ZmVhMjdsTzBDUlZ4MmtHUm56eHpRblBQZ0V6Z2owRXplUS1WQzBiMDN6NjJiZjRCOFFlNi02VzJacUdoT3ptbEdXdXdyMVFTS2t1NkVMUGRQMnhDM3I5dmtVTW1RZHBSbVZ6dE01dm1YSUxJTE1mVDBFdkc3Z05xU3k1Nl85cFMzTHZJVWpTME9iVVhaUG9kdEFjelJ5a1A5VzFzMzRpN3o0YlE?oc=5) – _AFR_
-  - ⚪ [Wall Street zeigt sich höher - verkürzter Handelstag vor Weihnachten](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGFaQ0JwdjZKemppdkhxb2NsMERVX1l2dlEzbER0Z2pjSXJnQlN5R25nN1BYN0puZVRXVEVhellQNUJuVm1OMGJ5RHNMMFNLUlhFS0JpS0dIcWEyUXdubHJnMEJaOEtmaVBpNWFzRlpaSEV4T0g4bVZTTEU3RW5sTjlGY2QxUEN2SVR6c1VRMERzUTRqWHJiLTlvbE5vQURKUEFYU1dRdW44TWdVSUpEMmdLVmc3Yl9GTGZuV2x3cw?oc=5) – _finanzen.ch_
-  - ⚪ [Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1FwMDRTLUVBOVdDWkc2dWgtMVFFZEdWNTFvS2gyNDcyTDF2RTNDWTkySV9UTVlJTGRmYmR4ekY5bWZoUzlWOUZNdDJnLThCWlZTWVMzTXZxd0RROVRic19uM3JPNHVpdDMwWVp5R3RjQmVHT201ZVFaS2dKRzhjUDE2T2U5U2lUOXlaRnN2YWpnSG1qc0pXaDcySEdmVURBTGdBUHVZS3djZFE?oc=5) – _Serving Those Who Serve_
+- **Meldungen 24 Std:** 189 (57 positiv, 9 negativ) – eher positiv
+- **Kategorien:** Regulierung (5)
+- **Wichtige Personen:** Donald Trump (11)
+  - 🟢 [Wall Street an Heiligabend: Alle Sektoren im Plus – Wie viel Santa-Rally steckt im S&P 500?](https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2xaLTNXQzVpanZMTGM4TjhIQ0p4S2Z6OW1CZlppc2d3MTRLSzRHUGNzTzNvM3diN2xuTjdwc21RaHdzTlk0SmVzTEJZbzJlSXpJU3NBRzh6dV9xR0puR2lpRTc0eGxZMVJ5OFRSYzhjR3g0elhSamVPOVF6RXZUd3JESmRoei1McGJUWU1hSWpLMnotV1lCNQ?oc=5) – _AktienCheck.de_
+  - 🟢 [Expert uses AI to analyze Wall Street's forecasting track record](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TEViUUxOY1ZRSUpZSnlYUnFSbWNuVGNPTUlIZE85ZHBKOTFSSnRGWkx1RWoxS0dIWDFna1VuaFp5VXN2ZlhCTkNYb01iRGhBMDh5aWxtUnJvMTA?oc=5) – _Fox Business_
+  - 🟢 [S&P 500 Top Gainers and Losers in Today's US Session](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXpwdEs4UEhDSkstaHVwUkZhQnFOU0ZlRXlrUFJTWmNjNThzU2l1MWotYm1xSnBLYUthTHBkSVlOT213Y1BQUk1fSEJPT1E1bnpkTkpCdEpNQzgyTWlXUXZiRWJ2SXp2Tnc5eUhDUzBONGRKUklyZkRHV2FleWJ5elJrdkJHRWFhd1ZxNkZRczBWN0VTN2JFTHg0TW1rak5jV0Uxcg?oc=5) – _ChartMill_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
 
-- ⚠️ S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %)
+- ✅ Keine auffälligen Bewegungen.
 - _Grenzen (15 Min: 0,5 %, 1 Std: 1,0 %, 24 Std: 2,0 %) einstellbar in `watcher.json`._
 
 ## Letzte Warnungen

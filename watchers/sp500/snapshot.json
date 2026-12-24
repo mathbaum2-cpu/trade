@@ -2,77 +2,74 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-24T15:19:20+00:00",
-  "price": 7429.14,
+  "timestamp": "2026-12-24T20:45:56+00:00",
+  "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.429 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,69 %, über einen Monat gestiegen um 3,17 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,59 %. In den Medien gab es in den letzten 24 Stunden 178 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Achtung: S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %).",
-  "trend": "📈 aufwärts (24 Std: +1,52 %)",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +1,37 %)",
   "changes_pct": {
-    "15 Min": 0.6871371184152847,
-    "1 Std": 0.6871371184152847,
-    "24 Std": 1.517749898538831,
-    "7 Tage": 6.52501835367533
+    "15 Min": 0.024094309704756723,
+    "1 Std": 0.024094309704756723,
+    "24 Std": 1.3715504904923197,
+    "7 Tage": 3.31210810961114
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 267990262,
-    "volume_avg_1mo": 5504521428.571428,
-    "day_high": 7431.88,
+    "volume_day": 1107468000,
+    "volume_avg_1mo": 5517544500.0,
+    "day_high": 7436.59,
     "day_low": 7393.87,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.6871379179931015,
-    "change_5d_pct": 3.2312466885506486,
-    "change_1mo_pct": 3.1668839189380558,
-    "market_open": true
+    "change_day_pct": 0.7113977888359183,
+    "change_5d_pct": 3.256119544839869,
+    "change_1mo_pct": 3.4547935794519447,
+    "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 178,
-    "positiv": 47,
-    "negativ": 14,
-    "neutral": 117,
+    "anzahl": 189,
+    "positiv": 57,
+    "negativ": 9,
+    "neutral": 123,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 7,
-      "schwerer Schaden": 2
+      "Regulierung": 5
     },
     "personen": {
-      "Donald Trump": 9
+      "Donald Trump": 11
     },
     "schlagzeilen": [
       {
-        "titel": "S&P 500 edges higher as tech recovery rolls on",
-        "quelle": "AFR",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVQ5ZmVhMjdsTzBDUlZ4MmtHUm56eHpRblBQZ0V6Z2owRXplUS1WQzBiMDN6NjJiZjRCOFFlNi02VzJacUdoT3ptbEdXdXdyMVFTS2t1NkVMUGRQMnhDM3I5dmtVTW1RZHBSbVZ6dE01dm1YSUxJTE1mVDBFdkc3Z05xU3k1Nl85cFMzTHZJVWpTME9iVVhaUG9kdEFjelJ5a1A5VzFzMzRpN3o0YlE?oc=5"
+        "titel": "Wall Street an Heiligabend: Alle Sektoren im Plus – Wie viel Santa-Rally steckt im S&P 500?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2xaLTNXQzVpanZMTGM4TjhIQ0p4S2Z6OW1CZlppc2d3MTRLSzRHUGNzTzNvM3diN2xuTjdwc21RaHdzTlk0SmVzTEJZbzJlSXpJU3NBRzh6dV9xR0puR2lpRTc0eGxZMVJ5OFRSYzhjR3g0elhSamVPOVF6RXZUd3JESmRoei1McGJUWU1hSWpLMnotV1lCNQ?oc=5"
       },
       {
-        "titel": "Wall Street zeigt sich höher - verkürzter Handelstag vor Weihnachten",
-        "quelle": "finanzen.ch",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGFaQ0JwdjZKemppdkhxb2NsMERVX1l2dlEzbER0Z2pjSXJnQlN5R25nN1BYN0puZVRXVEVhellQNUJuVm1OMGJ5RHNMMFNLUlhFS0JpS0dIcWEyUXdubHJnMEJaOEtmaVBpNWFzRlpaSEV4T0g4bVZTTEU3RW5sTjlGY2QxUEN2SVR6c1VRMERzUTRqWHJiLTlvbE5vQURKUEFYU1dRdW44TWdVSUpEMmdLVmc3Yl9GTGZuV2x3cw?oc=5"
+        "titel": "Expert uses AI to analyze Wall Street's forecasting track record",
+        "quelle": "Fox Business",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TEViUUxOY1ZRSUpZSnlYUnFSbWNuVGNPTUlIZE85ZHBKOTFSSnRGWkx1RWoxS0dIWDFna1VuaFp5VXN2ZlhCTkNYb01iRGhBMDh5aWxtUnJvMTA?oc=5"
       },
       {
-        "titel": "Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds",
-        "quelle": "Serving Those Who Serve",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1FwMDRTLUVBOVdDWkc2dWgtMVFFZEdWNTFvS2gyNDcyTDF2RTNDWTkySV9UTVlJTGRmYmR4ekY5bWZoUzlWOUZNdDJnLThCWlZTWVMzTXZxd0RROVRic19uM3JPNHVpdDMwWVp5R3RjQmVHT201ZVFaS2dKRzhjUDE2T2U5U2lUOXlaRnN2YWpnSG1qc0pXaDcySEdmVURBTGdBUHVZS3djZFE?oc=5"
+        "titel": "S&P 500 Top Gainers and Losers in Today's US Session",
+        "quelle": "ChartMill",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXpwdEs4UEhDSkstaHVwUkZhQnFOU0ZlRXlrUFJTWmNjNThzU2l1MWotYm1xSnBLYUthTHBkSVlOT213Y1BQUk1fSEJPT1E1bnpkTkpCdEpNQzgyTWlXUXZiRWJ2SXp2Tnc5eUhDUzBONGRKUklyZkRHV2FleWJ5elJrdkJHRWFhd1ZxNkZRczBWN0VTN2JFTHg0TW1rak5jV0Uxcg?oc=5"
       },
       {
-        "titel": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
-        "quelle": "Barron's",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5"
+        "titel": "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points",
+        "quelle": "Investor's Business Daily",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUk5wUk5qa0J6bzBtMWpyRThZRmhSUDZEWkVCb1pXa3NuMVZjSG04azZnaHNqQ0ttd19FR3BwR24zM0NEaEhBR1VQc0l3akZGaGFHaW5LSFlXemJFZVo3T25LTFZyYy1vTWRxVHhUMllmcmpWR3RJeS01dkRZOWJlOW5qdTluR2RyQktCc1BWQlZSd3VHRE9rZlZhdGc1WkJUYmRVUFc2YUk0dEFWaVE?oc=5"
       },
       {
-        "titel": "Is the stock market open on Christmas Eve and Christmas?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk5SVmtEb2tfVTNvNUVwc2pKdF9RWC0yVENrcDlxTTRpdXdaZGNaLWN4b2F1WjdTemU0WENwbVJYZjA4cXJMR2t6TlNRZkYwQjcza0Q4YjJvcUR4ZUNYVmhjNWxwX3dQc0tmcUZuemp0dFlFY3g3cUloUjFsOTZabUhjMkFwcUxqbTRtVExFd2QtVU1JTDA5dGlBcGFKNl9PYlBKMThSS0RkZkpNY1Q0NEFZbGZGX2hHeUtkdDNCZkpfSncxbEF5VWRhWQ?oc=5"
+        "titel": "Today's US Session Stock Market Movers: SGLY and CLRB Lead Gainers, AXG and MIRA Lead Losers",
+        "quelle": "ChartMill",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGl1alVBNndtd3FYTTYtbUxhN3FnRDBIS0dHa0xQYmhOMFdqdlA4aFlYTUI5cmNudFRWRUVyWE9JX2xNeWlWMk1zeEoyUEN5YXZoek1OM1dNSER6emVnbU5EVGJUeGVSY1RHajVtbE5FbzJDZGZtZW11T2VyVVJ0VUlaSXF4eVFScGVXY3RoMWx5VjYwaWNKd1ZHeUowcGk2QnFyLTVVS1pWTHRCM20xd193aGZZTlVkTlJGcTRFZ181Y1hnZkFRYmFKLW1FdFhZM3E0U1dVX3A?oc=5"
       }
     ]
   },
