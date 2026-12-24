@@ -2,76 +2,76 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-24T07:52:49+00:00",
-  "price": 55.86,
+  "timestamp": "2026-12-24T15:19:20+00:00",
+  "price": 57.38,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,86 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,47 % und über 7 Tage gestiegen um 8,11 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,47 %)",
+  "summary": "Solana steht bei 57,38 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,78 % und über 7 Tage gestiegen um 9,30 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 79,91 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 24 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Achtung: Solana ist in 15 Min um 2,72 % gestiegen (Grenze: 2,5 %).",
+  "trend": "📈 aufwärts (24 Std: +3,78 %)",
   "changes_pct": {
-    "15 Min": 0.9578890294596082,
-    "1 Std": 0.9578890294596082,
-    "24 Std": 1.471389645776571,
-    "7 Tage": 8.10915424811302
+    "15 Min": 2.7210884353741553,
+    "1 Std": 2.7210884353741553,
+    "24 Std": 3.780068728522343,
+    "7 Tage": 9.2952380952381
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2479867614,
-    "market_cap": 33318714086,
+    "volume_24h": 2524888103,
+    "market_cap": 34230310672,
     "market_cap_rank": 7,
-    "high_24h": 55.93,
-    "low_24h": 54.27,
-    "change_1h_pct": -0.216,
-    "change_24h_pct": 1.02234,
-    "change_7d_pct": 6.8947,
-    "change_30d_pct": -17.0965,
+    "high_24h": 57.06,
+    "low_24h": 54.54,
+    "change_1h_pct": 1.0226,
+    "change_24h_pct": 5.22314,
+    "change_7d_pct": 7.2255,
+    "change_30d_pct": -12.3746,
     "ath": 285.6,
-    "ath_change_pct": -80.44207
+    "ath_change_pct": -79.90808
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 2,72 % gestiegen (Grenze: 2,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 19,
+    "anzahl": 24,
     "positiv": 2,
-    "negativ": 1,
-    "neutral": 16,
+    "negativ": 0,
+    "neutral": 22,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 2,
       "Social Media": 1
     },
-    "personen": {
-      "Donald Trump": 1
-    },
+    "personen": {},
     "schlagzeilen": [
       {
-        "titel": "SOL Strategies sells 35% of its Solana holdings as debt pressures mount",
+        "titel": "Solana climbs back above $60 as the $62 area caps its rally",
+        "quelle": "PrimeXBT",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOXhPbW5YYXp2MXNJTTNsaTAyUmFrdm9pOExJVldJdW83OWJBcFhhWUdBX2FGbHoxNUFWREkyQ1ZWbDY4TU01QzVVdUlQWnJlZHZMa0NMMUpvNFZacW4wWWdVUUtXZkF6RGZ6a1pEaklKLWllbVNCc0VoX2JDWDlvN3RpRFd1MHoyMHB3UA?oc=5"
+      },
+      {
+        "titel": "Solana: Stake launches its first tokenized real estate offering - 24 Dec 2026",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX2RKdjNxNU13d3doemRYazlXNDYtWnZNdGkxRF9LLWI0SlZXOFhOZXFLMjJHWllrWUJZR2F0dEcwaDhqdHd2WVotMEY1dTJpczA0eFNyTkJIYmxqckhfc3hHamh4WDYxY1ZONExHV1JENXBwUU5rejRHYTZqUmF0U0cxMWg4Zlk5RERySGQwWXhlWUV3QzRSQ1NHWTBzdWFGME8wbC1YNEhkSFM3YzB2bGRrbE5SY1JCTUhzZlI0S3N6VUNnM1RtREUzMjhSTjVVdG1fbw?oc=5"
+      },
+      {
+        "titel": "Solana price recovers above $60 as $62 caps the rally",
         "quelle": "Crypto News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04c3hzTVYxYzlrVDFibUtibEdOallWdlZwMjB0QkFudndPRFNfS1o4dzdUcEJiYmJrQ040NmZ5WjFDRU1zRFFRNzNYMXdTOXdYN3h1UGxlaEkzLVBzSDFUZmlHSUVuYjJBOGJDVnlmdDM1QWpfc1ZF?oc=5"
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00RGZrU0M4aGNKOXFjamxGZDRhcTczUVc1YmU4czJMNGFuSVRfbVZ0aVU4V283SU5UY0VMU3AtM1VqV2k3ZXBqTnFCd0dZNHhDRkRXeHdmcG5zOThBZXBGS2xBdTdfNjV5akV3Z0R5a1ZJYmc?oc=5"
       },
       {
-        "titel": "Solana Kurs: 59,60 Dollar, 11 Solana-Fonds mit Bestnoten, Start des ersten xPO-Tokens am 12. Januar – trägt die Tokenisierung den SOL-Kurs?",
-        "quelle": "AktienCheck.de",
+        "titel": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+        "quelle": "Decrypt",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVFCWnJ3ME1XTEh2TnB0ZmpjdVRJRExWZmtjVFJKT2FzbXV2emZPLXJGc2E0OEZhT2drZ0tNNkpMMzhXQm1TaV9ZU2ZiWk40SDZ4S002aDh1OURkZzR0bURvOFdyRXBlTTRBQ0Vhd0U0NnJJbVR5T1FyZl9jSHRrbE40MjhpMjcyYjFkTGZyZmxVRFJ0X1c3Z0N1bTJETzkzTnNv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTVh4QzNaNGxIaVRCUV95QTdDV2VUcGpqYTB0Q0tBb2J2NHlNS09acUNoWTczREdpYzNpbWJHem9RcG5LLTBNVFNYdUlqMUtJMEs2RkVyYU9lMHFSeFJFbEUtZGd4U3YzeTZFeXVJRFg1VFA2WWhQTjhtbG9LWW0tcVlB?oc=5"
       },
       {
-        "titel": "SOL Strategies hat seit September 35 % seiner Solana-Token verkauft, um seine Kredite weiter zu bedienen",
-        "quelle": "Cryptonews.net",
+        "titel": "Solana Price Prediction: Clear Post-Quantum Roadmap Could Push SOL Above $60",
+        "quelle": "FXEmpire",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PQkFGc2x6SGFVaC1UZ2p5QnI5WUtPWkxpWTdERG43TFotVmdXRC1PbjRER0o1cUE5ak5VQ2dreTE4eDRCNzVTelREblo5SHFobFc1TUg3WEwtME5Ma1E?oc=5"
-      },
-      {
-        "titel": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-        "quelle": "CoinDesk",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmxwcXV0TWtULXhTWV84LXhuUEpXNl9hRjZpYWs0ekNQWTItVFV0em12Y0MtTWlPeWlCdTlPX2dkNS1QWUlRR0dJNzdYWkRLdWotX3VMRDJTVVVhd1lmRGZfYTZqcHJ1elBuYVEtUFVYZW1SRHVwY3hiMjB6TjdwVHQ0NTN4SnA3LUlUb2pSdGhZODJWQmFMb3VRTXB3U0FHTjFXTzRZemFqV0hZR1M0SjZaUkEwd2lPSTZWRTJ6bGM0cV9LQnRlSEVtOXA?oc=5"
-      },
-      {
-        "titel": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana struggle for a decisive move",
-        "quelle": "FXStreet",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVE94em1ZWVNkcHJ2QmpWZVdvTGJoZVJGRkJlb2htVXZVR3RlV0p4OXdXYTNfYjVTSTFtLW51SDNzM0tsVUNQTGhON3VKcGsxV2hyUE14aDU0TURWS0FXM2tiQzkwTUtTMzZqSktWSU95Zk16SVBhaERZZFFPeEJyWnFRdjRUbHFUNklkYi15SVpVTFV3cW14YnVubWl1VElSeXJZZDRJOEpRZjc2Nl9rVkl3VjhQZVBjZ0w3ZnNlNXZaN0NIc1p2NXFvaUdydHlRZUY0RWVEUGJBQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGMxcWhTcnNkWjBmd1MwUTZmRVlQZW1GcUNrNnZXVU1EN1VPZmxRQlRUeG1tdXllNmpaZ3RNQkFFdGZqQVZ5SEpGQVZaXzdheDh6cUpUd1J6ZWVYTVFmSWx3XzA2V3AzQmpmV0R6d25RVHpUeGpHTEZTM2JreHBhV3ZpMU5OZU1YTVZlbTV1OWNpSV96TkpjT0FxM1p6X1B2cjY1cVZsWmloUTRjNkhDVUhfSHBvWUU4TnBGeUwwazVYdlk?oc=5"
       }
     ]
   },

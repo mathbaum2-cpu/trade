@@ -2,76 +2,77 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-24T07:52:49+00:00",
-  "price": 7378.44,
+  "timestamp": "2026-12-24T15:19:20+00:00",
+  "price": 7429.14,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.378 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,82 %, über einen Monat gestiegen um 2,46 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,32 %. In den Medien gab es in den letzten 24 Stunden 190 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +0,82 %)",
+  "summary": "Der S&P 500 steht bei 7.429 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,69 %, über einen Monat gestiegen um 3,17 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,59 %. In den Medien gab es in den letzten 24 Stunden 178 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Achtung: S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %).",
+  "trend": "📈 aufwärts (24 Std: +1,52 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 0.8249442817573471,
-    "7 Tage": 5.798040745159214
+    "15 Min": 0.6871371184152847,
+    "1 Std": 0.6871371184152847,
+    "24 Std": 1.517749898538831,
+    "7 Tage": 6.52501835367533
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 2125244000,
-    "volume_avg_1mo": 5579068000.0,
-    "day_high": 7380.31,
-    "day_low": 7301.82,
+    "volume_day": 267990262,
+    "volume_avg_1mo": 5504521428.571428,
+    "day_high": 7431.88,
+    "day_low": 7393.87,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.8249467035892145,
-    "change_5d_pct": 5.7980395599890056,
-    "change_1mo_pct": 2.462823823867801,
-    "market_open": false
+    "change_day_pct": 0.6871379179931015,
+    "change_5d_pct": 3.2312466885506486,
+    "change_1mo_pct": 3.1668839189380558,
+    "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 190,
-    "positiv": 46,
-    "negativ": 22,
-    "neutral": 122,
+    "anzahl": 178,
+    "positiv": 47,
+    "negativ": 14,
+    "neutral": 117,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 7,
-      "schwerer Schaden": 4
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 10,
-      "Elon Musk": 1
+      "Donald Trump": 9
     },
     "schlagzeilen": [
       {
-        "titel": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
-        "quelle": "The Motley Fool",
+        "titel": "S&P 500 edges higher as tech recovery rolls on",
+        "quelle": "AFR",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXN6d05HQnNBT1dlSFB5eW9ISWxhcnVyQkxEQ2dsa1VXZzFVdG1VczM4SUNKbTBXbUFVbHRWazB0eEN3NXVZaS1hX3RvSEl0VXNta3dSUXNVeWltMWVoMGI0d1paTXpMbVgtaWdyS1ZqX0lMdTYtbUNWWWtiT3lGMEF1eEI2RUI5cU1SLU9VOWhXOUx2QW83Z3RPTG9Fb2k0YTd0YndmUHYyaFJDWnFjdEJ1UklUOVZOS3ZGTHE3VQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVQ5ZmVhMjdsTzBDUlZ4MmtHUm56eHpRblBQZ0V6Z2owRXplUS1WQzBiMDN6NjJiZjRCOFFlNi02VzJacUdoT3ptbEdXdXdyMVFTS2t1NkVMUGRQMnhDM3I5dmtVTW1RZHBSbVZ6dE01dm1YSUxJTE1mVDBFdkc3Z05xU3k1Nl85cFMzTHZJVWpTME9iVVhaUG9kdEFjelJ5a1A5VzFzMzRpN3o0YlE?oc=5"
       },
       {
-        "titel": "Wall Street Eyes Santa Rally As Taiwan Stocks Lag Behind South Korea, Japan And China",
-        "quelle": "TradingView",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNU9VMUJ0TVZlbmxJVFYza1loLXlfOEtkZVhKYUlLV203c3FwaXRKNW1fc3pJV3NoZnhGNnctMXc2aEc5Sm5yYUF3bW95MTdYejJRamgyRjFDQVFmSWNCaWxybTdFWkcybWpyNEU5V0xoQkN5Z1lycFNIc3NGaHA2RW0yWUxuLXl5bGR6S0ZETmlEQUd1VHYtZV9ROUVYbzZDbTlSbkNJejVDeUx5NVROWlctUTZtRE8zX3Nadm92S3REQkFsUnd2Nk5YYnB0eWM1NVJSd1VVLUhrc2ZUVlE?oc=5"
+        "titel": "Wall Street zeigt sich höher - verkürzter Handelstag vor Weihnachten",
+        "quelle": "finanzen.ch",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGFaQ0JwdjZKemppdkhxb2NsMERVX1l2dlEzbER0Z2pjSXJnQlN5R25nN1BYN0puZVRXVEVhellQNUJuVm1OMGJ5RHNMMFNLUlhFS0JpS0dIcWEyUXdubHJnMEJaOEtmaVBpNWFzRlpaSEV4T0g4bVZTTEU3RW5sTjlGY2QxUEN2SVR6c1VRMERzUTRqWHJiLTlvbE5vQURKUEFYU1dRdW44TWdVSUpEMmdLVmc3Yl9GTGZuV2x3cw?oc=5"
       },
       {
-        "titel": "Ölpreis: Wall Street erwartet Rückgang auf rund 75 US-Dollar",
-        "quelle": "FinanzNachrichten.de",
+        "titel": "Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds",
+        "quelle": "Serving Those Who Serve",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNDhqNmdzVjVqZGhwQ1hjQ2dhVEg0ODRTSFAxSmpGR3RLVG5oZzFDUWgwWDBoSmVLSUp1RDlWMlV2VXJJZW1Yb0RDODRJdU5NSmVYeFZlLTJ2d1RCNVhTcDI2cFZTYnlNSFdtS01nRVpzeHg4YjYzU1VrUm45bXdEWE5naGxJdjZlNEZMeEdzN29hQmpldjA2ZVhmcEVwRUxHMWhoWUVSd2xjQmNqWUJGeVJIZzViQnRWelRaY004NlN4ZFdoMnBlcGg3UQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1FwMDRTLUVBOVdDWkc2dWgtMVFFZEdWNTFvS2gyNDcyTDF2RTNDWTkySV9UTVlJTGRmYmR4ekY5bWZoUzlWOUZNdDJnLThCWlZTWVMzTXZxd0RROVRic19uM3JPNHVpdDMwWVp5R3RjQmVHT201ZVFaS2dKRzhjUDE2T2U5U2lUOXlaRnN2YWpnSG1qc0pXaDcySEdmVURBTGdBUHVZS3djZFE?oc=5"
       },
       {
-        "titel": "Promi-News: \"Wall Street Journal\": Eastwood berührte jede Generation",
-        "quelle": "News.de",
+        "titel": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
+        "quelle": "Barron's",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaEdXSFltUzctVWt4dlhvc3locVZJQW5tNXVWMGhEalUwSGg2MVpRVE5fa215Q1FJcTRTcDVwZjE1RDZTaTR0c3FzaGF1cFM5bW4wSkVCTndneG5JWEItb25qQ01DRVZaeUhyaFVMVnc5S1hwM29YbTZiaUEtd2tYaWNHWWlzSXF0amNIa2k3YzFLNjk0aXlIRm1kNzJfMlBtMHlOZV8tVVlSeTh4UC1wZThmMXVIS2E5NlNMYTZJeFVwZHFPTmtTbnFfQm9yd204Z3J6ZTVKTDd3bUhkV21OR0dIZ25oRW9FM2M1ZA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5"
       },
       {
-        "titel": "Daily Stock Market Report (Thu 24th Dec 2026) - placeholder",
-        "quelle": "Stockopedia",
+        "titel": "Is the stock market open on Christmas Eve and Christmas?",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlNTcE9xMVNsRXJEanBnMndyMjM0amJ2dzFhd0F5enFHWW5WVnJtczY0V2ZNWC1hWVVDVnViWHdCcF85aDNJeVRaWkFFeDc2NFFubFpBbU5wdEVyUXIyUXFrcjRKdXZQWUZKNXYwOXFCMDRLbzJ4M2pSaDktellaZXpMSnFicXgy?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk5SVmtEb2tfVTNvNUVwc2pKdF9RWC0yVENrcDlxTTRpdXdaZGNaLWN4b2F1WjdTemU0WENwbVJYZjA4cXJMR2t6TlNRZkYwQjcza0Q4YjJvcUR4ZUNYVmhjNWxwX3dQc0tmcUZuemp0dFlFY3g3cUloUjFsOTZabUhjMkFwcUxqbTRtVExFd2QtVU1JTDA5dGlBcGFKNl9PYlBKMThSS0RkZkpNY1Q0NEFZbGZGX2hHeUtkdDNCZkpfSncxbEF5VWRhWQ?oc=5"
       }
     ]
   },

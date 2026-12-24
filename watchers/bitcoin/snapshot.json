@@ -2,79 +2,81 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-24T07:52:49+00:00",
-  "price": 44714.0,
+  "timestamp": "2026-12-24T15:19:20+00:00",
+  "price": 45965.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.714,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,35 % und über 7 Tage gestiegen um 6,69 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,47 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 220 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +1,35 %)",
+  "summary": "Bitcoin steht bei 45.965,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,74 % und über 7 Tage gestiegen um 9,39 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 57,31 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Achtung: Bitcoin ist in 15 Min um 2,80 % gestiegen (Grenze: 1,5 %).",
+  "trend": "📈 aufwärts (24 Std: +3,74 %)",
   "changes_pct": {
-    "15 Min": 1.2637014222302745,
-    "1 Std": 1.2637014222302745,
-    "24 Std": 1.3509225259531257,
-    "7 Tage": 6.693073086926436
+    "15 Min": 2.797781455472559,
+    "1 Std": 2.797781455472559,
+    "24 Std": 3.7444138491400714,
+    "7 Tage": 9.390989790332945
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21628691472,
-    "market_cap": 899679078773,
+    "volume_24h": 26627125760,
+    "market_cap": 925009589138,
     "market_cap_rank": 1,
-    "high_24h": 44819,
-    "low_24h": 43187,
-    "change_1h_pct": -0.3185,
-    "change_24h_pct": 0.97525,
-    "change_7d_pct": 5.6562,
-    "change_30d_pct": -21.4071,
+    "high_24h": 45831,
+    "low_24h": 43511,
+    "change_1h_pct": 0.9627,
+    "change_24h_pct": 6.00221,
+    "change_7d_pct": 7.7619,
+    "change_30d_pct": -18.1916,
     "ath": 107662,
-    "ath_change_pct": -58.46766
+    "ath_change_pct": -57.30642
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 2,80 % gestiegen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 220,
-    "positiv": 29,
-    "negativ": 34,
-    "neutral": 157,
+    "anzahl": 223,
+    "positiv": 36,
+    "negativ": 37,
+    "neutral": 150,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 25,
-      "schwerer Schaden": 4,
+      "Regulierung": 28,
+      "schwerer Schaden": 3,
       "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 9,
-      "Michael Saylor (Strategy)": 6,
+      "Donald Trump": 6,
+      "Michael Saylor (Strategy)": 3,
       "Changpeng Zhao (Binance)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Coils in a 'Tight Triangle' After Its Plunge From $60,000. Here's What Happens Next",
-        "quelle": "Moomoo",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdDF4b0VuY2FYOVJVUEoxVTc3NjRKTWZmVmJBblB2QWEzMVNFYUx6TUVGd3VzcXNuSjdJNUU0d0h6R3ZPZUZHdjdqN2RvcWNIaUlCZGNOQnpRekI0SE9WbmstVHhHX0E0c2hyaFkza09vaG5uV0dvcWR4LTRIN3d0YkxYWFFSZmFtcFVzbEVMMEh2MGVIMTRLNHRqX0JHbV96?oc=5"
-      },
-      {
-        "titel": "BTC price analysis: Focus on triangular pattern",
-        "quelle": "CoinDesk",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5"
-      },
-      {
-        "titel": "Bitcoin-Prognose 2027: Wie hoch der Kurs laut Experten steigen könnte",
-        "quelle": "Berliner Morgenpost",
+        "titel": "Coinbase shares climb as Bitcoin recovers on Christmas Eve",
+        "quelle": "StreetInsider",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVVFZnlnVURCWTR6d2N2N3Y0QkRQYy1hZmRvbTlzQUR3Q2c5YVE5eE5JMnliZ25EZGlqLU83bHFzLTNDWG9iVmdxYmVzLUROOVk0NFM2WEk3WTZrdXRKa1lLMTktYVNaN19oeGNKbjZzZDhsYktQcGhlRHFRUy0yN3FQNWtKUHEwSkwzaXk4dVJuZ1U2bzdvTGk3WklHcll4NmI5WUpnaGl2NnloT1lDUnU2YWFBdmR5dHc3c19WVGVnbkc1U01PeWZ2SEJLNFotSlF0RW1TSGdHUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGo3eWlMZFFqbFVsOHgyeFk3cEgtSUt6eV9RSU9JYi1yd2ZTZUNzTmRFZ2tueVJTX3Q5U2pRVURjUE0tTDhyNHhJS3duU01CVzhaNnFFUTZRY1JCc2N0VVV6UkpHcDEtYkoyZmJtYmtkQjlhdGhxUlN2MThrTjBUemJYOTdSVUlDaUFaSWkwNmRpbExIYXRKX2ZoX1VFTlRFWU45MXo3Q3JULU9NNUVISW9n?oc=5"
       },
       {
-        "titel": "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention",
-        "quelle": "Yahoo Finance",
+        "titel": "BTC price range on Dec 24, 2026 at 11am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2ZIbWdUWmNlczBock45RnVQV0hCUVRhN196WGNIbVpoSHU4VzN6U3R1dWNuczZpWk9IYml0d3NMcjBla05UMXZCeHVyaEdkT2RoaGtTOUxYVDgyNGZkeXhDMFB6ZExfOGVWd3NMM0ozV3ZCNmVlVGRpTDB1LW9Hb0ZteDMtdHNqVks3X09UemtmV1NOOWk2d1ZMWXRfNzlyLWRGWQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc3Z2cXNySGFNR3lWRHFIdWkxNjI0cVZxRDJ4OGxuR1FONndmVVluMGhwVG1OcEhEUmh1U21jZHlCNTZkSTNjSW1XdTd5ckt1R2xrLXN6c3h6WFBneUNDZ2w3RE16c2ZqbGRRa25MdjhMMm5sUGN2TE82Uk4wNC1wV2wzdUh4UlhhblVkdFlGSExjOFk1OXJXUUFTQlpfTjFYaEZGVE53OHJ4Z2YyQWtkRC1QXzRvems?oc=5"
       },
       {
-        "titel": "Bitcoin Kurs: 47.720 Dollar und minus 45 Prozent im Jahr – Bitwise hält 2027 eine schnelle Erholung für möglich – was spricht dagegen?",
+        "titel": "Bitcoin ETFs lost $6.5 billion in November as Coinbase expects them to lead demand in 2027",
+        "quelle": "PrimeXBT",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbW5yYU5wUktzZTM3WWRkRGtneU5xSDdkZ2xZV19KN3l2bWMwck1qcmpTbGN5TWhHX0laajREUm9kUzZoNDdZYnRvQ0pYUmVXWXBjLUpGSmt0NU5lYmtWa3k0OTdoZHJwUHBMUWs0dTVQYm5VbV82ZkFHUFo2T3lnOThkWFBLTC1MeWJQNTA4eHdlWHJRaE9qeEllZ1A5MGhhX3JTV282S21fOFU?oc=5"
+      },
+      {
+        "titel": "Schuldenwelle von 22 Billionen Dollar droht Bitcoin und Aktien zu belasten",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOM3pabjhzVWJ2UHExZm9WNklpZFFlUl9hWjFnTDNmdU81eGUxcGtXSWJmdUpRMnpNX3BUbkNyN2dVNWVvM0xNdHA2b0dPZUFFRVFrSjRtQW5scHN4?oc=5"
+      },
+      {
+        "titel": "Strategy Aktie: Bitcoin nahe 49.000 Dollar treibt den Kurs",
         "quelle": "AktienCheck.de",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ01RaUJnREVvT3FjSExMdHRkX3FhNjhCTDl2NGlOaWc5d1Jia2JsMmVYc0FJbXVVWEw5dTY0VzlQakkzX3NELXgwSXpBTXJwcThYbXp4cHlzQkttWEdvZVg3bHZBYm1vZGNGWkFMZmEyNXdiUnk3RTI5SFZhTTZPSnZRckdrZFZycGdMOEtSLWxGd0k1S1E2Ri1OUQ?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3RtMDlnQWdrdzRqb21fc3B1SWFUaWhkRzJVTnBKVDFvNjNwVkJtZnlWR2FDbTNlVnFFWHJHYzExTFVieGl1YkktYWE3SnloVGItNnpQaENmLWlOR2I4azItUDNvN01sOEhKVG8zbFplbUxKQkVINjV3cnhPdGZTU3diUmVhekE2?oc=5"
       }
     ]
   },

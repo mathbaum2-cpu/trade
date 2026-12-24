@@ -23,3 +23,4 @@ timestamp,window,change_pct,price,text
 2026-12-18T23:48:03+00:00,15 Min,0.6,7301.33,"S&P 500 ist in 15 Min um 0,60 % gestiegen (Grenze: 0,5 %)"
 2026-12-22T16:09:59+00:00,15 Min,-0.653,7301.14,"S&P 500 ist in 15 Min um 0,65 % gefallen (Grenze: 0,5 %)"
 2026-12-23T20:58:41+00:00,15 Min,0.631,7376.62,"S&P 500 ist in 15 Min um 0,63 % gestiegen (Grenze: 0,5 %)"
+2026-12-24T15:19:20+00:00,15 Min,0.687,7429.14,"S&P 500 ist in 15 Min um 0,69 % gestiegen (Grenze: 0,5 %)"
