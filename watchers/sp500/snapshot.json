@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-24T20:45:56+00:00",
+  "timestamp": "2026-12-25T00:57:07+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +1,37 %)",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 200 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +0,74 %)",
   "changes_pct": {
-    "15 Min": 0.024094309704756723,
-    "1 Std": 0.024094309704756723,
-    "24 Std": 1.3715504904923197,
-    "7 Tage": 3.31210810961114
+    "15 Min": 0.0,
+    "1 Std": 0.0,
+    "24 Std": 0.7362450553234462,
+    "7 Tage": 3.2561209460022775
   },
   "market_open": false,
   "factors": {
@@ -29,47 +29,47 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 189,
-    "positiv": 57,
-    "negativ": 9,
-    "neutral": 123,
+    "anzahl": 200,
+    "positiv": 58,
+    "negativ": 6,
+    "neutral": 136,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 5
     },
     "personen": {
-      "Donald Trump": 11
+      "Donald Trump": 9
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street an Heiligabend: Alle Sektoren im Plus – Wie viel Santa-Rally steckt im S&P 500?",
-        "quelle": "AktienCheck.de",
+        "titel": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+        "quelle": "The Motley Fool",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2xaLTNXQzVpanZMTGM4TjhIQ0p4S2Z6OW1CZlppc2d3MTRLSzRHUGNzTzNvM3diN2xuTjdwc21RaHdzTlk0SmVzTEJZbzJlSXpJU3NBRzh6dV9xR0puR2lpRTc0eGxZMVJ5OFRSYzhjR3g0elhSamVPOVF6RXZUd3JESmRoei1McGJUWU1hSWpLMnotV1lCNQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHFiSE50Si1vX1pmdmJ5UVBXMWVobmRMb2VVOXh0cW81V2UwUUtGY09GdEU5dDN0c2xPcUtHbHFCanFQUG5FUmo0RWZWQ3BYMERRMFhUNjdWSU44Y0Q3UnNTb1czdkNKOVdseDRNdVNPSWJlRDVka2lYWWh6d3g5aml4bi1feUhvbkpDQUpFRzlrUXBDOFJTWWpyOElDT0FkS0xFYlJXYkhrU1ljbFJpbFNIU0ZCUQ?oc=5"
       },
       {
-        "titel": "Expert uses AI to analyze Wall Street's forecasting track record",
-        "quelle": "Fox Business",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6TEViUUxOY1ZRSUpZSnlYUnFSbWNuVGNPTUlIZE85ZHBKOTFSSnRGWkx1RWoxS0dIWDFna1VuaFp5VXN2ZlhCTkNYb01iRGhBMDh5aWxtUnJvMTA?oc=5"
+        "titel": "What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts",
+        "quelle": "Українські Національні Новини (УНН)",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaW9GQlJIYmVJaHJFWVI2V01Lc3NIT2VzMVl3NnUxTHZJeC1vaHkxZ2JMZjdKZVFXUmMxeU95amRudVNQOTNKUmVFYk8yMm55ckJqSjNzSDRhcmhlUzJSdjhoR1Q5WE00bFZyZTR5eWZlTGl0NG5mM0NQUkVQV0hmRVJPYVRjMm4xTTBYYlljaXgyamtNdUpjM0cyVjRXQdIBnAFBVV95cUxNQTFRa1BsdEFKUVJPWExkc0FsSlB0YXNhaWNvSU8tSmVzSWdpdGVKdkZwTDlvWW1SWHpMa0czOURBZ293bVYzSjBZRjkxN2dGam5xLUd2QnVGcWhYSlJGcGpLc0hmWDY4OUNuSTc3OXk0U2Y3R0NIeExBZ1h4THVMd19GMV9EVDZMY2hsN09adll2VUpHR2F5T2hhMjY?oc=5"
       },
       {
-        "titel": "S&P 500 Top Gainers and Losers in Today's US Session",
-        "quelle": "ChartMill",
+        "titel": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+        "quelle": "Yahoo Finance",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXpwdEs4UEhDSkstaHVwUkZhQnFOU0ZlRXlrUFJTWmNjNThzU2l1MWotYm1xSnBLYUthTHBkSVlOT213Y1BQUk1fSEJPT1E1bnpkTkpCdEpNQzgyTWlXUXZiRWJ2SXp2Tnc5eUhDUzBONGRKUklyZkRHV2FleWJ5elJrdkJHRWFhd1ZxNkZRczBWN0VTN2JFTHg0TW1rak5jV0Uxcg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5"
       },
       {
-        "titel": "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points",
-        "quelle": "Investor's Business Daily",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUk5wUk5qa0J6bzBtMWpyRThZRmhSUDZEWkVCb1pXa3NuMVZjSG04azZnaHNqQ0ttd19FR3BwR24zM0NEaEhBR1VQc0l3akZGaGFHaW5LSFlXemJFZVo3T25LTFZyYy1vTWRxVHhUMllmcmpWR3RJeS01dkRZOWJlOW5qdTluR2RyQktCc1BWQlZSd3VHRE9rZlZhdGc1WkJUYmRVUFc2YUk0dEFWaVE?oc=5"
+        "titel": "S&P 500 futures price on December 28, 2026",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkhoT2pxSUxlTzlhbjNzb21pY3p4NDVQUUZjRGxtdmx0clR5Mzl3WGpHSVg4SDl2QWc5Y3RxaXI3N2RWbVJubHVFQkwwb2Z5RE5Uc3RRbm9MekVhZUpITkl1WnZLZHFZUjZOYzZpQ1pBaXJGU0JkcXpOVWpFRUJ1bC1Beldoa0F5MThvOHhWalh5VHpKeFBVLWtJM1poUC13UVZIcWdLVEVEQllta1JLeE94Z2x4ZUd4?oc=5"
       },
       {
-        "titel": "Today's US Session Stock Market Movers: SGLY and CLRB Lead Gainers, AXG and MIRA Lead Losers",
-        "quelle": "ChartMill",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGl1alVBNndtd3FYTTYtbUxhN3FnRDBIS0dHa0xQYmhOMFdqdlA4aFlYTUI5cmNudFRWRUVyWE9JX2xNeWlWMk1zeEoyUEN5YXZoek1OM1dNSER6emVnbU5EVGJUeGVSY1RHajVtbE5FbzJDZGZtZW11T2VyVVJ0VUlaSXF4eVFScGVXY3RoMWx5VjYwaWNKd1ZHeUowcGk2QnFyLTVVS1pWTHRCM20xd193aGZZTlVkTlJGcTRFZ181Y1hnZkFRYmFKLW1FdFhZM3E0U1dVX3A?oc=5"
+        "titel": "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran",
+        "quelle": "The Dark Side Of The Boom",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5"
       }
     ]
   },

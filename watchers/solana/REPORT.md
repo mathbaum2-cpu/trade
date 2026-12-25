@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **24.12.2026 21:45 Uhr** (deutsche Zeit)
+Stand: **25.12.2026 01:57 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 56,10 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,82 % und über 7 Tage gestiegen um 4,31 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 28 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 57,23 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,14 % und über 7 Tage gestiegen um 9,34 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 79,96 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 34 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 56,10 €
+## Aktueller Kurs: 57,23 €
 
-- **Trend:** 📈 aufwärts (24 Std: +2,82 %)
-- **Letzte 24 Std:** Hoch 57,96 € · Tief 54,71 €
+- **Trend:** 📈 aufwärts (24 Std: +3,14 %)
+- **Letzte 24 Std:** Hoch 57,96 € · Tief 54,88 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -2,23 % |
-| 1 Std | 🔴 ▼ -2,23 % |
-| 24 Std | 🟢 ▲ +2,82 % |
-| 7 Tage | 🟢 ▲ +4,31 % |
+| 15 Min | 🟢 ▲ +2,01 % |
+| 1 Std | 🟢 ▲ +2,01 % |
+| 24 Std | 🟢 ▲ +3,14 % |
+| 7 Tage | 🟢 ▲ +9,34 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 2,8 Mrd. €
-- **Volumen ist** etwas höher als üblich (+19,73 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,5 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,36 % davon entfernt
-- **30 Tage:** 🔴 ▼ -13,69 %
+- **Volumen ist** etwas höher als üblich (+18,55 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 34,1 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -79,96 % davon entfernt
+- **30 Tage:** 🔴 ▼ -12,40 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
-- **Meldungen 24 Std:** 28 (4 positiv, 2 negativ) – eher positiv
-- **Kategorien:** Regulierung (2)
-  - 🔴 [So viel Verlust wäre bei einem Solana-Investment von vor 3 Jahren angefallen](https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1ZKdjQtQ0pNcUdDVXVOVmJwOHA2TlJ3ZVI0U0pZelVNUko5c0pLeC1rWDN0R3VWN0prc1k0a3gwVl9laGFVa3d0QlNBWndVRWhOZFVpZUdQb3JGLXJVT0QtUkotNkV2UW1SaVh4MXJ6N2gyV3lYaHBMQ3V5M2k4R0NCVTVnbWQ5MWN0ZGVKSGtYNWlhd1lhNGN1b0RRVERKekZtUlNXV1k3ZlhDY2RvMTc0aS0tVlpfdFJUWEc3d1A4c2lZS0I2MzM3bTc?oc=5) – _finanzen.ch_
-  - 🔴 [Solana: So viel Verlust hätte ein Investment von vor 3 Jahren eingebracht](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnZxUTBUXzdpT1EyNXlHa05fN0cxYW9fNUFRNW9aRU83SWN1c1o1ZzRHTGV4LTQ1Qm9zMU83bWJlZ3lTRHMwWTRUbWpwSVNBM1gwM3JKejdTckNtcTM4OTNOYzlhMEdTUk5uaW1LTDZGX0pZall1cEZKUE82UXMwTFhfRWt0VVE0dTZ2enFGcmplSDZPTk9JSUpwS09NUkk2SWgxQzB1ZnRDWHV1UUttQ3M0d3lQaEVVdjZPa3JPRThYQzA?oc=5) – _Finanzen.net_
-  - 🟢 [XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U?oc=5) – _PrimeXBT_
+- **Krypto-Stimmung (Fear & Greed):** 15/100 – extreme Angst
+- **Meldungen 24 Std:** 34 (5 positiv, 2 negativ) – eher positiv
+- **Kategorien:** Regulierung (4)
+  - 🟢 [Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto](https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5) – _Nasdaq_
+  - ⚪ [SOL Strategies verliert 102 Mio. C$ und verkauft 35 % seiner Solana](https://news.google.com/rss/articles/CBMijAFBVV95cUxPbll3Ty0ycWZKNkpLMGtfSHFtQmRlSVhvU1VGTnR1am8xbW15b2RIT2FxZ1BpT2dJUkVYc2pOckRweUFscmwtNHAwb0ROU25Rb2pwQjU5UFJ3dFh0M0dhcnI3SkQ0LWlzQmtKVURCLUFtcERYRTFGVktXSTd6NWxzU1JINnpfT1ZBdkNjbQ?oc=5) – _CoinMarketCap_
+  - ⚪ [SOL Strategies Loses C$102M, Sells 35% of Its Solana](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT05UbDdfVFI1V3R0Q3FVZTVHT0hvWm9QUXluRnY5eHR3eEtVX2k2NmpCaFc1TWc0Rk5zSllMNG9jNm1TeDU3UmFOR2hRSFMyMDI2NXRyc2lGcFNFdF84dy13a2x1V2tTTmstcUdjb3VZbFdINlo0UFFORERyM2c0TGNaUGJZZmZv?oc=5) – _CoinMarketCap_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

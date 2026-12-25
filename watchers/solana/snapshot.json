@@ -2,79 +2,79 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-24T20:45:56+00:00",
-  "price": 56.1,
+  "timestamp": "2026-12-25T00:57:07+00:00",
+  "price": 57.23,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,10 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,82 % und über 7 Tage gestiegen um 4,31 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 28 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,82 %)",
+  "summary": "Solana steht bei 57,23 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,14 % und über 7 Tage gestiegen um 9,34 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 79,96 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 34 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +3,14 %)",
   "changes_pct": {
-    "15 Min": -2.230742418961312,
-    "1 Std": -2.230742418961312,
-    "24 Std": 2.8225806451612887,
-    "7 Tage": 4.31387132763109
+    "15 Min": 2.014260249554359,
+    "1 Std": 2.014260249554359,
+    "24 Std": 3.1357001261488464,
+    "7 Tage": 9.342758884218558
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2807216719,
-    "market_cap": 33462959980,
+    "volume_24h": 2812338518,
+    "market_cap": 34142192522,
     "market_cap_rank": 7,
     "high_24h": 57.96,
-    "low_24h": 54.71,
-    "change_1h_pct": -0.4328,
-    "change_24h_pct": 0.72543,
-    "change_7d_pct": 3.3396,
-    "change_30d_pct": -13.6907,
+    "low_24h": 54.88,
+    "change_1h_pct": 0.4658,
+    "change_24h_pct": 3.78951,
+    "change_7d_pct": 6.7827,
+    "change_30d_pct": -12.3962,
     "ath": 285.6,
-    "ath_change_pct": -80.35849
+    "ath_change_pct": -79.96284
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 28,
-    "positiv": 4,
+    "anzahl": 34,
+    "positiv": 5,
     "negativ": 2,
-    "neutral": 22,
+    "neutral": 27,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 2
+      "Regulierung": 4
     },
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "So viel Verlust wäre bei einem Solana-Investment von vor 3 Jahren angefallen",
-        "quelle": "finanzen.ch",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1ZKdjQtQ0pNcUdDVXVOVmJwOHA2TlJ3ZVI0U0pZelVNUko5c0pLeC1rWDN0R3VWN0prc1k0a3gwVl9laGFVa3d0QlNBWndVRWhOZFVpZUdQb3JGLXJVT0QtUkotNkV2UW1SaVh4MXJ6N2gyV3lYaHBMQ3V5M2k4R0NCVTVnbWQ5MWN0ZGVKSGtYNWlhd1lhNGN1b0RRVERKekZtUlNXV1k3ZlhDY2RvMTc0aS0tVlpfdFJUWEc3d1A4c2lZS0I2MzM3bTc?oc=5"
-      },
-      {
-        "titel": "Solana: So viel Verlust hätte ein Investment von vor 3 Jahren eingebracht",
-        "quelle": "Finanzen.net",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnZxUTBUXzdpT1EyNXlHa05fN0cxYW9fNUFRNW9aRU83SWN1c1o1ZzRHTGV4LTQ1Qm9zMU83bWJlZ3lTRHMwWTRUbWpwSVNBM1gwM3JKejdTckNtcTM4OTNOYzlhMEdTUk5uaW1LTDZGX0pZall1cEZKUE82UXMwTFhfRWt0VVE0dTZ2enFGcmplSDZPTk9JSUpwS09NUkk2SWgxQzB1ZnRDWHV1UUttQ3M0d3lQaEVVdjZPa3JPRThYQzA?oc=5"
-      },
-      {
-        "titel": "XRP and Solana lead 2026 altcoin ETF inflows as Zcash and Hyperliquid funds gain ground",
-        "quelle": "PrimeXBT",
+        "titel": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
+        "quelle": "Nasdaq",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXlZQ3F1aWdaWUtsdlpfTzlVWHJHOEdiYW02d1RFb0trSG5MU29Wa2RjSEV5T2pTLUpyNEVGUVEtc2dOQ2ZRMWtVUHhBMkdKNzBZRWlVZXdQZUF3cWtFeHkzS3d5d01CcDhuTGpNb3VwaXBaVENJUGxoNFMwVTdCUl82SWJzczE5cEk2SjhpWXVuek1UMmdEOEVJamk5MXJBRFN2WnNqZ3R4S0U?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5"
       },
       {
-        "titel": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt",
-        "quelle": "Yahoo Finance",
+        "titel": "SOL Strategies verliert 102 Mio. C$ und verkauft 35 % seiner Solana",
+        "quelle": "CoinMarketCap",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFBQW4zOW1PRHRkcjlReXlvZFJrS25IUW1SRV9mcld0cG9FZUtLYmVwakQxcURXUFdnb0Zib0FaYUNlTHU4WHFrVHNyOUNSR2kxTG15dHZFU0dZUW8tWjBkdW1GbDJTTGdFYTlDREpNaXFic28xTTZMZm50bVhhMDA1MXBYOXBDa0VKWHJ6X1pKc0E5Uy0yRXc3VQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbll3Ty0ycWZKNkpLMGtfSHFtQmRlSVhvU1VGTnR1am8xbW15b2RIT2FxZ1BpT2dJUkVYc2pOckRweUFscmwtNHAwb0ROU25Rb2pwQjU5UFJ3dFh0M0dhcnI3SkQ0LWlzQmtKVURCLUFtcERYRTFGVktXSTd6NWxzU1JINnpfT1ZBdkNjbQ?oc=5"
       },
       {
-        "titel": "Kann Solana seine Gewinne halten, obwohl Abflüsse aus US-ETFs auf eine geringere institutionelle Unterstützung hindeuten?",
-        "quelle": "Traders Union",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0hUNFpTTmcxeWRxQ2sxNzFBR3p5SC1LUVkzVzB5UV9DbmhudXdEdFZWR3RRbExRenZTbkN3WUZrbWJzMHh3VkNNNHBXaWlUOGFKc3E5Vm1KQmlmeWlONndoR0w3VzF4RTdzaGlTRURYalNSLVd1S1I2SWx1bzJUUlBUU1ZyWm81cXZibzJHaC10Vm1WZFY0X2VOTEw?oc=5"
+        "titel": "SOL Strategies Loses C$102M, Sells 35% of Its Solana",
+        "quelle": "CoinMarketCap",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT05UbDdfVFI1V3R0Q3FVZTVHT0hvWm9QUXluRnY5eHR3eEtVX2k2NmpCaFc1TWc0Rk5zSllMNG9jNm1TeDU3UmFOR2hRSFMyMDI2NXRyc2lGcFNFdF84dy13a2x1V2tTTmstcUdjb3VZbFdINlo0UFFORERyM2c0TGNaUGJZZmZv?oc=5"
+      },
+      {
+        "titel": "Prediction: What Could 10,000 Cardano (ADA) or 20 Solana (SOL) Be Worth in 2030?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPa0dNcVJkZ2VfSlFPc0ZDUHFERjBzZVppeS10WkNzbjRsbTlhWWx0cjlHVXo2a3pNYXRCNk1oZEtDTzNqV2daY2FyZ1VQNnBySFpiRFpDN1p5RXRSbVNhTUlJR0dMYktQalA0Y2Zqb0k1Vmg5cnR5LXNpWW93SW81ZUxKQk9Xb1c3Qks4NHpfWDJsbEVBa2lxOHcyYld3SmJ2LTN2dlUtd2hSS3lDZHlfVE5HLXZBT0FmRk9MdVRnWlM4c3R5WnpPWmVkRXk?oc=5"
+      },
+      {
+        "titel": "Solana-ETFs liegen trotz früherem Start 360 Millionen Dollar hinter XRP",
+        "quelle": "Cryptopolitan",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96M21MRjBBNVRjWElCZWxEMlFVQ0lya0xxUzZMYmNuQ2tBNjVrdllNR1JpSXdmWDk0azhsVFNxN0FMT09yMEtYYXM5MU0xb0kxOFZnMnJBLUtYUFA4T2sxODZhZG1YR2NQSjBrOGVkdW5DeGhYcnU2T3dQWmZzNFU?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 13,
+    "wert": 15,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 8
+    "vor_einer_woche": 10
   }
 }
