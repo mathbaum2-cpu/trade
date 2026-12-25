@@ -2,79 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-25T00:57:07+00:00",
-  "price": 46045.0,
+  "timestamp": "2026-12-25T07:39:40+00:00",
+  "price": 46300.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.045,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,41 % und über 7 Tage gestiegen um 10,14 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 57,23 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 244 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Achtung: Bitcoin ist in 15 Min um 1,88 % gestiegen (Grenze: 1,5 %).",
-  "trend": "📈 aufwärts (24 Std: +4,41 %)",
+  "summary": "Bitcoin steht bei 46.300,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,86 % und über 7 Tage gestiegen um 12,16 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 57,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 249 Meldungen, eher positiv. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +4,86 %)",
   "changes_pct": {
-    "15 Min": 1.8807390198030756,
-    "1 Std": 1.8807390198030756,
-    "24 Std": 4.405695886807854,
-    "7 Tage": 10.1370583873514
+    "15 Min": 0.5538060592898252,
+    "1 Std": 0.5538060592898252,
+    "24 Std": 4.85551227466256,
+    "7 Tage": 12.155418826607239
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 34131690536,
-    "market_cap": 926798035996,
+    "volume_24h": 34438433000,
+    "market_cap": 931756699005,
     "market_cap_rank": 1,
     "high_24h": 46559,
-    "low_24h": 43791,
-    "change_1h_pct": 0.4001,
-    "change_24h_pct": 4.82568,
-    "change_7d_pct": 7.8201,
-    "change_30d_pct": -17.7763,
+    "low_24h": 44600,
+    "change_1h_pct": 0.1947,
+    "change_24h_pct": 3.52056,
+    "change_7d_pct": 11.0562,
+    "change_30d_pct": -15.8475,
     "ath": 107662,
-    "ath_change_pct": -57.23183
+    "ath_change_pct": -56.99501
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 1,88 % gestiegen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 244,
-    "positiv": 47,
-    "negativ": 33,
-    "neutral": 164,
-    "tendenz": "gemischt",
+    "anzahl": 249,
+    "positiv": 49,
+    "negativ": 29,
+    "neutral": 171,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 31,
+      "Regulierung": 30,
       "schwerer Schaden": 1
     },
     "personen": {
-      "Michael Saylor (Strategy)": 10,
+      "Michael Saylor (Strategy)": 12,
       "Donald Trump": 5
     },
     "schlagzeilen": [
       {
-        "titel": "Texas city near Houston is eyeing a ban on Bitcoin ATMs as scams skyrocket",
-        "quelle": "Chron",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aTV92X042TTBCUFBrU0lEb0o4OTBWZDlsM1oyVUZvZlJIb0I5Um9LN0lVYjJEUGRnUVF0MlB1b0RsMV9QNnhxTkFZVWJZRWZFWlRSRkxqeHZyeXNqTWxLdXpNdnZPSU43NmJHZkFwU0RDRW5Td2o1Rg?oc=5"
+        "titel": "Bitcoin nears $50k as crypto extends Christmas rebound",
+        "quelle": "Investing.com",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0VTQUVxYXR4VlJjZEc5NFJuNzdRVV95eTFVLUdWaWhGbEU3OVFoUEhfVWFVNXdJbjI1U0xiYjJSMWt5YV9TV2l5anFXSDJmTXVrVDNQcG53d3pvamJMZWQ2cV9Tc1BIa18wSUpEa2Q2MTV2d2ROOFFRclJEOE1mZEpZbHNEd29pTUZ0U1JkVzJnQ2V2Z3NXMk4yVmZfRU9CbkQxSFpSQUtoUmZHVjRqUEJB?oc=5"
       },
       {
-        "titel": "Bitcoin-Verluste zum Jahresende: Anleger können sie noch nutzen",
-        "quelle": "Cryptopolitan",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91c3pvbENjSVplTVAtLXdmNnBuMUljbEFoeXR4UFN6UkhxSFFqdEhWamMzTnVtVDhmdzMwX1AzRkdsT0VqSU5kaFd3RzBoRHEtN3ZFZzBXR2NfdndIaGppVWZmOE1LOEpWRnJweDdyMnlVX3hTMm9KMlhNTQ?oc=5"
+        "titel": "Bitcoin nimmt 50.000-Dollar-Marke ins Visier – Krypto-Erholung setzt sich über Weihnachten fort",
+        "quelle": "Investing.com Deutsch",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNmxXNFdGTEZDSDFTOTVRZFQ2cUVpOFZNZlNmc2Z0VGJvazVqTTJGS1JpeTEyZk9VRXpqdEkyQmh2bWhfNTh6SW1yeXV4X1phbFBLRDNsc0NSVXB2RmV1SXRVYVQ2SWtWWUN1bElWRGVYeGN2M3V6WmNFVHBZdXAya251N204bTJQRUk1VG53cGNwUVlKSzN4NUNQREJzcVluZEdFVGNaLWQzQnJNNFBBdG8tcVd5WTFQMjdRc1dnMnA0SlF5YkRiNUItU1ZYSXN3MUQxSU1kd1FLNng0OXFDZFl3?oc=5"
       },
       {
-        "titel": "How Often Has Holding XRP for 3 Years Beaten Holding Bitcoin?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Open All Christmas, Empty Anyway: Reading Bitcoin Without a Crow",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3Zlc1hpeF9aVkxZT0RDMm9TOFZKUTNRVmFEWlRqSXdMdmRfT0k2S2hKMVB4NU1XTHdYM1ZjMFJ2YlhBdTMxRC1INjZWNUVaa3B0LWtLUTBTNnY4Vnk5WUlEUGNVc3NOeGxvTllkbG5LRjZTVWR2NWR5OVNHQTBCTWk2V2d0cjMtN1FlTmVrXzdOc2tzTkI1ZXliYkRienpmY3Jmb09wWm9xaTdzUnVqVHZLSEEwLWtHY0ZZ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3RIWml5czJFcDNsN011dnlKUUktTHBPOHJSWjJ2dXNGUjJicExROV83Z2RaQlVpRXVjMzIyUzFtRVFsS2swemNqbnV3VGJjdjQ1REFITXVXZnpkMHJSNVZlc2RKY0FoaHVSTzZ6WjVreWMwSkFnTnVUWWp5LUVLakladUJlY3ZMVjdVUFZUZ2NNWWxnQlZDX2R4amNWcWx3VXBRZmdxTGowRFJxM0MtOTYweEI?oc=5"
       },
       {
-        "titel": "BTC price range on Dec 24, 2026 at 8pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Bitcoin steht vor einer Premiere: Bringt 2027 die Lösung?",
+        "quelle": "BeInCrypto",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0o3YUJQOUV2VUx4ZEI0TjB1Mk5lR0VqZTFVV1BQd1dJc01QT0U0Rmw1cFRBN0lKMVhLanh6dUZiZlh5U1VMZG5TVm1QN3FJeThCZlEtUEV5T0dPUG42eHU3ZEk5MjVDV1hDM0l0N0NjSGc4NElWclNfbWlmSG1GVnA0eWo2ODl4RDAwaFgtU0lsaC1CUGdtRTZ2NExUNEhPSm9ETUIxZy00ZzBsclhPY0R1YkRZQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0SFRUVU5IMmVJZmpIdWdLSFB1TlNnM0psQlIzellRLWcwUWwzenltdXRlSnhMaU9NTGlHVEJsdnJ1cFF1bHRzUUJWREIxZnNZN0M4YWtyNXdYOHZoMHhsY1BQR3VLcDU5Um03NG1aZ0JFUQ?oc=5"
       },
       {
-        "titel": "How Two Bitcoin Address Types Could Revive the Fight Over Satoshi’s Coins",
-        "quelle": "Yahoo Finance",
+        "titel": "Bitcoin ETFs draw $281.7 million on Christmas Eve, but Ether funds lead the week",
+        "quelle": "PrimeXBT",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2g0YjFVcnJqME5lNHFjNS1ZVlhQTHFvNElfSzNKODdkY05veDVrQ3k3bDNJTklsRWlfREx4dEx6MmVpQ3FHVGFQd0VMalg5UzY4bWJTR3JZUHk4TlVjazg5MzVCVTlhWkJOWUt2N1ZwM1UxUnMwaUFTQng1Mlh2QVlOV3o?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTRydmkxRVBFN2taUVBBNU5CUk1zTlZUcW9iZWZ2RWZmLUxwTmRBd3ZNRGk2MzJIZEZBSmF0NXgwaDNVTzZFSzVCVFdUVUZPUk1DajgwQjE0eVBUYkVLSEVLVHJtaDZUdXV1QnNPdFpWRDQ5SWVUc01mZzdoaUlCSGVfakpmQ29JQ2FZR3hES2FhOVNZcXUwdUV4S0VjUnZ6WkE0VTJqeUI?oc=5"
       }
     ]
   },

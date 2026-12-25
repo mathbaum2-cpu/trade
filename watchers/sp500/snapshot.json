@@ -2,15 +2,15 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-25T00:57:07+00:00",
+  "timestamp": "2026-12-25T07:39:40+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 200 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +0,74 %)",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 198 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +0,71 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": 0.7362450553234462,
+    "24 Std": 0.7113969890654487,
     "7 Tage": 3.2561209460022775
   },
   "market_open": false,
@@ -29,47 +29,48 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 200,
-    "positiv": 58,
+    "anzahl": 198,
+    "positiv": 59,
     "negativ": 6,
-    "neutral": 136,
+    "neutral": 133,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 5
     },
     "personen": {
-      "Donald Trump": 9
+      "Donald Trump": 11,
+      "Elon Musk": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+        "titel": "Wall Street Morning Brief: All Three Major Indexes Rise into Christmas, Trump Reverses Course to Back Chip Controls, AI Trade Sees a Major Retreat",
+        "quelle": "PANews",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VjhjZENsRGVIVEN0RGZiTzQwRUFNbndiZE9PN2ZVeHAtdlhTREc0ZWtZeVZyRUpaRUF6VEk5cUdiWW8wb0NGcWJURlNNU2E1RV9TYk5ONFF2clZwakhwR3NZdUpGdHlCQ0tXRVc3YmgwY3hEWWdzWXVXUF9YOGc?oc=5"
+      },
+      {
+        "titel": "50,000 Secret AIs Operating Unseen in the U.S. Stock Market: Elon Musk’s Warning, Wall Street’s Frenzy, and the $2 Trillion Anthropic Valuation Debate",
+        "quelle": "36Kr",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16cTJfU1FVMnJsRjR6aEJqb0JYNHdOWVNOOEk1NWZWTmhQQ3F6bDhaN2ExZ2FSak5IRHpYTmJIZlA1NHBob05PU0JxU2xEdE93dmZv?oc=5"
+      },
+      {
+        "titel": "Market News Today Australia: Gold Holds Above US$3,600, Wall Street Rallies as Trump Backs AI Chip Restrictions",
+        "quelle": "Mitrade",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTVVRkJ0b3NTZnRaaDVzRTRMajhNaXJCd1JVZ19MY1VJcHRCc29vT0RUZzBZQ2tFSWp3SW5lSS1RQ1d6MHNQelA5QXlzRUtjNmhRaVJqaHd4bVZyMXI3aUxOcGlUTi1McUtGamJyS050a1lldHJxSFBtblloakFLbzVwQ0k5UVJ3dkNmN3F1c1R0U3BrSXF3UGhsV1ZxU3B6Q09WbkFIdDVNS0c1TjdlQ2Jn?oc=5"
+      },
+      {
+        "titel": "Die Wall Street schloss am Weihnachtstag im Plus.",
+        "quelle": "Vietnam.vn",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3cEtraEJfSHZQV2w5NVZvVWFrSi1wdnQ1Z3hWNkJ6LXJ5SHZzc1pNVmZlSk1HTFdRcXFGNEFEMW5mcVRiWWlySml5SEdONlc4Z3VFeTZsR25yUXJFelNEM09MYjJKOTBFZk85OWh1VV9TYU1R?oc=5"
+      },
+      {
+        "titel": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
         "quelle": "The Motley Fool",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHFiSE50Si1vX1pmdmJ5UVBXMWVobmRMb2VVOXh0cW81V2UwUUtGY09GdEU5dDN0c2xPcUtHbHFCanFQUG5FUmo0RWZWQ3BYMERRMFhUNjdWSU44Y0Q3UnNTb1czdkNKOVdseDRNdVNPSWJlRDVka2lYWWh6d3g5aml4bi1feUhvbkpDQUpFRzlrUXBDOFJTWWpyOElDT0FkS0xFYlJXYkhrU1ljbFJpbFNIU0ZCUQ?oc=5"
-      },
-      {
-        "titel": "What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts",
-        "quelle": "Українські Національні Новини (УНН)",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaW9GQlJIYmVJaHJFWVI2V01Lc3NIT2VzMVl3NnUxTHZJeC1vaHkxZ2JMZjdKZVFXUmMxeU95amRudVNQOTNKUmVFYk8yMm55ckJqSjNzSDRhcmhlUzJSdjhoR1Q5WE00bFZyZTR5eWZlTGl0NG5mM0NQUkVQV0hmRVJPYVRjMm4xTTBYYlljaXgyamtNdUpjM0cyVjRXQdIBnAFBVV95cUxNQTFRa1BsdEFKUVJPWExkc0FsSlB0YXNhaWNvSU8tSmVzSWdpdGVKdkZwTDlvWW1SWHpMa0czOURBZ293bVYzSjBZRjkxN2dGam5xLUd2QnVGcWhYSlJGcGpLc0hmWDY4OUNuSTc3OXk0U2Y3R0NIeExBZ1h4THVMd19GMV9EVDZMY2hsN09adll2VUpHR2F5T2hhMjY?oc=5"
-      },
-      {
-        "titel": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-        "quelle": "Yahoo Finance",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5"
-      },
-      {
-        "titel": "S&P 500 futures price on December 28, 2026",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkhoT2pxSUxlTzlhbjNzb21pY3p4NDVQUUZjRGxtdmx0clR5Mzl3WGpHSVg4SDl2QWc5Y3RxaXI3N2RWbVJubHVFQkwwb2Z5RE5Uc3RRbm9MekVhZUpITkl1WnZLZHFZUjZOYzZpQ1pBaXJGU0JkcXpOVWpFRUJ1bC1Beldoa0F5MThvOHhWalh5VHpKeFBVLWtJM1poUC13UVZIcWdLVEVEQllta1JLeE94Z2x4ZUd4?oc=5"
-      },
-      {
-        "titel": "Wall Street Is Betting on Cheaper Oil in 2027. Somebody Had Better Tell Tehran",
-        "quelle": "The Dark Side Of The Boom",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1RsOHpXb2FyQm9nQ2k5U3NUM3RPM1o1SFdyekhRMEg5Z1JscU9vWkJGdTZUbUhFdjQ4bmRtTkl3WlRUczZrNjU2N2RNXzNtekc3blU4aXVOcEJOX3VZU0dqOWlYbEduTUZJdEJJRjFNMllJcUo2d2NGcWFocGNsX1FIdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2E1OF9hT2ZhTS0zT0xBaHlLeHpCeDk1OVVjQlFoQWtjOThOdWN3bWYwNm5Rc3ozUmJrYTAtcnVSODBfNVhTd3dFSHRnUGZOMVE3WEZ4MUk5bzFKVlJyZTlQa1FFUHdLSHVEVnMyVEVTd01aYWNvcEZ6bS1NX0FZN0UwdkdtcGlPTHUxTGY3NU10SDlkWDBXMGJOMHg0M0tJa3hlMWxmTHFKbmNzOVFmMkVyQWwwM3pvbTVYNkhteWE4NE1FMVNZOTRXa1VmOGpxU1lVS01DWndlY0JDclAxNWFMaVgwZW5ZYzJ3U2FFLVRuVkpy?oc=5"
       }
     ]
   },

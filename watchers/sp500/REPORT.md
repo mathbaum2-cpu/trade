@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **25.12.2026 01:57 Uhr** (deutsche Zeit)
+Stand: **25.12.2026 08:39 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 200 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 198 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.430,93 Pkt
 
-- **Trend:** 📈 aufwärts (24 Std: +0,74 %)
+- **Trend:** 📈 aufwärts (24 Std: +0,71 %)
 - **Heute:** Hoch 7.436,59 Pkt · Tief 7.393,87 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +0,74 % |
+| 24 Std | 🟢 ▲ +0,71 % |
 | 7 Tage | 🟢 ▲ +3,26 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 200 (58 positiv, 6 negativ) – eher positiv
+- **Meldungen 24 Std:** 198 (59 positiv, 6 negativ) – eher positiv
 - **Kategorien:** Regulierung (5)
-- **Wichtige Personen:** Donald Trump (9)
-  - 🟢 [Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHFiSE50Si1vX1pmdmJ5UVBXMWVobmRMb2VVOXh0cW81V2UwUUtGY09GdEU5dDN0c2xPcUtHbHFCanFQUG5FUmo0RWZWQ3BYMERRMFhUNjdWSU44Y0Q3UnNTb1czdkNKOVdseDRNdVNPSWJlRDVka2lYWWh6d3g5aml4bi1feUhvbkpDQUpFRzlrUXBDOFJTWWpyOElDT0FkS0xFYlJXYkhrU1ljbFJpbFNIU0ZCUQ?oc=5) – _The Motley Fool_
-  - ⚪ [What to Expect from Global Financial Markets in 2027 – Wall Street Forecasts](https://news.google.com/rss/articles/CBMingFBVV95cUxPaW9GQlJIYmVJaHJFWVI2V01Lc3NIT2VzMVl3NnUxTHZJeC1vaHkxZ2JMZjdKZVFXUmMxeU95amRudVNQOTNKUmVFYk8yMm55ckJqSjNzSDRhcmhlUzJSdjhoR1Q5WE00bFZyZTR5eWZlTGl0NG5mM0NQUkVQV0hmRVJPYVRjMm4xTTBYYlljaXgyamtNdUpjM0cyVjRXQdIBnAFBVV95cUxNQTFRa1BsdEFKUVJPWExkc0FsSlB0YXNhaWNvSU8tSmVzSWdpdGVKdkZwTDlvWW1SWHpMa0czOURBZ293bVYzSjBZRjkxN2dGam5xLUd2QnVGcWhYSlJGcGpLc0hmWDY4OUNuSTc3OXk0U2Y3R0NIeExBZ1h4THVMd19GMV9EVDZMY2hsN09adll2VUpHR2F5T2hhMjY?oc=5) – _Українські Національні Новини (УНН)_
-  - 🟢 [S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus](https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5) – _Yahoo Finance_
+- **Wichtige Personen:** Donald Trump (11), Elon Musk (2)
+  - 🟢 [Wall Street Morning Brief: All Three Major Indexes Rise into Christmas, Trump Reverses Course to Back Chip Controls, AI Trade Sees a Major Retreat](https://news.google.com/rss/articles/CBMif0FVX3lxTE45VjhjZENsRGVIVEN0RGZiTzQwRUFNbndiZE9PN2ZVeHAtdlhTREc0ZWtZeVZyRUpaRUF6VEk5cUdiWW8wb0NGcWJURlNNU2E1RV9TYk5ONFF2clZwakhwR3NZdUpGdHlCQ0tXRVc3YmgwY3hEWWdzWXVXUF9YOGc?oc=5) – _PANews_
+  - 🔴 [50,000 Secret AIs Operating Unseen in the U.S. Stock Market: Elon Musk’s Warning, Wall Street’s Frenzy, and the $2 Trillion Anthropic Valuation Debate](https://news.google.com/rss/articles/CBMiU0FVX3lxTE16cTJfU1FVMnJsRjR6aEJqb0JYNHdOWVNOOEk1NWZWTmhQQ3F6bDhaN2ExZ2FSak5IRHpYTmJIZlA1NHBob05PU0JxU2xEdE93dmZv?oc=5) – _36Kr_
+  - ⚪ [Market News Today Australia: Gold Holds Above US$3,600, Wall Street Rallies as Trump Backs AI Chip Restrictions](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTVVRkJ0b3NTZnRaaDVzRTRMajhNaXJCd1JVZ19MY1VJcHRCc29vT0RUZzBZQ2tFSWp3SW5lSS1RQ1d6MHNQelA5QXlzRUtjNmhRaVJqaHd4bVZyMXI3aUxOcGlUTi1McUtGamJyS050a1lldHJxSFBtblloakFLbzVwQ0k5UVJ3dkNmN3F1c1R0U3BrSXF3UGhsV1ZxU3B6Q09WbkFIdDVNS0c1TjdlQ2Jn?oc=5) – _Mitrade_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

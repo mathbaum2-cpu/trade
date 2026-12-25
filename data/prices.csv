@@ -224,3 +224,6 @@ timestamp,symbol,name,price,currency,source
 2026-12-25T00:57:07+00:00,BTC,Bitcoin,46045.0,EUR,coingecko
 2026-12-25T00:57:07+00:00,SOL,Solana,57.23,EUR,coingecko
 2026-12-25T00:57:07+00:00,SPX,S&P 500,7430.93,USD,yahoo
+2026-12-25T07:39:40+00:00,BTC,Bitcoin,46300.0,EUR,coingecko
+2026-12-25T07:39:40+00:00,SOL,Solana,57.45,EUR,coingecko
+2026-12-25T07:39:40+00:00,SPX,S&P 500,7430.93,USD,yahoo
