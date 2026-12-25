@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **25.12.2026 16:18 Uhr** (deutsche Zeit)
+Stand: **25.12.2026 21:43 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 157 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 121 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.430,93 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,02 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
 - **Heute:** Hoch 7.436,59 Pkt · Tief 7.393,87 Pkt
 - **Börse:** geschlossen
 
@@ -18,8 +18,8 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +0,02 % |
-| 7 Tage | 🟢 ▲ +3,26 % |
+| 24 Std | ⚪ ■ +0,00 % |
+| 7 Tage | 🟢 ▲ +2,39 % |
 
 ## Markt & Faktoren
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 157 (48 positiv, 7 negativ) – eher positiv
-- **Kategorien:** Regulierung (7)
-- **Wichtige Personen:** Donald Trump (9), Elon Musk (2)
-  - ⚪ [Tesla: Wall Street erwartet 479.600 Auslieferungen im vierten Quartal 2026](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnVqU05CSHRjUUZnNllnSUROcVQxODA3RTU1RDljRXpDT3Boc3hwUXFmMlcwU3I0cDN0N1VWNjJxRkFMRWZQREJISzFjei1Sc2dZWjhYNHk5TDd0MU43UEhCT3owNlRqbEVUVjB2OVVKTnRieUsyMEJReWNUUExCdm9SYXMzN19QdjV0OTVYNEswSHNJenZTYURqTUk?oc=5) – _aktien.news_
-  - ⚪ [Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFFmaThubVZWMEtxNzAtQWdqRnJ4S180cWUxNGh1Z2hYWXFVd2xpMW1wbU1ia01OZC1ZdVlZNmgxd1N1LVlUNTQyNlR3SjF0TllTNE9yNkc3VVBwMUpVTEdlX1NjS0lfTDVsa0Vfc0tSV05xR0NRb0tKQ01fakxnS24xU3UybTJsNklrbG00U3pQYnIxaVQtYTcwZHR0X0FDa0JVd19jeXN6cFFy?oc=5) – _investingLive_
-  - 🟢 [Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2NUTUpMd3RyY2pkdmlSZmJPX0dZS0VXUmhWT1U3ZnJmVFJvZU40cDRDU3hQSGhjYi1MT0JNV1FlUEZDYlZhRm93RVc5SjFGVXZVR1N1cGVRUi1IdVE2RzRQRXQ5TWlWZ2xMeGk3M0diNVRfT0pPckFWdUZRZDZyUEVKN1N1WVl1V0l0V3kwQ21KUmtmcXZVZUlDZ0xwYWxRa2NRMFlJM1BfclVyNlRfZl9sMU5Ib2ZpRTl6SGtHTkRRTHZkOS1sbA?oc=5) – _Zacks Investment Research_
+- **Meldungen 24 Std:** 121 (36 positiv, 7 negativ) – eher positiv
+- **Kategorien:** Regulierung (8)
+- **Wichtige Personen:** Donald Trump (5), Jerome Powell (Fed) (1), Elon Musk (1)
+  - 🟢 [A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone](https://news.google.com/rss/articles/CBMizwJBVV95cUxNWE0wd24tRWNzZ2JHeDNBVjBOSEppOFM5LWdOVHpWQm91U05tdXpXdW4xR3R3ZGszcFhBQXcyZTgtVll5aDQzdlZNR05jTVU4U0ZTUWFCZEZJQzE2RC0xRUlDSHZaOWpNaU1lVTZyWUk1blNfM1FNODA1TzN4ZmhET0wzaXZ4ZXJSQlUwWnhyMjlCTGMzNWFkRGJhc0l6elZydmJYQVBDSlgtNkFKbkRLSFhLcDJKS1FkWVdleG1IZllPQ1RzaUxfcTdYdWpYT0JZWkREbTl1aGdHeXROUU5Db3FRMkswajR2MXNZS21yMGQ5TDd3bTVUdHdtX3ZBUUphcnlzUnVXZFlMMmtMQnNwSndnT1ZlTTRTc3FQSGtiekE2Y1ZiR3F1by1MeEhBTV8xb19tejc4Xzh3SkdRVlVWM3NWbnZuVEtyNFlvZ3Jpaw?oc=5) – _24/7 Wall St._
+  - ⚪ [Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWl9HRjRldUxJV2FQcnhEb3NRbnp1MW5OQ0tiMGdVTnBCZFpTY2FLN295a3o1MXpxMzRLLWdzbEdSTGY2NG1HOGVjczdRNmtfSjBqX1VhNFpJVUJtVWVacXkxV3JucEo3T1lBNXcwWDNsLXNBclJYd2V6STdKd0tOVy1KeHBuRFZkczNiSUR3a1Q1U0RpNlN6UkF3dC1WWjVx?oc=5) – _24/7 Wall St._
+  - 🟢 [Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5) – _Investor's Business Daily_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

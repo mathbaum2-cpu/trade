@@ -2,77 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-25T15:18:08+00:00",
-  "price": 46011.0,
+  "timestamp": "2026-12-25T20:43:29+00:00",
+  "price": 46123.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.011,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,10 % und über 7 Tage gestiegen um 10,27 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 57,26 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 226 Meldungen, eher positiv. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,10 %)",
+  "summary": "Bitcoin steht bei 46.123,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,05 % und über 7 Tage gestiegen um 9,72 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 57,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 177 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,05 %)",
   "changes_pct": {
-    "15 Min": -0.6241900647948164,
-    "1 Std": -0.6241900647948164,
-    "24 Std": 0.10007614489285326,
-    "7 Tage": 10.269376407995015
+    "15 Min": 0.24342005172676098,
+    "1 Std": 0.24342005172676098,
+    "24 Std": 2.0533244827967696,
+    "7 Tage": 9.722618707774288
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 33327347770,
-    "market_cap": 925951417827,
+    "volume_24h": 26805908535,
+    "market_cap": 928201641577,
     "market_cap_rank": 1,
     "high_24h": 47276,
-    "low_24h": 44987,
-    "change_1h_pct": -0.5681,
-    "change_24h_pct": 0.04722,
-    "change_7d_pct": 12.2605,
-    "change_30d_pct": -14.7407,
+    "low_24h": 45194,
+    "change_1h_pct": 0.0037,
+    "change_24h_pct": 2.09303,
+    "change_7d_pct": 8.06,
+    "change_30d_pct": -17.2104,
     "ath": 107662,
-    "ath_change_pct": -57.26295
+    "ath_change_pct": -57.1591
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 226,
-    "positiv": 47,
-    "negativ": 28,
-    "neutral": 151,
-    "tendenz": "eher positiv",
+    "anzahl": 177,
+    "positiv": 31,
+    "negativ": 26,
+    "neutral": 120,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 30,
-      "schwerer Schaden": 5
+      "Regulierung": 25,
+      "schwerer Schaden": 7
     },
     "personen": {
-      "Michael Saylor (Strategy)": 15,
+      "Michael Saylor (Strategy)": 6,
       "Donald Trump": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
-        "quelle": "CryptoSlate",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXFkcDBydldKblFlak1WbzE4NVdic1VxTHo3eFljVGF4UGRnVVFhRnFWUm0yYzlHNFRMTk9QcUdhTlFwRzBmcXI1dWNqem4zOVQwVHJJMm9tSFN4SjFKSVFSUW1QQ1Y3YW1qNzVrRDZSRFZEY1FBNG9qTEd1dWw0ZXZCQkJIcXlVOERWdmVOcUc?oc=5"
-      },
-      {
-        "titel": "Bitcoin-Kurs-Prognose: Citi sieht BTC bei 72.597 Dollar",
-        "quelle": "Bitcoin News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaTJ2R1N2TkZuY3BSdkZkRk9vZ29QVEdSNHhvaWh3UVJoamJsVEVDQnFETWk5SlJHejB3azNUeGhnSkZFY0Y5YmVqNzhJMVJYMFNWX3k5X1g5czFkUFpaSGZ3QkEtYS1PMXQ4UlJUb21ZUFhheDZPRE1CdmN1em1ONE1YeTdWc1B4WTdkRk1ZUnZobEhuYW54cjZ6Tm1BOHBxUVFZ?oc=5"
-      },
-      {
-        "titel": "Endjahresrally? Bitcoin steigt wieder über 50.000 US-Dollar",
-        "quelle": "Blocktrainer",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVQ2UnZpTmNXOHJZNFBJd19KUG4zX3JXdUtBdjJ3RUstTGRhVjdoUmlieGtCVVFOR3FNbnJkbnBIeVVkRjJXTE9BWGZoc3UyeWZmRVZzUmJnV0taZjBkSllYQ2ZHRGZ1VHFPalEzbHdzM0ljckh4b0hFc0FST1NEUkowRi0tVFpR?oc=5"
-      },
-      {
-        "titel": "All I Want for Christmas Is a Bitcoin Bottom — Week in Review",
-        "quelle": "Bitcoin News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWpnbDRQV2FyMXBkYXUwcHdrbTFQa2dmd2tVRTNnVHUxX1NuSVFDMjdCYmVWLVFoMkFEYnQxWm9ma2dfMVVyb3VCR24ycnk0d0pIVDFCQ25YcGlrcWtva1BRLWpVeEM1S0lMS251Q3kyQlZLMWsyMngxOG90SmhiN3JUYm1LWVVJRDd4NWkzRVY2U2JFeXNJLWJWelBMTmJZenFsTl9pSll3Zw?oc=5"
-      },
-      {
-        "titel": "Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana?",
+        "titel": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027?",
         "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGdYcFFEV1Q0UTJPWXFleHFOdHNiWlhhUWQtRnB0Y0hiUHRHX293ZlE1T3BDb0Q3cmFpWDJKellPX0E0MzcxaEhnNHJIODlTVGw2US03X1FNeG4zd0lJeGZTbUduWHI2MHMwekVFT01zdi05QnRpcGJXdEpHMy1nTEJQZnJ1bEpVcElMTmVaT0VXcXRMbFFNQmJVX0ZwX19EWFNqMVNUYnFJMlFwa2RhMW51d0xDb3lQNWt1b285ejhXSW9WcXVSQlJQMzhRVDA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUNiYl90WVlpMWRCRUxqVVp6R2dIV0g0d0Z1M1Q3WUhCTms0X1pMWHdNZ2tGM1M3dE9JNllwNC0yamk2NjZ5OXhNX1RlYi1VS1hpRGFsWjFNWUxCLUs1X2Jtaml4aWdCcGVDbHlkM2Fja2JzTTFtVWpyZnU5akQtWUgzTkU1aWhhU01hbzYxMlo5TklrVmlBNDhDSFgtREpEMlNleXVHMDNiUXo4TS1uMm91MGxxOUNIdktybWFLZk11YktJSnE1YUpWdFE?oc=5"
+      },
+      {
+        "titel": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’",
+        "quelle": "Forbes",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5"
+      },
+      {
+        "titel": "Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short",
+        "quelle": "The Economic Times",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxONTZCcG5fNWxDWjNOZ1NWMFdFS2xtZGVGV1N0MWdvZEFjSDZCeVFxZm5ZWEd6QVJtSXoyaTFEblhDSDJpeWdpTVcyc2hGeGZXb1pqdWg4VmR5NHZSaWhCdjFNWWNxS1JsR0NuZTJ5VnBTMExncFB5Z2pXNFRaYllMMDlxMXJ1RDl4bnh1NzhxUnlLYTBWRU80UFJwRTZ2Nkk2UFRNS1BRZTNlelVIc2xrSHlMcGk2VUJMdXEwWk4yeE9PVWxhclpGbmpjWkF0dExhTmF0VmNhNTI2X2J5OWxBZ0Y0dHRYN05URkw1REF0Y3ZRMzkwd2ZHZjVJM0JwUlVDeWR5TU5GVzh4Wm1IV1dRVmV0MHBkcWxnSk1ReG96ZXlVVHBBX0NZRVkyd1FOYjI2dFY5VHVqZGhhYnM5QTRSMGV3UmtRX00wWmp1X3JtRzR3OWNWd2ZzaUxpVlg5bWU1cDJv0gHoAkFVX3lxTFBCSWExYmk5Ym1zLU55U1NmTWJyZVlBMXBHR2hYRzlZR01XeTlfdHFaVzJtYjk1SmlHYlVzSnZ5WF9YVEswNUNrVUVEbEV1T3MzWUZxWF85Q1MzaWNKNUllellIMnV6ZF83Znd0cTRwcUVVdjZtT2ZKbDRtM0NpNWJqMXlrX3FJdm13N3AxTXpJWE1KeWxHQXpGQ09Ld1g5eEhSUmlZU01GRUhEa21Vd3Q2alhLUHpmVXIzTnVYOTl4MVBqZHNBSXFKOVE4Mm1XX2hRRjZpYmRBUzZyNlV5MWtoVVdDZWJ3NU9abmtPeVJTVEZvMHE5aXdBX3RuQ3FrQkdIZm5pQS1rd3RpdXp1QmwweEdLeTg2VmFWRHBiUzRiT3UzRlRORi15U0lqUDc4U2ZFd1dlRW1NSWRhSGh3a1Z3RmhkVGNQTU1pRWRRWU5oOGJmbUFmeEtnQjJLN3RhOTM5bF9vb2hZVw?oc=5"
+      },
+      {
+        "titel": "Bitcoin Price Prediction: Can BTC Extend Its Christmas Rally Despite Persistent Outflows?",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42Z2lpX0pBdGF5aFBTMGJMSWVuMUdpa3ppUFVTOVlqMEk1QkEtN0RZVDBwd3FPOUdzTlJ5WVM5QUkzblB6ckdaakhvbDdzNUxONmdUNUxNRWo?oc=5"
+      },
+      {
+        "titel": "Bitcoin 2027 Outlook: Five Forces That Could Decide BTC’s Next Move",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yMnpidkpBcGNJcDV1TWNEMFo2dzlKaElnYXlid0s0cUQ1QmR5ZDhTcDRZVDk5dkxpWDljVWtJejNzRUR0VE5rR29BaDQwZmpOS0RlVklxWjE?oc=5"
       }
     ]
   },

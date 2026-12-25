@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-25T15:18:08+00:00",
+  "timestamp": "2026-12-25T20:43:29+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 157 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,02 %)",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 121 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": 0.024094309704756723,
-    "7 Tage": 3.2561209460022775
+    "24 Std": 0.0,
+    "7 Tage": 2.385856812767556
   },
   "market_open": false,
   "factors": {
@@ -29,48 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 157,
-    "positiv": 48,
+    "anzahl": 121,
+    "positiv": 36,
     "negativ": 7,
-    "neutral": 102,
+    "neutral": 78,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 7
+      "Regulierung": 8
     },
     "personen": {
-      "Donald Trump": 9,
-      "Elon Musk": 2
+      "Donald Trump": 5,
+      "Jerome Powell (Fed)": 1,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Tesla: Wall Street erwartet 479.600 Auslieferungen im vierten Quartal 2026",
-        "quelle": "aktien.news",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnVqU05CSHRjUUZnNllnSUROcVQxODA3RTU1RDljRXpDT3Boc3hwUXFmMlcwU3I0cDN0N1VWNjJxRkFMRWZQREJISzFjei1Sc2dZWjhYNHk5TDd0MU43UEhCT3owNlRqbEVUVjB2OVVKTnRieUsyMEJReWNUUExCdm9SYXMzN19QdjV0OTVYNEswSHNJenZTYURqTUk?oc=5"
-      },
-      {
-        "titel": "Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test",
-        "quelle": "investingLive",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFFmaThubVZWMEtxNzAtQWdqRnJ4S180cWUxNGh1Z2hYWXFVd2xpMW1wbU1ia01OZC1ZdVlZNmgxd1N1LVlUNTQyNlR3SjF0TllTNE9yNkc3VVBwMUpVTEdlX1NjS0lfTDVsa0Vfc0tSV05xR0NRb0tKQ01fakxnS24xU3UybTJsNklrbG00U3pQYnIxaVQtYTcwZHR0X0FDa0JVd19jeXN6cFFy?oc=5"
-      },
-      {
-        "titel": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-        "quelle": "Zacks Investment Research",
+        "titel": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
+        "quelle": "24/7 Wall St.",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2NUTUpMd3RyY2pkdmlSZmJPX0dZS0VXUmhWT1U3ZnJmVFJvZU40cDRDU3hQSGhjYi1MT0JNV1FlUEZDYlZhRm93RVc5SjFGVXZVR1N1cGVRUi1IdVE2RzRQRXQ5TWlWZ2xMeGk3M0diNVRfT0pPckFWdUZRZDZyUEVKN1N1WVl1V0l0V3kwQ21KUmtmcXZVZUlDZ0xwYWxRa2NRMFlJM1BfclVyNlRfZl9sMU5Ib2ZpRTl6SGtHTkRRTHZkOS1sbA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNWE0wd24tRWNzZ2JHeDNBVjBOSEppOFM5LWdOVHpWQm91U05tdXpXdW4xR3R3ZGszcFhBQXcyZTgtVll5aDQzdlZNR05jTVU4U0ZTUWFCZEZJQzE2RC0xRUlDSHZaOWpNaU1lVTZyWUk1blNfM1FNODA1TzN4ZmhET0wzaXZ4ZXJSQlUwWnhyMjlCTGMzNWFkRGJhc0l6elZydmJYQVBDSlgtNkFKbkRLSFhLcDJKS1FkWVdleG1IZllPQ1RzaUxfcTdYdWpYT0JZWkREbTl1aGdHeXROUU5Db3FRMkswajR2MXNZS21yMGQ5TDd3bTVUdHdtX3ZBUUphcnlzUnVXZFlMMmtMQnNwSndnT1ZlTTRTc3FQSGtiekE2Y1ZiR3F1by1MeEhBTV8xb19tejc4Xzh3SkdRVlVWM3NWbnZuVEtyNFlvZ3Jpaw?oc=5"
       },
       {
-        "titel": "Wall Street Analysts Think ExlService Holdings (EXLS) Could Surge 30.47%: Read This Before Placing a Bet",
-        "quelle": "Zacks Investment Research",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQWl5cWdNNUlsajFtVFNmbXc4bk9SYlRLOUFjU0V3OEJ6VFFmYk9JRE8tQlE1ZmdSMzVZRkU3TDhzdGRqWTFKYnhxOXlnb2pMRWVzdU1jaUFwNUJ3RS1nTWlBNmVjblhSaXFaSWFVVDVOQVg0ZF9heHlGX0NwQmQyWU5Tczd4bVVVUUtRRVYxd0FtS3dkZlhLeXV0OVg2N1NFU09fTkc0QjEtRG5SNVJ2ck1IY3FxSkZmNmpLMF90Y3I3ZTBybldNV0dUeWZIeGg2Z21CYWdYVQ?oc=5"
-      },
-      {
-        "titel": "Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know",
-        "quelle": "Zacks Investment Research",
+        "titel": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMzNyRF9sSkp4WWE5UjlzNF9ETTQtaXlLdVFtamx1WXlYSURRa2hqZzRKMUFQdGlpdjJyYTVWZWRjVzltOENKeVJSSGFkdXhoNF96bEVZTVRvRGVLTHRoejh3djNlbGl0OUYwc1RFZDNjampROHh3N25TdmxYamJyanlJM3FHOVZTME5qZnMzc0c2VFJkTU1yLUQxZU9rcTlKaERqN1JYLU1pbndTN1NHc1VHTEtMM0V6OHpROGVqZFNId0FxdnNJYzY2cmhmWnFPRkVBSTdfbw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWl9HRjRldUxJV2FQcnhEb3NRbnp1MW5OQ0tiMGdVTnBCZFpTY2FLN295a3o1MXpxMzRLLWdzbEdSTGY2NG1HOGVjczdRNmtfSjBqX1VhNFpJVUJtVWVacXkxV3JucEo3T1lBNXcwWDNsLXNBclJYd2V6STdKd0tOVy1KeHBuRFZkczNiSUR3a1Q1U0RpNlN6UkF3dC1WWjVx?oc=5"
+      },
+      {
+        "titel": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
+        "quelle": "Investor's Business Daily",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5"
+      },
+      {
+        "titel": "S&P 500 Laggards: What Went Wrong For FICO, Coinbase, Intuit And Lululemon? - TalkMarkets",
+        "quelle": "Howl.link",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SSDlyVzJnVW81RlYwWWs4TlFiRFJiTmEyWlJtV0k3WWVsYU1nak9XQXhmX1p4NWRJcEJJ?oc=5"
+      },
+      {
+        "titel": "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test",
+        "quelle": "bloomingbit",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBadzRYMDVjcy1wWm92c09Kd29yMWFud2JhemVuZlhxTWhkUURhTDVaR3czb3YzdGlpOUkyR21ZQlRsMmFpSkg2UGJwLWFZREhHS3NJZQ?oc=5"
       }
     ]
   },
