@@ -2,77 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-25T07:39:40+00:00",
-  "price": 46300.0,
+  "timestamp": "2026-12-25T15:18:08+00:00",
+  "price": 46011.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.300,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 4,86 % und über 7 Tage gestiegen um 12,16 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 57,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 249 Meldungen, eher positiv. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +4,86 %)",
+  "summary": "Bitcoin steht bei 46.011,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,10 % und über 7 Tage gestiegen um 10,27 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 57,26 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 226 Meldungen, eher positiv. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,10 %)",
   "changes_pct": {
-    "15 Min": 0.5538060592898252,
-    "1 Std": 0.5538060592898252,
-    "24 Std": 4.85551227466256,
-    "7 Tage": 12.155418826607239
+    "15 Min": -0.6241900647948164,
+    "1 Std": -0.6241900647948164,
+    "24 Std": 0.10007614489285326,
+    "7 Tage": 10.269376407995015
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 34438433000,
-    "market_cap": 931756699005,
+    "volume_24h": 33327347770,
+    "market_cap": 925951417827,
     "market_cap_rank": 1,
-    "high_24h": 46559,
-    "low_24h": 44600,
-    "change_1h_pct": 0.1947,
-    "change_24h_pct": 3.52056,
-    "change_7d_pct": 11.0562,
-    "change_30d_pct": -15.8475,
+    "high_24h": 47276,
+    "low_24h": 44987,
+    "change_1h_pct": -0.5681,
+    "change_24h_pct": 0.04722,
+    "change_7d_pct": 12.2605,
+    "change_30d_pct": -14.7407,
     "ath": 107662,
-    "ath_change_pct": -56.99501
+    "ath_change_pct": -57.26295
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 249,
-    "positiv": 49,
-    "negativ": 29,
-    "neutral": 171,
+    "anzahl": 226,
+    "positiv": 47,
+    "negativ": 28,
+    "neutral": 151,
     "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 30,
-      "schwerer Schaden": 1
+      "schwerer Schaden": 5
     },
     "personen": {
-      "Michael Saylor (Strategy)": 12,
-      "Donald Trump": 5
+      "Michael Saylor (Strategy)": 15,
+      "Donald Trump": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin nears $50k as crypto extends Christmas rebound",
-        "quelle": "Investing.com",
+        "titel": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
+        "quelle": "CryptoSlate",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0VTQUVxYXR4VlJjZEc5NFJuNzdRVV95eTFVLUdWaWhGbEU3OVFoUEhfVWFVNXdJbjI1U0xiYjJSMWt5YV9TV2l5anFXSDJmTXVrVDNQcG53d3pvamJMZWQ2cV9Tc1BIa18wSUpEa2Q2MTV2d2ROOFFRclJEOE1mZEpZbHNEd29pTUZ0U1JkVzJnQ2V2Z3NXMk4yVmZfRU9CbkQxSFpSQUtoUmZHVjRqUEJB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXFkcDBydldKblFlak1WbzE4NVdic1VxTHo3eFljVGF4UGRnVVFhRnFWUm0yYzlHNFRMTk9QcUdhTlFwRzBmcXI1dWNqem4zOVQwVHJJMm9tSFN4SjFKSVFSUW1QQ1Y3YW1qNzVrRDZSRFZEY1FBNG9qTEd1dWw0ZXZCQkJIcXlVOERWdmVOcUc?oc=5"
       },
       {
-        "titel": "Bitcoin nimmt 50.000-Dollar-Marke ins Visier – Krypto-Erholung setzt sich über Weihnachten fort",
-        "quelle": "Investing.com Deutsch",
+        "titel": "Bitcoin-Kurs-Prognose: Citi sieht BTC bei 72.597 Dollar",
+        "quelle": "Bitcoin News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaTJ2R1N2TkZuY3BSdkZkRk9vZ29QVEdSNHhvaWh3UVJoamJsVEVDQnFETWk5SlJHejB3azNUeGhnSkZFY0Y5YmVqNzhJMVJYMFNWX3k5X1g5czFkUFpaSGZ3QkEtYS1PMXQ4UlJUb21ZUFhheDZPRE1CdmN1em1ONE1YeTdWc1B4WTdkRk1ZUnZobEhuYW54cjZ6Tm1BOHBxUVFZ?oc=5"
+      },
+      {
+        "titel": "Endjahresrally? Bitcoin steigt wieder über 50.000 US-Dollar",
+        "quelle": "Blocktrainer",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNmxXNFdGTEZDSDFTOTVRZFQ2cUVpOFZNZlNmc2Z0VGJvazVqTTJGS1JpeTEyZk9VRXpqdEkyQmh2bWhfNTh6SW1yeXV4X1phbFBLRDNsc0NSVXB2RmV1SXRVYVQ2SWtWWUN1bElWRGVYeGN2M3V6WmNFVHBZdXAya251N204bTJQRUk1VG53cGNwUVlKSzN4NUNQREJzcVluZEdFVGNaLWQzQnJNNFBBdG8tcVd5WTFQMjdRc1dnMnA0SlF5YkRiNUItU1ZYSXN3MUQxSU1kd1FLNng0OXFDZFl3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVQ2UnZpTmNXOHJZNFBJd19KUG4zX3JXdUtBdjJ3RUstTGRhVjdoUmlieGtCVVFOR3FNbnJkbnBIeVVkRjJXTE9BWGZoc3UyeWZmRVZzUmJnV0taZjBkSllYQ2ZHRGZ1VHFPalEzbHdzM0ljckh4b0hFc0FST1NEUkowRi0tVFpR?oc=5"
       },
       {
-        "titel": "Open All Christmas, Empty Anyway: Reading Bitcoin Without a Crow",
-        "quelle": "TradingView",
+        "titel": "All I Want for Christmas Is a Bitcoin Bottom — Week in Review",
+        "quelle": "Bitcoin News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3RIWml5czJFcDNsN011dnlKUUktTHBPOHJSWjJ2dXNGUjJicExROV83Z2RaQlVpRXVjMzIyUzFtRVFsS2swemNqbnV3VGJjdjQ1REFITXVXZnpkMHJSNVZlc2RKY0FoaHVSTzZ6WjVreWMwSkFnTnVUWWp5LUVLakladUJlY3ZMVjdVUFZUZ2NNWWxnQlZDX2R4amNWcWx3VXBRZmdxTGowRFJxM0MtOTYweEI?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWpnbDRQV2FyMXBkYXUwcHdrbTFQa2dmd2tVRTNnVHUxX1NuSVFDMjdCYmVWLVFoMkFEYnQxWm9ma2dfMVVyb3VCR24ycnk0d0pIVDFCQ25YcGlrcWtva1BRLWpVeEM1S0lMS251Q3kyQlZLMWsyMngxOG90SmhiN3JUYm1LWVVJRDd4NWkzRVY2U2JFeXNJLWJWelBMTmJZenFsTl9pSll3Zw?oc=5"
       },
       {
-        "titel": "Bitcoin steht vor einer Premiere: Bringt 2027 die Lösung?",
-        "quelle": "BeInCrypto",
+        "titel": "Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana?",
+        "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0SFRUVU5IMmVJZmpIdWdLSFB1TlNnM0psQlIzellRLWcwUWwzenltdXRlSnhMaU9NTGlHVEJsdnJ1cFF1bHRzUUJWREIxZnNZN0M4YWtyNXdYOHZoMHhsY1BQR3VLcDU5Um03NG1aZ0JFUQ?oc=5"
-      },
-      {
-        "titel": "Bitcoin ETFs draw $281.7 million on Christmas Eve, but Ether funds lead the week",
-        "quelle": "PrimeXBT",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTRydmkxRVBFN2taUVBBNU5CUk1zTlZUcW9iZWZ2RWZmLUxwTmRBd3ZNRGk2MzJIZEZBSmF0NXgwaDNVTzZFSzVCVFdUVUZPUk1DajgwQjE0eVBUYkVLSEVLVHJtaDZUdXV1QnNPdFpWRDQ5SWVUc01mZzdoaUlCSGVfakpmQ29JQ2FZR3hES2FhOVNZcXUwdUV4S0VjUnZ6WkE0VTJqeUI?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGdYcFFEV1Q0UTJPWXFleHFOdHNiWlhhUWQtRnB0Y0hiUHRHX293ZlE1T3BDb0Q3cmFpWDJKellPX0E0MzcxaEhnNHJIODlTVGw2US03X1FNeG4zd0lJeGZTbUduWHI2MHMwekVFT01zdi05QnRpcGJXdEpHMy1nTEJQZnJ1bEpVcElMTmVaT0VXcXRMbFFNQmJVX0ZwX19EWFNqMVNUYnFJMlFwa2RhMW51d0xDb3lQNWt1b285ejhXSW9WcXVSQlJQMzhRVDA?oc=5"
       }
     ]
   },

@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **25.12.2026 08:39 Uhr** (deutsche Zeit)
+Stand: **25.12.2026 16:18 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 57,45 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,83 % und über 7 Tage gestiegen um 11,88 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 79,88 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 33 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 56,88 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,87 % und über 7 Tage gestiegen um 10,06 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,09 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 57,45 €
+## Aktueller Kurs: 56,88 €
 
-- **Trend:** 📈 aufwärts (24 Std: +3,83 %)
-- **Letzte 24 Std:** Hoch 57,96 € · Tief 55,70 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,87 %)
+- **Letzte 24 Std:** Hoch 58,46 € · Tief 55,70 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,38 % |
-| 1 Std | 🟢 ▲ +0,38 % |
-| 24 Std | 🟢 ▲ +3,83 % |
-| 7 Tage | 🟢 ▲ +11,88 % |
+| 15 Min | 🔴 ▼ -0,99 % |
+| 1 Std | 🔴 ▼ -0,99 % |
+| 24 Std | 🔴 ▼ -0,87 % |
+| 7 Tage | 🟢 ▲ +10,06 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,7 Mrd. €
-- **Volumen ist** etwas höher als üblich (+13,26 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 34,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -79,88 % davon entfernt
-- **30 Tage:** 🔴 ▼ -10,17 %
+- **Handelsvolumen 24 Std:** 2,6 Mrd. €
+- **Volumen ist** im üblichen Bereich (+7,74 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,9 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,09 % davon entfernt
+- **30 Tage:** 🔴 ▼ -8,53 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 15/100 – extreme Angst
-- **Meldungen 24 Std:** 33 (7 positiv, 2 negativ) – eher positiv
+- **Meldungen 24 Std:** 27 (6 positiv, 2 negativ) – eher positiv
 - **Kategorien:** Regulierung (4)
-  - ⚪ [Solana to Host Community Call on December 29](https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXlUdE9paUJzMGZRTWhuMGw5NG9zNVFjbzJjZjREZ0VCQUJlVm0zTXdveE9VcGgzRGJRMlcyXzQtaDdFZ0JuTm5HWXdOZ043SGFFTHJoZmdHMldvLUNYRGJPOVNLeDNNTnVBYVQwM2pzUXhTWTdva1A5WkNNQjN5UHg3RWtUbktwR2JIekw2NVZKbWtKQU0xU1BBU1IyZXA1aW5uUw?oc=5) – _TradingView_
-  - 🟢 [Wird Solana seine Gewinne trotz anhaltender Unterstützung durch Käufer weiter ausbauen?](https://news.google.com/rss/articles/CBMipAFBVV95cUxORlZSM29xNWxSZWM3eXlwaEJMY1FqcXJiM3BSenplb1R4QzVGYnVtdFgta24xVFZ3RFphbEFNMzJXYTR6Q2hYMG5ZaFVzcV9zVGs3RjBHN0thY2VEdlFRSk1XZDhIVDVJYW40TklUWWkwSkJUWkRFNXBnRVE2U01rZHRHR1FNYk41ZThZZ2FlVmVtbHRFYUFvZnJKekpIOW5ZaGVRTQ?oc=5) – _Traders Union_
-  - ⚪ [Quantenschutz 2027: Solana und Ethereum legen vor, Bitcoin ohne Datum](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFpJdHphSWxvb2xLYnZFX0V4Mm5vN1cxUHZxOVZjMnRfbjRUMFJGN05HSVlpUXFRSGQxZ3psNU5jSldRVVJIb2FaWWV4UDdSQzJMNXBEQ0tlU1JvTWQ1ekVEeDBvRjlFVTVMRWVIZ25ld3FaYTgwVU9PV3gtc0czNTVhdUYzWG5kV2U5OW1WSWoyOF9ZNFNCVnNwSWcxTk9mTGdjdFMzMnFKWVk?oc=5) – _Bitcoin News_
+  - ⚪ [Ripple Is Bigger Than Ever: So Why Is XRP Losing Ground to Bitcoin, Solana?](https://news.google.com/rss/articles/CBMizwFBVV95cUxORGdYcFFEV1Q0UTJPWXFleHFOdHNiWlhhUWQtRnB0Y0hiUHRHX293ZlE1T3BDb0Q3cmFpWDJKellPX0E0MzcxaEhnNHJIODlTVGw2US03X1FNeG4zd0lJeGZTbUduWHI2MHMwekVFT01zdi05QnRpcGJXdEpHMy1nTEJQZnJ1bEpVcElMTmVaT0VXcXRMbFFNQmJVX0ZwX19EWFNqMVNUYnFJMlFwa2RhMW51d0xDb3lQNWt1b285ejhXSW9WcXVSQlJQMzhRVDA?oc=5) – _Benzinga_
+  - ⚪ [Japan’s enish to end Solana treasury business and cancel 400 million yen crypto plan](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVmYyeThscmR4MndLcmR6eEJFSmNfak54SExsVk9PWmN2eXg3bGdXeDJCSnV2SERkWnZLdnhIWmw4LUFSeXFiYjdNMk05VEdUN2VoMEctV3V3WmVXR2puV3dRaV9LWFdVLVg0N1FxZm5UVm85cVF3VDhoUmt1SGF2b0Rxa0E5amk3b3dHSV96X1lCUlJ5d19DbzNNc0kxSm1fa1Rzcl9KRXdjc3c?oc=5) – _PrimeXBT_
+  - ⚪ [Solana-Preisprognose: SOL strebt 68 $ an, während die bärische Dynamik nachlässt](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kYlBBR0tQdUcyVTBYM0dDbEZsQTM0SzJkUEdfTUpsS044WEpCNVRla2tiM2swSXBpXzhTVWp1QVZXbmxXYmQ5TjhUc0wwS2NxSGVOcTlzN3U1OVVVRXU4?oc=5) – _Cryptonews.net_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

@@ -2,15 +2,15 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-25T07:39:40+00:00",
+  "timestamp": "2026-12-25T15:18:08+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 198 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +0,71 %)",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 157 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,02 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": 0.7113969890654487,
+    "24 Std": 0.024094309704756723,
     "7 Tage": 3.2561209460022775
   },
   "market_open": false,
@@ -29,48 +29,48 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 198,
-    "positiv": 59,
-    "negativ": 6,
-    "neutral": 133,
+    "anzahl": 157,
+    "positiv": 48,
+    "negativ": 7,
+    "neutral": 102,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 5
+      "Regulierung": 7
     },
     "personen": {
-      "Donald Trump": 11,
+      "Donald Trump": 9,
       "Elon Musk": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street Morning Brief: All Three Major Indexes Rise into Christmas, Trump Reverses Course to Back Chip Controls, AI Trade Sees a Major Retreat",
-        "quelle": "PANews",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VjhjZENsRGVIVEN0RGZiTzQwRUFNbndiZE9PN2ZVeHAtdlhTREc0ZWtZeVZyRUpaRUF6VEk5cUdiWW8wb0NGcWJURlNNU2E1RV9TYk5ONFF2clZwakhwR3NZdUpGdHlCQ0tXRVc3YmgwY3hEWWdzWXVXUF9YOGc?oc=5"
-      },
-      {
-        "titel": "50,000 Secret AIs Operating Unseen in the U.S. Stock Market: Elon Musk’s Warning, Wall Street’s Frenzy, and the $2 Trillion Anthropic Valuation Debate",
-        "quelle": "36Kr",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16cTJfU1FVMnJsRjR6aEJqb0JYNHdOWVNOOEk1NWZWTmhQQ3F6bDhaN2ExZ2FSak5IRHpYTmJIZlA1NHBob05PU0JxU2xEdE93dmZv?oc=5"
-      },
-      {
-        "titel": "Market News Today Australia: Gold Holds Above US$3,600, Wall Street Rallies as Trump Backs AI Chip Restrictions",
-        "quelle": "Mitrade",
+        "titel": "Tesla: Wall Street erwartet 479.600 Auslieferungen im vierten Quartal 2026",
+        "quelle": "aktien.news",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTVVRkJ0b3NTZnRaaDVzRTRMajhNaXJCd1JVZ19MY1VJcHRCc29vT0RUZzBZQ2tFSWp3SW5lSS1RQ1d6MHNQelA5QXlzRUtjNmhRaVJqaHd4bVZyMXI3aUxOcGlUTi1McUtGamJyS050a1lldHJxSFBtblloakFLbzVwQ0k5UVJ3dkNmN3F1c1R0U3BrSXF3UGhsV1ZxU3B6Q09WbkFIdDVNS0c1TjdlQ2Jn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnVqU05CSHRjUUZnNllnSUROcVQxODA3RTU1RDljRXpDT3Boc3hwUXFmMlcwU3I0cDN0N1VWNjJxRkFMRWZQREJISzFjei1Sc2dZWjhYNHk5TDd0MU43UEhCT3owNlRqbEVUVjB2OVVKTnRieUsyMEJReWNUUExCdm9SYXMzN19QdjV0OTVYNEswSHNJenZTYURqTUk?oc=5"
       },
       {
-        "titel": "Die Wall Street schloss am Weihnachtstag im Plus.",
-        "quelle": "Vietnam.vn",
+        "titel": "Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test",
+        "quelle": "investingLive",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3cEtraEJfSHZQV2w5NVZvVWFrSi1wdnQ1Z3hWNkJ6LXJ5SHZzc1pNVmZlSk1HTFdRcXFGNEFEMW5mcVRiWWlySml5SEdONlc4Z3VFeTZsR25yUXJFelNEM09MYjJKOTBFZk85OWh1VV9TYU1R?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFFmaThubVZWMEtxNzAtQWdqRnJ4S180cWUxNGh1Z2hYWXFVd2xpMW1wbU1ia01OZC1ZdVlZNmgxd1N1LVlUNTQyNlR3SjF0TllTNE9yNkc3VVBwMUpVTEdlX1NjS0lfTDVsa0Vfc0tSV05xR0NRb0tKQ01fakxnS24xU3UybTJsNklrbG00U3pQYnIxaVQtYTcwZHR0X0FDa0JVd19jeXN6cFFy?oc=5"
       },
       {
-        "titel": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-        "quelle": "The Motley Fool",
+        "titel": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
+        "quelle": "Zacks Investment Research",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa2E1OF9hT2ZhTS0zT0xBaHlLeHpCeDk1OVVjQlFoQWtjOThOdWN3bWYwNm5Rc3ozUmJrYTAtcnVSODBfNVhTd3dFSHRnUGZOMVE3WEZ4MUk5bzFKVlJyZTlQa1FFUHdLSHVEVnMyVEVTd01aYWNvcEZ6bS1NX0FZN0UwdkdtcGlPTHUxTGY3NU10SDlkWDBXMGJOMHg0M0tJa3hlMWxmTHFKbmNzOVFmMkVyQWwwM3pvbTVYNkhteWE4NE1FMVNZOTRXa1VmOGpxU1lVS01DWndlY0JDclAxNWFMaVgwZW5ZYzJ3U2FFLVRuVkpy?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2NUTUpMd3RyY2pkdmlSZmJPX0dZS0VXUmhWT1U3ZnJmVFJvZU40cDRDU3hQSGhjYi1MT0JNV1FlUEZDYlZhRm93RVc5SjFGVXZVR1N1cGVRUi1IdVE2RzRQRXQ5TWlWZ2xMeGk3M0diNVRfT0pPckFWdUZRZDZyUEVKN1N1WVl1V0l0V3kwQ21KUmtmcXZVZUlDZ0xwYWxRa2NRMFlJM1BfclVyNlRfZl9sMU5Ib2ZpRTl6SGtHTkRRTHZkOS1sbA?oc=5"
+      },
+      {
+        "titel": "Wall Street Analysts Think ExlService Holdings (EXLS) Could Surge 30.47%: Read This Before Placing a Bet",
+        "quelle": "Zacks Investment Research",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQWl5cWdNNUlsajFtVFNmbXc4bk9SYlRLOUFjU0V3OEJ6VFFmYk9JRE8tQlE1ZmdSMzVZRkU3TDhzdGRqWTFKYnhxOXlnb2pMRWVzdU1jaUFwNUJ3RS1nTWlBNmVjblhSaXFaSWFVVDVOQVg0ZF9heHlGX0NwQmQyWU5Tczd4bVVVUUtRRVYxd0FtS3dkZlhLeXV0OVg2N1NFU09fTkc0QjEtRG5SNVJ2ck1IY3FxSkZmNmpLMF90Y3I3ZTBybldNV0dUeWZIeGg2Z21CYWdYVQ?oc=5"
+      },
+      {
+        "titel": "Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know",
+        "quelle": "Zacks Investment Research",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMzNyRF9sSkp4WWE5UjlzNF9ETTQtaXlLdVFtamx1WXlYSURRa2hqZzRKMUFQdGlpdjJyYTVWZWRjVzltOENKeVJSSGFkdXhoNF96bEVZTVRvRGVLTHRoejh3djNlbGl0OUYwc1RFZDNjampROHh3N25TdmxYamJyanlJM3FHOVZTME5qZnMzc0c2VFJkTU1yLUQxZU9rcTlKaERqN1JYLU1pbndTN1NHc1VHTEtMM0V6OHpROGVqZFNId0FxdnNJYzY2cmhmWnFPRkVBSTdfbw?oc=5"
       }
     ]
   },

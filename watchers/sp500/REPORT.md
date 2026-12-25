@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **25.12.2026 08:39 Uhr** (deutsche Zeit)
+Stand: **25.12.2026 16:18 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 198 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 157 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.430,93 Pkt
 
-- **Trend:** 📈 aufwärts (24 Std: +0,71 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,02 %)
 - **Heute:** Hoch 7.436,59 Pkt · Tief 7.393,87 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +0,71 % |
+| 24 Std | 🟢 ▲ +0,02 % |
 | 7 Tage | 🟢 ▲ +3,26 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 198 (59 positiv, 6 negativ) – eher positiv
-- **Kategorien:** Regulierung (5)
-- **Wichtige Personen:** Donald Trump (11), Elon Musk (2)
-  - 🟢 [Wall Street Morning Brief: All Three Major Indexes Rise into Christmas, Trump Reverses Course to Back Chip Controls, AI Trade Sees a Major Retreat](https://news.google.com/rss/articles/CBMif0FVX3lxTE45VjhjZENsRGVIVEN0RGZiTzQwRUFNbndiZE9PN2ZVeHAtdlhTREc0ZWtZeVZyRUpaRUF6VEk5cUdiWW8wb0NGcWJURlNNU2E1RV9TYk5ONFF2clZwakhwR3NZdUpGdHlCQ0tXRVc3YmgwY3hEWWdzWXVXUF9YOGc?oc=5) – _PANews_
-  - 🔴 [50,000 Secret AIs Operating Unseen in the U.S. Stock Market: Elon Musk’s Warning, Wall Street’s Frenzy, and the $2 Trillion Anthropic Valuation Debate](https://news.google.com/rss/articles/CBMiU0FVX3lxTE16cTJfU1FVMnJsRjR6aEJqb0JYNHdOWVNOOEk1NWZWTmhQQ3F6bDhaN2ExZ2FSak5IRHpYTmJIZlA1NHBob05PU0JxU2xEdE93dmZv?oc=5) – _36Kr_
-  - ⚪ [Market News Today Australia: Gold Holds Above US$3,600, Wall Street Rallies as Trump Backs AI Chip Restrictions](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTVVRkJ0b3NTZnRaaDVzRTRMajhNaXJCd1JVZ19MY1VJcHRCc29vT0RUZzBZQ2tFSWp3SW5lSS1RQ1d6MHNQelA5QXlzRUtjNmhRaVJqaHd4bVZyMXI3aUxOcGlUTi1McUtGamJyS050a1lldHJxSFBtblloakFLbzVwQ0k5UVJ3dkNmN3F1c1R0U3BrSXF3UGhsV1ZxU3B6Q09WbkFIdDVNS0c1TjdlQ2Jn?oc=5) – _Mitrade_
+- **Meldungen 24 Std:** 157 (48 positiv, 7 negativ) – eher positiv
+- **Kategorien:** Regulierung (7)
+- **Wichtige Personen:** Donald Trump (9), Elon Musk (2)
+  - ⚪ [Tesla: Wall Street erwartet 479.600 Auslieferungen im vierten Quartal 2026](https://news.google.com/rss/articles/CBMinAFBVV95cUxQTnVqU05CSHRjUUZnNllnSUROcVQxODA3RTU1RDljRXpDT3Boc3hwUXFmMlcwU3I0cDN0N1VWNjJxRkFMRWZQREJISzFjei1Sc2dZWjhYNHk5TDd0MU43UEhCT3owNlRqbEVUVjB2OVVKTnRieUsyMEJReWNUUExCdm9SYXMzN19QdjV0OTVYNEswSHNJenZTYURqTUk?oc=5) – _aktien.news_
+  - ⚪ [Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test](https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFFmaThubVZWMEtxNzAtQWdqRnJ4S180cWUxNGh1Z2hYWXFVd2xpMW1wbU1ia01OZC1ZdVlZNmgxd1N1LVlUNTQyNlR3SjF0TllTNE9yNkc3VVBwMUpVTEdlX1NjS0lfTDVsa0Vfc0tSV05xR0NRb0tKQ01fakxnS24xU3UybTJsNklrbG00U3pQYnIxaVQtYTcwZHR0X0FDa0JVd19jeXN6cFFy?oc=5) – _investingLive_
+  - 🟢 [Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2NUTUpMd3RyY2pkdmlSZmJPX0dZS0VXUmhWT1U3ZnJmVFJvZU40cDRDU3hQSGhjYi1MT0JNV1FlUEZDYlZhRm93RVc5SjFGVXZVR1N1cGVRUi1IdVE2RzRQRXQ5TWlWZ2xMeGk3M0diNVRfT0pPckFWdUZRZDZyUEVKN1N1WVl1V0l0V3kwQ21KUmtmcXZVZUlDZ0xwYWxRa2NRMFlJM1BfclVyNlRfZl9sMU5Ib2ZpRTl6SGtHTkRRTHZkOS1sbA?oc=5) – _Zacks Investment Research_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
