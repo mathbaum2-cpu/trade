@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-25T20:43:29+00:00",
+  "timestamp": "2026-12-26T00:43:37+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 121 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 92 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
     "24 Std": 0.0,
-    "7 Tage": 2.385856812767556
+    "7 Tage": 1.7750190718677332
   },
   "market_open": false,
   "factors": {
@@ -29,13 +29,14 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 121,
-    "positiv": 36,
-    "negativ": 7,
-    "neutral": 78,
+    "anzahl": 92,
+    "positiv": 22,
+    "negativ": 9,
+    "neutral": 61,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 8
+      "Regulierung": 10,
+      "schwerer Schaden": 2
     },
     "personen": {
       "Donald Trump": 5,
@@ -44,34 +45,34 @@
     },
     "schlagzeilen": [
       {
-        "titel": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
-        "quelle": "24/7 Wall St.",
+        "titel": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027",
+        "quelle": "Bitcoin News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmt0eWJZa2F1ZXhPSDBxM1VNY2JBLXJESVkyMTFPZmRBNHRSbWxXY3gzMG41YzJVUEpFNG9mM1lGeWptTk90WnU3ZHpNLWlUM1hfdXhOOGJ2QlVQRWR2VjBjQzY4UW5CQ3d4ZENlVVJMTURlWXYtd2xISlNvYV9GV0ZSMkdhb0lwbjY4N25OZGFtQW9wS2tXUVRQQmtzQzQ?oc=5"
+      },
+      {
+        "titel": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXpFXzlpeHFjTUxEVC1RMS1VZ2U0TzZJZjlnTHRJX3h0eGZRZEh3TFI3b1NqRXJBUmN6T1RhcnpBTEh3MUVYZ3liYjRvVDJjcVNSaWFhdnRfQ3ZWeERXOVlZTEVqbW1ZTmRhM2JnT1ctLVBxUWJYYU1xdjVLQU84bnM3UE16MzdEQWxNT1Z3NG9LM3pIeWtzdHpfXzlURTU3aWN3NEM5bXpSbm9KWHB2S1REVDdZektyVUdlUHZRU0hLQmZsZTJPLURLRHRrandrejZQbTFNX3FHSFZRU3g4dzZkWEo1WGxjdGZHU0Vn?oc=5"
+      },
+      {
+        "titel": "[2026 Stock Market Chronicle] October: South Korea | From 7,000 to 5,000… A Plunge Unstopped by Record Earnings",
+        "quelle": "www.theconnectmoney.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWTl5dUg1dllQTXNLMndWb25ETHljOThFcGh0ckh5Sk95MkJZNnQ3NGI2ZHB3Z1pUM0JnX0I4S0FKNFplU0tGZ1FiYmpvMEhDWjdGZVNYMjNXV29kanZpaA?oc=5"
+      },
+      {
+        "titel": "[2026 Stock Market Chronicle] October: Domestic Edition | From 7,000 to 5,000… Not Even Record Results Could Halt the Slide",
+        "quelle": "www.theconnectmoney.com",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNWE0wd24tRWNzZ2JHeDNBVjBOSEppOFM5LWdOVHpWQm91U05tdXpXdW4xR3R3ZGszcFhBQXcyZTgtVll5aDQzdlZNR05jTVU4U0ZTUWFCZEZJQzE2RC0xRUlDSHZaOWpNaU1lVTZyWUk1blNfM1FNODA1TzN4ZmhET0wzaXZ4ZXJSQlUwWnhyMjlCTGMzNWFkRGJhc0l6elZydmJYQVBDSlgtNkFKbkRLSFhLcDJKS1FkWVdleG1IZllPQ1RzaUxfcTdYdWpYT0JZWkREbTl1aGdHeXROUU5Db3FRMkswajR2MXNZS21yMGQ5TDd3bTVUdHdtX3ZBUUphcnlzUnVXZFlMMmtMQnNwSndnT1ZlTTRTc3FQSGtiekE2Y1ZiR3F1by1MeEhBTV8xb19tejc4Xzh3SkdRVlVWM3NWbnZuVEtyNFlvZ3Jpaw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVUEzQmdGaUdOSUFxdk1BY2VCRDdyRy1FNkhWNGplQ2ZqRHR2dTdIX2F5UUs3VEhuSzVPTjJpTEYyWXdVRm94bGhSZmcxc2pWRWRHLUswQzcxd2s5SUFEUQ?oc=5"
       },
       {
-        "titel": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-        "quelle": "24/7 Wall St.",
+        "titel": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027",
+        "quelle": "Stocks Down Under",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWl9HRjRldUxJV2FQcnhEb3NRbnp1MW5OQ0tiMGdVTnBCZFpTY2FLN295a3o1MXpxMzRLLWdzbEdSTGY2NG1HOGVjczdRNmtfSjBqX1VhNFpJVUJtVWVacXkxV3JucEo3T1lBNXcwWDNsLXNBclJYd2V6STdKd0tOVy1KeHBuRFZkczNiSUR3a1Q1U0RpNlN6UkF3dC1WWjVx?oc=5"
-      },
-      {
-        "titel": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
-        "quelle": "Investor's Business Daily",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5"
-      },
-      {
-        "titel": "S&P 500 Laggards: What Went Wrong For FICO, Coinbase, Intuit And Lululemon? - TalkMarkets",
-        "quelle": "Howl.link",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SSDlyVzJnVW81RlYwWWs4TlFiRFJiTmEyWlJtV0k3WWVsYU1nak9XQXhmX1p4NWRJcEJJ?oc=5"
-      },
-      {
-        "titel": "Bitcoin’s Move Into Wall Street Puts Decentralized Ethos to the Test",
-        "quelle": "bloomingbit",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBadzRYMDVjcy1wWm92c09Kd29yMWFud2JhemVuZlhxTWhkUURhTDVaR3czb3YzdGlpOUkyR21ZQlRsMmFpSkg2UGJwLWFZREhHS3NJZQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
       }
     ]
   },

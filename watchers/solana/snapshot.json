@@ -2,44 +2,60 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-25T20:43:29+00:00",
-  "price": 56.88,
+  "timestamp": "2026-12-26T00:43:37+00:00",
+  "price": 57.11,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,88 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,39 % und über 7 Tage gestiegen um 8,86 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,08 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,39 %)",
+  "summary": "Solana steht bei 57,11 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,80 % und über 7 Tage gestiegen um 5,47 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,00 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 22 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,80 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 1.3903743315508041,
-    "7 Tage": 8.861244019138761
+    "15 Min": 0.4043600562587849,
+    "1 Std": 0.4043600562587849,
+    "24 Std": 1.8003565062388556,
+    "7 Tage": 5.466297322253003
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1973943936,
-    "market_cap": 33933189300,
+    "volume_24h": 1755107355,
+    "market_cap": 34073122354,
     "market_cap_rank": 7,
-    "high_24h": 58.46,
-    "low_24h": 56.1,
-    "change_1h_pct": -0.047,
-    "change_24h_pct": 1.43349,
-    "change_7d_pct": 5.397,
-    "change_30d_pct": -12.6382,
+    "high_24h": 58.35,
+    "low_24h": 56.52,
+    "change_1h_pct": 0.1614,
+    "change_24h_pct": -0.16798,
+    "change_7d_pct": 6.2873,
+    "change_30d_pct": -12.9389,
     "ath": 285.6,
-    "ath_change_pct": -80.08431
+    "ath_change_pct": -80.00218
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 26,
-    "positiv": 4,
+    "anzahl": 22,
+    "positiv": 2,
     "negativ": 1,
-    "neutral": 21,
+    "neutral": 19,
     "tendenz": "eher positiv",
-    "kategorien": {
-      "Regulierung": 2
-    },
+    "kategorien": {},
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53OWlNcXFuekFDWVhUelgxV2lxelJVT20wU0V3VDFQTGdpZUdja25pbXRXeDVBZGZpVjJBNzVST05MUnpVbGsxSDdtY0pNZW05WGNkNHBUdXoxdw?oc=5"
+      },
+      {
+        "titel": "Solana: Post-quantum mainnet launches - Feb 2027",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjFhZllPQko2R0VLMHI5TWw3elZQdmZwZXJ6V2hWcHp4Y3pFYU9EOWpBSkNMMzZTajVqMENJMi1maUMwUWV0VDVDSmZIQnJab1llMm1uenl4a3hkcmRkN2U3di1TaDZabzM5bF84LWo2TDlPaERhY2hhQklJdEZMb3VsWUxDTWNSeGRGUXBiSkJMcXYxTjBKXzdpNUx4TndTcEdadk8tb0JIdE1MVkE?oc=5"
+      },
+      {
+        "titel": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHBzOHlLVzM4eEtYcmJ2X3l0dWpTLURpM0VtMkxRdXR3d01zTjg0T3hQTFM4dnFOSWZhZVg1RkFZXzNXMjVHdTZHWGQ4SXg2ZzJmSVNLTUZkdmVSYTNteEN6VWhaelhJWFVCQXpjSWpaNW9POWVRckxFYlZqYTdsU1dDM1hJaVhzb3R4UEVSNzZ5SlR1cUxKUTZxeHNHSWJ5MTdkbjhzaHhIMzRKSVhjQ0Zja3VtVmxoZHNVRElsaDFRQUZQcXJZWTR3?oc=5"
+      },
       {
         "titel": "Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade",
         "quelle": "Cryptonews.net",
@@ -51,30 +67,12 @@
         "quelle": "FinanceFeeds",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSXN5TEwzYXBEMkRhNzhBcFIwQ0VuVmZLbTcwazR2QmFEZ2JrYmVISTg5Q21wNXFPcEs2ZEVwRk5pcng5LU9SUzJlUU5RVnJ4THRVWHhpWXZueFFQSU1RcDJzMk9HMDhDNzJ4dFhrMA?oc=5"
-      },
-      {
-        "titel": "Ethereum or Solana: Which Could Deliver the Bigger Recovery in 2027?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVVN5SEVvUzZzME9zX2JKd3pYSnlCX0dQVFM4ZDMwbkdlSVdlM2RmaF9teGhsS0tfanNGSXI5RkNfTFlLNDg1VVhSWTBGdzFjei10bVc2UGxuVDJRQUZ2Rjg0SERUMVFGT05WOElCaE9uanlIeHZicDJjOEo1YTdoT21iMkFoOWhkNXdrVktKMXlBUUVzcUQxZG9nU0xkYW9zeUVaWFdPeURrNXo1eGhmNEFaRTN2NXJfc0xkcDcyLTlUajg?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 25, 2026 at 2pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlR1amdNMndjYl9icXUwbXVVSllDczRTZ0JsR3hMN2h0RV9NOVpvellGYm9BbUdPbTNyZDZQZ3VVa3hkV19uLWpkbDRSTTQ2dl9sWWJPeVhyTEJvOHJlcW9KWjAxekttV2pWVW01TzFqam1CaWpJcWRSWTNSeDNCVkJDLWlRMThrWnVCeDR1dVFZeWYwTklXdHQzRmc0T1VoMngyek5TWGFyWGhpSlE?oc=5"
-      },
-      {
-        "titel": "Solana: Südkorea als neues Testfeld im Alltag",
-        "quelle": "sharedeals.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03WlpxZ24zVkphSGJWUVU2U3F2XzVzRUZlY1ZsVHhWRUY0eUMyMUt2ODZaaGt6bEVJOWZKWnFWWGMyZlBqcHR1N1BwYThRdjdXUGhiOXJFM3hIZGUwRXR0TTA5WkxsclVXR29obU01ZldDV293XzRGWlNJTUs?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 15,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 10
+    "vor_einer_woche": 12
   }
 }

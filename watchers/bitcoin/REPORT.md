@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **25.12.2026 21:43 Uhr** (deutsche Zeit)
+Stand: **26.12.2026 01:43 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 46.123,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,05 % und über 7 Tage gestiegen um 9,72 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 57,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 177 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 46.484,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,85 % und über 7 Tage gestiegen um 8,36 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,82 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 163 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 46.123,00 €
+## Aktueller Kurs: 46.484,00 €
 
-- **Trend:** 📈 aufwärts (24 Std: +2,05 %)
-- **Letzte 24 Std:** Hoch 47.276,00 € · Tief 45.194,00 €
+- **Trend:** 📈 aufwärts (24 Std: +2,85 %)
+- **Letzte 24 Std:** Hoch 47.182,00 € · Tief 45.817,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,24 % |
-| 1 Std | 🟢 ▲ +0,24 % |
-| 24 Std | 🟢 ▲ +2,05 % |
-| 7 Tage | 🟢 ▲ +9,72 % |
+| 15 Min | 🟢 ▲ +0,78 % |
+| 1 Std | 🟢 ▲ +0,78 % |
+| 24 Std | 🟢 ▲ +2,85 % |
+| 7 Tage | 🟢 ▲ +8,36 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 26,8 Mrd. €
-- **Volumen ist** etwas höher als üblich (+11,91 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 928,2 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -57,16 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,21 %
+- **Handelsvolumen 24 Std:** 24,8 Mrd. €
+- **Volumen ist** im üblichen Bereich (+3,48 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 935,5 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -56,82 % davon entfernt
+- **30 Tage:** 🔴 ▼ -16,96 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 15/100 – extreme Angst
-- **Meldungen 24 Std:** 177 (31 positiv, 26 negativ) – gemischt
-- **Kategorien:** Regulierung (25), schwerer Schaden (7)
+- **Meldungen 24 Std:** 163 (28 positiv, 24 negativ) – gemischt
+- **Kategorien:** Regulierung (26), schwerer Schaden (7)
 - **Wichtige Personen:** Michael Saylor (Strategy) (6), Donald Trump (2)
-  - ⚪ [This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027?](https://news.google.com/rss/articles/CBMizAFBVV95cUxObUNiYl90WVlpMWRCRUxqVVp6R2dIV0g0d0Z1M1Q3WUhCTms0X1pMWHdNZ2tGM1M3dE9JNllwNC0yamk2NjZ5OXhNX1RlYi1VS1hpRGFsWjFNWUxCLUs1X2Jtaml4aWdCcGVDbHlkM2Fja2JzTTFtVWpyZnU5akQtWUgzTkU1aWhhU01hbzYxMlo5TklrVmlBNDhDSFgtREpEMlNleXVHMDNiUXo4TS1uMm91MGxxOUNIdktybWFLZk11YktJSnE1YUpWdFE?oc=5) – _Benzinga_
-  - ⚪ [Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5) – _Forbes_
-  - 🟢 [Bitcoin price today: BTC USD reclaims $50,000 as BlackRock-Fidelity ETF inflows hit $281 million and short](https://news.google.com/rss/articles/CBMi4wJBVV95cUxONTZCcG5fNWxDWjNOZ1NWMFdFS2xtZGVGV1N0MWdvZEFjSDZCeVFxZm5ZWEd6QVJtSXoyaTFEblhDSDJpeWdpTVcyc2hGeGZXb1pqdWg4VmR5NHZSaWhCdjFNWWNxS1JsR0NuZTJ5VnBTMExncFB5Z2pXNFRaYllMMDlxMXJ1RDl4bnh1NzhxUnlLYTBWRU80UFJwRTZ2Nkk2UFRNS1BRZTNlelVIc2xrSHlMcGk2VUJMdXEwWk4yeE9PVWxhclpGbmpjWkF0dExhTmF0VmNhNTI2X2J5OWxBZ0Y0dHRYN05URkw1REF0Y3ZRMzkwd2ZHZjVJM0JwUlVDeWR5TU5GVzh4Wm1IV1dRVmV0MHBkcWxnSk1ReG96ZXlVVHBBX0NZRVkyd1FOYjI2dFY5VHVqZGhhYnM5QTRSMGV3UmtRX00wWmp1X3JtRzR3OWNWd2ZzaUxpVlg5bWU1cDJv0gHoAkFVX3lxTFBCSWExYmk5Ym1zLU55U1NmTWJyZVlBMXBHR2hYRzlZR01XeTlfdHFaVzJtYjk1SmlHYlVzSnZ5WF9YVEswNUNrVUVEbEV1T3MzWUZxWF85Q1MzaWNKNUllellIMnV6ZF83Znd0cTRwcUVVdjZtT2ZKbDRtM0NpNWJqMXlrX3FJdm13N3AxTXpJWE1KeWxHQXpGQ09Ld1g5eEhSUmlZU01GRUhEa21Vd3Q2alhLUHpmVXIzTnVYOTl4MVBqZHNBSXFKOVE4Mm1XX2hRRjZpYmRBUzZyNlV5MWtoVVdDZWJ3NU9abmtPeVJTVEZvMHE5aXdBX3RuQ3FrQkdIZm5pQS1rd3RpdXp1QmwweEdLeTg2VmFWRHBiUzRiT3UzRlRORi15U0lqUDc4U2ZFd1dlRW1NSWRhSGh3a1Z3RmhkVGNQTU1pRWRRWU5oOGJmbUFmeEtnQjJLN3RhOTM5bF9vb2hZVw?oc=5) – _The Economic Times_
+  - ⚪ [Bitcoin-ETFs beenden Feiertagswoche im Plus nach 282 Mio. Dollar Zufluss](https://news.google.com/rss/articles/CBMigwFBVV95cUxQVi1Nb0ZFZFd2NDFpMl84SFJDb25rSkZBVGNpV2lWVmQwREJXZ05lVHJ1MXQ2Z1h4SHJhOHZyczd1MTRROXJjZkhYb0RUT0JpR1o2NU9ubmRsOTkxQnI0SlVQZ1lqVzBzT05pTWtzQThJM3N1eXowVG1kY1FZNnJFR25ucw?oc=5) – _Cryptopolitan_
+  - ⚪ [Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?](https://news.google.com/rss/articles/CBMihAFBVV95cUxPQWppU1FNMEFpbFVrZTZGcXI1LVlndnpxaHVtR1JDWU1SYXNjdXc1RGYyVVhqMGZQanh6RFd2UzZnSVc5TWo0MHc5TUQtanE5ZWJwdm9CNE5KdGtNUlgtekVLRmwwRVVEd1BLcXNEVkZDT3FCNE1kcVhwR3VRLUNrcEc0aWo?oc=5) – _CryptoRank_
+  - 🟢 [Bitcoin steigt dank geringerer politischer Unsicherheit, während die USA und China ihre Handelspause aufrechterhalten](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHBVQzZfVHFuZlp6a2FhbFJQM1hfOWVvYVBIZ280Ukxtbmp6bVR5R0xPcXVZNUxEWVFUWDB1TkpsTFl2enNuOGlMSWxuWDdaS093UEJrTzd2TEVULXcyZXNGeERBUzZwSEVCc2NCNlktUXVDRmMyeDV6dnRzM2ZJRkRDeVdaOFl0MGJRYVNVTVItTE0xa1ZjaVpyV3V4bmM?oc=5) – _Traders Union_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
