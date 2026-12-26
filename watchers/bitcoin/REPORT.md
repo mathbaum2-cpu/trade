@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **26.12.2026 14:52 Uhr** (deutsche Zeit)
+Stand: **26.12.2026 19:35 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 46.092,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,45 % und über 7 Tage gestiegen um 4,42 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 160 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 46.329,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,69 % und über 7 Tage gestiegen um 4,96 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 56,97 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 153 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 46.092,00 €
+## Aktueller Kurs: 46.329,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,45 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,69 %)
 - **Letzte 24 Std:** Hoch 46.869,00 € · Tief 45.495,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +1,12 % |
-| 1 Std | 🟢 ▲ +1,12 % |
-| 24 Std | 🔴 ▼ -0,45 % |
-| 7 Tage | 🟢 ▲ +4,42 % |
+| 15 Min | 🟢 ▲ +0,51 % |
+| 1 Std | 🟢 ▲ +0,51 % |
+| 24 Std | 🟢 ▲ +0,69 % |
+| 7 Tage | 🟢 ▲ +4,96 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 18,3 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-23,29 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 927,6 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -57,19 % davon entfernt
-- **30 Tage:** 🔴 ▼ -18,84 %
+- **Handelsvolumen 24 Std:** 16,7 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-29,41 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 932,3 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -56,97 % davon entfernt
+- **30 Tage:** 🔴 ▼ -18,40 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 15/100 – extreme Angst
-- **Meldungen 24 Std:** 160 (20 positiv, 24 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (9), Regulierung (15)
-- **Wichtige Personen:** Donald Trump (2), Elon Musk (1), Michael Saylor (Strategy) (1)
-  - ⚪ [Premium Spread in Bitcoin Options, Which Reached $55 Million, Narrowed by 70 Percent](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWU5EQ29qM2pwcGdKQ3VjT1dqMWxwdFRlam1EQnVrR2NJZ0FJOGhsTDNZVDdrSzlSbk9QUW1fR1cwRFJGX3Y3STB0Ml96bWRlMXA1Ym1GNms?oc=5) – _Cryptonews.net_
-  - ⚪ [Bitcoin Is on Track to Break a Historical Pattern in 2026](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVk5YRWs1THJvTXM5clBHRDlzU3dQSkp4bmxGMDN0VDAxTFgza3Z2cy04WkQ4UUpmZUtzSlp6YXlWQnBXXzktWEt3a1ZvZnhNZnhVVjNBeFo1V2dTdjNlOGxjNUdyRE44QVd4YU1zWXJkNkpLX0txMDRCdWNBSEtUZnNUMUFfVVBRY1RFdG13?oc=5) – _Coinpaper_
-  - ⚪ [Bitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YSExVM0gxMUl1MWJyNUFEcU1fSFA0UktNdkdGU0cwQ0dJVTY3OHFuRkpkdG9Xa2xjd2Z6Z2JsWmQ2MDJORWRRdlFMbFlramlvY195ZQ?oc=5) – _bloomingbit_
+- **Meldungen 24 Std:** 153 (21 positiv, 23 negativ) – gemischt
+- **Kategorien:** Regulierung (20), schwerer Schaden (7)
+- **Wichtige Personen:** Michael Saylor (Strategy) (3), Donald Trump (2), Elon Musk (1)
+  - 🟢 [Glassnode: Bitcoin Needs to Break This Level to Turn Bullish](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWXNnbWQ2a2JUWkktTnhZLXJFQ3Fxc2o0Tkd2cm5qRW4xdDJHeVFmczdzNURMcDNRcG03c1lqaUNMODFlV0I0TTVteWhPakx1YTVHY3ZQU3k?oc=5) – _Cryptonews.net_
+  - ⚪ [Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5) – _24/7 Wall St._
+  - 🟢 [Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFF1OUJFQ01LUVVJSzJUSVBGbGRDTUIwSzJ6YTNTVVRoQ0xYTWtJbEhEMzRnazFMS2pBWXZJSUxpNVBBUGNybE1jcGo5U2VJbXcteDB5TmtuR21KUE5sa2lLek43MVdIbjZiSnQta1FUS2x1cUFmWVpxc1FfZzFydnMwWTNKYnpwMjFEVXZyZHlYSUZFWW41V3FJWEgtd00wRFNraDFjVzZZaXJLdzRnZ0d4Mml0NnV2OXhiWDJPdXZhY2NGOGZnMURuaVE1b2tzejA1dC03ZW9KUW5pNWpNWncxMWw0SjRZdzYwaE1iVkRIQQ?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

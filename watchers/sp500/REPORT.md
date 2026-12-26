@@ -1,6 +1,6 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **26.12.2026 14:52 Uhr** (deutsche Zeit)
+Stand: **26.12.2026 19:35 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 110 (22 positiv, 16 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (4), Regulierung (7)
-- **Wichtige Personen:** Donald Trump (5)
-  - 🟢 [A Globetrotting Jazz Record | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlVjQmdUVEdudnE4QnExR1BVUG5UVWNBS1IxSUt3WVRMbzJxOVV5RWtPM1dkaG5VOVZKQ1ZzcC1zeU45OEU0dk9KRGtrX2dWb0VKa1VVa0xZRWZqNEIxRHlLLVdSWHZ3NHN6NTF5b0lSb0N4NG1XUnlkUXRNUThaM25wem53QWVDYS1USkxkWVdLOFFoUWZnNA?oc=5) – _Magzter_
-  - ⚪ [The Year In Objects | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjd1R0J6WmhjVUtQRnZKUUx2ZE1vTFhnNDQxU3VpQUItdHlQSEdhbVQzMEFvWkRMYlg4N3VObWRnWWZsWDRfN0FxN3UzU1FsNzNwRkJOZTcyYUdYd0JuWW0yWFcwdXZhX2JRWENIRUYxNmd1d2FZdXgyWDlFMDRsa2NSZjV0d0lVY0ZPVm93?oc=5) – _Magzter_
-  - ⚪ [A Complex Coming Of Age | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVVSaUdUWnp0VmI4MVNXdXVoaVVJRUQzYWZQQ2lMdy1RV0VtYXBUZXZEMURYbXh2eHdqUm5vaF9WTlFqLVZibFFDeE1aV0tDblpzaUFfN1N0bW0wYXQzZl9Zbjd0WmxDaGxDdnFLWEIzWTgxSENaeFg4RGxXOXlwUFRvMVBTd18zSXp1Q190c2VlYm5DcUtZNzM4aFA?oc=5) – _Magzter_
+- **Meldungen 24 Std:** 110 (17 positiv, 16 negativ) – gemischt
+- **Kategorien:** Regulierung (5), schwerer Schaden (5)
+- **Wichtige Personen:** Donald Trump (9)
+  - ⚪ [S&P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHB2VDBSaWNkdFpQMFU4cjZFelNtV0dfZmhva201eEdEQ05KQnJnV2hoRW90OWdHYnREWEF5aUd0WG9yRjZyZXBWOGZDaVRJUDVtZ1c3MFg5elhzXzlRVVhTMXRfLVJtdTJfazJ2Z0lFUm53M2pyV01qSFZIdzJKSm9ZQUMxVzNDSEl0OC1EcHFpcFFTc0hiY1FYOWl6dUNzMlpycGw3ZXRQd0xRVTNUZGxoYw?oc=5) – _FinanceFeeds_
+  - ⚪ [The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM19XV3Q5OG1JRUdqWEVlaWx0Q01uOEhWNGRhVzJXRTBGN2xNelNQeHd4cnpMemdvcF9mV2VmOEk3V2xHMWt4enktU1Y1RVdKRlhObEhhUmhzemFCVm9UMHlBNU1wczM3MXhhU1h2Ml81TlFmcmotUHFtZ1BEVHpaemdsTmhVbkhOLXJzV3RBVFhMUF95SlE4MFdRTWNfT1NNYkd6N1Y5NXhfdlNrOXh4Z1VsblloaXNpQ3FVNFpYSXV6MzE0X19lUzV1OHRadGg1RDV1TGFXZjdvYzlT?oc=5) – _The Motley Fool_
+  - 🔴 [Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE's 20-Year History](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjR0UHpLV1R0S0x4Zl94eXBDWVBadFh0M0JWTHE2UFZhcm9IUFYwM05NODNWTk1EVmpqZk1LbW8zd0phRENLdlR5QVVHdHNBNkZFWGpiZ3NQMDBMUkhtcnVvcC1TVWpKWWUzeDJidy1QSW9ZdHJHSlNUYnNvLXJGT1B1cEhvLXhkc19kWjJrTTdVdDVoX2dmUEtLbWZFdWplV3V6aG5fc3UyU1FLM2FjeHFsVGNsTmNwQlBoNWVqd05FSURCcDhDRXRLQQ?oc=5) – _24/7 Wall St._
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

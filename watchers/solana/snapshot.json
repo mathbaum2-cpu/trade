@@ -2,73 +2,73 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-26T13:52:20+00:00",
-  "price": 56.22,
+  "timestamp": "2026-12-26T18:35:19+00:00",
+  "price": 56.28,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,22 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,14 % und über 7 Tage gefallen um 0,78 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,31 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,14 %)",
+  "summary": "Solana steht bei 56,28 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,05 % und über 7 Tage gefallen um 0,67 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,29 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,05 %)",
   "changes_pct": {
-    "15 Min": 0.8611410118406833,
-    "1 Std": 0.8611410118406833,
-    "24 Std": -2.1409921671018344,
-    "7 Tage": -0.7765619484645212
+    "15 Min": 0.1067235859124907,
+    "1 Std": 0.1067235859124907,
+    "24 Std": -1.054852320675108,
+    "7 Tage": -0.6706671373102638
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1440753435,
-    "market_cap": 33546164781,
+    "volume_24h": 1301140108,
+    "market_cap": 33580760814,
     "market_cap_rank": 7,
     "high_24h": 57.74,
     "low_24h": 55.64,
-    "change_1h_pct": -0.0384,
-    "change_24h_pct": -2.26655,
-    "change_7d_pct": -0.8137,
-    "change_30d_pct": -15.3334,
+    "change_1h_pct": -0.0959,
+    "change_24h_pct": -1.34221,
+    "change_7d_pct": -0.2349,
+    "change_30d_pct": -15.3529,
     "ath": 285.6,
-    "ath_change_pct": -80.31421
+    "ath_change_pct": -80.29296
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 16,
+    "anzahl": 20,
     "positiv": 1,
-    "negativ": 2,
+    "negativ": 6,
     "neutral": 13,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 1
+      "Regulierung": 4
     },
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFotSkFVZG4xYVhPeVpBY1pEZmIxZ0VsZmlKNTBQME1SdGEzMkdReGY5UTE1Nk1TdFMzRFFXbkhNbS1ERy1UZkU5bW9uckJyZEJJRUQ5Wjhwb0tqMjNpdlZud2VmQnZuS3hpU3I0UzBXMFJ3bW5CRlJHbjhXemJzRnRWSGx3dkNWWHVPMU5lTFJEMU5qTzFkOFJfUHY4bkN2Zlhmem5OLVprWThQaUJUb2hkYzNQR0xXNHIzWVU3bG4tMFV4V3ZITk5YOElHOG9nSUlTZFVTcVJSd1E0aEE?oc=5"
-      },
-      {
-        "titel": "Crypto: Zcash Crushes XRP and Solana in ETF Inflows",
-        "quelle": "Cointribune",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5"
-      },
-      {
-        "titel": "Solana weitet Verluste aus, während der Abwärtstrend auf anhaltende Schwäche hindeutet",
-        "quelle": "Traders Union",
+        "titel": "Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year?",
+        "quelle": "Coinpaper",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcExqSWMxYkxZN1pIUzItSlc1emlhS2JfV3dwemwxNEJHQ2xBWm5FSWFGRjA2Q3JYUmFSclRaVVBDOVhFM1lJVEhnQ2NseVhyb0R3a2o4VkNUU1o4RjhNRUlIX1BaTVZLLXZpSXUwcVJSbnQ3OXcwcFRnRTdfNU1mNXdIUFVtSFFudGs5VlUzT3k0ejljMVp6aUhPX3NKdm1raExPQkhR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnhhbUlSM2l2RmRaVXdsQUppa2RwQjVfazZUcDVwVENyNWVhQ0o2bC1ZeENvelAwbUV1VjI3Sk5lYlRtU0dINy00RWpOSFVWMEtZT3U0LW93Sjg1X3FzeEdlVmQ2WmV2OFJLZUgwUGVKTDNPdTVhTWVOYUFKaUpXOTVzZnJiRWdCNmM1THo2YVZqWDRqd1E?oc=5"
       },
       {
-        "titel": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%",
-        "quelle": "Cryptonews.net",
+        "titel": "What Would Cardano Be Worth If It Had Solana's Market Cap?",
+        "quelle": "Coinpaper",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53OWlNcXFuekFDWVhUelgxV2lxelJVT20wU0V3VDFQTGdpZUdja25pbXRXeDVBZGZpVjJBNzVST05MUnpVbGsxSDdtY0pNZW05WGNkNHBUdXoxdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTk2cVQ4R2kxSEJOQkFUNjJXMXl0eFVfNTBDbGdvR2NQNGlEZTFVVTByRzJjVHBvbjg0RnZXU2RQaEs4Sm56VWVENkdjTnQ0ZVBIMlJPUjFrcTVHeTNlclFkSkZNOGtxQk5QS3VFVmtMMlJrZHE2WElTUWNQWWRFT3RTQTFpTjI0R0c1U2Vn?oc=5"
       },
       {
-        "titel": "SOL price on Dec 25, 2026 at 7pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Circle’s USDC falls below half of Solana’s stablecoin market",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5"
+      },
+      {
+        "titel": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelJJeGxtR19FWDliLTJjTVUwTjNtWGNmanhnX1pjQVYwYW5RSWZWT3R2UjN1ZGx4WnVjWXdpZzhUOHFuYU1sZWVfWXplWFJ4elEtYmZOcGxTU1Y2S2VvV0RmTmwwUERDM2trWEVQSTRMZzY2TTMyaVl5QXRJanFFSWowTW8xU3VweGhSLTlHbzRDekZLdDI4V3htUGNwUkF0NG5EekJOY1ZNZy1lcXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3AxcWZrcEhvNjVFblg3a3VaSkFmTEM3NVMtemhKMWJsblJDeXlXOXZFTUp1aWczU2ZUdUZSMnVBUjVWbVpzeGlURExIaXUzcXlkZm1ZXzRjby1vbDhTbkxqUzV0QXFHcXBCNjc0QVZSeHlZVkY4SWpxcm5RWTk2YzV3MDJUTS1fT2hGenl3Q3pMbUtaR2s4X1RR?oc=5"
+      },
+      {
+        "titel": "XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed",
+        "quelle": "BigGo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nYlpaYURQZTVfTnZDYm85cjRwbjFhblBvNlFZYUxMSVNJcDdYNE93eHRScjdvTmo3ZElDbUQyeGE4MWZZUFk1SWZoOFVRVGdBVkg0V29rWGxXbThRSG5KQWRnQy1RRTVhZjFtWGlTdEQzS05vc1E?oc=5"
       }
     ]
   },

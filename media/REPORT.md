@@ -1,6 +1,6 @@
 # 📰 Media Watcher
 
-Stand: **26.12.2026 14:50 Uhr** (deutsche Zeit) · 185 neue Meldungen in diesem Lauf
+Stand: **26.12.2026 19:33 Uhr** (deutsche Zeit) · 114 neue Meldungen in diesem Lauf
 
 **Krypto-Stimmung (Fear & Greed Index):** 15 von 100 – extreme Angst (vor einer Woche: 12)
 
@@ -8,22 +8,27 @@ Stand: **26.12.2026 14:50 Uhr** (deutsche Zeit) · 185 neue Meldungen in diesem 
 
 | Thema | Meldungen | 🟢 | 🔴 | Tendenz |
 |---|---:|---:|---:|---|
-| Bitcoin | 160 | 20 | 24 | gemischt |
-| Solana | 16 | 1 | 2 | eher negativ |
-| S&P 500 | 110 | 22 | 16 | gemischt |
-| Allgemeiner Markt | 211 | 15 | 35 | eher negativ |
+| Bitcoin | 153 | 21 | 23 | gemischt |
+| Solana | 20 | 1 | 6 | eher negativ |
+| S&P 500 | 110 | 17 | 16 | gemischt |
+| Allgemeiner Markt | 209 | 13 | 39 | eher negativ |
 
 ## 🗣️ Wichtige Personen (24 Std)
 
-**Donald Trump** – 88 Meldungen
-- ⚪ [China Threatens Retaliation as Trump Backs Chip Export Bill](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ISHkybmxZdUsycFpxNkRycnhxU3l0b2JnUkJYYnVkMEJ5aW1XNk9iZ0lYc0FpWng4TjNiQ20yM3c1VE8yYlRyTGotS01NRzBFdlhpQnp5QkdTdzN5bzh2RHc5OGVEZw?oc=5) – _cwibc.co.id_ (Allgemeiner Markt)
-- 🔴 [Bitcoin Crash 2026: Von Trump bis Quantenpanik, die 5 schlimmsten Tage](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeV85TkJaeUFPVU5zM0ZUcVRyX0g0VXpiWnkzWmhZT2NDNVktNzk4QmI5YWRMWFRNUWpGVlBZMXVldjkxS1dYLUJMQllVNzRHdmp6dkZlZEVJTHhHbUllaml6REtiNmE3Wk9zWWQyQUxmcVJvNGZIMXRRd3RHSUtxTV9SN0pPYWNtNWNNLXJfWV94Z3ljWTZPckNsejF4aldhaG1jMldsS2tGQQ?oc=5) – _Bitcoin News_ (Bitcoin)
-- ⚪ [366 Millionen Dollar für die Trump-Familie: KI legt Geldflüsse von Krypto-Firma offen](https://news.google.com/rss/articles/CBMizgFBVV95cUxObExXVktXeXFCNks0TjdwTDkyY082Z3lxQlZHdUFYcjluaXVsZkhyTzZ5VFRWeXlZMkxSaFpGNXJuMVdwMld3RVd0aW1zckthVW1SeGpWYUxQLWx3Tjd1NXF2ZG1FTXZlcDJJQjVGc3l3cm9OZ3lzZUNZd0lfdXJHMURpRXpETTRDM0xBNkgzcGN4bjdSNE9felpxTnJleG1QYmRxYzVIYkZFTC13TXQ1T2xBWkdLZm9OT3hvNEQxbnRoNUdFZVI0TndaV0otZw?oc=5) – _derStandard.de_ (Allgemeiner Markt)
+**Donald Trump** – 81 Meldungen
+- ⚪ [Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTdkRlFMUU1PWjRnTlhWTmNUTms1X0F2QjZFM0lrVnc3SFdNbDItMDMtSDFfUHR4X2dPYlV4eEI1UUlXbmMxajU4X2Z1QzJnc2ZWZzcxUFZRdVd4VHdOVDVPN1hSdDNGbmotU0FJNm0tUlZzSGhjMzlUR1NKRExXUHBfOVRjSTU4MHpjMGJMNEs2WnhkSDdNT0ZIVnBMamwxdklEQ2NGbGVrb0tYVUJON21Gb1c5US1qTnBTUmxickNBWmpienJ4SlVpcGVYSlhuVTZLQXNvSGJlS0hGSkFlMGRxX1U3dWdtOE1zRkQ5bw?oc=5) – _The Motley Fool_ (S&P 500)
+- ⚪ [Vanguard FTSE All-World Acc ETF: Peking droht Trump mit Konter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUZrVWVKTjdBMUlnM0d5SHQ3eUpNYXF6VXBWdHE1MWxXR0FMZjdudnRSMVpPQUtNQ1VSR1gyZi1rM1NMX2FqXy0xeWhONTZLdjVDWENXaGhORWNybzh1NlFwbDE2Y3ZtR20zdTJCbXNrQlNHeXRNOGNpVlBoQjc5Tmw4MnFKZXBMZjh3Nlczdk00Znd3Mzd3STItVWstV2xyejZ5R3lTWHdIRURTbTdfNjZMaw?oc=5) – _Börse Express_ (Allgemeiner Markt)
+- ⚪ [How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal](https://news.google.com/rss/articles/CBMidEFVX3lxTE1YYjBYQUdfWHQ3MnNLelhZN0ZhR0EwZzJrN21WVEs5NV9GQ0FOelNhRUZUc1djVnh3aU1ZdEdoTXRRYVBxUkl3M1JmN29xbWhkREtSV1J6Y3JuN1VlUm1hZWFETFo0TTYybjJ1czVNUGplZlZ5?oc=5) – _fish4news.co.uk_ (Allgemeiner Markt)
 
-**Elon Musk** – 8 Meldungen
+**Elon Musk** – 5 Meldungen
 - ⚪ [Elon Musk: Tesla und SpaceX mit 30.221 Bitcoin im Plus](https://news.google.com/rss/articles/CBMiakFVX3lxTE4xUmh0UjV1TjZ5YUUxTEJzSHNCVjJmWHdybTVqTjU4Nlc0RTVpcXhxQnRRUHdnWG9DZ3ZIdWF0bnptOGRncUtyaUlCQ0dnQ0ZDLXY3eW1PWENuSV9WQk1rQ1praGQ1TVF1LXc?oc=5) – _CryptoTicker.io_ (Bitcoin)
 - 🔴 [Humanity could lose control of AI in 2027, MIT expert warns as Elon Musk echoes concerns](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQm00YU9JYUVzT05ERU02N1RySkZ6akNXdzZFb2V2MFExRHdvUzVYSlZxb2pFSjd4LVg4Tm8ya0JnSk1DR0tleEZjeERBUktJYjhOQUs3Y0VYRzdwZUIwWHpwaFdQZDZVQ2dXSTR0Ukd3a2xUWld5ZkdIYkpJM2dER0k5aXIwYm9fQ3RybVoyRkNMOXVmekJuVm1Wdk5ITHQxQlFyRTQ3VDVCMzZEU3QwQ3piVWFURGJQSndybmF2Ql9LZw?oc=5) – _ProtoThema English_ (Allgemeiner Markt)
 - ⚪ [Elon Musk Backed Jensen Huang. Then Nvidia Reversed Itself](https://news.google.com/rss/articles/CBMifEFVX3lxTE43aDhxQVI0MFFvYzVhaTBFcUFPSE1yQU9sZUU0Ny1CVWtvZXk1Z3c4VXZZU25wVmZfb2hBN2Jaa2lzekNXZ2JmRllNWWtaTk1TbXlrbmFtNVFLS3RVNG5IdVlwbDZHRV9vNW5jbHBQZVhVS3M3NnR2bE0wdkk?oc=5) – _MethodShop_ (Allgemeiner Markt)
+
+**Michael Saylor (Strategy)** – 3 Meldungen
+- 🟢 [Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFF1OUJFQ01LUVVJSzJUSVBGbGRDTUIwSzJ6YTNTVVRoQ0xYTWtJbEhEMzRnazFMS2pBWXZJSUxpNVBBUGNybE1jcGo5U2VJbXcteDB5TmtuR21KUE5sa2lLek43MVdIbjZiSnQta1FUS2x1cUFmWVpxc1FfZzFydnMwWTNKYnpwMjFEVXZyZHlYSUZFWW41V3FJWEgtd00wRFNraDFjVzZZaXJLdzRnZ0d4Mml0NnV2OXhiWDJPdXZhY2NGOGZnMURuaVE1b2tzejA1dC03ZW9KUW5pNWpNWncxMWw0SjRZdzYwaE1iVkRIQQ?oc=5) – _Benzinga_ (Bitcoin)
+- ⚪ [Saylor predicts whole-bitcoin ownership will be rare by 2140; miners may rely more on transaction fees.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnBYZUhkOTVocXpUNHBvbWNldnRESXNaVXdSUjZhSGltaXhRS3gwOWhBcXRNN01MempSRDRKejFBRXBTUnRvbTVVM1ljUU85YWhGUG1CRnMxN1dXRUpoZUNQUEJ6aElGUXdLeHBOcFdNMnRxOVZxaElXejNVakowUWVjNHdnM1FCWk1rUFEwbVNYRVpXMURsemQ1QQ?oc=5) – _Pluang_ (Bitcoin)
+- ⚪ [Bitcoin : Michael Saylor Predicts a Future Where Owning 1 BTC Is Out of Reach](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQk1TcGpyb0NNVC1sRE9oM2Qxd3d3VFRtdFp3ZDNiOXZxTUE4QTJsVXR2RWt0OXFwekZfaUNHZXdzMmdIWkxCN3FNZW1TQXQ1Mm4yTHlYR091NXIweHBYMWZONG5ZNHIyM3NtbkQwV0NwaW51YThoeXFZbnBURkpKYVh0YlJkTW9hWVNSSEFtWGdFTmZUNjRQSGFFWWtUQS01bDd3aGItZW84TEU?oc=5) – _Cointribune_ (Bitcoin)
 
 **Changpeng Zhao (Binance)** – 1 Meldung
 - ⚪ [Changpeng Zhao net worth vs Satoshi: who is richer?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ib1JuOVZuRFVia0xvODF4cWYya1hkemlIT1V0WVBGSXg1anJWb0ktMG1HaHA1aEtvdWJlMmFSZnVFYnB2ZXpDQkVsUGNISUpWQVFhTEN2YU1jOFFBTjRpS1hZZ0d5QTdYanl3LQ?oc=5) – _CryptoTicker.io_ (Allgemeiner Markt)
@@ -31,51 +36,45 @@ Stand: **26.12.2026 14:50 Uhr** (deutsche Zeit) · 185 neue Meldungen in diesem 
 **Jensen Huang (Nvidia)** – 1 Meldung
 - ⚪ [Elon Musk Backed Jensen Huang. Then Nvidia Reversed Itself](https://news.google.com/rss/articles/CBMifEFVX3lxTE43aDhxQVI0MFFvYzVhaTBFcUFPSE1yQU9sZUU0Ny1CVWtvZXk1Z3c4VXZZU25wVmZfb2hBN2Jaa2lzekNXZ2JmRllNWWtaTk1TbXlrbmFtNVFLS3RVNG5IdVlwbDZHRV9vNW5jbHBQZVhVS3M3NnR2bE0wdkk?oc=5) – _MethodShop_ (Allgemeiner Markt)
 
-**Jerome Powell (Fed)** – 1 Meldung
-- ⚪ [Powell Industries (POWL) is an Incredible Growth Stock: 3 Reasons Why](https://news.google.com/rss/articles/CBMikwFBVV95cUxQbnlqY0pUZVRab3NwODFua3lSWm9MaU5NTW9TUjVjRmJXV1pXUWQyY3VpWFYtUjFQZV9jb2hRSGdTWm12ckZ1T0J1cjk0NndXTGdwTjZJTVpIckI0aUhaVVJkenFTMEZJMzFVTnVFakRfR18tSEFTQ180V0xjQ21fMkcxMWRHd0ZEM29saG9TX2d0SVE?oc=5) – _Yahoo Finance Singapore_ (Allgemeiner Markt)
-
-**Michael Saylor (Strategy)** – 1 Meldung
-- ⚪ [Bitcoin miners face a revenue gap at the 2028 halving, long before Saylor’s 2140 scenario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZTVlJJUWxxQW5uQkZ2eWlhOE5GMVpuQ3RSTFhrdFVFc2VnY3dFVzNFdWxwWk9janZOb3BzQ2g2OEFCeTV4MGxJTTVWWkR3QWh4RnZIUm1RUXBJYkNzOHd1d1lydFlDN0doUl9Mb0tILTRFazNtLXZpdXkzODBMOVdFaS1PRzFxS0JSdGxPSFpyalBJUGVNTmZUdTVIVXlLUzRQNWRMb0MzZzg?oc=5) – _PrimeXBT_ (Bitcoin)
-
 ### Bitcoin
 
-Kategorien: schwerer Schaden (9), Regulierung (15)
+Kategorien: Regulierung (20), schwerer Schaden (7)
 
-- ⚪ [Premium Spread in Bitcoin Options, Which Reached $55 Million, Narrowed by 70 Percent](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWU5EQ29qM2pwcGdKQ3VjT1dqMWxwdFRlam1EQnVrR2NJZ0FJOGhsTDNZVDdrSzlSbk9QUW1fR1cwRFJGX3Y3STB0Ml96bWRlMXA1Ym1GNms?oc=5) – _Cryptonews.net_
-- ⚪ [Bitcoin Is on Track to Break a Historical Pattern in 2026](https://news.google.com/rss/articles/CBMijgFBVV95cUxQVk5YRWs1THJvTXM5clBHRDlzU3dQSkp4bmxGMDN0VDAxTFgza3Z2cy04WkQ4UUpmZUtzSlp6YXlWQnBXXzktWEt3a1ZvZnhNZnhVVjNBeFo1V2dTdjNlOGxjNUdyRE44QVd4YU1zWXJkNkpLX0txMDRCdWNBSEtUZnNUMUFfVVBRY1RFdG13?oc=5) – _Coinpaper_
-- ⚪ [Bitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YSExVM0gxMUl1MWJyNUFEcU1fSFA0UktNdkdGU0cwQ0dJVTY3OHFuRkpkdG9Xa2xjd2Z6Z2JsWmQ2MDJORWRRdlFMbFlramlvY195ZQ?oc=5) – _bloomingbit_
-- 🔴 [McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027](https://news.google.com/rss/articles/CBMinwFBVV95cUxPREQ2OVo4Yzg0M0dyc2FPamhrNTdvdlExZUtCb3N4eXBfUXVKUk9sbFBJblB1eGFTdnhWcVZHaDI2OV9PVldjeV9FU1RDR1FwTTV2eEdmMWFkd0JGN2lXTzN0bTNvR0RPR3UwVmZiZ3ZvaF9EaTd0UkxiMFByMGlqWVUtWkNFSnpMRC1WckZUaHJwVjlhSE1WcDFJbHdwSUE?oc=5) – _Bitcoin News_
-- 🔴 [Bitcoin Crash 2026: Von Trump bis Quantenpanik, die 5 schlimmsten Tage](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeV85TkJaeUFPVU5zM0ZUcVRyX0g0VXpiWnkzWmhZT2NDNVktNzk4QmI5YWRMWFRNUWpGVlBZMXVldjkxS1dYLUJMQllVNzRHdmp6dkZlZEVJTHhHbUllaml6REtiNmE3Wk9zWWQyQUxmcVJvNGZIMXRRd3RHSUtxTV9SN0pPYWNtNWNNLXJfWV94Z3ljWTZPckNsejF4aldhaG1jMldsS2tGQQ?oc=5) – _Bitcoin News_
+- 🟢 [Glassnode: Bitcoin Needs to Break This Level to Turn Bullish](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWXNnbWQ2a2JUWkktTnhZLXJFQ3Fxc2o0Tkd2cm5qRW4xdDJHeVFmczdzNURMcDNRcG03c1lqaUNMODFlV0I0TTVteWhPakx1YTVHY3ZQU3k?oc=5) – _Cryptonews.net_
+- ⚪ [Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5) – _24/7 Wall St._
+- 🟢 [Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFF1OUJFQ01LUVVJSzJUSVBGbGRDTUIwSzJ6YTNTVVRoQ0xYTWtJbEhEMzRnazFMS2pBWXZJSUxpNVBBUGNybE1jcGo5U2VJbXcteDB5TmtuR21KUE5sa2lLek43MVdIbjZiSnQta1FUS2x1cUFmWVpxc1FfZzFydnMwWTNKYnpwMjFEVXZyZHlYSUZFWW41V3FJWEgtd00wRFNraDFjVzZZaXJLdzRnZ0d4Mml0NnV2OXhiWDJPdXZhY2NGOGZnMURuaVE1b2tzejA1dC03ZW9KUW5pNWpNWncxMWw0SjRZdzYwaE1iVkRIQQ?oc=5) – _Benzinga_
+- 🟢 [Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5) – _CoinDesk_
+- ⚪ [Saylor predicts whole-bitcoin ownership will be rare by 2140; miners may rely more on transaction fees.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnBYZUhkOTVocXpUNHBvbWNldnRESXNaVXdSUjZhSGltaXhRS3gwOWhBcXRNN01MempSRDRKejFBRXBTUnRvbTVVM1ljUU85YWhGUG1CRnMxN1dXRUpoZUNQUEJ6aElGUXdLeHBOcFdNMnRxOVZxaElXejNVakowUWVjNHdnM1FCWk1rUFEwbVNYRVpXMURsemQ1QQ?oc=5) – _Pluang_
 
 ### Solana
 
-Kategorien: Regulierung (1)
+Kategorien: Regulierung (4)
 
-- ⚪ [Key facts: Solana Samani sells SOL; sends it to FalconX; post-quantum mainnet due 2027](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFotSkFVZG4xYVhPeVpBY1pEZmIxZ0VsZmlKNTBQME1SdGEzMkdReGY5UTE1Nk1TdFMzRFFXbkhNbS1ERy1UZkU5bW9uckJyZEJJRUQ5Wjhwb0tqMjNpdlZud2VmQnZuS3hpU3I0UzBXMFJ3bW5CRlJHbjhXemJzRnRWSGx3dkNWWHVPMU5lTFJEMU5qTzFkOFJfUHY4bkN2Zlhmem5OLVprWThQaUJUb2hkYzNQR0xXNHIzWVU3bG4tMFV4V3ZITk5YOElHOG9nSUlTZFVTcVJSd1E0aEE?oc=5) – _TradingView_
-- 🟢 [Crypto: Zcash Crushes XRP and Solana in ETF Inflows](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVNEVGp1QVdDWFVzZlJjaDJ1ek8xZ0FGQU5JZjFPbFRYVkY5M2lRZV8tWW1MbnpTdGZmV21uZVZ5a3Q4X2NpRllHVkw2R3ktUno5ZmNCSElQOXRfYmdwZndlMFNfVEU3N0I3R2dLN2UzNDd6S0lLdVJWbDJXSTdCZmN6enl2V1RIaWc?oc=5) – _Cointribune_
-- 🔴 [Solana weitet Verluste aus, während der Abwärtstrend auf anhaltende Schwäche hindeutet](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcExqSWMxYkxZN1pIUzItSlc1emlhS2JfV3dwemwxNEJHQ2xBWm5FSWFGRjA2Q3JYUmFSclRaVVBDOVhFM1lJVEhnQ2NseVhyb0R3a2o4VkNUU1o4RjhNRUlIX1BaTVZLLXZpSXUwcVJSbnQ3OXcwcFRnRTdfNU1mNXdIUFVtSFFudGs5VlUzT3k0ejljMVp6aUhPX3NKdm1raExPQkhR?oc=5) – _Traders Union_
-- ⚪ [SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%](https://news.google.com/rss/articles/CBMiWkFVX3lxTE53OWlNcXFuekFDWVhUelgxV2lxelJVT20wU0V3VDFQTGdpZUdja25pbXRXeDVBZGZpVjJBNzVST05MUnpVbGsxSDdtY0pNZW05WGNkNHBUdXoxdw?oc=5) – _Cryptonews.net_
-- ⚪ [SOL price on Dec 25, 2026 at 7pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxOelJJeGxtR19FWDliLTJjTVUwTjNtWGNmanhnX1pjQVYwYW5RSWZWT3R2UjN1ZGx4WnVjWXdpZzhUOHFuYU1sZWVfWXplWFJ4elEtYmZOcGxTU1Y2S2VvV0RmTmwwUERDM2trWEVQSTRMZzY2TTMyaVl5QXRJanFFSWowTW8xU3VweGhSLTlHbzRDekZLdDI4V3htUGNwUkF0NG5EekJOY1ZNZy1lcXc?oc=5) – _Robinhood_
+- 🔴 [Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnhhbUlSM2l2RmRaVXdsQUppa2RwQjVfazZUcDVwVENyNWVhQ0o2bC1ZeENvelAwbUV1VjI3Sk5lYlRtU0dINy00RWpOSFVWMEtZT3U0LW93Sjg1X3FzeEdlVmQ2WmV2OFJLZUgwUGVKTDNPdTVhTWVOYUFKaUpXOTVzZnJiRWdCNmM1THo2YVZqWDRqd1E?oc=5) – _Coinpaper_
+- ⚪ [What Would Cardano Be Worth If It Had Solana's Market Cap?](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTk2cVQ4R2kxSEJOQkFUNjJXMXl0eFVfNTBDbGdvR2NQNGlEZTFVVTByRzJjVHBvbjg0RnZXU2RQaEs4Sm56VWVENkdjTnQ0ZVBIMlJPUjFrcTVHeTNlclFkSkZNOGtxQk5QS3VFVmtMMlJrZHE2WElTUWNQWWRFT3RTQTFpTjI0R0c1U2Vn?oc=5) – _Coinpaper_
+- 🔴 [Circle’s USDC falls below half of Solana’s stablecoin market](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5) – _PrimeXBT_
+- ⚪ [XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?](https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3AxcWZrcEhvNjVFblg3a3VaSkFmTEM3NVMtemhKMWJsblJDeXlXOXZFTUp1aWczU2ZUdUZSMnVBUjVWbVpzeGlURExIaXUzcXlkZm1ZXzRjby1vbDhTbkxqUzV0QXFHcXBCNjc0QVZSeHlZVkY4SWpxcm5RWTk2YzV3MDJUTS1fT2hGenl3Q3pMbUtaR2s4X1RR?oc=5) – _Yahoo Finance_
+- ⚪ [XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed](https://news.google.com/rss/articles/CBMidkFVX3lxTE9nYlpaYURQZTVfTnZDYm85cjRwbjFhblBvNlFZYUxMSVNJcDdYNE93eHRScjdvTmo3ZElDbUQyeGE4MWZZUFk1SWZoOFVRVGdBVkg0V29rWGxXbThRSG5KQWRnQy1RRTVhZjFtWGlTdEQzS05vc1E?oc=5) – _BigGo Finance_
 
 ### S&P 500
 
-Kategorien: schwerer Schaden (4), Regulierung (7)
+Kategorien: Regulierung (5), schwerer Schaden (5)
 
-- 🟢 [A Globetrotting Jazz Record | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMimAFBVV95cUxQYlVjQmdUVEdudnE4QnExR1BVUG5UVWNBS1IxSUt3WVRMbzJxOVV5RWtPM1dkaG5VOVZKQ1ZzcC1zeU45OEU0dk9KRGtrX2dWb0VKa1VVa0xZRWZqNEIxRHlLLVdSWHZ3NHN6NTF5b0lSb0N4NG1XUnlkUXRNUThaM25wem53QWVDYS1USkxkWVdLOFFoUWZnNA?oc=5) – _Magzter_
-- ⚪ [The Year In Objects | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjd1R0J6WmhjVUtQRnZKUUx2ZE1vTFhnNDQxU3VpQUItdHlQSEdhbVQzMEFvWkRMYlg4N3VObWRnWWZsWDRfN0FxN3UzU1FsNzNwRkJOZTcyYUdYd0JuWW0yWFcwdXZhX2JRWENIRUYxNmd1d2FZdXgyWDlFMDRsa2NSZjV0d0lVY0ZPVm93?oc=5) – _Magzter_
-- ⚪ [A Complex Coming Of Age | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVVSaUdUWnp0VmI4MVNXdXVoaVVJRUQzYWZQQ2lMdy1RV0VtYXBUZXZEMURYbXh2eHdqUm5vaF9WTlFqLVZibFFDeE1aV0tDblpzaUFfN1N0bW0wYXQzZl9Zbjd0WmxDaGxDdnFLWEIzWTgxSENaeFg4RGxXOXlwUFRvMVBTd18zSXp1Q190c2VlYm5DcUtZNzM4aFA?oc=5) – _Magzter_
-- ⚪ [Portrait of a Friendshi | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0EzNWJBX09UQndPSkN6MkF6bDU5bjBubWpDT3VqclZ1eVo4anRCMXRmRXNMM1VWb1Z4azJQVzZ1QVh4eFhpRjJERFhXYXJZZjIwTEJnR3E1OXUxVHlYeTQyYzYyTmtHYk5uZDk1RlhJY2hJLUgyUFhuZjNHdXhoN016MkRfa0Zkc1Nlc0Z6NXdhT1E?oc=5) – _Magzter_
-- ⚪ [Drinking for the Fun of It | The Wall Street Journal - newspaper](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEhybU5tc2E1SzVxb3ZndDE3TTBubURZd3pjMU4wUXd5Q1lfRkZYMTFfalVaOGZFMjZOdmVxbHVBVTVpU0FLbnc3TjJtTjZhdUZKYmoxVng5UE40T0o5VmxXQ0VzSlh2SC13eC0zclZUeGhYZUhreFY2UnEweTJkRTgwU1VsSTVSMTZxR0NTQ2F2OWlJMWltX2l6eXNBQnhq?oc=5) – _Magzter_
+- ⚪ [S&P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHB2VDBSaWNkdFpQMFU4cjZFelNtV0dfZmhva201eEdEQ05KQnJnV2hoRW90OWdHYnREWEF5aUd0WG9yRjZyZXBWOGZDaVRJUDVtZ1c3MFg5elhzXzlRVVhTMXRfLVJtdTJfazJ2Z0lFUm53M2pyV01qSFZIdzJKSm9ZQUMxVzNDSEl0OC1EcHFpcFFTc0hiY1FYOWl6dUNzMlpycGw3ZXRQd0xRVTNUZGxoYw?oc=5) – _FinanceFeeds_
+- ⚪ [The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM19XV3Q5OG1JRUdqWEVlaWx0Q01uOEhWNGRhVzJXRTBGN2xNelNQeHd4cnpMemdvcF9mV2VmOEk3V2xHMWt4enktU1Y1RVdKRlhObEhhUmhzemFCVm9UMHlBNU1wczM3MXhhU1h2Ml81TlFmcmotUHFtZ1BEVHpaemdsTmhVbkhOLXJzV3RBVFhMUF95SlE4MFdRTWNfT1NNYkd6N1Y5NXhfdlNrOXh4Z1VsblloaXNpQ3FVNFpYSXV6MzE0X19lUzV1OHRadGg1RDV1TGFXZjdvYzlT?oc=5) – _The Motley Fool_
+- 🔴 [Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE's 20-Year History](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjR0UHpLV1R0S0x4Zl94eXBDWVBadFh0M0JWTHE2UFZhcm9IUFYwM05NODNWTk1EVmpqZk1LbW8zd0phRENLdlR5QVVHdHNBNkZFWGpiZ3NQMDBMUkhtcnVvcC1TVWpKWWUzeDJidy1QSW9ZdHJHSlNUYnNvLXJGT1B1cEhvLXhkc19kWjJrTTdVdDVoX2dmUEtLbWZFdWplV3V6aG5fc3UyU1FLM2FjeHFsVGNsTmNwQlBoNWVqd05FSURCcDhDRXRLQQ?oc=5) – _24/7 Wall St._
+- 🟢 [Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue?](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5) – _Benzinga_
+- ⚪ [Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTdkRlFMUU1PWjRnTlhWTmNUTms1X0F2QjZFM0lrVnc3SFdNbDItMDMtSDFfUHR4X2dPYlV4eEI1UUlXbmMxajU4X2Z1QzJnc2ZWZzcxUFZRdVd4VHdOVDVPN1hSdDNGbmotU0FJNm0tUlZzSGhjMzlUR1NKRExXUHBfOVRjSTU4MHpjMGJMNEs2WnhkSDdNT0ZIVnBMamwxdklEQ2NGbGVrb0tYVUJON21Gb1c5US1qTnBTUmxickNBWmpienJ4SlVpcGVYSlhuVTZLQXNvSGJlS0hGSkFlMGRxX1U3dWdtOE1zRkQ5bw?oc=5) – _The Motley Fool_
 
 ### Allgemeiner Markt
 
-Kategorien: Regulierung (38), schwerer Schaden (12), Social Media (1)
+Kategorien: Regulierung (41), schwerer Schaden (15)
 
-- ⚪ [China Threatens Retaliation as Trump Backs Chip Export Bill](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ISHkybmxZdUsycFpxNkRycnhxU3l0b2JnUkJYYnVkMEJ5aW1XNk9iZ0lYc0FpWng4TjNiQ20yM3c1VE8yYlRyTGotS01NRzBFdlhpQnp5QkdTdzN5bzh2RHc5OGVEZw?oc=5) – _cwibc.co.id_
-- ⚪ [Uzbekistan Busts Criminal Network Behind $250 Million Crypto Transactions](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTTFxZzJWU0V1MExEd3FXcFU3dWgtZXRFcWFUMWxRWG4zS0Q4cHlNcHVmTUF3QllyTHpRNzRnbjA3MGJMMnNVTUhfblo2c0lCRzUtUkdpS1d6YnV2b1ZTeU93Zm1xaWwwRk1HN3pIR290VHE5SGNHd0EwUFkyQUZzek9qLTE4RXo3dDBQX1psTllqRWtTczZldDJNRTF1cG5DaFJ0MkQ2REVkbGc?oc=5) – _Caspian Post_
-- ⚪ [Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LZlV5aTlIRWE2NHdDVGFHTFkyYUtOZlNtOFZrUk9Db0xVZXJqV2VJRUNENlBadXFfZ0Z2S0x0QU5jZXA3akRjYUVKbFA0UWJFa2RlakdnSkMyUQ?oc=5) – _Phoronix_
-- ⚪ [Changpeng Zhao net worth vs Satoshi: who is richer?](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ib1JuOVZuRFVia0xvODF4cWYya1hkemlIT1V0WVBGSXg1anJWb0ktMG1HaHA1aEtvdWJlMmFSZnVFYnB2ZXpDQkVsUGNISUpWQVFhTEN2YU1jOFFBTjRpS1hZZ0d5QTdYanl3LQ?oc=5) – _CryptoTicker.io_
-- ⚪ [Crypto: Hyperliquid opens trading on Stripe, Kraken and Kalshi, no IPO needed](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjVKaUxfSmY4bWdWM0s1RTFNaEtRU1NnWTFTQ19wTzc5M1hjOUZibFRHREVyMUdidDFad2tDdWZYLTB0VEkyRWdHVGE2ZlFrX0lFSkNXVHM2bF9UengtU25nN1pKeWRlenBVZTJMMS1aVlBULWpILVIxTWNfeW41VEN0dzRYblZnbmZvYzdnZnZ5aU02LUJENTROUnlMS2pzMm5hVTFPZzlhZw?oc=5) – _Cointribune_
+- ⚪ [US crypto regulation: The year in review and what’s at stake in 2027](https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) – _Cointelegraph_
+- ⚪ [What Would Another Fed Rate Hike Mean for Crypto & Stocks?](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVZLZW5uUFE3Qk90V3AyalJXbU4yRGZHVzlTYzBuZnBvbHVaMWN1YXhVT0phVkloT0NRdThwcEI1T2V3VXZPVWVlNnJta2QxU05ZTlA2R1IxTC1IVUFCTHNYWFd0RVdVeHZiQXg3SnJaYmczaVZYYU5NNlY3cUJSR0E1UHFjdmRaSm5qYlpwTEc?oc=5) – _Coinpaper_
+- ⚪ [Vanguard FTSE All-World Acc ETF: Peking droht Trump mit Konter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUZrVWVKTjdBMUlnM0d5SHQ3eUpNYXF6VXBWdHE1MWxXR0FMZjdudnRSMVpPQUtNQ1VSR1gyZi1rM1NMX2FqXy0xeWhONTZLdjVDWENXaGhORWNybzh1NlFwbDE2Y3ZtR20zdTJCbXNrQlNHeXRNOGNpVlBoQjc5Tmw4MnFKZXBMZjh3Nlczdk00Znd3Mzd3STItVWstV2xyejZ5R3lTWHdIRURTbTdfNjZMaw?oc=5) – _Börse Express_
+- ⚪ [How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal](https://news.google.com/rss/articles/CBMidEFVX3lxTE1YYjBYQUdfWHQ3MnNLelhZN0ZhR0EwZzJrN21WVEs5NV9GQ0FOelNhRUZUc1djVnh3aU1ZdEdoTXRRYVBxUkl3M1JmN29xbWhkREtSV1J6Y3JuN1VlUm1hZWFETFo0TTYybjJ1czVNUGplZlZ5?oc=5) – _fish4news.co.uk_
+- ⚪ [Die 24-Stunden-Uhr: Was tun, wenn deine Kryptowährungen gehackt werden?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEtrU1dHY2pYcFFtSkZMRUxBTE44bDh0bjNmdk91eThjejZ6bFI0T0NZTGhCMGtKb3dhcTVGVnR3eG9jQ3JPTWFCRXRYLUxUd3lfNzB0Y0tOOVVDSXN4ejNvMnlQQnFKd3BveXJlUGZMeXpGSldTQUZtR283ZDJfRU1iNHRnS1VWRmxKbVlhcTByUHUyZ0Zrd2ZWRzdhMkRsWmFOWjRXaFNxbXhIZG9ERWNNb3p3UnktRHlv?oc=5) – _Bitcoin News_
 
 _Stimmung = einfache Stichwort-Suche in den Überschriften (Wörter in `media/config.json`)._
 

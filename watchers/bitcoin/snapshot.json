@@ -2,78 +2,78 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-26T13:52:20+00:00",
-  "price": 46092.0,
+  "timestamp": "2026-12-26T18:35:19+00:00",
+  "price": 46329.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.092,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,45 % und über 7 Tage gestiegen um 4,42 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 160 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,45 %)",
+  "summary": "Bitcoin steht bei 46.329,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,69 % und über 7 Tage gestiegen um 4,96 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 56,97 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 153 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,69 %)",
   "changes_pct": {
-    "15 Min": 1.1232996928477403,
-    "1 Std": 1.1232996928477403,
-    "24 Std": -0.44924406047516197,
-    "7 Tage": 4.424658465302794
+    "15 Min": 0.5141890132777922,
+    "1 Std": 0.5141890132777922,
+    "24 Std": 0.6911390754384821,
+    "7 Tage": 4.961598586284238
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 18258223192,
-    "market_cap": 927605182103,
+    "volume_24h": 16670875439,
+    "market_cap": 932348557066,
     "market_cap_rank": 1,
     "high_24h": 46869,
     "low_24h": 45495,
-    "change_1h_pct": -0.0723,
-    "change_24h_pct": -0.72445,
-    "change_7d_pct": 4.3133,
-    "change_30d_pct": -18.8405,
+    "change_1h_pct": 0.0219,
+    "change_24h_pct": 0.31272,
+    "change_7d_pct": 4.6402,
+    "change_30d_pct": -18.4042,
     "ath": 107662,
-    "ath_change_pct": -57.18848
+    "ath_change_pct": -56.9677
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 160,
-    "positiv": 20,
-    "negativ": 24,
-    "neutral": 116,
+    "anzahl": 153,
+    "positiv": 21,
+    "negativ": 23,
+    "neutral": 109,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 9,
-      "Regulierung": 15
+      "Regulierung": 20,
+      "schwerer Schaden": 7
     },
     "personen": {
+      "Michael Saylor (Strategy)": 3,
       "Donald Trump": 2,
-      "Elon Musk": 1,
-      "Michael Saylor (Strategy)": 1
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Premium Spread in Bitcoin Options, Which Reached $55 Million, Narrowed by 70 Percent",
+        "titel": "Glassnode: Bitcoin Needs to Break This Level to Turn Bullish",
         "quelle": "Cryptonews.net",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWXNnbWQ2a2JUWkktTnhZLXJFQ3Fxc2o0Tkd2cm5qRW4xdDJHeVFmczdzNURMcDNRcG03c1lqaUNMODFlV0I0TTVteWhPakx1YTVHY3ZQU3k?oc=5"
+      },
+      {
+        "titel": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWU5EQ29qM2pwcGdKQ3VjT1dqMWxwdFRlam1EQnVrR2NJZ0FJOGhsTDNZVDdrSzlSbk9QUW1fR1cwRFJGX3Y3STB0Ml96bWRlMXA1Ym1GNms?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5"
       },
       {
-        "titel": "Bitcoin Is on Track to Break a Historical Pattern in 2026",
-        "quelle": "Coinpaper",
+        "titel": "Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones",
+        "quelle": "Benzinga",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFF1OUJFQ01LUVVJSzJUSVBGbGRDTUIwSzJ6YTNTVVRoQ0xYTWtJbEhEMzRnazFMS2pBWXZJSUxpNVBBUGNybE1jcGo5U2VJbXcteDB5TmtuR21KUE5sa2lLek43MVdIbjZiSnQta1FUS2x1cUFmWVpxc1FfZzFydnMwWTNKYnpwMjFEVXZyZHlYSUZFWW41V3FJWEgtd00wRFNraDFjVzZZaXJLdzRnZ0d4Mml0NnV2OXhiWDJPdXZhY2NGOGZnMURuaVE1b2tzejA1dC03ZW9KUW5pNWpNWncxMWw0SjRZdzYwaE1iVkRIQQ?oc=5"
+      },
+      {
+        "titel": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+        "quelle": "CoinDesk",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5"
+      },
+      {
+        "titel": "Saylor predicts whole-bitcoin ownership will be rare by 2140; miners may rely more on transaction fees.",
+        "quelle": "Pluang",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVk5YRWs1THJvTXM5clBHRDlzU3dQSkp4bmxGMDN0VDAxTFgza3Z2cy04WkQ4UUpmZUtzSlp6YXlWQnBXXzktWEt3a1ZvZnhNZnhVVjNBeFo1V2dTdjNlOGxjNUdyRE44QVd4YU1zWXJkNkpLX0txMDRCdWNBSEtUZnNUMUFfVVBRY1RFdG13?oc=5"
-      },
-      {
-        "titel": "Bitcoin to Lag Gold Again Next Year, With Fair Value at $32,000: McGlone",
-        "quelle": "bloomingbit",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YSExVM0gxMUl1MWJyNUFEcU1fSFA0UktNdkdGU0cwQ0dJVTY3OHFuRkpkdG9Xa2xjd2Z6Z2JsWmQ2MDJORWRRdlFMbFlramlvY195ZQ?oc=5"
-      },
-      {
-        "titel": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
-        "quelle": "Bitcoin News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPREQ2OVo4Yzg0M0dyc2FPamhrNTdvdlExZUtCb3N4eXBfUXVKUk9sbFBJblB1eGFTdnhWcVZHaDI2OV9PVldjeV9FU1RDR1FwTTV2eEdmMWFkd0JGN2lXTzN0bTNvR0RPR3UwVmZiZ3ZvaF9EaTd0UkxiMFByMGlqWVUtWkNFSnpMRC1WckZUaHJwVjlhSE1WcDFJbHdwSUE?oc=5"
-      },
-      {
-        "titel": "Bitcoin Crash 2026: Von Trump bis Quantenpanik, die 5 schlimmsten Tage",
-        "quelle": "Bitcoin News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeV85TkJaeUFPVU5zM0ZUcVRyX0g0VXpiWnkzWmhZT2NDNVktNzk4QmI5YWRMWFRNUWpGVlBZMXVldjkxS1dYLUJMQllVNzRHdmp6dkZlZEVJTHhHbUllaml6REtiNmE3Wk9zWWQyQUxmcVJvNGZIMXRRd3RHSUtxTV9SN0pPYWNtNWNNLXJfWV94Z3ljWTZPckNsejF4aldhaG1jMldsS2tGQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnBYZUhkOTVocXpUNHBvbWNldnRESXNaVXdSUjZhSGltaXhRS3gwOWhBcXRNN01MempSRDRKejFBRXBTUnRvbTVVM1ljUU85YWhGUG1CRnMxN1dXRUpoZUNQUEJ6aElGUXdLeHBOcFdNMnRxOVZxaElXejNVakowUWVjNHdnM1FCWk1rUFEwbVNYRVpXMURsemQ1QQ?oc=5"
       }
     ]
   },
