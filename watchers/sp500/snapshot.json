@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-26T00:43:37+00:00",
+  "timestamp": "2026-12-26T06:50:22+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 92 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 90 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,50 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 92,
-    "positiv": 22,
-    "negativ": 9,
-    "neutral": 61,
+    "anzahl": 90,
+    "positiv": 21,
+    "negativ": 10,
+    "neutral": 59,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 10,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 3,
+      "Regulierung": 10
     },
     "personen": {
-      "Donald Trump": 5,
-      "Jerome Powell (Fed)": 1,
-      "Elon Musk": 1
+      "Donald Trump": 1,
+      "Jerome Powell (Fed)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "How Wall Street Embraced Tokenized Stocks in 2026—And What to Expect in 2027",
-        "quelle": "Bitcoin News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmt0eWJZa2F1ZXhPSDBxM1VNY2JBLXJESVkyMTFPZmRBNHRSbWxXY3gzMG41YzJVUEpFNG9mM1lGeWptTk90WnU3ZHpNLWlUM1hfdXhOOGJ2QlVQRWR2VjBjQzY4UW5CQ3d4ZENlVVJMTURlWXYtd2xISlNvYV9GV0ZSMkdhb0lwbjY4N25OZGFtQW9wS2tXUVRQQmtzQzQ?oc=5"
-      },
-      {
-        "titel": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
+        "titel": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
         "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXpFXzlpeHFjTUxEVC1RMS1VZ2U0TzZJZjlnTHRJX3h0eGZRZEh3TFI3b1NqRXJBUmN6T1RhcnpBTEh3MUVYZ3liYjRvVDJjcVNSaWFhdnRfQ3ZWeERXOVlZTEVqbW1ZTmRhM2JnT1ctLVBxUWJYYU1xdjVLQU84bnM3UE16MzdEQWxNT1Z3NG9LM3pIeWtzdHpfXzlURTU3aWN3NEM5bXpSbm9KWHB2S1REVDdZektyVUdlUHZRU0hLQmZsZTJPLURLRHRrandrejZQbTFNX3FHSFZRU3g4dzZkWEo1WGxjdGZHU0Vn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWFptQWlJY0NwdW9HMjFPM3E3eEVYaWQxSklSc3h5RlZ1STMyMlAyRmc0cklnZUMzTGtJTHN4YlE2Wk01ZjRHdXRpUHNaRjZiMzdwYUc2R3NZcS16eGtsNll0WE16RURpcEJ3TE81b1ZQdXY4Qk5PWG9Vbk9rYm03WlNra3BQRm5FLWxYT0ZYaVdDdUFLRTNUaVNtZVF6dUk4U3QxNE9OQWdSU2VYZXVJNno5dG4xemZZSFNmbGg3ODhTeHR0N1hwNnlhTVpFeHlEV3MwSmVHWmxPUXpXSk55RXhfV3BSSEJZenk4cTF6RE04N3FSaGc?oc=5"
       },
       {
-        "titel": "[2026 Stock Market Chronicle] October: South Korea | From 7,000 to 5,000… A Plunge Unstopped by Record Earnings",
-        "quelle": "www.theconnectmoney.com",
+        "titel": "Economy And Stock Market Outlook For 2027 (Upgrade)",
+        "quelle": "Seeking Alpha",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rWTl5dUg1dllQTXNLMndWb25ETHljOThFcGh0ckh5Sk95MkJZNnQ3NGI2ZHB3Z1pUM0JnX0I4S0FKNFplU0tGZ1FiYmpvMEhDWjdGZVNYMjNXV29kanZpaA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5"
       },
       {
-        "titel": "[2026 Stock Market Chronicle] October: Domestic Edition | From 7,000 to 5,000… Not Even Record Results Could Halt the Slide",
-        "quelle": "www.theconnectmoney.com",
+        "titel": "Die Wall Street prognostiziert, dass Nvidia eine Marktkapitalisierung von 8,4 Billionen Dollar erreichen könnte.",
+        "quelle": "Vietnam.vn",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcHlsX3B1em4tMnphUE4xM3VaLXotczl1eDkxdm1uWXJfR281WFU2OEZibnJaZ2xVTU9kT09oVXJfVEpnQVNSdzBGNDFVVUs2NWpfUjJYbllJREx1a2duRlVBX3ZJNzlVcWIxVjlaNEVPYnZ0MTZuQ0Jvb3UzYUF1V0FhTHdIRFE?oc=5"
+      },
+      {
+        "titel": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+        "quelle": "Livemint",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVUEzQmdGaUdOSUFxdk1BY2VCRDdyRy1FNkhWNGplQ2ZqRHR2dTdIX2F5UUs3VEhuSzVPTjJpTEYyWXdVRm94bGhSZmcxc2pWRWRHLUswQzcxd2s5SUFEUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOUlBcUhjZU9FRWJiMXlvWWVDaDh0MkN5S1R1SkVQNUcwQUJaa0tvZnVMODVfNVVfc1hkS1pjX3E2Z2E0ZFRIemF4TkxFOE5UVDU5cDAwMHNmVUpNTDk0bV9VNWkybWt5N0Vuck5BQkVOajRvS3JPZEEzdWVkY0pBOGdPeml4dVlXcDRIcWZROFJVb1pOdjRDdktfVU9fVUtzUjljaUhFMi1vcjNsdG1nUEVrbzVaWHozclozNmx1RC1oZUt3LXBMMWNtMDZkcHJ0YVkzY0RrZlBPVGlTSkt2Sm5uRWRDTThkMWU3Z2xGWVZXYVRw0gH6AUFVX3lxTE8zOFlmSEloV2Q2NTBsRWpiN01vT2ZzRFBkM0lKbGhxRU9TMjJ4WVRtZVJmY2k3MVZfVTU1ZVNPSjhvbllrRTRvdGJzMnZLMnE5c3B2NG85UE1yNnN0XzhYQUtZN2hLN2dESXpmeklvXzNNNjlTd1NuNkRGeXZuWlJER2t5TTQxQjFQRXY1VmhuSUk1WVkycTNwdHBDUDNvSEg3QkN0MGhYQnVDMW5jcldaaWV3Y3FFNzBTWTVfVWlGUzlRaTVzaHd0UFlWUWtrbWpwNUZvb2tMZlZ3M2hFN3NYaGwzOUpCRTRpM2RjTUNjNllPYWVnT1drb2c?oc=5"
       },
       {
-        "titel": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027",
-        "quelle": "Stocks Down Under",
+        "titel": "Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43%",
+        "quelle": "Nation Thailand",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3RXc5ODd5SWpGWFJNN214VG5EdlNhUUx4Vk1IdWdfWW1WdW4xTXlkeUFjemxoQjVnSGRZdmVOdnkzRUZNazF4c0xBU1FGVWpKT2JDOUs3Y0NKN1BXeGdydkNqZEVzWEVhSzlEaG9Ya2tPQQ?oc=5"
       }
     ]
   },

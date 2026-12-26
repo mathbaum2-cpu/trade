@@ -2,77 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-26T00:43:37+00:00",
-  "price": 46484.0,
+  "timestamp": "2026-12-26T06:50:22+00:00",
+  "price": 45580.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.484,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,85 % und über 7 Tage gestiegen um 8,36 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,82 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 163 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,85 %)",
+  "summary": "Bitcoin steht bei 45.580,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,01 % und über 7 Tage gestiegen um 3,74 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,66 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 161 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Achtung: Bitcoin ist in 15 Min um 1,94 % gefallen (Grenze: 1,5 %).",
+  "trend": "➡️ seitwärts (24 Std: -1,01 %)",
   "changes_pct": {
-    "15 Min": 0.7826897643258245,
-    "1 Std": 0.7826897643258245,
-    "24 Std": 2.8520854076778406,
-    "7 Tage": 8.359364072917153
+    "15 Min": -1.9447551845796403,
+    "1 Std": -1.9447551845796403,
+    "24 Std": -1.0098816375285047,
+    "7 Tage": 3.741806263656227
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 24812595008,
-    "market_cap": 935452837910,
+    "volume_24h": 24916463377,
+    "market_cap": 917263323879,
     "market_cap_rank": 1,
     "high_24h": 47182,
-    "low_24h": 45817,
-    "change_1h_pct": 0.0241,
-    "change_24h_pct": 1.02978,
-    "change_7d_pct": 9.1236,
-    "change_30d_pct": -16.9625,
+    "low_24h": 45427,
+    "change_1h_pct": -0.1128,
+    "change_24h_pct": -1.7841,
+    "change_7d_pct": 4.4447,
+    "change_30d_pct": -19.6025,
     "ath": 107662,
-    "ath_change_pct": -56.82442
+    "ath_change_pct": -57.66395
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 1,94 % gefallen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 163,
-    "positiv": 28,
-    "negativ": 24,
-    "neutral": 111,
+    "anzahl": 161,
+    "positiv": 24,
+    "negativ": 22,
+    "neutral": 115,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 26,
-      "schwerer Schaden": 7
+      "Regulierung": 22,
+      "schwerer Schaden": 6
     },
     "personen": {
-      "Michael Saylor (Strategy)": 6,
+      "Michael Saylor (Strategy)": 7,
       "Donald Trump": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin-ETFs beenden Feiertagswoche im Plus nach 282 Mio. Dollar Zufluss",
-        "quelle": "Cryptopolitan",
+        "titel": "Bitcoin buying opportunity could be historic, says Strive CEO",
+        "quelle": "Crypto News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVi1Nb0ZFZFd2NDFpMl84SFJDb25rSkZBVGNpV2lWVmQwREJXZ05lVHJ1MXQ2Z1h4SHJhOHZyczd1MTRROXJjZkhYb0RUT0JpR1o2NU9ubmRsOTkxQnI0SlVQZ1lqVzBzT05pTWtzQThJM3N1eXowVG1kY1FZNnJFR25ucw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OVFocHpWR3oyVzhiT1ZSdzdDSnZiM0dEVXl0OTZIYWJGNC1pNThTeVZwOVF6M1VqdThQbjBWXzA5NXVOVVotNlY2dmc4MlNCTnBfWG50cFNEMHUwb0R6anBHRTV3cXpUalE?oc=5"
       },
       {
-        "titel": "Six Days Left: Can Bitcoin Still Hit Bernstein’s $125,000 Target?",
-        "quelle": "CryptoRank",
+        "titel": "Bitcoin tops $50K, BitMine stops buying ETH, Coinbase reports theft | Weekly recap",
+        "quelle": "Crypto News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQWppU1FNMEFpbFVrZTZGcXI1LVlndnpxaHVtR1JDWU1SYXNjdXc1RGYyVVhqMGZQanh6RFd2UzZnSVc5TWo0MHc5TUQtanE5ZWJwdm9CNE5KdGtNUlgtekVLRmwwRVVEd1BLcXNEVkZDT3FCNE1kcVhwR3VRLUNrcEc0aWo?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFdGZVF4QjliN1lmV2V1VDFieUlvaWJEanNrNmpyVXl6WW9EOHBiS2dYTWsybUZRRHZtbjJJYjJ6YWJaODFtbURXYjc1S2x5el9YN0lYQzJWZlFBNWNvTlRYYWo2UE5ROTdHLTRxWXhIa29JcWJaZTdTa2tFbmlUamdaaw?oc=5"
       },
       {
-        "titel": "Bitcoin steigt dank geringerer politischer Unsicherheit, während die USA und China ihre Handelspause aufrechterhalten",
-        "quelle": "Traders Union",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHBVQzZfVHFuZlp6a2FhbFJQM1hfOWVvYVBIZ280Ukxtbmp6bVR5R0xPcXVZNUxEWVFUWDB1TkpsTFl2enNuOGlMSWxuWDdaS093UEJrTzd2TEVULXcyZXNGeERBUzZwSEVCc2NCNlktUXVDRmMyeDV6dnRzM2ZJRkRDeVdaOFl0MGJRYVNVTVItTE0xa1ZjaVpyV3V4bmM?oc=5"
-      },
-      {
-        "titel": "AI Advances Push Toward Bitcoin Battle",
-        "quelle": "Newser",
+        "titel": "Brünn 2027: neue Arena, Bitcoin-Prozess und Straßenbahn, Tschechien",
+        "quelle": "Around Prague",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkZzSVNPLXpNaDJQWHJRZTgzUGNsU0RiUXVObm5vREZ0QVBET25FQTVmUHhsNTBYbFlnNU12TC1lMVVpWHNOd0ZkQTlVdlVCTURJWlRxLURESGUtc1I4aTFaQVdxNmNDREtubTlSNTRUeG9LSEZEdHBJNUpMcjNNT1hTaVdldw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3U4MkxYXzk4QXZIeTZrM2l6TmU5Nlp6b2Y4RGxzNnlfc3g4Yk1oc054ZndjN3VOc21XeXJPZ3BEYWxka0tHSkdiUGd6cTNtV212SjVkQW16T3IydW5TU1M3Snd5dERWc2hRd0RnaEdwTy1DWVpLZ2pVRjlVb1FsX2tiRXZCakFlLWExaXJkWUZ3NVVMWDdwcmhqdTBtdkgyNURNQW02RGRING8?oc=5"
       },
       {
-        "titel": "Crypto Santa rally more myth than trend, analyst says as BTC hits $50K",
-        "quelle": "CryptoRank",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMS1hNkdkYV9DRlJIampHaE00bG1TaEtZRVEzQ0FXME5nYl9PbGM3MHR1MkF5Mjc1MXU0OWp6VDZUaTR1d0hobk1MT01YckREMTZtZXU0cERoakVZWU5FREtfWVE3d2dCQ01ackpaRFdDWnAtMGxWUmt1Rk41SGwwaldSOFc?oc=5"
+        "titel": "BTC price range on Dec 26, 2026 at 2am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWZBaThYZ0tkVzdnUENDZFhtMWlZVHhRYzNHdUVzbnh4V21mQXVPZE9RUDFUaXFsem1qSnMxZk1PZ1VjNjgta0pzUHFzdlByaDlneXFTdHJxSWItclEwYjhFQUlzX09HUUFtTXJwRVVrV0hPVDVtcmhlcHFFQnV0bVRYeHZYLXRjMW1vWEFyaHJCUDFsOWZmUzN6dVNfcFhNNkluMXN6clpGX0hvYVFUVVE3Sm1Rdw?oc=5"
+      },
+      {
+        "titel": "Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History",
+        "quelle": "bloomingbit",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RN3hHVEdaQUdaQXhtc3gtOHZPZk5NR3k5RmkwR0dwUE5sUG5lekVURzhQQlYwcDB2VUx0azNQaTUxQk1QYjFZaFlUR2MzbnlHakg2NA?oc=5"
       }
     ]
   },
