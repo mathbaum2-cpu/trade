@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-26T18:35:19+00:00",
+  "timestamp": "2026-12-26T22:25:55+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 110 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,48 +29,48 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 110,
-    "positiv": 17,
-    "negativ": 16,
-    "neutral": 77,
+    "anzahl": 109,
+    "positiv": 15,
+    "negativ": 15,
+    "neutral": 79,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 5,
-      "schwerer Schaden": 5
+      "Regulierung": 6,
+      "schwerer Schaden": 3
     },
     "personen": {
       "Donald Trump": 9
     },
     "schlagzeilen": [
       {
-        "titel": "S&P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027",
-        "quelle": "FinanceFeeds",
+        "titel": "‘But wait, there’s more’: Billion-dollar defense prospects and Wall Street financiers eye Brownsville for 2027",
+        "quelle": "Rio Grande Guardian",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHB2VDBSaWNkdFpQMFU4cjZFelNtV0dfZmhva201eEdEQ05KQnJnV2hoRW90OWdHYnREWEF5aUd0WG9yRjZyZXBWOGZDaVRJUDVtZ1c3MFg5elhzXzlRVVhTMXRfLVJtdTJfazJ2Z0lFUm53M2pyV01qSFZIdzJKSm9ZQUMxVzNDSEl0OC1EcHFpcFFTc0hiY1FYOWl6dUNzMlpycGw3ZXRQd0xRVTNUZGxoYw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajd4dW1MTmJkcUNLdVQ2WFl3aF9qckkzay1iYkZ4WjFxY0JldGZ4WXNzcXNCT0EtZXV4ZTdPa1JFS2ZmN0xSZ2Z6NE1NcXNDYWluQkRMbC1iakVLX0FDQ2NRbzFETVhWbW1PZWViQUoyOVNzeURxS0I0SUx6djc0MVdrWGZNT3ZoRnk5OVl6Y2pmQlcxLVk2dUxNYjBnV19ISkFJUjFYall4dmNLQXdjWXNBNzRNM1MzQmh1Z2IzSUtRNzZWQnc?oc=5"
       },
       {
-        "titel": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM19XV3Q5OG1JRUdqWEVlaWx0Q01uOEhWNGRhVzJXRTBGN2xNelNQeHd4cnpMemdvcF9mV2VmOEk3V2xHMWt4enktU1Y1RVdKRlhObEhhUmhzemFCVm9UMHlBNU1wczM3MXhhU1h2Ml81TlFmcmotUHFtZ1BEVHpaemdsTmhVbkhOLXJzV3RBVFhMUF95SlE4MFdRTWNfT1NNYkd6N1Y5NXhfdlNrOXh4Z1VsblloaXNpQ3FVNFpYSXV6MzE0X19lUzV1OHRadGg1RDV1TGFXZjdvYzlT?oc=5"
-      },
-      {
-        "titel": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE's 20-Year History",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjR0UHpLV1R0S0x4Zl94eXBDWVBadFh0M0JWTHE2UFZhcm9IUFYwM05NODNWTk1EVmpqZk1LbW8zd0phRENLdlR5QVVHdHNBNkZFWGpiZ3NQMDBMUkhtcnVvcC1TVWpKWWUzeDJidy1QSW9ZdHJHSlNUYnNvLXJGT1B1cEhvLXhkc19kWjJrTTdVdDVoX2dmUEtLbWZFdWplV3V6aG5fc3UyU1FLM2FjeHFsVGNsTmNwQlBoNWVqd05FSURCcDhDRXRLQQ?oc=5"
-      },
-      {
-        "titel": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue?",
+        "titel": "Are SanDisk and Supermicro the S&P 500's Best Bargains for 2027?",
         "quelle": "Benzinga",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTI3TW9tb1pRa25LT25UMkNQbURjVjlLTmJEbE95VEMyTzI3bEEzTXlCeUN6UXZ3OFl5b25hLUxFcGFnNzlsZ0tPaVYwOFp1Z21sRVdmdzQ2dnFnVUVWYWVDR2lENF93SEpabXRKRldJdG1IeF92OF9aZFhwMjJTNDVoTnJoaDZydWhJWl9SRWM3R2pKYzBEQXZ2Nm9XVFRrcWNYakx3XzNKcE9zTHhLT2RaaUtqeWdJbHc?oc=5"
       },
       {
-        "titel": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
-        "quelle": "The Motley Fool",
+        "titel": "A-Z OF INVESTING: KNOW YOUR STOCK MARKET LINGO BEFORE DIVING IN | The Straits Times - newspaper",
+        "quelle": "Magzter",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTdkRlFMUU1PWjRnTlhWTmNUTms1X0F2QjZFM0lrVnc3SFdNbDItMDMtSDFfUHR4X2dPYlV4eEI1UUlXbmMxajU4X2Z1QzJnc2ZWZzcxUFZRdVd4VHdOVDVPN1hSdDNGbmotU0FJNm0tUlZzSGhjMzlUR1NKRExXUHBfOVRjSTU4MHpjMGJMNEs2WnhkSDdNT0ZIVnBMamwxdklEQ2NGbGVrb0tYVUJON21Gb1c5US1qTnBTUmxickNBWmpienJ4SlVpcGVYSlhuVTZLQXNvSGJlS0hGSkFlMGRxX1U3dWdtOE1zRkQ5bw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXVwSF9JN0xvUE05VU5XbnR3N3A5NU84VHJJN19jX3VPUW15Sk1WMWFOSDh2RmU1NmlnSDlIWlk0alNSOHN3NlNKNGhJOW55VTJrWENuVW0xbXBCc0YwNFFCcGJ5WnJBcVd2SGNoMmpvbmhnOTE5NUR2Z3p5em1UMFNDYXJBcm9oR0h3N2JkdFBNbEdIUnF6eS1jVkdlR2xrUUJMV3REa3pQXzB6MklVSVdmeGpsMzFEZUJUQ2pB?oc=5"
+      },
+      {
+        "titel": "A to Z of investing: Know your stock market lingo before diving in",
+        "quelle": "The Straits Times",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUE9NU2Q2cnBvaUg2OUxvcDRDZEVkaDB4amlzcnpIYm5uTWh4MVNoMWthSmlraVk0U0FJN1lGdmd2WnhNQks5NV9abmVwZFpYNmRhSThoaFdSSy1XdFpyMDkzcUI1RXZkQjNReXlZWXg3YVJSZnZZX0Q2US1VZU5vdUVfREsweDB3ZlI2ZmlXdW44TTdtUWNNVWdzczRqc0RyaEZaZmVzaw?oc=5"
+      },
+      {
+        "titel": "Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027",
+        "quelle": "Benzinga",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5"
       }
     ]
   },

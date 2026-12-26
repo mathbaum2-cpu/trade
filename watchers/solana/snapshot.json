@@ -2,30 +2,30 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-26T18:35:19+00:00",
-  "price": 56.28,
+  "timestamp": "2026-12-26T22:25:55+00:00",
+  "price": 55.92,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,28 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,05 % und über 7 Tage gefallen um 0,67 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,29 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,05 %)",
+  "summary": "Solana steht bei 55,92 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,69 % und über 7 Tage gefallen um 0,92 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,42 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,69 %)",
   "changes_pct": {
-    "15 Min": 0.1067235859124907,
-    "1 Std": 0.1067235859124907,
-    "24 Std": -1.054852320675108,
-    "7 Tage": -0.6706671373102638
+    "15 Min": -0.6396588486140714,
+    "1 Std": -0.6396588486140714,
+    "24 Std": -1.6877637130801704,
+    "7 Tage": -0.9213323883770306
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1301140108,
-    "market_cap": 33580760814,
+    "volume_24h": 1187634469,
+    "market_cap": 33369612949,
     "market_cap_rank": 7,
-    "high_24h": 57.74,
+    "high_24h": 57.48,
     "low_24h": 55.64,
-    "change_1h_pct": -0.0959,
-    "change_24h_pct": -1.34221,
-    "change_7d_pct": -0.2349,
-    "change_30d_pct": -15.3529,
+    "change_1h_pct": -0.5968,
+    "change_24h_pct": -2.73129,
+    "change_7d_pct": 0.1138,
+    "change_30d_pct": -15.8974,
     "ath": 285.6,
-    "ath_change_pct": -80.29296
+    "ath_change_pct": -80.42001
   },
   "alerts": [],
   "rules": [],
@@ -41,34 +41,34 @@
     "personen": {},
     "schlagzeilen": [
       {
+        "titel": "Solana Near $61.1: Is the $98.1 Roadmap Real?",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HVnRpUGl3dlFDSFN1TnByREN5cFk0QXFuYVVBcXRaWjZPLTFOQ3NXRGpTa09qWXFDeTJKQkxYakFWNnF5QjFCYzJSOWF6SGRFbFM5Umx1c2xMOFE?oc=5"
+      },
+      {
+        "titel": "Solana drops 3% as bearish daily trend outweighs recovery signals",
+        "quelle": "Cryptonews.net",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXZHNYeDF0TVpoM2J2S3Nod1RtUTZwelZNTnd0S01uemEwYTNUNFNQdHRZdWVkQ0wtU08wQkpZNXlyTkxzdVd4V2dFYkQ3SXp5a2M5Mm9yZ1FYUmc?oc=5"
+      },
+      {
+        "titel": "Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5"
+      },
+      {
+        "titel": "Prediction: What Is a Realistic Solana Price in 2030?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVpvcXktNGZnbWQzY19uU0xhNGxjTVFuc19nSHZzSTJaUE0yOUo1X0YtOEdzU3JrZXhyTXc0S0Y5WmNxYXptZUs5RGJ1VUh1NXcwTzRUQlpCbXdWbnlfanFsS3NKbXBlNjR2LV80NWRxTWl3NjV6UHdFdzlFOVJrWlFYNFF3Z0pyLWMwU0Fwa1BnbmJJZmhqdldSVVlkYVNIWjhXekd4TWpHQkVnc1NJ?oc=5"
+      },
+      {
         "titel": "Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year?",
         "quelle": "Coinpaper",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnhhbUlSM2l2RmRaVXdsQUppa2RwQjVfazZUcDVwVENyNWVhQ0o2bC1ZeENvelAwbUV1VjI3Sk5lYlRtU0dINy00RWpOSFVWMEtZT3U0LW93Sjg1X3FzeEdlVmQ2WmV2OFJLZUgwUGVKTDNPdTVhTWVOYUFKaUpXOTVzZnJiRWdCNmM1THo2YVZqWDRqd1E?oc=5"
-      },
-      {
-        "titel": "What Would Cardano Be Worth If It Had Solana's Market Cap?",
-        "quelle": "Coinpaper",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTk2cVQ4R2kxSEJOQkFUNjJXMXl0eFVfNTBDbGdvR2NQNGlEZTFVVTByRzJjVHBvbjg0RnZXU2RQaEs4Sm56VWVENkdjTnQ0ZVBIMlJPUjFrcTVHeTNlclFkSkZNOGtxQk5QS3VFVmtMMlJrZHE2WElTUWNQWWRFT3RTQTFpTjI0R0c1U2Vn?oc=5"
-      },
-      {
-        "titel": "Circle’s USDC falls below half of Solana’s stablecoin market",
-        "quelle": "PrimeXBT",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5"
-      },
-      {
-        "titel": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3AxcWZrcEhvNjVFblg3a3VaSkFmTEM3NVMtemhKMWJsblJDeXlXOXZFTUp1aWczU2ZUdUZSMnVBUjVWbVpzeGlURExIaXUzcXlkZm1ZXzRjby1vbDhTbkxqUzV0QXFHcXBCNjc0QVZSeHlZVkY4SWpxcm5RWTk2YzV3MDJUTS1fT2hGenl3Q3pMbUtaR2s4X1RR?oc=5"
-      },
-      {
-        "titel": "XRP, Solana ETFs Pull In $1.22 Billion in 2026 as Bitcoin and Ether Funds Bleed",
-        "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nYlpaYURQZTVfTnZDYm85cjRwbjFhblBvNlFZYUxMSVNJcDdYNE93eHRScjdvTmo3ZElDbUQyeGE4MWZZUFk1SWZoOFVRVGdBVkg0V29rWGxXbThRSG5KQWRnQy1RRTVhZjFtWGlTdEQzS05vc1E?oc=5"
       }
     ]
   },

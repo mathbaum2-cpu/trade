@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **26.12.2026 19:35 Uhr** (deutsche Zeit)
+Stand: **26.12.2026 23:25 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 110 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.430,93 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 110 (17 positiv, 16 negativ) – gemischt
-- **Kategorien:** Regulierung (5), schwerer Schaden (5)
+- **Meldungen 24 Std:** 109 (15 positiv, 15 negativ) – gemischt
+- **Kategorien:** Regulierung (6), schwerer Schaden (3)
 - **Wichtige Personen:** Donald Trump (9)
-  - ⚪ [S&P 500 Ends Christmas Week at 7,431: Goldman and Morgan Stanley Both Target 8,700 for 2027](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHB2VDBSaWNkdFpQMFU4cjZFelNtV0dfZmhva201eEdEQ05KQnJnV2hoRW90OWdHYnREWEF5aUd0WG9yRjZyZXBWOGZDaVRJUDVtZ1c3MFg5elhzXzlRVVhTMXRfLVJtdTJfazJ2Z0lFUm53M2pyV01qSFZIdzJKSm9ZQUMxVzNDSEl0OC1EcHFpcFFTc0hiY1FYOWl6dUNzMlpycGw3ZXRQd0xRVTNUZGxoYw?oc=5) – _FinanceFeeds_
-  - ⚪ [The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM19XV3Q5OG1JRUdqWEVlaWx0Q01uOEhWNGRhVzJXRTBGN2xNelNQeHd4cnpMemdvcF9mV2VmOEk3V2xHMWt4enktU1Y1RVdKRlhObEhhUmhzemFCVm9UMHlBNU1wczM3MXhhU1h2Ml81TlFmcmotUHFtZ1BEVHpaemdsTmhVbkhOLXJzV3RBVFhMUF95SlE4MFdRTWNfT1NNYkd6N1Y5NXhfdlNrOXh4Z1VsblloaXNpQ3FVNFpYSXV6MzE0X19lUzV1OHRadGg1RDV1TGFXZjdvYzlT?oc=5) – _The Motley Fool_
-  - 🔴 [Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE's 20-Year History](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjR0UHpLV1R0S0x4Zl94eXBDWVBadFh0M0JWTHE2UFZhcm9IUFYwM05NODNWTk1EVmpqZk1LbW8zd0phRENLdlR5QVVHdHNBNkZFWGpiZ3NQMDBMUkhtcnVvcC1TVWpKWWUzeDJidy1QSW9ZdHJHSlNUYnNvLXJGT1B1cEhvLXhkc19kWjJrTTdVdDVoX2dmUEtLbWZFdWplV3V6aG5fc3UyU1FLM2FjeHFsVGNsTmNwQlBoNWVqd05FSURCcDhDRXRLQQ?oc=5) – _24/7 Wall St._
+  - ⚪ [‘But wait, there’s more’: Billion-dollar defense prospects and Wall Street financiers eye Brownsville for 2027](https://news.google.com/rss/articles/CBMixgFBVV95cUxNajd4dW1MTmJkcUNLdVQ2WFl3aF9qckkzay1iYkZ4WjFxY0JldGZ4WXNzcXNCT0EtZXV4ZTdPa1JFS2ZmN0xSZ2Z6NE1NcXNDYWluQkRMbC1iakVLX0FDQ2NRbzFETVhWbW1PZWViQUoyOVNzeURxS0I0SUx6djc0MVdrWGZNT3ZoRnk5OVl6Y2pmQlcxLVk2dUxNYjBnV19ISkFJUjFYall4dmNLQXdjWXNBNzRNM1MzQmh1Z2IzSUtRNzZWQnc?oc=5) – _Rio Grande Guardian_
+  - ⚪ [Are SanDisk and Supermicro the S&P 500's Best Bargains for 2027?](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTI3TW9tb1pRa25LT25UMkNQbURjVjlLTmJEbE95VEMyTzI3bEEzTXlCeUN6UXZ3OFl5b25hLUxFcGFnNzlsZ0tPaVYwOFp1Z21sRVdmdzQ2dnFnVUVWYWVDR2lENF93SEpabXRKRldJdG1IeF92OF9aZFhwMjJTNDVoTnJoaDZydWhJWl9SRWM3R2pKYzBEQXZ2Nm9XVFRrcWNYakx3XzNKcE9zTHhLT2RaaUtqeWdJbHc?oc=5) – _Benzinga_
+  - ⚪ [A-Z OF INVESTING: KNOW YOUR STOCK MARKET LINGO BEFORE DIVING IN | The Straits Times - newspaper](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXVwSF9JN0xvUE05VU5XbnR3N3A5NU84VHJJN19jX3VPUW15Sk1WMWFOSDh2RmU1NmlnSDlIWlk0alNSOHN3NlNKNGhJOW55VTJrWENuVW0xbXBCc0YwNFFCcGJ5WnJBcVd2SGNoMmpvbmhnOTE5NUR2Z3p5em1UMFNDYXJBcm9oR0h3N2JkdFBNbEdIUnF6eS1jVkdlR2xrUUJMV3REa3pQXzB6MklVSVdmeGpsMzFEZUJUQ2pB?oc=5) – _Magzter_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

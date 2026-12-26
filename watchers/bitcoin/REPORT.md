@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **26.12.2026 19:35 Uhr** (deutsche Zeit)
+Stand: **26.12.2026 23:25 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 46.329,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,69 % und über 7 Tage gestiegen um 4,96 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 56,97 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 153 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 45.911,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,46 % und über 7 Tage gestiegen um 4,08 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 57,36 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 161 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 46.329,00 €
+## Aktueller Kurs: 45.911,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,69 %)
-- **Letzte 24 Std:** Hoch 46.869,00 € · Tief 45.495,00 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,46 %)
+- **Letzte 24 Std:** Hoch 46.784,00 € · Tief 45.495,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,51 % |
-| 1 Std | 🟢 ▲ +0,51 % |
-| 24 Std | 🟢 ▲ +0,69 % |
-| 7 Tage | 🟢 ▲ +4,96 % |
+| 15 Min | 🔴 ▼ -0,90 % |
+| 1 Std | 🔴 ▼ -0,90 % |
+| 24 Std | 🔴 ▼ -0,46 % |
+| 7 Tage | 🟢 ▲ +4,08 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 16,7 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-29,41 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 932,3 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -56,97 % davon entfernt
-- **30 Tage:** 🔴 ▼ -18,40 %
+- **Handelsvolumen 24 Std:** 15,5 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-34,44 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 924,1 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -57,36 % davon entfernt
+- **30 Tage:** 🔴 ▼ -18,95 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 15/100 – extreme Angst
-- **Meldungen 24 Std:** 153 (21 positiv, 23 negativ) – gemischt
-- **Kategorien:** Regulierung (20), schwerer Schaden (7)
-- **Wichtige Personen:** Michael Saylor (Strategy) (3), Donald Trump (2), Elon Musk (1)
-  - 🟢 [Glassnode: Bitcoin Needs to Break This Level to Turn Bullish](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWXNnbWQ2a2JUWkktTnhZLXJFQ3Fxc2o0Tkd2cm5qRW4xdDJHeVFmczdzNURMcDNRcG03c1lqaUNMODFlV0I0TTVteWhPakx1YTVHY3ZQU3k?oc=5) – _Cryptonews.net_
-  - ⚪ [Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5) – _24/7 Wall St._
-  - 🟢 [Bitcoin Bull Michael Saylor Says People Fail Not Because of Bad Ideas, but Because They Chase ‘Good’ Ones](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFF1OUJFQ01LUVVJSzJUSVBGbGRDTUIwSzJ6YTNTVVRoQ0xYTWtJbEhEMzRnazFMS2pBWXZJSUxpNVBBUGNybE1jcGo5U2VJbXcteDB5TmtuR21KUE5sa2lLek43MVdIbjZiSnQta1FUS2x1cUFmWVpxc1FfZzFydnMwWTNKYnpwMjFEVXZyZHlYSUZFWW41V3FJWEgtd00wRFNraDFjVzZZaXJLdzRnZ0d4Mml0NnV2OXhiWDJPdXZhY2NGOGZnMURuaVE1b2tzejA1dC03ZW9KUW5pNWpNWncxMWw0SjRZdzYwaE1iVkRIQQ?oc=5) – _Benzinga_
+- **Meldungen 24 Std:** 161 (21 positiv, 25 negativ) – gemischt
+- **Kategorien:** Regulierung (17), schwerer Schaden (7)
+- **Wichtige Personen:** Michael Saylor (Strategy) (4), Elon Musk (2), Donald Trump (2)
+  - ⚪ [BTC price range on Dec 26, 2026 at 6pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUdtLTVtbXBudzdRbTZnRmtzTWhUcmg5MHA3NG9kcnVkcXNKZ0p6ZjhNTmFrSTNZTFNhaTBZX2NIc3pLMTJVZVNXQ0RYdHFLdWNGcHNJZGZnQ3Jlb29tUjNkaG1heVpmNzA2aUl6cGprYURoblhhd1dQeXJvcWNIc3B1dlR3QzN3cndQY0I0NDJtcXBKb0ZxWFlrSDhHcG9JU3MtdlVSZ3VrVU9STEpRWGZWSHlLQQ?oc=5) – _Robinhood_
+  - ⚪ [Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027](https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5) – _The Motley Fool_
+  - ⚪ [Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle?](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXlWUnRwMHhIeXhGbGpVT2JDZ3dueVJEcTZ2TEV6emlKejYweVlOdDMzd2xhanFMZ2w0SEJBYWxmWU5haE9ZWnJyWWo1MGJiUjdUWGpOX2lDaWU0RnVZUk5fbEtuS0MtdmVJa0k2ZE9GOXQxRU9iZDBYOW12MlpfODBjTzNBWl9UYnNCZ3cxOGxhanpUY3VfZ2pPZmZkUVlGRXZmRXlkTXVDamZXUmY5a3BsQ2hMVjRfQXJ3eFBDbzQ4Vkk?oc=5) – _24/7 Wall St._
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

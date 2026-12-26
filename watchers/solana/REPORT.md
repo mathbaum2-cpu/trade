@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **26.12.2026 19:35 Uhr** (deutsche Zeit)
+Stand: **26.12.2026 23:25 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 56,28 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,05 % und über 7 Tage gefallen um 0,67 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,29 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,92 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,69 % und über 7 Tage gefallen um 0,92 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,42 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 56,28 €
+## Aktueller Kurs: 55,92 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -1,05 %)
-- **Letzte 24 Std:** Hoch 57,74 € · Tief 55,64 €
+- **Trend:** ➡️ seitwärts (24 Std: -1,69 %)
+- **Letzte 24 Std:** Hoch 57,48 € · Tief 55,64 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,11 % |
-| 1 Std | 🟢 ▲ +0,11 % |
-| 24 Std | 🔴 ▼ -1,05 % |
-| 7 Tage | 🔴 ▼ -0,67 % |
+| 15 Min | 🔴 ▼ -0,64 % |
+| 1 Std | 🔴 ▼ -0,64 % |
+| 24 Std | 🔴 ▼ -1,69 % |
+| 7 Tage | 🔴 ▼ -0,92 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,3 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-42,75 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,6 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,29 % davon entfernt
-- **30 Tage:** 🔴 ▼ -15,35 %
+- **Handelsvolumen 24 Std:** 1,2 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-46,37 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,4 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,42 % davon entfernt
+- **30 Tage:** 🔴 ▼ -15,90 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 15/100 – extreme Angst
 - **Meldungen 24 Std:** 20 (1 positiv, 6 negativ) – eher negativ
 - **Kategorien:** Regulierung (4)
-  - 🔴 [Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year?](https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnhhbUlSM2l2RmRaVXdsQUppa2RwQjVfazZUcDVwVENyNWVhQ0o2bC1ZeENvelAwbUV1VjI3Sk5lYlRtU0dINy00RWpOSFVWMEtZT3U0LW93Sjg1X3FzeEdlVmQ2WmV2OFJLZUgwUGVKTDNPdTVhTWVOYUFKaUpXOTVzZnJiRWdCNmM1THo2YVZqWDRqd1E?oc=5) – _Coinpaper_
-  - ⚪ [What Would Cardano Be Worth If It Had Solana's Market Cap?](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTk2cVQ4R2kxSEJOQkFUNjJXMXl0eFVfNTBDbGdvR2NQNGlEZTFVVTByRzJjVHBvbjg0RnZXU2RQaEs4Sm56VWVENkdjTnQ0ZVBIMlJPUjFrcTVHeTNlclFkSkZNOGtxQk5QS3VFVmtMMlJrZHE2WElTUWNQWWRFT3RTQTFpTjI0R0c1U2Vn?oc=5) – _Coinpaper_
-  - 🔴 [Circle’s USDC falls below half of Solana’s stablecoin market](https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5) – _PrimeXBT_
+  - ⚪ [Solana Near $61.1: Is the $98.1 Roadmap Real?](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HVnRpUGl3dlFDSFN1TnByREN5cFk0QXFuYVVBcXRaWjZPLTFOQ3NXRGpTa09qWXFDeTJKQkxYakFWNnF5QjFCYzJSOWF6SGRFbFM5Umx1c2xMOFE?oc=5) – _Cryptonews.net_
+  - 🔴 [Solana drops 3% as bearish daily trend outweighs recovery signals](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXZHNYeDF0TVpoM2J2S3Nod1RtUTZwelZNTnd0S01uemEwYTNUNFNQdHRZdWVkQ0wtU08wQkpZNXlyTkxzdVd4V2dFYkQ3SXp5a2M5Mm9yZ1FYUmc?oc=5) – _Cryptonews.net_
+  - ⚪ [Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery?](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5) – _24/7 Wall St._
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
