@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **27.12.2026 02:55 Uhr** (deutsche Zeit)
+Stand: **27.12.2026 09:44 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 46.019,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,00 % und über 7 Tage gestiegen um 4,54 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 57,26 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 170 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 46.412,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,83 % und über 7 Tage gestiegen um 6,76 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 56,89 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 164 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 46.019,00 €
+## Aktueller Kurs: 46.412,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -1,00 %)
-- **Letzte 24 Std:** Hoch 46.784,00 € · Tief 45.495,00 €
+- **Trend:** 📈 aufwärts (24 Std: +1,83 %)
+- **Letzte 24 Std:** Hoch 46.331,00 € · Tief 45.417,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,24 % |
-| 1 Std | 🟢 ▲ +0,24 % |
-| 24 Std | 🔴 ▼ -1,00 % |
-| 7 Tage | 🟢 ▲ +4,54 % |
+| 15 Min | 🟢 ▲ +0,85 % |
+| 1 Std | 🟢 ▲ +0,85 % |
+| 24 Std | 🟢 ▲ +1,83 % |
+| 7 Tage | 🟢 ▲ +6,76 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 14,6 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-38,07 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 926,1 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -57,26 % davon entfernt
-- **30 Tage:** 🔴 ▼ -18,59 %
+- **Handelsvolumen 24 Std:** 12,0 Mrd. €
+- **Volumen ist** deutlich niedriger als üblich (-49,16 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 934,0 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -56,89 % davon entfernt
+- **30 Tage:** 🔴 ▼ -19,59 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 16/100 – extreme Angst
-- **Meldungen 24 Std:** 170 (21 positiv, 24 negativ) – gemischt
-- **Kategorien:** Regulierung (16), schwerer Schaden (7)
-- **Wichtige Personen:** Michael Saylor (Strategy) (4), Donald Trump (3), Elon Musk (2)
-  - ⚪ [Trump Media’s Bitcoin Loans Cost It About $84,700 a Day](https://news.google.com/rss/articles/CBMie0FVX3lxTE1TSC1IWHBLWUdkUFBnWVpGQUJmUG1VLWJOZUtHNkpBQks4M1NjTDFrMmxuYy1jam1CYXMyUnFiYVdJS3pfcllKUEgzY2hoWUdsdjRoZnFRSC1kVzd4NFVmeFNlQ3ZxbkhxOEZSOUloR2ttbVRSQmxZY1RwSQ?oc=5) – _FourWeekMBA_
-  - ⚪ [Bitcoin: Rechenleistung rutscht unter 1 Zettahash](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXFOMjVaT1dQNVM0VGxHc0xQeWNOR1U0d29SS2RSNWtzTjJvQ1h5amt5emp1ZnFfXzNZMDFRNFloT1RQekJ1c0xQa3MyRmRZN0hjSXdsS2x4S0gxamNmLTI2WUtFTWNVTnNMRmt3dG9KUHpfVDhuME1TN0NaNmtiaG1jc1BqS1NQNmNlTnlUd05SMWUxc0FkdjVLel9hRTBDU1E?oc=5) – _Börse Express_
-  - ⚪ [Bitcoin green days week of December 21?](https://news.google.com/rss/articles/CBMifEFVX3lxTE5oVWNvdDVMRHdFOVJCUmdNSUh4WHk3cUFabHQ5T051eHYxTExaQXZTdUs4Y1Fjc2hsRlpUNzRiTGdMS2I2dWh6V3UwUjV0SHdyQURsWVRnOTdBeHhqOXdsT2R1enRNVTlwMUJVMUpFQ0YwSlk5eWNBVGx3Y2g?oc=5) – _Decrypt_
+- **Meldungen 24 Std:** 164 (19 positiv, 26 negativ) – gemischt
+- **Kategorien:** Regulierung (15), schwerer Schaden (6)
+- **Wichtige Personen:** Michael Saylor (Strategy) (5), Elon Musk (3), Donald Trump (3), Changpeng Zhao (Binance) (2)
+  - 🔴 [Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWHpzSmNOQVFEWVl4aUh4YXpJbzF3OFRwejc0cU1saUNXVmc1bU5JSXloZFNBdWY5SGMxS21JRFpfbkZWLURlRnZVY1o0bUtWdUFqQnl0RTkwaHJJS0VVM2VvMURwZTZyOU01TDNrRGtMblExY1E?oc=5) – _BigGo Finance_
+  - ⚪ [Bitcoin Hits $50,000, But The Santa Rally Myth Falls Apart](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT3pvZGZHb2p3emQ1eEZyMXN3dUYzOEhXR0JEM0VkSzBZNEdGNnctYmV0cWpta2V2MVJLMVZua1UxMUl3cE4wTUJNMlFZNVZyUW93UmNTd2hYNXJMUnFra09hMkhCV3Z3ZzQ2c2hkSlZRYzhET0loQXAzMUN3NTE5bVl2WVEweWF6RjNPRktBS2Y?oc=5) – _Cointribune_
+  - ⚪ [Michael Saylor Says He Plans to Buy Remaining 900,000 Bitcoin](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4dEpiNDcwOF9mRHlMLU8wYWtUNkJ4VEVuRkwyR2dxZ2V3NVVWRmNLaFJ0RV9YNmp6MHZ4RVRuM1p5NndtS3kzNS1FakVnM0JYcVlPN2Nmek1NUQ?oc=5) – _www.tokenpost.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

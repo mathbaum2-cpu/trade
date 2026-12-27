@@ -2,78 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-27T01:55:21+00:00",
-  "price": 46019.0,
+  "timestamp": "2026-12-27T08:44:56+00:00",
+  "price": 46412.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.019,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,00 % und über 7 Tage gestiegen um 4,54 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 57,26 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 170 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Donald Trump. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,00 %)",
+  "summary": "Bitcoin steht bei 46.412,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,83 % und über 7 Tage gestiegen um 6,76 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 56,89 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 164 Meldungen, gemischt. Besonders im Gespräch: Michael Saylor und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +1,83 %)",
   "changes_pct": {
-    "15 Min": 0.23523774258892202,
-    "1 Std": 0.23523774258892202,
-    "24 Std": -1.0003442044574478,
-    "7 Tage": 4.541117673784643
+    "15 Min": 0.8539950889849844,
+    "1 Std": 0.8539950889849844,
+    "24 Std": 1.825362000877578,
+    "7 Tage": 6.7556066705002875
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 14574707480,
-    "market_cap": 926095747007,
+    "volume_24h": 11954118539,
+    "market_cap": 933984738302,
     "market_cap_rank": 1,
-    "high_24h": 46784,
-    "low_24h": 45495,
-    "change_1h_pct": -0.0215,
-    "change_24h_pct": -1.21308,
-    "change_7d_pct": 4.7226,
-    "change_30d_pct": -18.585,
+    "high_24h": 46331,
+    "low_24h": 45417,
+    "change_1h_pct": 0.5541,
+    "change_24h_pct": 1.46425,
+    "change_7d_pct": 6.5874,
+    "change_30d_pct": -19.5906,
     "ath": 107662,
-    "ath_change_pct": -57.25629
+    "ath_change_pct": -56.8912
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 170,
-    "positiv": 21,
-    "negativ": 24,
-    "neutral": 125,
+    "anzahl": 164,
+    "positiv": 19,
+    "negativ": 26,
+    "neutral": 119,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 16,
-      "schwerer Schaden": 7
+      "Regulierung": 15,
+      "schwerer Schaden": 6
     },
     "personen": {
-      "Michael Saylor (Strategy)": 4,
+      "Michael Saylor (Strategy)": 5,
+      "Elon Musk": 3,
       "Donald Trump": 3,
-      "Elon Musk": 2
+      "Changpeng Zhao (Binance)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Trump Media’s Bitcoin Loans Cost It About $84,700 a Day",
-        "quelle": "FourWeekMBA",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TSC1IWHBLWUdkUFBnWVpGQUJmUG1VLWJOZUtHNkpBQks4M1NjTDFrMmxuYy1jam1CYXMyUnFiYVdJS3pfcllKUEgzY2hoWUdsdjRoZnFRSC1kVzd4NFVmeFNlQ3ZxbkhxOEZSOUloR2ttbVRSQmxZY1RwSQ?oc=5"
+        "titel": "Changpeng Zhao: Bitcoin Will Fall to Quantum and AI Unless the Network Keeps Upgrading",
+        "quelle": "BigGo Finance",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWHpzSmNOQVFEWVl4aUh4YXpJbzF3OFRwejc0cU1saUNXVmc1bU5JSXloZFNBdWY5SGMxS21JRFpfbkZWLURlRnZVY1o0bUtWdUFqQnl0RTkwaHJJS0VVM2VvMURwZTZyOU01TDNrRGtMblExY1E?oc=5"
       },
       {
-        "titel": "Bitcoin: Rechenleistung rutscht unter 1 Zettahash",
-        "quelle": "Börse Express",
+        "titel": "Bitcoin Hits $50,000, But The Santa Rally Myth Falls Apart",
+        "quelle": "Cointribune",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXFOMjVaT1dQNVM0VGxHc0xQeWNOR1U0d29SS2RSNWtzTjJvQ1h5amt5emp1ZnFfXzNZMDFRNFloT1RQekJ1c0xQa3MyRmRZN0hjSXdsS2x4S0gxamNmLTI2WUtFTWNVTnNMRmt3dG9KUHpfVDhuME1TN0NaNmtiaG1jc1BqS1NQNmNlTnlUd05SMWUxc0FkdjVLel9hRTBDU1E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT3pvZGZHb2p3emQ1eEZyMXN3dUYzOEhXR0JEM0VkSzBZNEdGNnctYmV0cWpta2V2MVJLMVZua1UxMUl3cE4wTUJNMlFZNVZyUW93UmNTd2hYNXJMUnFra09hMkhCV3Z3ZzQ2c2hkSlZRYzhET0loQXAzMUN3NTE5bVl2WVEweWF6RjNPRktBS2Y?oc=5"
       },
       {
-        "titel": "Bitcoin green days week of December 21?",
-        "quelle": "Decrypt",
+        "titel": "Michael Saylor Says He Plans to Buy Remaining 900,000 Bitcoin",
+        "quelle": "www.tokenpost.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oVWNvdDVMRHdFOVJCUmdNSUh4WHk3cUFabHQ5T051eHYxTExaQXZTdUs4Y1Fjc2hsRlpUNzRiTGdMS2I2dWh6V3UwUjV0SHdyQURsWVRnOTdBeHhqOXdsT2R1enRNVTlwMUJVMUpFQ0YwSlk5eWNBVGx3Y2g?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4dEpiNDcwOF9mRHlMLU8wYWtUNkJ4VEVuRkwyR2dxZ2V3NVVWRmNLaFJ0RV9YNmp6MHZ4RVRuM1p5NndtS3kzNS1FakVnM0JYcVlPN2Nmek1NUQ?oc=5"
       },
       {
-        "titel": "BTC price range on Dec 26, 2026 at 9pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Dezentralität von Bitcoin in Zahlen: Rechnerisch reichen drei Akteure für die kritische Kontrollschwelle, 63 Prozent der Knoten laufen über Tor",
+        "quelle": "PresseBox",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0prRDdXb1M4MmZSTzZFaEkzQVRJdEFISS1LQW5CbWJWVDc5UDlPU01sNzNGSGdZaWNFdUdDSXo0VEd1XzlVZV9sNm9CNFlTYl9yd2J3WnI2Z1BEMmRyRExxNnVfMzZDN2NIZ21NT3NjZlVWUFJDX2VrZVdnNW9iQURUbVNhU1MzX3JPLTJMV1JtNkdGOWw4T25GRkZ3dUpyY01IWXVqQXk0MjRqanp2Qk5sQzl3dw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOS2YxTnQ2RllmUWhnQTlzTExYQ1VycjZjV1FlZFUtdU1zV1ZfbGp6eldHb3lHU0l3UFVIZ2RrNERmWFdaSUUxRklKN0xkZ1ZXN0xKS3EzWFZLZFBGU3BfS1owNGtjVVNUSldNS0pjMUV4VDJJZ0w2ZGcycWZ6Z2NIdXhEY2NnQkJ3MUlnekZJemJ6MmtMOHdxM3AwYm9PSlFEeHZ0MncwZU9DSkNwVEpYV1dMNFVha2RzamVPNUJyVnJUWVFwVlQ4TFJWa2lNbVVQNjJDNTktZUhlU2Y4d1JyQ3F6VWd1YVh6YklxdG9WaThqTVBZNnFxSUlQdFFRQmZSNmMtckN5OXAyZkI0RjE0TWFNWWxmaXpnWmkzMUl5cml0MjMyQmsweC0wZ1lFbV9XWDhwag?oc=5"
       },
       {
-        "titel": "Bitcoin buyers thinned after failed $50,000 close",
-        "quelle": "Startup Fortune",
+        "titel": "Bitcoin price prediction for 2027 | Six forecasts compared",
+        "quelle": "investingLive",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelR0TkNiX0l0Rk1jQXhldDhBX3M4dXNGWFFmbkpTT3Fjdk9sd1Q5bnZKVHd0aXA5b1cycm5FYkhENk10eGpSVHhCaGpIM1dPbjg3VHhyOF9zVENhR3Z1RGI4WElvd1c4V3RBWEdXd1A3WlRDejQ3RjVmVEtJVWtjU19JaENEOEk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkx0SnJOWnV1V1drd0UzUEUtV0xHVEtqMDFoZUlqSkctQ3c5dHVmS3pkWENKSXBPUWpVcngxcno1cEpDNU1VcVVTeEJJejBVbzZ3bHhUTFZoTlhtRDZUMGJ2TVFxb3huN2RfemU2c3FleHd1aFpMdVp3enV4ajQwNUVNd2V0cWtqcGdRMllfQzFDZC1TX242MlVfNDZ4MzA?oc=5"
       }
     ]
   },

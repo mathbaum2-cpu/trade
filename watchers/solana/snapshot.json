@@ -2,73 +2,75 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-27T01:55:21+00:00",
-  "price": 55.88,
+  "timestamp": "2026-12-27T08:44:56+00:00",
+  "price": 56.42,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,88 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,15 % und über 7 Tage gefallen um 0,92 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,43 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 21 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,15 %)",
+  "summary": "Solana steht bei 56,42 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,22 % und über 7 Tage gestiegen um 1,60 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 29 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,22 %)",
   "changes_pct": {
-    "15 Min": -0.07153075822603566,
-    "1 Std": -0.07153075822603566,
-    "24 Std": -2.153738399579753,
-    "7 Tage": -0.9219858156028299
+    "15 Min": 0.9663564781675003,
+    "1 Std": 0.9663564781675003,
+    "24 Std": 1.2199497667743087,
+    "7 Tage": 1.602737259139205
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1173161610,
-    "market_cap": 33342507523,
+    "volume_24h": 819874745,
+    "market_cap": 33666619404,
     "market_cap_rank": 7,
-    "high_24h": 57.29,
-    "low_24h": 55.64,
-    "change_1h_pct": -0.1439,
-    "change_24h_pct": -2.36156,
-    "change_7d_pct": -0.7334,
-    "change_30d_pct": -15.7167,
+    "high_24h": 56.33,
+    "low_24h": 55.46,
+    "change_1h_pct": 0.3149,
+    "change_24h_pct": 1.00252,
+    "change_7d_pct": 1.2516,
+    "change_30d_pct": -17.4704,
     "ath": 285.6,
-    "ath_change_pct": -80.43277
+    "ath_change_pct": -80.24442
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 21,
-    "positiv": 1,
-    "negativ": 6,
-    "neutral": 14,
+    "anzahl": 29,
+    "positiv": 3,
+    "negativ": 5,
+    "neutral": 21,
     "tendenz": "eher negativ",
     "kategorien": {
       "Regulierung": 4
     },
-    "personen": {},
+    "personen": {
+      "Anatoly Yakovenko (Solana)": 1
+    },
     "schlagzeilen": [
       {
-        "titel": "Solana Rebuffed at $63 as Traders Brace for Third Defense of $53 Floor",
-        "quelle": "BigGo Finance",
+        "titel": "SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUjhOdDliaXhPM1ZuZ1BfQjNoZERDd1RQeENvREt1Z2pwQUEtdkkwVHFGMkY5c0NQeHBZMTZmOXRKWld1SFJxcTdwbW9ZYWs4OVhBS0tSeXA1LVZsd2JZaGktYVM3Vlk5MnRuam5BaG1reHQ1WFE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1QtdWRIWXh2RUMwUzRIMXZ5STdwYVVSdC1iSHVwMWFrZG54NkpYZVZZejFNQ214bDRlNXZlZHNmTUpZNElkUDlkSDBMb2EyQ0dWN3I1Ymo2R1luZmxDdnl2SFNDTmpkclJ0RUNnUEt1NWVEOGs4ZFFnckVrLWtFVFFEOWw0RTFCbjdIdEFhVDB4N2d0bHV0TVc4QzZSZDR1cHJLSjl3T0dubFJlcnc?oc=5"
       },
       {
-        "titel": "FCR Crypto Had a $2.45 Million Valuation but Only $1,905 in SOL Reserves",
-        "quelle": "Coinpaper",
+        "titel": "Key facts: Coinbase patches bug; Bybit freezes about $604,095; Solana sends may be delayed",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTg2MS1WTEtUTTVYUDdKb1dxSVNNQ0lHRW1keGJqa0c0UFJnRkxjc2xVdXVJMVBJbXFSNnNNb3VHNmFPSW1EdElucHc5a01CSm5DVi1sU3VJd005d3RINDlPQllfWVBHZm1VcDlIS1RiZjFTZ01SR2djbkYyUmJ1bVBKdUh4OUtDbnJRMFFhUk50Sl8wTGZPMVprMEFYY3c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVE9pMS1Ua2FnTXI4YmVmejhFS2hlSC1Ha1R5SHV4RGhLNE1QdFNFeXI3Z0ZBbkx4NVRqY25JTnlRUDZybnhNaU1jUGVuczNjRUQxNFRQbkNkNDFVVHd2bTZ5bkFZaDUzb0E4QnpmVENiWVAteFM1NHYwZktqMVNGMWV4eFpNbXRsV0hnZ1g0NVhVVE5xQmlzeHF3a3VtWUVDdXh2cUpqMlNSU1F2UkdtOXpkV3JoWUNCdWJXRWl2d0JBTlR0cVVBaGVqWi1MTHlOTnprUktVR1pGdEZzSUpTUjNR?oc=5"
       },
       {
-        "titel": "Solana Near $61.1: Is the $98.1 Roadmap Real?",
-        "quelle": "Cryptonews.net",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HVnRpUGl3dlFDSFN1TnByREN5cFk0QXFuYVVBcXRaWjZPLTFOQ3NXRGpTa09qWXFDeTJKQkxYakFWNnF5QjFCYzJSOWF6SGRFbFM5Umx1c2xMOFE?oc=5"
+        "titel": "Is the S&P 500 year-end rally special, or just normal? for SP:SPX by viprasol",
+        "quelle": "TradingView",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGE1S2RzMXRja3owbUdqOElRaS1vaTNFVlctdkxhTmJRRDJnZV8yelV1VnkzaWNMM2Z2ZVhsYnQ2SnhEMC1XTlIwVGM0Y2pNaGtrYTN1ZkNwOWd3dlJlYW1YVmZyc0VQT3FadlVNQ1FldFZrLVNjejNwSTdVaUpaYkJ2djdHZndhVW5lUFJlRlEyS19ic1MtSzVOTVpSaEFid3c?oc=5"
       },
       {
-        "titel": "Solana drops 3% as bearish daily trend outweighs recovery signals",
-        "quelle": "Cryptonews.net",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXZHNYeDF0TVpoM2J2S3Nod1RtUTZwelZNTnd0S01uemEwYTNUNFNQdHRZdWVkQ0wtU08wQkpZNXlyTkxzdVd4V2dFYkQ3SXp5a2M5Mm9yZ1FYUmc?oc=5"
+        "titel": "Solana Asks Community What They Are Building for 2027",
+        "quelle": "Coinfomania",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDU4VTUwdkZxb21ORHpJcnVvc2VtQkFVT0I1UHNMLW9lZEg4bkZmTkVZTGxVbDl6YkJHY3Z0bGNpSXh4X1k2alpCMHdwdHdVUXNLVHBUTnRSM000UE13NndSRGI5SXdwMFduVllpY0QtaGFlQUVRMS1hQXBEVFU1UHg1b1I?oc=5"
       },
       {
-        "titel": "Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5"
+        "titel": "166 Bitcoin breakouts counted: does confirmation help? for COINBASE:BTCUSD by viprasol",
+        "quelle": "TradingView",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXZVT3ZPSDM2REJMWDkzWWJrZFJpdEkwSmI1Q2JONm9LZVl6TFdjd0VtakN1NHJQbnFmc3NLYWlFTUlSV0V6aHhadTd3NDdXWTg2blg1ZWhOU0dzQmppZXhfYWdOM1c1SDMtckw3QWFsUW1LbVNObU81eG9uSzhZVzh5M2hoNzN3Nm1PU2lsMFctZHVtX1ZpaHFRUWt2WFM1UHlPODZn?oc=5"
       }
     ]
   },
