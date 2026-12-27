@@ -1,42 +1,42 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **27.12.2026 09:44 Uhr** (deutsche Zeit)
+Stand: **27.12.2026 16:47 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 56,42 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,22 % und über 7 Tage gestiegen um 1,60 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 29 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 56,56 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,60 % und über 7 Tage gestiegen um 0,86 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 37 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 56,42 €
+## Aktueller Kurs: 56,56 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +1,22 %)
-- **Letzte 24 Std:** Hoch 56,33 € · Tief 55,46 €
+- **Trend:** ➡️ seitwärts (24 Std: +0,60 %)
+- **Letzte 24 Std:** Hoch 56,62 € · Tief 55,46 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,97 % |
-| 1 Std | 🟢 ▲ +0,97 % |
-| 24 Std | 🟢 ▲ +1,22 % |
-| 7 Tage | 🟢 ▲ +1,60 % |
+| 15 Min | 🟢 ▲ +0,25 % |
+| 1 Std | 🟢 ▲ +0,25 % |
+| 24 Std | 🟢 ▲ +0,60 % |
+| 7 Tage | 🟢 ▲ +0,86 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 819,9 Mio. €
-- **Volumen ist** deutlich niedriger als üblich (-62,10 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,7 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,24 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,47 %
+- **Handelsvolumen 24 Std:** 870,8 Mio. €
+- **Volumen ist** deutlich niedriger als üblich (-59,33 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,8 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,19 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,67 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 16/100 – extreme Angst
-- **Meldungen 24 Std:** 29 (3 positiv, 5 negativ) – eher negativ
-- **Kategorien:** Regulierung (4)
-- **Wichtige Personen:** Anatoly Yakovenko (Solana) (1)
-  - ⚪ [SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1QtdWRIWXh2RUMwUzRIMXZ5STdwYVVSdC1iSHVwMWFrZG54NkpYZVZZejFNQ214bDRlNXZlZHNmTUpZNElkUDlkSDBMb2EyQ0dWN3I1Ymo2R1luZmxDdnl2SFNDTmpkclJ0RUNnUEt1NWVEOGs4ZFFnckVrLWtFVFFEOWw0RTFCbjdIdEFhVDB4N2d0bHV0TVc4QzZSZDR1cHJLSjl3T0dubFJlcnc?oc=5) – _Robinhood_
-  - ⚪ [Key facts: Coinbase patches bug; Bybit freezes about $604,095; Solana sends may be delayed](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVE9pMS1Ua2FnTXI4YmVmejhFS2hlSC1Ha1R5SHV4RGhLNE1QdFNFeXI3Z0ZBbkx4NVRqY25JTnlRUDZybnhNaU1jUGVuczNjRUQxNFRQbkNkNDFVVHd2bTZ5bkFZaDUzb0E4QnpmVENiWVAteFM1NHYwZktqMVNGMWV4eFpNbXRsV0hnZ1g0NVhVVE5xQmlzeHF3a3VtWUVDdXh2cUpqMlNSU1F2UkdtOXpkV3JoWUNCdWJXRWl2d0JBTlR0cVVBaGVqWi1MTHlOTnprUktVR1pGdEZzSUpTUjNR?oc=5) – _TradingView_
-  - 🟢 [Is the S&P 500 year-end rally special, or just normal? for SP:SPX by viprasol](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGE1S2RzMXRja3owbUdqOElRaS1vaTNFVlctdkxhTmJRRDJnZV8yelV1VnkzaWNMM2Z2ZVhsYnQ2SnhEMC1XTlIwVGM0Y2pNaGtrYTN1ZkNwOWd3dlJlYW1YVmZyc0VQT3FadlVNQ1FldFZrLVNjejNwSTdVaUpaYkJ2djdHZndhVW5lUFJlRlEyS19ic1MtSzVOTVpSaEFid3c?oc=5) – _TradingView_
+- **Meldungen 24 Std:** 37 (2 positiv, 5 negativ) – eher negativ
+- **Kategorien:** Regulierung (3)
+- **Wichtige Personen:** Anatoly Yakovenko (Solana) (4)
+  - ⚪ [Does Bitcoin's Monday range hold the week? 156 weeks counted for COINBASE:BTCUSD by viprasol](https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmc0QlZvMkRrN2Y3blhVX0Mwa1NDVnV2WkVadmFfSllVUHEwZ2ZtMmlob1llTE9EcUpuakdsT2VEenhLMGpxVm1rTXlmOTJoeU9ud29iRENYQ21IRkV6UEhYWnlvcVNUd3RnTzlhWndNaWl5SFducmE0LVhCYktuRDRwT0N4dTVFUEVOVkV5VUpSMmY3UWFzd25fMjBhVnVwOFdzV01pZlVvMHNaelNR?oc=5) – _TradingView_
+  - ⚪ [Solana Founder Sees No Fed Cuts, Still Bets on Stablecoins](https://news.google.com/rss/articles/CBMihAFBVV95cUxPYThUVzVzUWxvRm5lbGoyVDN1SHM0VjI2Q2pHb1JaQlc5YzY1YjU3Wlh6WEk3aUlDOFhkUzU1ay16SFRSWHQzTkw0aE9RS0dPZF90UVJ5LXBILU03MTQtaFBMd1dJY1loOTBIWExuVkloQWlTZTM5RlBBTTFRM09WTHZhcFU?oc=5) – _Coindoo_
+  - ⚪ [Solana DEX swaps rose to $7.54 billion, but SOL closed below $60](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXZ1MVVEQ18xRHM2ejM3QjQtMFFuWUFxOG1QYUlHM3FkXzB3d1dIZEpQQjJERUs1NXhZYmZiLU5vTTEtRWZ2YlNsSXY4X1Z2OFZZU1FjekNjUGVRRUNrMnhnMnhUZ1ZQYXF6NHB0bzJnN1Bnbk80SmtTVHdVODk3NmZuWGJUemdtZ01RU2wyTWxHZw?oc=5) – _PrimeXBT_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

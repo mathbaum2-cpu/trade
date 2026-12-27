@@ -2,75 +2,75 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-27T08:44:56+00:00",
-  "price": 56.42,
+  "timestamp": "2026-12-27T15:47:12+00:00",
+  "price": 56.56,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,42 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,22 % und über 7 Tage gestiegen um 1,60 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 29 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,22 %)",
+  "summary": "Solana steht bei 56,56 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,60 % und über 7 Tage gestiegen um 0,86 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,19 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 37 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,60 %)",
   "changes_pct": {
-    "15 Min": 0.9663564781675003,
-    "1 Std": 0.9663564781675003,
-    "24 Std": 1.2199497667743087,
-    "7 Tage": 1.602737259139205
+    "15 Min": 0.24813895781637818,
+    "1 Std": 0.24813895781637818,
+    "24 Std": 0.6047669868374305,
+    "7 Tage": 0.855920114122689
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 819874745,
-    "market_cap": 33666619404,
+    "volume_24h": 870793964,
+    "market_cap": 33751459626,
     "market_cap_rank": 7,
-    "high_24h": 56.33,
+    "high_24h": 56.62,
     "low_24h": 55.46,
-    "change_1h_pct": 0.3149,
-    "change_24h_pct": 1.00252,
-    "change_7d_pct": 1.2516,
-    "change_30d_pct": -17.4704,
+    "change_1h_pct": 0.4885,
+    "change_24h_pct": 0.94395,
+    "change_7d_pct": -1.4441,
+    "change_30d_pct": -17.6656,
     "ath": 285.6,
-    "ath_change_pct": -80.24442
+    "ath_change_pct": -80.1946
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 29,
-    "positiv": 3,
+    "anzahl": 37,
+    "positiv": 2,
     "negativ": 5,
-    "neutral": 21,
+    "neutral": 30,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 4
+      "Regulierung": 3
     },
     "personen": {
-      "Anatoly Yakovenko (Solana)": 1
+      "Anatoly Yakovenko (Solana)": 4
     },
     "schlagzeilen": [
       {
-        "titel": "SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1QtdWRIWXh2RUMwUzRIMXZ5STdwYVVSdC1iSHVwMWFrZG54NkpYZVZZejFNQ214bDRlNXZlZHNmTUpZNElkUDlkSDBMb2EyQ0dWN3I1Ymo2R1luZmxDdnl2SFNDTmpkclJ0RUNnUEt1NWVEOGs4ZFFnckVrLWtFVFFEOWw0RTFCbjdIdEFhVDB4N2d0bHV0TVc4QzZSZDR1cHJLSjl3T0dubFJlcnc?oc=5"
-      },
-      {
-        "titel": "Key facts: Coinbase patches bug; Bybit freezes about $604,095; Solana sends may be delayed",
+        "titel": "Does Bitcoin's Monday range hold the week? 156 weeks counted for COINBASE:BTCUSD by viprasol",
         "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVE9pMS1Ua2FnTXI4YmVmejhFS2hlSC1Ha1R5SHV4RGhLNE1QdFNFeXI3Z0ZBbkx4NVRqY25JTnlRUDZybnhNaU1jUGVuczNjRUQxNFRQbkNkNDFVVHd2bTZ5bkFZaDUzb0E4QnpmVENiWVAteFM1NHYwZktqMVNGMWV4eFpNbXRsV0hnZ1g0NVhVVE5xQmlzeHF3a3VtWUVDdXh2cUpqMlNSU1F2UkdtOXpkV3JoWUNCdWJXRWl2d0JBTlR0cVVBaGVqWi1MTHlOTnprUktVR1pGdEZzSUpTUjNR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcmc0QlZvMkRrN2Y3blhVX0Mwa1NDVnV2WkVadmFfSllVUHEwZ2ZtMmlob1llTE9EcUpuakdsT2VEenhLMGpxVm1rTXlmOTJoeU9ud29iRENYQ21IRkV6UEhYWnlvcVNUd3RnTzlhWndNaWl5SFducmE0LVhCYktuRDRwT0N4dTVFUEVOVkV5VUpSMmY3UWFzd25fMjBhVnVwOFdzV01pZlVvMHNaelNR?oc=5"
       },
       {
-        "titel": "Is the S&P 500 year-end rally special, or just normal? for SP:SPX by viprasol",
-        "quelle": "TradingView",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGE1S2RzMXRja3owbUdqOElRaS1vaTNFVlctdkxhTmJRRDJnZV8yelV1VnkzaWNMM2Z2ZVhsYnQ2SnhEMC1XTlIwVGM0Y2pNaGtrYTN1ZkNwOWd3dlJlYW1YVmZyc0VQT3FadlVNQ1FldFZrLVNjejNwSTdVaUpaYkJ2djdHZndhVW5lUFJlRlEyS19ic1MtSzVOTVpSaEFid3c?oc=5"
-      },
-      {
-        "titel": "Solana Asks Community What They Are Building for 2027",
-        "quelle": "Coinfomania",
+        "titel": "Solana Founder Sees No Fed Cuts, Still Bets on Stablecoins",
+        "quelle": "Coindoo",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeDU4VTUwdkZxb21ORHpJcnVvc2VtQkFVT0I1UHNMLW9lZEg4bkZmTkVZTGxVbDl6YkJHY3Z0bGNpSXh4X1k2alpCMHdwdHdVUXNLVHBUTnRSM000UE13NndSRGI5SXdwMFduVllpY0QtaGFlQUVRMS1hQXBEVFU1UHg1b1I?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYThUVzVzUWxvRm5lbGoyVDN1SHM0VjI2Q2pHb1JaQlc5YzY1YjU3Wlh6WEk3aUlDOFhkUzU1ay16SFRSWHQzTkw0aE9RS0dPZF90UVJ5LXBILU03MTQtaFBMd1dJY1loOTBIWExuVkloQWlTZTM5RlBBTTFRM09WTHZhcFU?oc=5"
       },
       {
-        "titel": "166 Bitcoin breakouts counted: does confirmation help? for COINBASE:BTCUSD by viprasol",
+        "titel": "Solana DEX swaps rose to $7.54 billion, but SOL closed below $60",
+        "quelle": "PrimeXBT",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeXZ1MVVEQ18xRHM2ejM3QjQtMFFuWUFxOG1QYUlHM3FkXzB3d1dIZEpQQjJERUs1NXhZYmZiLU5vTTEtRWZ2YlNsSXY4X1Z2OFZZU1FjekNjUGVRRUNrMnhnMnhUZ1ZQYXF6NHB0bzJnN1Bnbk80SmtTVHdVODk3NmZuWGJUemdtZ01RU2wyTWxHZw?oc=5"
+      },
+      {
+        "titel": "Key facts: Solana users may face transfer delays; Norby sets $25B stablecoin goal for 2027",
         "quelle": "TradingView",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXZVT3ZPSDM2REJMWDkzWWJrZFJpdEkwSmI1Q2JONm9LZVl6TFdjd0VtakN1NHJQbnFmc3NLYWlFTUlSV0V6aHhadTd3NDdXWTg2blg1ZWhOU0dzQmppZXhfYWdOM1c1SDMtckw3QWFsUW1LbVNObU81eG9uSzhZVzh5M2hoNzN3Nm1PU2lsMFctZHVtX1ZpaHFRUWt2WFM1UHlPODZn?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWEdTbUlCS3k2bDFXYlJSaF9JZEJlekVnaE1iNFRqazRUX1QzVVR3MG9PZnNWejdRZkZsVWphaFRCQnFmNnMweFNlVkVpeEFiLUJSQzNWV3NTY3dZa2lJQV8zWEdRblU5b0o4RDFQVDRvOGFpMU1aVUdzMXo4YVdxSEE3RDJnX2FGNjA5dnFSNzl3S18zUGR3SzZ1ZzY3WWVoVmZDOE1qcW9VM2o0djdTeThPNmxBN1dPSjQ1d0txeXAzZXRiOXJxakpKV0ZUcWhZcnR3LWxFdGtDQmpyLXl2MWp5UQ?oc=5"
+      },
+      {
+        "titel": "Solana’s Co-Founder Shares Predictions for 2027",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04dTk5cS14Qko4b2N3djhqNDRlWVVqMjNlcW51eXBTdVlPOVYyTmRFTHhRTlpBbmI4YnFqak8yUkdRVklHQ1dmUHZHclNUcmkxT0NRSzBTWmdOb3c?oc=5"
       }
     ]
   },
