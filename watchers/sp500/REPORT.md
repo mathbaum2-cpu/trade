@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **27.12.2026 16:47 Uhr** (deutsche Zeit)
+Stand: **27.12.2026 21:15 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 96 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 99 Meldungen, gemischt. Besonders im Gespräch: Elon Musk und Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.430,93 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0
 
 ## Medien
 
-- **Meldungen 24 Std:** 96 (13 positiv, 10 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (1), Regulierung (4)
-- **Wichtige Personen:** Donald Trump (2), Elon Musk (1), Jensen Huang (Nvidia) (1)
-  - 🔴 [Worried About a Stock Market Crash? These 2 Dividend Kings Have Raised Their Payouts Through Every Downturn Since the 1970s.](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWHVWUjlyU2VXWVVKOWZZRm5jY3BTRktBUmd3Y08wUUZtMUFRUHBQTERwbGs4RUJuc0pZLWw3ODVYV1E2aktDNHhFUlJDdlRHQVV4SHZSYW90b1hOdmJpdmhsdF82X0JWLUtMQ0pHbG5Ib0dMUEdNQzVXejEyZDczRXF5MjJqMTFoYl93WUdqdXlJU0J1eVJaeGJJemtjSGlySlR5NVhnVVRieU9kNDBXM1lUS2pTemVFYVNTaFJGX3RSWV9IRjZfQWNUSTZ5UDBFdXhiY3NHM0tIcUNUMlVjWW5JcUdNUmxKQ1VocGxVOVFWUkhockU1ZQ?oc=5) – _The Motley Fool_
-  - ⚪ [US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?](https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5) – _Livemint_
-  - ⚪ [Stop Insulting Wall Street With A Pretense That It Craves ‘Easy Money’](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFUyYVV6QnBiOWlWMVJtQ3lqR3N2VjNjN1hIcGJPcGRJZ1h2M3FOZ05ocVdRRkpwMXh2Z1hMU2Q4M0VzSFVaX2Etel9obktObEhpY0M2T2ltMXNmVUU1TFpXYWxKbmZ4OU80WW5qa1F1bEFFSE5DNTNaXzRDLTFKanBCdkJCZjhQTmVYZS0wX1dLNjNYSno2SVFYSXNnd1o3aExiZVcwSGVZR3M5elR3dGxFY0dNSU5iR0NF?oc=5) – _Forbes_
+- **Meldungen 24 Std:** 99 (17 positiv, 12 negativ) – gemischt
+- **Kategorien:** Regulierung (5), schwerer Schaden (3)
+- **Wichtige Personen:** Elon Musk (2), Donald Trump (1), Jensen Huang (Nvidia) (1)
+  - 🟢 [Fair Isaac Corporation: Will the Worst-Performing S&P 500 Stock Rebound?](https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTZ5WENTMnplbF9aOU55bzFLLVVyRjFTX2xwLXRVajF0LXQ1Z1VsWEJNRl9mekZXRmF6LTY4ZDQwOHV1N0ZSc19IM0VVLW15WTkwb2d5THUzQ3JSS055ekwtWTktUXZvV0lGRXFJeGJLTDhuMWRySGJqcEVadzFSNEMtdXJPQVhTZFR6RnZQZk5hOGhLVzJNeS1RMTc5VXVlTVJNQ1RmV3MzQmlJQTZtZFNYX29uMU0yc0lwM3M0eFg0MEpk?oc=5) – _Benzinga_
+  - ⚪ [The Stock Market Is Doing Something for the First Time in Decades. Here's What History Says Comes Next.](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnNBcHJmTV9mU1pfTksxZmo2eUo2Tk4wRng4RDV3NjNTNUxXeDMwbW5QWWVwZ1REX2hWWnhEbFNFR25CMTA3NzNDVFp1aWl5dUp2aUxpLWZiVk1TNnJxemRmanhDb1ZzQlV5emQyYldsUlJRWGgzRjdINTk1cHA4dW03QkdVanRhMFVuMjNaajJUWTZwQmZMRU1JU0VJNjMzeUhobWVQRm9pekF2TC1xcWJNcjdnTWRNUXQ0SUxxbFVIMWlHS3BQYU51MkE3Vm9meDNKM2Z0cVRLN1U?oc=5) – _The Motley Fool_
+  - ⚪ [S&P 500 and Dow Jones Outlook: Top Stock Market News This Week](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXhMVmppQTMyYWI3WUJuSWNJLVVFR1ZUSS1pM3ZlZktpMms3UkRyUHAzTlpYOUdjNnNjV0dBT29XbVYwTzdrdklwckdtaVBLZVh4eEROUXoyd2N0SjROdEx4Ukd3dVNjQTFnQjJETkhSQVAwTUl2NThGbUVuaEVDZGFDdC1JR0pwR0NGRXk2SF9ZWGFjaG9uUzNJRDdreUZycTVKOXlYZ3FQZ2JYUkRyaEQyNXNRZmk5UXo0?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
