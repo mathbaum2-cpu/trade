@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-26T22:25:55+00:00",
+  "timestamp": "2026-12-27T01:55:21+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 109 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 114 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,10 +29,10 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 109,
-    "positiv": 15,
-    "negativ": 15,
-    "neutral": 79,
+    "anzahl": 114,
+    "positiv": 12,
+    "negativ": 18,
+    "neutral": 84,
     "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 6,
@@ -43,34 +43,34 @@
     },
     "schlagzeilen": [
       {
-        "titel": "‘But wait, there’s more’: Billion-dollar defense prospects and Wall Street financiers eye Brownsville for 2027",
-        "quelle": "Rio Grande Guardian",
+        "titel": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+        "quelle": "Livemint",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNajd4dW1MTmJkcUNLdVQ2WFl3aF9qckkzay1iYkZ4WjFxY0JldGZ4WXNzcXNCT0EtZXV4ZTdPa1JFS2ZmN0xSZ2Z6NE1NcXNDYWluQkRMbC1iakVLX0FDQ2NRbzFETVhWbW1PZWViQUoyOVNzeURxS0I0SUx6djc0MVdrWGZNT3ZoRnk5OVl6Y2pmQlcxLVk2dUxNYjBnV19ISkFJUjFYall4dmNLQXdjWXNBNzRNM1MzQmh1Z2IzSUtRNzZWQnc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa0VJT1B3WEpqXzFPMGRhNmg1ZW5GWDVGaU94S2gwMmxQWDRPVDFSX1cwc1d4eVZQTEVScWxFZFZWbnJmemtXMkdINFRUcHNVVDJNWC1xSWxxU1FCLXhTQ0Y1aW9pSGNhTE9zdE1iWFJ4ZDdIR3lTbjZlaTAwQXZKdjRIbzVFLTlXTUlkLTNSclMzSzl6bkVDdHN1TWtWbUZfNW5IVnFvcjNmd0xHZnpBdmRHZ0hFUGFUWldCYkhtNmZJb05CZU82VmlFOGZ1WkM4N1pSaUEzbC1vTlVRdXlJaE1VMkNaTHVNR2hoc2FrSWwwZlU5d0J3eUUzZkJCZ3FfdzJkYWllTllTeE400gGSAkFVX3lxTE5SWEZwVkdvb2ZsQUpoaEZERjg0MWctMDRFTHJ2ZDBva0lwTFZyU1ctQkMwd2ZWSDhiRE9PYzFrWnlLMlRJcTlDbVE2UWxKSkhZUjFqWjl3dkxRbUdyTkJ2bE5QRHhqTFRQYl9VVTR1NERCbWpYaGlPVlBQYW5iSnUzSnE4Zl9MZk9jajFxR3RUNFFEaVk5MWNLUFRKVHJMU3JoQ2VOOHZTTTNTcnZSeFdlaFR6N2EzamY5WUZnUmlPS1NXNTRNekpxVlZGVS05dWkxLVRGckFxclBrWmdVYUxrZ2FvZnFOTlJlWi1WYW9oMEJXcjFJMU9xeF83UFRMVThBVWkxVEN0OVhmUV9sUUYzRGc?oc=5"
       },
       {
-        "titel": "Are SanDisk and Supermicro the S&P 500's Best Bargains for 2027?",
-        "quelle": "Benzinga",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTI3TW9tb1pRa25LT25UMkNQbURjVjlLTmJEbE95VEMyTzI3bEEzTXlCeUN6UXZ3OFl5b25hLUxFcGFnNzlsZ0tPaVYwOFp1Z21sRVdmdzQ2dnFnVUVWYWVDR2lENF93SEpabXRKRldJdG1IeF92OF9aZFhwMjJTNDVoTnJoaDZydWhJWl9SRWM3R2pKYzBEQXZ2Nm9XVFRrcWNYakx3XzNKcE9zTHhLT2RaaUtqeWdJbHc?oc=5"
+        "titel": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
+        "quelle": "The Motley Fool",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc0NSOHl3TmRqZ3dXdEVMYVdKYjBockFWR0VMSVlxRGYzX0FaRC1LbU5sTkNUczZVS1BKQWttWVd4eXh2MV9zNnp6c1YzSFAzS1dEV0xOVHBNa3JpaDBrTUpyTEYxdW9yM2xfZ0xFWXoya2xBdWpFN2R3WTZnU0d4UlhJNU11ek1PckJvc25fQXQwMlB6Qk1UMnRCdTFiYkRXMkRQbW9BT00yTUpCbndPUnRlWQ?oc=5"
       },
       {
-        "titel": "A-Z OF INVESTING: KNOW YOUR STOCK MARKET LINGO BEFORE DIVING IN | The Straits Times - newspaper",
-        "quelle": "Magzter",
+        "titel": "Wall Street Week Ahead: Santa Hands the Reins Back to the Fed",
+        "quelle": "The Dark Side Of The Boom",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXVwSF9JN0xvUE05VU5XbnR3N3A5NU84VHJJN19jX3VPUW15Sk1WMWFOSDh2RmU1NmlnSDlIWlk0alNSOHN3NlNKNGhJOW55VTJrWENuVW0xbXBCc0YwNFFCcGJ5WnJBcVd2SGNoMmpvbmhnOTE5NUR2Z3p5em1UMFNDYXJBcm9oR0h3N2JkdFBNbEdIUnF6eS1jVkdlR2xrUUJMV3REa3pQXzB6MklVSVdmeGpsMzFEZUJUQ2pB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXdnckpER3hXcE1HQzJZanN5am9PM3ZmTXpLNmcwZDNFTXN6bURDYnlkSEtJMVh3UjNFRGVrek5GMHpNX2dtVENUa1B6YjN6WVczTFNic2d6Y3JfbUZaaUtGTEVGLUJzWFBUNXA5V21pWUdlaWg1S3BJaFRaVmp1UmxrZlk?oc=5"
       },
       {
-        "titel": "A to Z of investing: Know your stock market lingo before diving in",
-        "quelle": "The Straits Times",
+        "titel": "Wall Street Ends Holiday-Shortened Week On A High Note",
+        "quelle": "BusinessToday Malaysia",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUE9NU2Q2cnBvaUg2OUxvcDRDZEVkaDB4amlzcnpIYm5uTWh4MVNoMWthSmlraVk0U0FJN1lGdmd2WnhNQks5NV9abmVwZFpYNmRhSThoaFdSSy1XdFpyMDkzcUI1RXZkQjNReXlZWXg3YVJSZnZZX0Q2US1VZU5vdUVfREsweDB3ZlI2ZmlXdW44TTdtUWNNVWdzczRqc0RyaEZaZmVzaw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkMwRTFGUVNubllLeEN3bGJpYU5iak5sVTZLd0R3MjVyVVRsZ2YtTXQybUlKZzl0WlYxakpndnlWcWs5V1plMVkxbmN0ZndZUHhKOTllcnlSN0hyX2NkbnF3U2MzX3Z5bTJ1ejJMeno5aEJpeXdvUnBCbjBNOFExdmgxeW12M2xjMWNDc0pIQnJPOHhyelhleEFqYXRTSU1u?oc=5"
       },
       {
-        "titel": "Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027",
-        "quelle": "Benzinga",
+        "titel": "Ethiopia Looks to Nigeria’s Stock Market to Build Its Own Investment Benchmark",
+        "quelle": "The Voice of Africa",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGxsUlhZckoySzFTZ2xqTkNEWWVpVE9IQzVKZ09ZZzR3ZVhiMk9pcVNfakJuWUhkbVdoMC1nSXUwZWU0aWpLSXJjeFNsZC1DdzBSVTdMek9URHlYWDMyNkl4dEJCSHRNZTczNlFMb0FFSk9XcnVmb1NTZGhOaGsyaUR4d283M1NPR1lzTl9WdU5DZ3V5SHc?oc=5"
       }
     ]
   },

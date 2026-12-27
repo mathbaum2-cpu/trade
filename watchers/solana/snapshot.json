@@ -2,44 +2,56 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-26T22:25:55+00:00",
-  "price": 55.92,
+  "timestamp": "2026-12-27T01:55:21+00:00",
+  "price": 55.88,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,92 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,69 % und über 7 Tage gefallen um 0,92 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,42 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (15 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,69 %)",
+  "summary": "Solana steht bei 55,88 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,15 % und über 7 Tage gefallen um 0,92 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,43 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 21 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,15 %)",
   "changes_pct": {
-    "15 Min": -0.6396588486140714,
-    "1 Std": -0.6396588486140714,
-    "24 Std": -1.6877637130801704,
-    "7 Tage": -0.9213323883770306
+    "15 Min": -0.07153075822603566,
+    "1 Std": -0.07153075822603566,
+    "24 Std": -2.153738399579753,
+    "7 Tage": -0.9219858156028299
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1187634469,
-    "market_cap": 33369612949,
+    "volume_24h": 1173161610,
+    "market_cap": 33342507523,
     "market_cap_rank": 7,
-    "high_24h": 57.48,
+    "high_24h": 57.29,
     "low_24h": 55.64,
-    "change_1h_pct": -0.5968,
-    "change_24h_pct": -2.73129,
-    "change_7d_pct": 0.1138,
-    "change_30d_pct": -15.8974,
+    "change_1h_pct": -0.1439,
+    "change_24h_pct": -2.36156,
+    "change_7d_pct": -0.7334,
+    "change_30d_pct": -15.7167,
     "ath": 285.6,
-    "ath_change_pct": -80.42001
+    "ath_change_pct": -80.43277
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 20,
+    "anzahl": 21,
     "positiv": 1,
     "negativ": 6,
-    "neutral": 13,
+    "neutral": 14,
     "tendenz": "eher negativ",
     "kategorien": {
       "Regulierung": 4
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana Rebuffed at $63 as Traders Brace for Third Defense of $53 Floor",
+        "quelle": "BigGo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUjhOdDliaXhPM1ZuZ1BfQjNoZERDd1RQeENvREt1Z2pwQUEtdkkwVHFGMkY5c0NQeHBZMTZmOXRKWld1SFJxcTdwbW9ZYWs4OVhBS0tSeXA1LVZsd2JZaGktYVM3Vlk5MnRuam5BaG1reHQ1WFE?oc=5"
+      },
+      {
+        "titel": "FCR Crypto Had a $2.45 Million Valuation but Only $1,905 in SOL Reserves",
+        "quelle": "Coinpaper",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTg2MS1WTEtUTTVYUDdKb1dxSVNNQ0lHRW1keGJqa0c0UFJnRkxjc2xVdXVJMVBJbXFSNnNNb3VHNmFPSW1EdElucHc5a01CSm5DVi1sU3VJd005d3RINDlPQllfWVBHZm1VcDlIS1RiZjFTZ01SR2djbkYyUmJ1bVBKdUh4OUtDbnJRMFFhUk50Sl8wTGZPMVprMEFYY3c?oc=5"
+      },
       {
         "titel": "Solana Near $61.1: Is the $98.1 Roadmap Real?",
         "quelle": "Cryptonews.net",
@@ -57,24 +69,12 @@
         "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5"
-      },
-      {
-        "titel": "Prediction: What Is a Realistic Solana Price in 2030?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVpvcXktNGZnbWQzY19uU0xhNGxjTVFuc19nSHZzSTJaUE0yOUo1X0YtOEdzU3JrZXhyTXc0S0Y5WmNxYXptZUs5RGJ1VUh1NXcwTzRUQlpCbXdWbnlfanFsS3NKbXBlNjR2LV80NWRxTWl3NjV6UHdFdzlFOVJrWlFYNFF3Z0pyLWMwU0Fwa1BnbmJJZmhqdldSVVlkYVNIWjhXekd4TWpHQkVnc1NJ?oc=5"
-      },
-      {
-        "titel": "Solana Price Prediction: Can SOL Erase Its 2026 Losses Next Year?",
-        "quelle": "Coinpaper",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnhhbUlSM2l2RmRaVXdsQUppa2RwQjVfazZUcDVwVENyNWVhQ0o2bC1ZeENvelAwbUV1VjI3Sk5lYlRtU0dINy00RWpOSFVWMEtZT3U0LW93Sjg1X3FzeEdlVmQ2WmV2OFJLZUgwUGVKTDNPdTVhTWVOYUFKaUpXOTVzZnJiRWdCNmM1THo2YVZqWDRqd1E?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 15,
+    "wert": 16,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 12
+    "vor_einer_woche": 13
   }
 }
