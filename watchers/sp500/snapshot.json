@@ -2,76 +2,77 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-28T06:11:07+00:00",
-  "price": 7430.93,
+  "timestamp": "2026-12-28T17:01:07+00:00",
+  "price": 7406.55,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 101 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,00 %)",
+  "summary": "Der S&P 500 steht bei 7.407 Punkten. Gegenüber dem Vortag ist er gefallen um 0,33 %, über einen Monat gestiegen um 0,84 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,91 %. In den Medien gab es in den letzten 24 Stunden 144 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,33 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": 0.0,
-    "7 Tage": 1.7750190718677332
+    "15 Min": -0.32808813970795186,
+    "1 Std": -0.32808813970795186,
+    "24 Std": -0.32808813970795186,
+    "7 Tage": 1.441107305107429
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 1107468000,
-    "volume_avg_1mo": 5517544500.0,
-    "day_high": 7436.59,
-    "day_low": 7393.87,
+    "volume_day": 632536232,
+    "volume_avg_1mo": 5471605789.473684,
+    "day_high": 7408.61,
+    "day_low": 7379.1,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": 0.7113977888359183,
-    "change_5d_pct": 3.256119544839869,
-    "change_1mo_pct": 3.4547935794519447,
-    "market_open": false
+    "change_day_pct": -0.32809049748185276,
+    "change_5d_pct": 1.4411062196769073,
+    "change_1mo_pct": 0.8416922023769858,
+    "market_open": true
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 101,
-    "positiv": 17,
-    "negativ": 11,
-    "neutral": 73,
-    "tendenz": "eher positiv",
+    "anzahl": 144,
+    "positiv": 20,
+    "negativ": 20,
+    "neutral": 104,
+    "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 4,
-      "Regulierung": 5
+      "schwerer Schaden": 2,
+      "Regulierung": 7
     },
     "personen": {
-      "Donald Trump": 5,
-      "Elon Musk": 2
+      "Donald Trump": 19,
+      "Jerome Powell (Fed)": 1,
+      "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do.",
-        "quelle": "Nasdaq",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDM1SURsOXdmZEM5WUd3MVNEOC1kYkcxNXF1Y3VNY0p1ZnAtOUZGXzBUX19FdW45RnQ3WU4wa1hSQjBUR2VHbWt4R3RMVnczMXl5M2VxOVQ4U01BU2lYbHE0U1VLWHZGYzE3Y3NGV0RGNEh2QzJWWGdjTHE1cWVnSGZtSFZIbUxDZUJZMVhPTC1rU19uMjkzLXcyZUlTMWs0LU9qTzRTbVFuTGRIODNORVZUc053RHFITm1v?oc=5"
-      },
-      {
-        "titel": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
-        "quelle": "Asianet Newsable",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRGpQZlhRcV9aY0d5X3h3Um9Id0JxckdhSUtuVVU5Y0liSTNESEhSVTBBMTRHRElVeTQ4MDNsQVhYTElzOTlyQnQ2ZWxHbkRUR1RzWGV3OElwaEgwOXNJUFhMcUhPb09EYkVUOTRFMjZkM21OY0hIendvSWkySFNFVXd3MzR4UHVRTU03aXZKR0VyMFRuZm9Wbll4ZmJBSGJxendEam9iUnBnVy13VkxxUnQ5RW1HNVhOcGU1STZyOFU5WG8wLTNESEEtWmZSZ2xaUm5Nb3pONGk4NWJ4UHNFM251RDhFT2lYTU0wOENkWDFqTHJoOGtMS200Y04zTVVSWVRlNWs1dEJOVFBnZ3Y3Q09Ib2IwekFvT1E5NXREMGt2ODhSR1ZaSnp6eElYdjM5N2FjQ2VEWmtSYXE1VEJr0gHEAkFVX3lxTE1fdW53TFk2aDVfTUJvNTFmbEhLc0VieW9nQTdlV1Z2aGlHMEZjUE9wQjJuVFc4WnVvei1JZUJ2R3lwaG92UmhHMzExYTNBWDFUOGQxbXQ3Nk5odTFfMmdDQl9HczdzdG9PSDJ1Q1c2UE84RFJoRnppRll1aEFaV2RBYjNRNmNISlJpV2lKMGFleUhHZTJEVDdZZWRRb29NLTA0eGFOU3ZjUVR4ZmVwVHU2QkNlR0NLcWJ5Yy1LSUhUNzRzTExuTTBTV0p2cHhSRm5lRUU1Qkh2VEMyeHk3bWZYWHVpeVpja3YzcnBJV3hlMkVpWXI0dVhNS2FwaTFsdGpGRWhBd2N1cUFpZ0hDRVVHTHFlaHlNOWNwaTQyalRfbVJ5T29fZzRLX0dud0Q3U2ItcjVpQmMzSExRVE1HNzVyZzAwRw?oc=5"
-      },
-      {
-        "titel": "Trump's Claim That Taiwan Belongs to China Shakes Markets; Taiwan Stock Market Swings More Than 1,000 Points Intraday",
-        "quelle": "BigGo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMFkxWFVxeGNDMm5jakRCRzJtN3llNnduY1Y1ZTZhSXJRck55Y3RNaDF3LWl6bWxPeV9WUTJhTXB2QUQxTlAzanYwcUc2UUttRFFBTkFYd0tMcGpDaWYwU3NBNGFlQkZFbUt5NlRkSEdXX0JSekE?oc=5"
-      },
-      {
-        "titel": "HK Stock Market Alert | Decline in Auto Stocks Widens; Impact of Consumption Tax Shift on Automakers Limited; Auto Production and Sales May Face Phase-Specific Pressure Next Year",
-        "quelle": "Moomoo",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUZ4MkJxMEdJUFgtSjZkYjNFZXhaZTVkZXN6TmxWQk1TNU0tQS1CazVxcUQ3aDBUczF0QTVSanRKYURZUmZ5aHBlMU1QaVNqRWJwZ3N2NHlRQWpTYzNNOHNnMkNGY0xTaDNuVmJJSzRxcFdwb1FVWnJoaTNOTEs3OFI4TVoxS1hQenY5aUU1OG9iMkl2cUNScDBRU0d4WktxQ0FTVQ?oc=5"
-      },
-      {
-        "titel": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
-        "quelle": "Nasdaq",
+        "titel": "Stock market sinks after U.S. airstrikes against Cuba",
+        "quelle": "CBS News",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEFGRElZcGxqY3MtTGJqVUVDamdDMll6cGlTejk2TkFKTjdJY1plQ1ZNbDR2UHBRRkgyc0NhaUVWTkN1dkxDcUtNdFd5VURFekpySkJFM0J3UzlfWTJOc3dUWVhwei0yeUlTTDNidU84TlZueGlYUVhNMzg4ZTIwNjh4NDVTUHNqT3ktUWpzSXhZZmRvdHJIaVFseEZBQ0owaEZJaWtENFZsZHlSRVF0Qw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5"
+      },
+      {
+        "titel": "Wells Fargo sets S&P 500 target at 8,200–8,400 for 2027",
+        "quelle": "Seeking Alpha",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFFjdW84UEM1dGVTOW9VMnh4b1VmM1ZZR2N1VDcybmJsNWVNajdFczJ3NlYxUHBkZHEtVEh4d0xVeTJmLXVjQnhBcmFiLVpmZ3lFaHBEM1REdUdjMGVqdUdqSUN3TlhBaFdGNldFTXNmS3dZcUtpcUdqTlQyUnB3VjBoS0hiT2M3enM1dGZBVUNIUFE?oc=5"
+      },
+      {
+        "titel": "Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too",
+        "quelle": "PYMNTS.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUl1MzR0bU1TZFZ3SVRGUjhDbWNSOVlrTmNqbnFWaFlXSEZDdURmX0pPLUtIWVYxdlFmQVl5X3Boc295VzJIc1VqZS16ZTBBTlVjNXNUazJ0OThCLWhtQVpjMGNwY1B1VnRIbkpERnVpVkJOVjhOcVA2UjNOLUhmVGdYRlB1UUtqTl95VVl1VlNKazdQUE9XSGJDbnVCNzRoWEJVcVNaOTBLdG9hUGlQNVVXd1NxclpUR29ENERuRTlGOGZLQUE?oc=5"
+      },
+      {
+        "titel": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk.",
+        "quelle": "Barron's",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5"
+      },
+      {
+        "titel": "GS: Goldman notes tied to S&P 500 offer capped upside and 20% buffer",
+        "quelle": "Quantisnow",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzRtcmUtUDRrenFqNXNpTnQyY2lLVUNoTDFHWGd6XzBrNHR4YTU5N3E2akhUajd2UHZuT1E2T1dMXzdkUEF4ems4aGphXzRTRmE1NXEwUXVvWjJ1RndlcXdfbHFPRzFiQTZibjVHZXZFbV8zeWVaSlFoY2xsY2YwMTdiVFI2Q3laNUdJcXIzb214Zw?oc=5"
       }
     ]
   },

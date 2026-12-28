@@ -2,75 +2,71 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-28T06:11:07+00:00",
-  "price": 55.33,
+  "timestamp": "2026-12-28T17:01:07+00:00",
+  "price": 55.32,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,33 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,98 % und über 7 Tage gestiegen um 0,42 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 30 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,98 %)",
+  "summary": "Solana steht bei 55,32 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,19 % und über 7 Tage gestiegen um 1,93 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,19 %)",
   "changes_pct": {
-    "15 Min": -0.8422939068100339,
-    "1 Std": -0.8422939068100339,
-    "24 Std": -0.9842519685039446,
-    "7 Tage": 0.4174228675136059
+    "15 Min": -0.018073377914328594,
+    "1 Std": -0.018073377914328594,
+    "24 Std": -2.192362093352196,
+    "7 Tage": 1.9347705914870041
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1342835535,
-    "market_cap": 33018907561,
+    "volume_24h": 1530364994,
+    "market_cap": 33014601073,
     "market_cap_rank": 7,
-    "high_24h": 57.36,
-    "low_24h": 55.13,
-    "change_1h_pct": -0.2601,
-    "change_24h_pct": -0.98431,
-    "change_7d_pct": -0.284,
-    "change_30d_pct": -17.4759,
+    "high_24h": 57.44,
+    "low_24h": 54.47,
+    "change_1h_pct": 0.3303,
+    "change_24h_pct": -2.11899,
+    "change_7d_pct": 2.2506,
+    "change_30d_pct": -16.4449,
     "ath": 285.6,
-    "ath_change_pct": -80.62754
+    "ath_change_pct": -80.62877
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 30,
-    "positiv": 3,
-    "negativ": 4,
-    "neutral": 23,
-    "tendenz": "gemischt",
-    "kategorien": {
-      "Regulierung": 1
-    },
-    "personen": {
-      "Anatoly Yakovenko (Solana)": 3
-    },
+    "anzahl": 11,
+    "positiv": 0,
+    "negativ": 2,
+    "neutral": 9,
+    "tendenz": "eher negativ",
+    "kategorien": {},
+    "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
+        "quelle": "CryptoSlate",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUdxQ0tzaGplYWtGRGN3Y2s1LV9idGd6dXNMcEkzend2NWUwTjk5VFdFU1J0QlRRSl9uOF9DWk50LVNqVEk1dGt2YTN5N2dxTjU5V0staTRLN29TcnpVNVpEODBOOE9xRmthV19tWV9FV09zcUxUczktMnJBR1dmeWhOVzVqTmZrNFlzR21NUU1EQW5CZ0tqb09mSUZPUXltOEpGcUZWektzV2d0akk4THFQNmhqY2NGRTFv?oc=5"
+      },
+      {
+        "titel": "SOL price on Dec 28, 2026 at 12pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFNfQW1TTnlVbldpOW5HUmU5bENUeXZkVkp2U2VGN19BTXZsWE12eDNsS0lvZk9MRU9tOTdicWVfLTBWUW9UdW5kZlB4RS1HLVo4b3d5T2dmZ3YySEZnMkswa1dEZ3JDZHQ3elM0eGVsbHd2RWFjZVlSNWtXb3AzejJPa3BISEQybVp2Vk5ReGFDY3lmZjJETDcwY0ZfQ1NTT0R3YTM5cUxrWTVzZ0kw?oc=5"
+      },
+      {
+        "titel": "Circle Aktie: USDC rutscht auf Solana unter 50 Prozent – Zufall oder Trend?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmdqaThGenpudjVlaG1IbmhwQ2h6OUc5ajltdV9lWkhaQUpOMmNqNFgyc0JaUkZKb3dQRjdJMkVNbG1OT0xEU3paWVR4ekk1dF9KVDZPaklkV2w4M0hIWHhqTGtxUkRXNXBraUNrY2IwNTY4YUpKQ2RWX1Q0Xzg5RjZwODZOY3Q1ZE5BVzVWZGFwWTJaTUdXUUdJYkd4UmgtakhKUQ?oc=5"
+      },
+      {
+        "titel": "Solana price in 2027 and how much ground SOL could realistically recover",
+        "quelle": "Crypto News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlpyeDdqS2l0N1B6Q05yZ3Y0dGV1UHFBeUZxQXJuQnFXRE9kdHZUR3RqT1BaNXV1NS1yM0RHLXVxSWwxbDF2cWphNFozb3AtVVNUV2VCYnU3TlRkWTdZcERHYmJReFVKN05WYzVyZmphQmZPbDdUaFRsRHdReTdvNzVRdzRSaUVGS09SZXB6Q2VJODJNNnpKdQ?oc=5"
+      },
       {
         "titel": "Solana-Gründer sagt für 2027 KI-Risiken, Roboter und Quantencomputing voraus",
         "quelle": "CoinMarketCap",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTUxUeDZSaUp5YjJsZU1sendzOXdWVm5FTEg5bEE2U2xqLTFUX045d2JjVEpfOEYtTUlad3d4N3BFM0c0ODNITjI3YlFTcDBkekF2TTlqa0ZOb1YxZnNPZGl6NkZ6RTMzVUh4ME9LN3dHNjlXQXI5OUVQVlBjQXBUcEU5Y3hkejVLM3NqUFZ1VE9MZVVRaldR?oc=5"
-      },
-      {
-        "titel": "Solana Founder's 2027 Predictions: AI Risk, Robots, Quantum",
-        "quelle": "CoinMarketCap",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkNDRTFQUFRmZGRpLWNfOEVhM0h0WnlGSnd1bmsyaTVCdVE3ejlFS0x3TTVqOER1MHR3ajMzYU92NXBZY3BJVVI4VkxyY1JaaEYxVVF4WDdIbHY1Rzd4MDY2UlZUX3JFS2ZORFc0ckh6TGZqa29UM1dQd0pWcXhNVUlCRTh0TEhvcjF3UTM3MFl5WGc?oc=5"
-      },
-      {
-        "titel": "USDC Falls Below Half of Solana’s Stablecoin Market",
-        "quelle": "The Defiant",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZTYm42WExzS2Q5UGdfV0V4M3VoakptT2R0amg1VUFIcXVoY0ZEZ0lVMnZJZmt6MXBJOUd1cEo0YU5oVnFTZ3pOSEkxa19JZ3E5RHBnUTBWNGI3RU5VM1kwa3VZSWhYWWJBTDhsWFpNMWcwdHZyenFtT3VIaXFsYlZncERJYmp1RXUwbkpoMA?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 27, 2026 at 7pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFEzV2tJVlZoZUN4eUpnUFNoMkxnUmtjWlFnTzJDOHliQkU1RlRVM1NmM1VxOTloUjUzOWVmS1A3bUpVT3VzckRSZUZRY25QaDdRMGJabkhuX2QyaWdGdnVtZHFkbG5xekVjTGpwU0QwekZ3TmpjVjhPOXZXZTRYM05lOE5OZUtZVXhXR0I2ck9QeGpqWmdsT18xTks5ZjJYTENiUXdjUkZ4VFo3aXc?oc=5"
-      },
-      {
-        "titel": "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth",
-        "quelle": "Cryptonews.net",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lMGhfd3YxQ3RPb1ZYb1d1NTAwSTBJSGJJV3hOb2pHU0RYYXZEOW1NRncxUHRJRFpjNklTMVgzb05xemZqa29BQTBBRWJNZURhNkl4YUUtMFVIVkg0?oc=5"
       }
     ]
   },

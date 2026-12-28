@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **28.12.2026 07:11 Uhr** (deutsche Zeit)
+Stand: **28.12.2026 18:01 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 101 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.407 Punkten. Gegenüber dem Vortag ist er gefallen um 0,33 %, über einen Monat gestiegen um 0,84 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,91 %. In den Medien gab es in den letzten 24 Stunden 144 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.430,93 Pkt
+## Aktueller Kurs: 7.406,55 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
-- **Heute:** Hoch 7.436,59 Pkt · Tief 7.393,87 Pkt
-- **Börse:** geschlossen
+- **Trend:** ➡️ seitwärts (24 Std: -0,33 %)
+- **Heute:** Hoch 7.408,61 Pkt · Tief 7.379,10 Pkt
+- **Börse:** geöffnet
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | ⚪ ■ +0,00 % |
-| 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | ⚪ ■ +0,00 % |
-| 7 Tage | 🟢 ▲ +1,78 % |
+| 15 Min | 🔴 ▼ -0,33 % |
+| 1 Std | 🔴 ▼ -0,33 % |
+| 24 Std | 🔴 ▼ -0,33 % |
+| 7 Tage | 🟢 ▲ +1,44 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 1,1 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-79,93 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 632,5 Mio. Stück (Monatsschnitt 5,5 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-88,44 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🟢 ▲ +0,71 %
-- **5 Handelstage:** 🟢 ▲ +3,26 %
-- **1 Monat:** 🟢 ▲ +3,45 %
+- **Heute (ggü. Vortag):** 🔴 ▼ -0,33 %
+- **5 Handelstage:** 🟢 ▲ +1,44 %
+- **1 Monat:** 🟢 ▲ +0,84 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 101 (17 positiv, 11 negativ) – eher positiv
-- **Kategorien:** schwerer Schaden (4), Regulierung (5)
-- **Wichtige Personen:** Donald Trump (5), Elon Musk (2)
-  - ⚪ [The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDM1SURsOXdmZEM5WUd3MVNEOC1kYkcxNXF1Y3VNY0p1ZnAtOUZGXzBUX19FdW45RnQ3WU4wa1hSQjBUR2VHbWt4R3RMVnczMXl5M2VxOVQ4U01BU2lYbHE0U1VLWHZGYzE3Y3NGV0RGNEh2QzJWWGdjTHE1cWVnSGZtSFZIbUxDZUJZMVhPTC1rU19uMjkzLXcyZUlTMWs0LU9qTzRTbVFuTGRIODNORVZUc053RHFITm1v?oc=5) – _Nasdaq_
-  - ⚪ [Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus](https://news.google.com/rss/articles/CBMivwJBVV95cUxNRGpQZlhRcV9aY0d5X3h3Um9Id0JxckdhSUtuVVU5Y0liSTNESEhSVTBBMTRHRElVeTQ4MDNsQVhYTElzOTlyQnQ2ZWxHbkRUR1RzWGV3OElwaEgwOXNJUFhMcUhPb09EYkVUOTRFMjZkM21OY0hIendvSWkySFNFVXd3MzR4UHVRTU03aXZKR0VyMFRuZm9Wbll4ZmJBSGJxendEam9iUnBnVy13VkxxUnQ5RW1HNVhOcGU1STZyOFU5WG8wLTNESEEtWmZSZ2xaUm5Nb3pONGk4NWJ4UHNFM251RDhFT2lYTU0wOENkWDFqTHJoOGtMS200Y04zTVVSWVRlNWs1dEJOVFBnZ3Y3Q09Ib2IwekFvT1E5NXREMGt2ODhSR1ZaSnp6eElYdjM5N2FjQ2VEWmtSYXE1VEJr0gHEAkFVX3lxTE1fdW53TFk2aDVfTUJvNTFmbEhLc0VieW9nQTdlV1Z2aGlHMEZjUE9wQjJuVFc4WnVvei1JZUJ2R3lwaG92UmhHMzExYTNBWDFUOGQxbXQ3Nk5odTFfMmdDQl9HczdzdG9PSDJ1Q1c2UE84RFJoRnppRll1aEFaV2RBYjNRNmNISlJpV2lKMGFleUhHZTJEVDdZZWRRb29NLTA0eGFOU3ZjUVR4ZmVwVHU2QkNlR0NLcWJ5Yy1LSUhUNzRzTExuTTBTV0p2cHhSRm5lRUU1Qkh2VEMyeHk3bWZYWHVpeVpja3YzcnBJV3hlMkVpWXI0dVhNS2FwaTFsdGpGRWhBd2N1cUFpZ0hDRVVHTHFlaHlNOWNwaTQyalRfbVJ5T29fZzRLX0dud0Q3U2ItcjVpQmMzSExRVE1HNzVyZzAwRw?oc=5) – _Asianet Newsable_
-  - ⚪ [Trump's Claim That Taiwan Belongs to China Shakes Markets; Taiwan Stock Market Swings More Than 1,000 Points Intraday](https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMFkxWFVxeGNDMm5jakRCRzJtN3llNnduY1Y1ZTZhSXJRck55Y3RNaDF3LWl6bWxPeV9WUTJhTXB2QUQxTlAzanYwcUc2UUttRFFBTkFYd0tMcGpDaWYwU3NBNGFlQkZFbUt5NlRkSEdXX0JSekE?oc=5) – _BigGo Finance_
+- **Meldungen 24 Std:** 144 (20 positiv, 20 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (2), Regulierung (7)
+- **Wichtige Personen:** Donald Trump (19), Jerome Powell (Fed) (1), Michael Saylor (Strategy) (1)
+  - 🔴 [Stock market sinks after U.S. airstrikes against Cuba](https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5) – _CBS News_
+  - ⚪ [Wells Fargo sets S&P 500 target at 8,200–8,400 for 2027](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFFjdW84UEM1dGVTOW9VMnh4b1VmM1ZZR2N1VDcybmJsNWVNajdFczJ3NlYxUHBkZHEtVEh4d0xVeTJmLXVjQnhBcmFiLVpmZ3lFaHBEM1REdUdjMGVqdUdqSUN3TlhBaFdGNldFTXNmS3dZcUtpcUdqTlQyUnB3VjBoS0hiT2M3enM1dGZBVUNIUFE?oc=5) – _Seeking Alpha_
+  - ⚪ [Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUl1MzR0bU1TZFZ3SVRGUjhDbWNSOVlrTmNqbnFWaFlXSEZDdURmX0pPLUtIWVYxdlFmQVl5X3Boc295VzJIc1VqZS16ZTBBTlVjNXNUazJ0OThCLWhtQVpjMGNwY1B1VnRIbkpERnVpVkJOVjhOcVA2UjNOLUhmVGdYRlB1UUtqTl95VVl1VlNKazdQUE9XSGJDbnVCNzRoWEJVcVNaOTBLdG9hUGlQNVVXd1NxclpUR29ENERuRTlGOGZLQUE?oc=5) – _PYMNTS.com_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

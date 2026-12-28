@@ -2,78 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-28T06:11:07+00:00",
-  "price": 45300.0,
+  "timestamp": "2026-12-28T17:01:07+00:00",
+  "price": 45518.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.300,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,56 % und über 7 Tage gestiegen um 5,59 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,92 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -1,56 %)",
+  "summary": "Bitcoin steht bei 45.518,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,12 % und über 7 Tage gestiegen um 7,34 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 287 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -2,12 %)",
   "changes_pct": {
-    "15 Min": -1.4403202645663808,
-    "1 Std": -1.4403202645663808,
-    "24 Std": -1.5623981398987374,
-    "7 Tage": 5.591944243723923
+    "15 Min": 0.48123620309050774,
+    "1 Std": 0.48123620309050774,
+    "24 Std": -2.1202477206261827,
+    "7 Tage": 7.336053010116254
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 19071171439,
-    "market_cap": 911807315198,
+    "volume_24h": 21776045342,
+    "market_cap": 916015498554,
     "market_cap_rank": 1,
-    "high_24h": 47071,
-    "low_24h": 45135,
-    "change_1h_pct": 0.078,
-    "change_24h_pct": -1.27945,
-    "change_7d_pct": 5.8815,
-    "change_30d_pct": -19.359,
+    "high_24h": 47132,
+    "low_24h": 44727,
+    "change_1h_pct": 0.1179,
+    "change_24h_pct": -2.158,
+    "change_7d_pct": 7.599,
+    "change_30d_pct": -18.304,
     "ath": 107662,
-    "ath_change_pct": -57.92363
+    "ath_change_pct": -57.72154
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 189,
-    "positiv": 35,
-    "negativ": 26,
-    "neutral": 128,
-    "tendenz": "gemischt",
+    "anzahl": 287,
+    "positiv": 34,
+    "negativ": 54,
+    "neutral": 199,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 18,
-      "schwerer Schaden": 4
+      "schwerer Schaden": 8,
+      "Regulierung": 17
     },
     "personen": {
-      "Donald Trump": 6,
-      "Michael Saylor (Strategy)": 3,
-      "Changpeng Zhao (Binance)": 2
+      "Donald Trump": 39,
+      "Michael Saylor (Strategy)": 13
     },
     "schlagzeilen": [
       {
-        "titel": "BTC price range on Dec 28, 2026 at 2am EST Crypto Prediction Market",
-        "quelle": "Robinhood",
+        "titel": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+        "quelle": "Cointelegraph",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFc1UGttazR4X296MEN3TW05UzFfakNqUTVfenlSYlRRRlpxdmJOeGlTcXFEZUpyamdGbnlDOVphN3k4YUtqYmZsMFdmblVpOUZfb2pWbFpEa2NTTjM4UW50OFpKSTctUDFJODN4dGxkTVBaSFZEZWVrZTZNZ1l5cTBtZkk1MHE4SzlVOWVEZ190WXpaQWVJbEgxMWMyNmcyLTlGUmxocE9sbVdXbXFBMXVUNjZFUQ?oc=5"
+        "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
-        "titel": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
-        "quelle": "Investing.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5"
+        "titel": "Midday Need to Know: Bitcoin falls below $50K, travel stocks retreat & more (SPY)",
+        "quelle": "Seeking Alpha",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFIxWDRuSUwwQTVzQTc4a3BhNEw3N2tsSFNjTERYeFlSa1RCSHZYNjdRNjV3Sl9MUm9kV3FYNTdId2NTanozTkdJblN3eGE4ODlWa3VybkU0dmdzb3FSWXMxYmJqWW5iRW9DbXo2dERTZll1dnZFY3RkeVplYVZaeXh1MzBiSnh1T0FwMEFtaDAyTFNSTVd2NXZ5QlRnZkZiVHZ2eURoR0pSejdW?oc=5"
       },
       {
-        "titel": "Metaplanet Aktie: Verkauf statt 100.000 Bitcoin – was steckt dahinter?",
-        "quelle": "AktienCheck.de",
+        "titel": "Peter Schiff Questions Stock Buybacks As Michael Saylor’s Strategy Halts Buying Bitcoin",
+        "quelle": "the deep dive",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcndNbHN4NE82NnI4X0NBd1lHRUpsYUdWeVk4V2FsVm1BSFVHSXJuM2VQRDBBN08wT1hOY2VXSjNsODFDVXlRbmswREdJdnFXT18yLUlDUVluczhDOWNRUGlhUXFabjktdXdMNkk3NTExSnpZSWd4cGQybVdHS3VtMWpSQ3QxajkyRlZVZmRQLU1HSmNpUHc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDJZWDNlYUppUWREZW1ZMUtyN3JpczludHNhb19tNnZQRFhFRUpWcjhUSVdYaDVsUDVQOWdBRGUwTFhQcFRiY2NPay1LemJnQmx5V1BqRDF4NE1jRzFWWWNJVklnOGlpM1plVXY5V3dRRWlqM2lIMmQ4eWRxcjhEYzNJdUFPT0FDaG9CZWkzRk5yajNWOVEzMHN6eVJVRzk3Ykhfc3J4dGFIeVFBaENZ?oc=5"
       },
       {
-        "titel": "MARA Aktie: Mining wird leichter – rettet das die Bitcoin-Miner?",
-        "quelle": "AktienCheck.de",
+        "titel": "Kryptomarkt 28. Dezember 2026: Bitcoin-Kurs aktuell: Mt. Gox und Fed-Protokoll im Fokus",
+        "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0xjdnM0V3BkcDFmaS0zMWZURy05QklZNk5zeVBFZGRJbkc3MWF5bzhjVG1mVjdRN1RmOGlCV0N1MGRIZkw0RUkyRkdaWFpxNEs1cXRhbGR0OWw0QjlYbXduYWFRTWxENUxELVdsNlljYldMRVRsd3NpYlpJOGpZX3dZcmRjeTN0X29oZkQ4ZUFZUHkxSE12U1R0OU51TWFq?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUldPcjZqM1ZkRF9zTng4dFB2eGE1ai1ra0MyUGxxQmZpdVdNRkprdDdidi15MHczc3hmU1hlQUs3NHkzRjlpMlhMNGhmdDVnb0lGQnhwc2hmMXRpaFdEUnRTZHNRMm9SRm4wQ0ZKZkxsOHFMRWk2T1N2Y0VyZlR2TlY0UWVmNHNiaHRob3FaaFl4WnpLNHhyS2xYUmpUeUQycGJNaW83WFU3QW5vNVFYV2d0NDJRc2pSeTcxbkFlbk13bzRSczlCT2owVjVGQk9U?oc=5"
       },
       {
-        "titel": "Strategy Aktie: Mehr Rückkauf als Bitcoin – wohin fließt das Geld?",
-        "quelle": "AktienCheck.de",
+        "titel": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0FuOXhTUk5DdkdZVUZVVDgtYlR3N3BFNnVqWUw4c25hRG5aNERIUm1sd1BqcXVLQXJrTHNJakdCcHd5b2lNdERNOHhzYjV5RDdfUm1tQ3VUa01jVEtoRElGeFFvUWlTZnpmN1Nhc2VNNnRmYVZfT3J3VG5LdXY0VnpJTV9wX09qOXg0SVQ5eEtBaUtObEdXUW5tQlV3TmtUQ2c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGlPUnVGVHJPRjRSX0hyemlsN0d5WUh2YWJjRW1ZeHVfbERvVVU4eXc0LXNXUmg0VDRZbjhwOGwyVXItM2FkS05MUjRoWnJzS2JmNzZIT0tQWWxrUW5QdnVra2g3b2o3d1AzUWhvczlnQ081ZklrM0kzaHJsVnFoYkxWdWgyTjFDd0xNZnlaeWEtOUdPQVNPX2VKTTBRU1lr?oc=5"
       }
     ]
   },

@@ -1,42 +1,40 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **28.12.2026 07:11 Uhr** (deutsche Zeit)
+Stand: **28.12.2026 18:01 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,33 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,98 % und über 7 Tage gestiegen um 0,42 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 30 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,32 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,19 % und über 7 Tage gestiegen um 1,93 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,33 €
+## Aktueller Kurs: 55,32 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,98 %)
-- **Letzte 24 Std:** Hoch 57,36 € · Tief 55,13 €
+- **Trend:** 📉 abwärts (24 Std: -2,19 %)
+- **Letzte 24 Std:** Hoch 57,44 € · Tief 54,47 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,84 % |
-| 1 Std | 🔴 ▼ -0,84 % |
-| 24 Std | 🔴 ▼ -0,98 % |
-| 7 Tage | 🟢 ▲ +0,42 % |
+| 15 Min | 🔴 ▼ -0,02 % |
+| 1 Std | 🔴 ▼ -0,02 % |
+| 24 Std | 🔴 ▼ -2,19 % |
+| 7 Tage | 🟢 ▲ +1,93 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,3 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-35,47 % ggü. Schnitt der letzten Tage)
+- **Handelsvolumen 24 Std:** 1,5 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-25,84 % ggü. Schnitt der letzten Tage)
 - **Marktwert:** 33,0 Mrd. € (Platz 7)
 - **Allzeithoch:** 285,60 € – aktuell -80,63 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,48 %
+- **30 Tage:** 🔴 ▼ -16,44 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
-- **Meldungen 24 Std:** 30 (3 positiv, 4 negativ) – gemischt
-- **Kategorien:** Regulierung (1)
-- **Wichtige Personen:** Anatoly Yakovenko (Solana) (3)
-  - ⚪ [Solana-Gründer sagt für 2027 KI-Risiken, Roboter und Quantencomputing voraus](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTUxUeDZSaUp5YjJsZU1sendzOXdWVm5FTEg5bEE2U2xqLTFUX045d2JjVEpfOEYtTUlad3d4N3BFM0c0ODNITjI3YlFTcDBkekF2TTlqa0ZOb1YxZnNPZGl6NkZ6RTMzVUh4ME9LN3dHNjlXQXI5OUVQVlBjQXBUcEU5Y3hkejVLM3NqUFZ1VE9MZVVRaldR?oc=5) – _CoinMarketCap_
-  - ⚪ [Solana Founder's 2027 Predictions: AI Risk, Robots, Quantum](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkNDRTFQUFRmZGRpLWNfOEVhM0h0WnlGSnd1bmsyaTVCdVE3ejlFS0x3TTVqOER1MHR3ajMzYU92NXBZY3BJVVI4VkxyY1JaaEYxVVF4WDdIbHY1Rzd4MDY2UlZUX3JFS2ZORFc0ckh6TGZqa29UM1dQd0pWcXhNVUlCRTh0TEhvcjF3UTM3MFl5WGc?oc=5) – _CoinMarketCap_
-  - 🔴 [USDC Falls Below Half of Solana’s Stablecoin Market](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDZTYm42WExzS2Q5UGdfV0V4M3VoakptT2R0amg1VUFIcXVoY0ZEZ0lVMnZJZmt6MXBJOUd1cEo0YU5oVnFTZ3pOSEkxa19JZ3E5RHBnUTBWNGI3RU5VM1kwa3VZSWhYWWJBTDhsWFpNMWcwdHZyenFtT3VIaXFsYlZncERJYmp1RXUwbkpoMA?oc=5) – _The Defiant_
+- **Meldungen 24 Std:** 11 (0 positiv, 2 negativ) – eher negativ
+  - ⚪ [Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUdxQ0tzaGplYWtGRGN3Y2s1LV9idGd6dXNMcEkzend2NWUwTjk5VFdFU1J0QlRRSl9uOF9DWk50LVNqVEk1dGt2YTN5N2dxTjU5V0staTRLN29TcnpVNVpEODBOOE9xRmthV19tWV9FV09zcUxUczktMnJBR1dmeWhOVzVqTmZrNFlzR21NUU1EQW5CZ0tqb09mSUZPUXltOEpGcUZWektzV2d0akk4THFQNmhqY2NGRTFv?oc=5) – _CryptoSlate_
+  - ⚪ [SOL price on Dec 28, 2026 at 12pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFNfQW1TTnlVbldpOW5HUmU5bENUeXZkVkp2U2VGN19BTXZsWE12eDNsS0lvZk9MRU9tOTdicWVfLTBWUW9UdW5kZlB4RS1HLVo4b3d5T2dmZ3YySEZnMkswa1dEZ3JDZHQ3elM0eGVsbHd2RWFjZVlSNWtXb3AzejJPa3BISEQybVp2Vk5ReGFDY3lmZjJETDcwY0ZfQ1NTT0R3YTM5cUxrWTVzZ0kw?oc=5) – _Robinhood_
+  - ⚪ [Circle Aktie: USDC rutscht auf Solana unter 50 Prozent – Zufall oder Trend?](https://news.google.com/rss/articles/CBMipAFBVV95cUxORmdqaThGenpudjVlaG1IbmhwQ2h6OUc5ajltdV9lWkhaQUpOMmNqNFgyc0JaUkZKb3dQRjdJMkVNbG1OT0xEU3paWVR4ekk1dF9KVDZPaklkV2w4M0hIWHhqTGtxUkRXNXBraUNrY2IwNTY4YUpKQ2RWX1Q0Xzg5RjZwODZOY3Q1ZE5BVzVWZGFwWTJaTUdXUUdJYkd4UmgtakhKUQ?oc=5) – _AktienCheck.de_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
