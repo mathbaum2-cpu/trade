@@ -2,81 +2,78 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-28T00:05:33+00:00",
-  "price": 45962.0,
+  "timestamp": "2026-12-28T06:11:07+00:00",
+  "price": 45300.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.962,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,11 % und über 7 Tage gestiegen um 5,98 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 57,31 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 159 Meldungen, gemischt. Besonders im Gespräch: Changpeng Zhao und Elon Musk. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Achtung: Bitcoin ist in 15 Min um 1,80 % gefallen (Grenze: 1,5 %).",
-  "trend": "➡️ seitwärts (24 Std: +0,11 %)",
+  "summary": "Bitcoin steht bei 45.300,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,56 % und über 7 Tage gestiegen um 5,59 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,92 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 189 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -1,56 %)",
   "changes_pct": {
-    "15 Min": -1.7989915391846851,
-    "1 Std": -1.7989915391846851,
-    "24 Std": 0.11108448955587985,
-    "7 Tage": 5.978925038622057
+    "15 Min": -1.4403202645663808,
+    "1 Std": -1.4403202645663808,
+    "24 Std": -1.5623981398987374,
+    "7 Tage": 5.591944243723923
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 16385148793,
-    "market_cap": 924957716927,
+    "volume_24h": 19071171439,
+    "market_cap": 911807315198,
     "market_cap_rank": 1,
-    "high_24h": 47004,
-    "low_24h": 45773,
-    "change_1h_pct": -0.6374,
-    "change_24h_pct": -0.15265,
-    "change_7d_pct": 7.145,
-    "change_30d_pct": -17.5409,
+    "high_24h": 47071,
+    "low_24h": 45135,
+    "change_1h_pct": 0.078,
+    "change_24h_pct": -1.27945,
+    "change_7d_pct": 5.8815,
+    "change_30d_pct": -19.359,
     "ath": 107662,
-    "ath_change_pct": -57.30882
+    "ath_change_pct": -57.92363
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 1,80 % gefallen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 159,
-    "positiv": 28,
-    "negativ": 21,
-    "neutral": 110,
+    "anzahl": 189,
+    "positiv": 35,
+    "negativ": 26,
+    "neutral": 128,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 15,
-      "schwerer Schaden": 2
+      "Regulierung": 18,
+      "schwerer Schaden": 4
     },
     "personen": {
-      "Changpeng Zhao (Binance)": 3,
-      "Elon Musk": 2,
-      "Michael Saylor (Strategy)": 1,
-      "Donald Trump": 1
+      "Donald Trump": 6,
+      "Michael Saylor (Strategy)": 3,
+      "Changpeng Zhao (Binance)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade",
-        "quelle": "Cryptonews.net",
+        "titel": "BTC price range on Dec 28, 2026 at 2am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSTNLUmkySWZqdFlkNjh3d09UV0xkbGhHMzdLM1M1MjU0TGhyRmRnU3JpRnlZUmhOZnRjTEVPalVSdVJpenhmekljZ0d4MENsN3UzSmZRckhUZU0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFc1UGttazR4X296MEN3TW05UzFfakNqUTVfenlSYlRRRlpxdmJOeGlTcXFEZUpyamdGbnlDOVphN3k4YUtqYmZsMFdmblVpOUZfb2pWbFpEa2NTTjM4UW50OFpKSTctUDFJODN4dGxkTVBaSFZEZWVrZTZNZ1l5cTBtZkk1MHE4SzlVOWVEZ190WXpaQWVJbEgxMWMyNmcyLTlGUmxocE9sbVdXbXFBMXVUNjZFUQ?oc=5"
       },
       {
-        "titel": "Bitcoin hovers near $49,000 as markets await Fed minutes",
-        "quelle": "Chosunbiz",
+        "titel": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
+        "quelle": "Investing.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlZueVBldVVxbVhjUjFhSXZNdFlIU3JsR3FoOG84bmlKQmFVYlhSU25WSFN6NHJ3a2ZYa05OMm5fZEUwUnp1QU51NWkyUlJWcGowMmJ1Nlh1N2tUNXV3QUZsTXg2VXVVQzVwODVJN2QybWgwbERfcUw2alRGZTFtdtIBlAFBVV95cUxQbGFmdTF3ZnpsZVVoMU96cVZpaDctd2s1bG9tRzZaY0dGYTljeFpiREJjOUpJbEwtTlZtZ3Y5WGZfOU9wdXhrbWJ0aDRSNWQ2bldrdzVJU1c3eDV5blBNZ1lZWk90aHlHa2hxVl9UUm5pcHZTQVJjeHNJeEJXY2FHdDBoMG94RFRaS0ZvUmd1a1Y1QWNt?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1EbFdXcnZ0U3pacWlEd095ODkzLWRmWExMd1B2NU5LR3o5dWluX3RWcDhNLUQ0WFJ1cDZHVVVYNi1STDlNREdkMjdfM0VaVUI3SHBVMF9LR2plWWtoX194cTB3V2JOZ0M3UWRlQTNmTnVITzBWNzZBUmtzNFdpaXVWcVE1RUdjR25aZUEwVVN2WjlHWk1GOW1MNUNyTk9Ba0J4YXJPcVJNR2RXdC1mQ3U5N0tYem0wUEJTZ1EwWTZqbkk1cmc?oc=5"
       },
       {
-        "titel": "Bitcoin Mining Difficulty Falls 5.94%, Poised for First Annual Decline Since 2009 Launch",
-        "quelle": "bloomingbit",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96Vk1sNXlIOTNXekxYUV84LW5pT3pTc09oejVZNkN5cnBKTzFnMjEzYU9EeFVGRXl6aGpaU3JlUWxoUF9SMmlMenZCWUlYSVRwNjF6Yw?oc=5"
-      },
-      {
-        "titel": "What Would Happen to Bitcoin if the U.S. Entered a Recession?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Metaplanet Aktie: Verkauf statt 100.000 Bitcoin – was steckt dahinter?",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNU1Rdnl5Y3E4eTFBY3ZXY2lraHZTMy1HYWM5MjhLX0NueFgzRXRGb0hmZEZYTXNGNWdFa3NBS3pQRFY0RHRadGp6Z0ZndEgzQXVyd3N0a01aeWJaNk02Y2ZsaG1jbkFrY1FadWZKSlNYbUc4UGZialgxWXBWSGtJVVpRTC0tdjZ5MFB4R0M1WlVOeDZ1Q1QtSk93cWd3VVdfLXUwMDE0LTRfazNsVVdCUXdmNFBObHZxbEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcndNbHN4NE82NnI4X0NBd1lHRUpsYUdWeVk4V2FsVm1BSFVHSXJuM2VQRDBBN08wT1hOY2VXSjNsODFDVXlRbmswREdJdnFXT18yLUlDUVluczhDOWNRUGlhUXFabjktdXdMNkk3NTExSnpZSWd4cGQybVdHS3VtMWpSQ3QxajkyRlZVZmRQLU1HSmNpUHc?oc=5"
       },
       {
-        "titel": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-        "quelle": "Bloomberg.com",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+        "titel": "MARA Aktie: Mining wird leichter – rettet das die Bitcoin-Miner?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0xjdnM0V3BkcDFmaS0zMWZURy05QklZNk5zeVBFZGRJbkc3MWF5bzhjVG1mVjdRN1RmOGlCV0N1MGRIZkw0RUkyRkdaWFpxNEs1cXRhbGR0OWw0QjlYbXduYWFRTWxENUxELVdsNlljYldMRVRsd3NpYlpJOGpZX3dZcmRjeTN0X29oZkQ4ZUFZUHkxSE12U1R0OU51TWFq?oc=5"
+      },
+      {
+        "titel": "Strategy Aktie: Mehr Rückkauf als Bitcoin – wohin fließt das Geld?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0FuOXhTUk5DdkdZVUZVVDgtYlR3N3BFNnVqWUw4c25hRG5aNERIUm1sd1BqcXVLQXJrTHNJakdCcHd5b2lNdERNOHhzYjV5RDdfUm1tQ3VUa01jVEtoRElGeFFvUWlTZnpmN1Nhc2VNNnRmYVZfT3J3VG5LdXY0VnpJTV9wX09qOXg0SVQ5eEtBaUtObEdXUW5tQlV3TmtUQ2c?oc=5"
       }
     ]
   },

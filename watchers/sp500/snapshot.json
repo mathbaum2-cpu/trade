@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-28T00:05:33+00:00",
+  "timestamp": "2026-12-28T06:11:07+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 100 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 101 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,50 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 100,
-    "positiv": 20,
+    "anzahl": 101,
+    "positiv": 17,
     "negativ": 11,
-    "neutral": 69,
+    "neutral": 73,
     "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 5,
-      "schwerer Schaden": 3
+      "schwerer Schaden": 4,
+      "Regulierung": 5
     },
     "personen": {
-      "Donald Trump": 3,
-      "Elon Musk": 2,
-      "Jensen Huang (Nvidia)": 1
+      "Donald Trump": 5,
+      "Elon Musk": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Trump Refuses to Sign AI Chip Bill: How Could the Stock Market React?",
-        "quelle": "Coinpaper",
+        "titel": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says How Stocks Tend to Do.",
+        "quelle": "Nasdaq",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbV9qZ2lhRmRXeTZVWW5zMi1oMmdCdWRlcmtaVEEyNHk2b0NCellLRmMzV3ZkTzFUYzlLUXlBeVo2MU91ZnVtVnhnNk1XN3UwRTQwYVg5Si12VGtfYlZTSkJIRW9OZ0gxZGZrNzlUeGQ0Yk0tVDRPSDJRVVBKTVg4RWJiRDZVbU85Nmlwd3FvNFNXYXl6UkFuNG11cw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDM1SURsOXdmZEM5WUd3MVNEOC1kYkcxNXF1Y3VNY0p1ZnAtOUZGXzBUX19FdW45RnQ3WU4wa1hSQjBUR2VHbWt4R3RMVnczMXl5M2VxOVQ4U01BU2lYbHE0U1VLWHZGYzE3Y3NGV0RGNEh2QzJWWGdjTHE1cWVnSGZtSFZIbUxDZUJZMVhPTC1rU19uMjkzLXcyZUlTMWs0LU9qTzRTbVFuTGRIODNORVZUc053RHFITm1v?oc=5"
       },
       {
-        "titel": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
-        "quelle": "The Motley Fool",
+        "titel": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
+        "quelle": "Asianet Newsable",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUZnMFQyTzJoR1ZOSkZNWXlBOWhtdmVMRzdyb0gxWVhqOW1oR2tsYUFUa0k1Z0pBM1FQSWxaRkQ4YUhvQUxnX2Z5bUppOWZPM24zWUY2VlZWTzZuYm1GRmE5WUV1cmZOdmZvaEJzZW1FVEhPMFlfLVVDU0dnRFEyelBfT0hBa2RDQnpfV25FQ2xUSDF5MjJnSDJtQ01wYmhDT09EREc5Zks5UUNHcjAwbTBTRkpLZUphY3dQMzJRZ2ZNLTRESW85Vm41OEpSbmc2WXd0VVA4c0F1cnZsbFUwOUtjbERrN0MySEp2OUFkZEFiR1ZRNHhIUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRGpQZlhRcV9aY0d5X3h3Um9Id0JxckdhSUtuVVU5Y0liSTNESEhSVTBBMTRHRElVeTQ4MDNsQVhYTElzOTlyQnQ2ZWxHbkRUR1RzWGV3OElwaEgwOXNJUFhMcUhPb09EYkVUOTRFMjZkM21OY0hIendvSWkySFNFVXd3MzR4UHVRTU03aXZKR0VyMFRuZm9Wbll4ZmJBSGJxendEam9iUnBnVy13VkxxUnQ5RW1HNVhOcGU1STZyOFU5WG8wLTNESEEtWmZSZ2xaUm5Nb3pONGk4NWJ4UHNFM251RDhFT2lYTU0wOENkWDFqTHJoOGtMS200Y04zTVVSWVRlNWs1dEJOVFBnZ3Y3Q09Ib2IwekFvT1E5NXREMGt2ODhSR1ZaSnp6eElYdjM5N2FjQ2VEWmtSYXE1VEJr0gHEAkFVX3lxTE1fdW53TFk2aDVfTUJvNTFmbEhLc0VieW9nQTdlV1Z2aGlHMEZjUE9wQjJuVFc4WnVvei1JZUJ2R3lwaG92UmhHMzExYTNBWDFUOGQxbXQ3Nk5odTFfMmdDQl9HczdzdG9PSDJ1Q1c2UE84RFJoRnppRll1aEFaV2RBYjNRNmNISlJpV2lKMGFleUhHZTJEVDdZZWRRb29NLTA0eGFOU3ZjUVR4ZmVwVHU2QkNlR0NLcWJ5Yy1LSUhUNzRzTExuTTBTV0p2cHhSRm5lRUU1Qkh2VEMyeHk3bWZYWHVpeVpja3YzcnBJV3hlMkVpWXI0dVhNS2FwaTFsdGpGRWhBd2N1cUFpZ0hDRVVHTHFlaHlNOWNwaTQyalRfbVJ5T29fZzRLX0dud0Q3U2ItcjVpQmMzSExRVE1HNzVyZzAwRw?oc=5"
       },
       {
-        "titel": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
-        "quelle": "Yahoo Finance",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGlyMFg4LWJKcVBXNmRBalZUOFZ1TUFrNHN1cVdrQmVmcVBZYk00Z1FFS3c3dzl4bl9WWFR1dV90OHNieUkyTnZiRFhNV3Q2RHU4NEFxS1VBbm9SckFIbDJlZ3FzeG1IaTMwdmR4TFhhUU9xVmhZblNIVGxfM3dMYnVsSVQzM1BhZGc3SGRPbzhLY0tqX0VZNlNB?oc=5"
+        "titel": "Trump's Claim That Taiwan Belongs to China Shakes Markets; Taiwan Stock Market Swings More Than 1,000 Points Intraday",
+        "quelle": "BigGo Finance",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QMFkxWFVxeGNDMm5jakRCRzJtN3llNnduY1Y1ZTZhSXJRck55Y3RNaDF3LWl6bWxPeV9WUTJhTXB2QUQxTlAzanYwcUc2UUttRFFBTkFYd0tMcGpDaWYwU3NBNGFlQkZFbUt5NlRkSEdXX0JSekE?oc=5"
       },
       {
-        "titel": "S&P 500 Gains 6.6% in Six Sessions: Can the Rally Continue Into January?",
-        "quelle": "Coinpaper",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1BKdm9Jb1VuU094Y2NZR3BxMWwwcTQzWFNFZFhuU2lsRzFBY0xYVTR6TktQb2djRzdDSXc0bGpYWVAteHltNFFldUNVR1dURGxoMTQtLUZQNkplWEJ3VEpWMDYzMWo2ZmNrOHNMNnY2WlNYRGVWZmVXdm1ORF9oc3ZPZFMxNlE0X1FRUXVzSEZ3d1EwOVRoX3NNaERDWWtodldJ?oc=5"
+        "titel": "HK Stock Market Alert | Decline in Auto Stocks Widens; Impact of Consumption Tax Shift on Automakers Limited; Auto Production and Sales May Face Phase-Specific Pressure Next Year",
+        "quelle": "Moomoo",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUZ4MkJxMEdJUFgtSjZkYjNFZXhaZTVkZXN6TmxWQk1TNU0tQS1CazVxcUQ3aDBUczF0QTVSanRKYURZUmZ5aHBlMU1QaVNqRWJwZ3N2NHlRQWpTYzNNOHNnMkNGY0xTaDNuVmJJSzRxcFdwb1FVWnJoaTNOTEs3OFI4TVoxS1hQenY5aUU1OG9iMkl2cUNScDBRU0d4WktxQ0FTVQ?oc=5"
       },
       {
-        "titel": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-        "quelle": "Investing.com",
+        "titel": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+        "quelle": "Nasdaq",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQXJ3bTdCRHBjdkNCa05DTTFUN0ozSkhkMDZqSktwUHNBU3BLM0NnZjFiVk5yZ19pSzRpVkpfbDdVa3VYMHJEemFOblVVRWtJbDJuMXpqVjlsdG1BYzhMQml2Y1c0ZWRnS3ZLRzRZcjRlX0xoZ0hINXIxN25zRWdKT3d3Q19JbTZmSW00cmc0R1djaDdkcTJ0UFlWSWZ0RHMzUG9TZ1U5ZjNaZ18yRVdxWTdmOFhFV0ZGOG1lY2NQNkZNSTB2eE0xMHNrQkM5QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEFGRElZcGxqY3MtTGJqVUVDamdDMll6cGlTejk2TkFKTjdJY1plQ1ZNbDR2UHBRRkgyc0NhaUVWTkN1dkxDcUtNdFd5VURFekpySkJFM0J3UzlfWTJOc3dUWVhwei0yeUlTTDNidU84TlZueGlYUVhNMzg4ZTIwNjh4NDVTUHNqT3ktUWpzSXhZZmRvdHJIaVFseEZBQ0owaEZJaWtENFZsZHlSRVF0Qw?oc=5"
       }
     ]
   },
