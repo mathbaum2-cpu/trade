@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-27T20:15:23+00:00",
+  "timestamp": "2026-12-28T00:05:33+00:00",
   "price": 7430.93,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 99 Meldungen, gemischt. Besonders im Gespräch: Elon Musk und Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.431 Punkten. Gegenüber dem Vortag ist er gestiegen um 0,71 %, über einen Monat gestiegen um 3,45 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,57 %. In den Medien gab es in den letzten 24 Stunden 100 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,50 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 99,
-    "positiv": 17,
-    "negativ": 12,
-    "neutral": 70,
-    "tendenz": "gemischt",
+    "anzahl": 100,
+    "positiv": 20,
+    "negativ": 11,
+    "neutral": 69,
+    "tendenz": "eher positiv",
     "kategorien": {
       "Regulierung": 5,
       "schwerer Schaden": 3
     },
     "personen": {
+      "Donald Trump": 3,
       "Elon Musk": 2,
-      "Donald Trump": 1,
       "Jensen Huang (Nvidia)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Fair Isaac Corporation: Will the Worst-Performing S&P 500 Stock Rebound?",
-        "quelle": "Benzinga",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTZ5WENTMnplbF9aOU55bzFLLVVyRjFTX2xwLXRVajF0LXQ1Z1VsWEJNRl9mekZXRmF6LTY4ZDQwOHV1N0ZSc19IM0VVLW15WTkwb2d5THUzQ3JSS055ekwtWTktUXZvV0lGRXFJeGJLTDhuMWRySGJqcEVadzFSNEMtdXJPQVhTZFR6RnZQZk5hOGhLVzJNeS1RMTc5VXVlTVJNQ1RmV3MzQmlJQTZtZFNYX29uMU0yc0lwM3M0eFg0MEpk?oc=5"
+        "titel": "Trump Refuses to Sign AI Chip Bill: How Could the Stock Market React?",
+        "quelle": "Coinpaper",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbV9qZ2lhRmRXeTZVWW5zMi1oMmdCdWRlcmtaVEEyNHk2b0NCellLRmMzV3ZkTzFUYzlLUXlBeVo2MU91ZnVtVnhnNk1XN3UwRTQwYVg5Si12VGtfYlZTSkJIRW9OZ0gxZGZrNzlUeGQ0Yk0tVDRPSDJRVVBKTVg4RWJiRDZVbU85Nmlwd3FvNFNXYXl6UkFuNG11cw?oc=5"
       },
       {
-        "titel": "The Stock Market Is Doing Something for the First Time in Decades. Here's What History Says Comes Next.",
+        "titel": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
         "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnNBcHJmTV9mU1pfTksxZmo2eUo2Tk4wRng4RDV3NjNTNUxXeDMwbW5QWWVwZ1REX2hWWnhEbFNFR25CMTA3NzNDVFp1aWl5dUp2aUxpLWZiVk1TNnJxemRmanhDb1ZzQlV5emQyYldsUlJRWGgzRjdINTk1cHA4dW03QkdVanRhMFVuMjNaajJUWTZwQmZMRU1JU0VJNjMzeUhobWVQRm9pekF2TC1xcWJNcjdnTWRNUXQ0SUxxbFVIMWlHS3BQYU51MkE3Vm9meDNKM2Z0cVRLN1U?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONUZnMFQyTzJoR1ZOSkZNWXlBOWhtdmVMRzdyb0gxWVhqOW1oR2tsYUFUa0k1Z0pBM1FQSWxaRkQ4YUhvQUxnX2Z5bUppOWZPM24zWUY2VlZWTzZuYm1GRmE5WUV1cmZOdmZvaEJzZW1FVEhPMFlfLVVDU0dnRFEyelBfT0hBa2RDQnpfV25FQ2xUSDF5MjJnSDJtQ01wYmhDT09EREc5Zks5UUNHcjAwbTBTRkpLZUphY3dQMzJRZ2ZNLTRESW85Vm41OEpSbmc2WXd0VVA4c0F1cnZsbFUwOUtjbERrN0MySEp2OUFkZEFiR1ZRNHhIUQ?oc=5"
       },
       {
-        "titel": "S&P 500 and Dow Jones Outlook: Top Stock Market News This Week",
-        "quelle": "Benzinga",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXhMVmppQTMyYWI3WUJuSWNJLVVFR1ZUSS1pM3ZlZktpMms3UkRyUHAzTlpYOUdjNnNjV0dBT29XbVYwTzdrdklwckdtaVBLZVh4eEROUXoyd2N0SjROdEx4Ukd3dVNjQTFnQjJETkhSQVAwTUl2NThGbUVuaEVDZGFDdC1JR0pwR0NGRXk2SF9ZWGFjaG9uUzNJRDdreUZycTVKOXlYZ3FQZ2JYUkRyaEQyNXNRZmk5UXo0?oc=5"
-      },
-      {
-        "titel": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity",
-        "quelle": "Benzinga",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5"
-      },
-      {
-        "titel": "US National Debt Surges to Record $40.87 Trillion: Implications for Bitcoin, Stock Markets, a Fed Pivot, and the 2027 Outlook",
-        "quelle": "Crowdfund Insider",
+        "titel": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
+        "quelle": "Yahoo Finance",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdnpFVXJnaEVoSGFKcmdWdTlVbVdzd0ZUUlFDZE9KZjdvMHdLSTh4R2J5ZV9ydVAweUNYalpVZE10eWRWWHpJSFpmT25sWWtlM3RzLTBhUVNUR2pHVGFEdFhMdVMtQTlwM2hRelRZZmlYZlFsYjdTLXVmM3FjZUt1Q1FOY0M5aXFpb050SEF6cDYtSUJwRUx6eDFRWUNqV3ZCbkFuQzIzdUhHQTVWVkl6ay1pekl2dzBhWGhWVUMzdXZWT2NXcldILWJKNENVSENwV0RaNlRXVDNsR3M2aUg0NTUzMEFhNU1rUFNqdHJQa1V1N2hEUHBsTnBrbklJUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGlyMFg4LWJKcVBXNmRBalZUOFZ1TUFrNHN1cVdrQmVmcVBZYk00Z1FFS3c3dzl4bl9WWFR1dV90OHNieUkyTnZiRFhNV3Q2RHU4NEFxS1VBbm9SckFIbDJlZ3FzeG1IaTMwdmR4TFhhUU9xVmhZblNIVGxfM3dMYnVsSVQzM1BhZGc3SGRPbzhLY0tqX0VZNlNB?oc=5"
+      },
+      {
+        "titel": "S&P 500 Gains 6.6% in Six Sessions: Can the Rally Continue Into January?",
+        "quelle": "Coinpaper",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1BKdm9Jb1VuU094Y2NZR3BxMWwwcTQzWFNFZFhuU2lsRzFBY0xYVTR6TktQb2djRzdDSXc0bGpYWVAteHltNFFldUNVR1dURGxoMTQtLUZQNkplWEJ3VEpWMDYzMWo2ZmNrOHNMNnY2WlNYRGVWZmVXdm1ORF9oc3ZPZFMxNlE0X1FRUXVzSEZ3d1EwOVRoX3NNaERDWWtodldJ?oc=5"
+      },
+      {
+        "titel": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+        "quelle": "Investing.com",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQXJ3bTdCRHBjdkNCa05DTTFUN0ozSkhkMDZqSktwUHNBU3BLM0NnZjFiVk5yZ19pSzRpVkpfbDdVa3VYMHJEemFOblVVRWtJbDJuMXpqVjlsdG1BYzhMQml2Y1c0ZWRnS3ZLRzRZcjRlX0xoZ0hINXIxN25zRWdKT3d3Q19JbTZmSW00cmc0R1djaDdkcTJ0UFlWSWZ0RHMzUG9TZ1U5ZjNaZ18yRVdxWTdmOFhFV0ZGOG1lY2NQNkZNSTB2eE0xMHNrQkM5QQ?oc=5"
       }
     ]
   },

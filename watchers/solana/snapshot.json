@@ -2,38 +2,38 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-27T20:15:23+00:00",
-  "price": 56.94,
+  "timestamp": "2026-12-28T00:05:33+00:00",
+  "price": 55.8,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,94 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,17 % und über 7 Tage gestiegen um 0,48 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,06 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 33 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (16 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,17 %)",
+  "summary": "Solana steht bei 55,80 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,21 % und über 7 Tage gestiegen um 0,49 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,46 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 31 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,21 %)",
   "changes_pct": {
-    "15 Min": 0.6718528995756639,
-    "1 Std": 0.6718528995756639,
-    "24 Std": 1.1727078891257936,
-    "7 Tage": 0.47644256220221637
+    "15 Min": -2.0021074815595377,
+    "1 Std": -2.0021074815595377,
+    "24 Std": -0.2145922746781197,
+    "7 Tage": 0.4862236628849199
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1025206592,
-    "market_cap": 33974785353,
+    "volume_24h": 1130842622,
+    "market_cap": 33295833504,
     "market_cap_rank": 7,
-    "high_24h": 57.29,
-    "low_24h": 55.6,
-    "change_1h_pct": 0.0924,
-    "change_24h_pct": 1.35581,
-    "change_7d_pct": 1.1851,
-    "change_30d_pct": -14.9808,
+    "high_24h": 57.28,
+    "low_24h": 55.41,
+    "change_1h_pct": -0.5284,
+    "change_24h_pct": -0.25388,
+    "change_7d_pct": 1.884,
+    "change_30d_pct": -16.382,
     "ath": 285.6,
-    "ath_change_pct": -80.06355
+    "ath_change_pct": -80.46196
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 33,
+    "anzahl": 31,
     "positiv": 3,
-    "negativ": 4,
-    "neutral": 26,
+    "negativ": 3,
+    "neutral": 25,
     "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 1
@@ -42,6 +42,12 @@
       "Anatoly Yakovenko (Solana)": 4
     },
     "schlagzeilen": [
+      {
+        "titel": "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth",
+        "quelle": "Cryptonews.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lMGhfd3YxQ3RPb1ZYb1d1NTAwSTBJSGJJV3hOb2pHU0RYYXZEOW1NRncxUHRJRFpjNklTMVgzb05xemZqa29BQTBBRWJNZURhNkl4YUUtMFVIVkg0?oc=5"
+      },
       {
         "titel": "Three red Bitcoin days in a row: is green due? 211 cases for COINBASE:BTCUSD by viprasol",
         "quelle": "TradingView",
@@ -65,18 +71,12 @@
         "quelle": "MarketForces Africa",
         "stimmung": "positiv",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEdQOG5tX3ZYdkxhZUgwMzBYQjM3Q1VUOWwxbzMzQWJ6c0liYUJiUXZPVE1HOHdrUkxXTk1zTlNmbllsU3FzOE82UHlSYWpOeTlJcDVCRXZ6NnMzVjdkTHVDaU5qZDA2TjBIYU1wVS1tYVBWOGx2WjBFOGZteDVWampKaE9TTHhTZzIxQQ?oc=5"
-      },
-      {
-        "titel": "Crypto ETFs: Bitcoin and Ethereum shed $9.27B while XRP and Solana hold firm",
-        "quelle": "Cointribune",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE42QlRuYlBZd0JObFcxWWtIYXJOQ0VadVpuTWZaRmtTTzFQLTVPTlVycGJkaDFhZjkxdWhqYW5fVkQ5V1B6REZBeHFqNW9mb19iSTF3SFBWUk90Nlo4RkVwSlNwYldfV0RZTHNfWDBtVlhNdFUtak1xRXhOdDN2WDdYc0VKMzNxM2ZabHJxcnZIMno1ODBsNkc1a1V6bEtiQW54OUZuaW1aUQ?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 16,
+    "wert": 13,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 13
+    "vor_einer_woche": 14
   }
 }
