@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **29.12.2026 09:15 Uhr** (deutsche Zeit)
+Stand: **29.12.2026 17:40 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,93 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,08 % und über 7 Tage gestiegen um 3,59 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,42 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,95 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,12 % und über 7 Tage gestiegen um 4,17 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,41 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,93 €
+## Aktueller Kurs: 55,95 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +1,08 %)
-- **Letzte 24 Std:** Hoch 56,59 € · Tief 54,81 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,12 %)
+- **Letzte 24 Std:** Hoch 56,72 € · Tief 55,36 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,02 % |
-| 1 Std | 🔴 ▼ -0,02 % |
-| 24 Std | 🟢 ▲ +1,08 % |
-| 7 Tage | 🟢 ▲ +3,59 % |
+| 15 Min | 🟢 ▲ +0,04 % |
+| 1 Std | 🟢 ▲ +0,04 % |
+| 24 Std | 🟢 ▲ +1,12 % |
+| 7 Tage | 🟢 ▲ +4,17 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 1,3 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-37,70 % ggü. Schnitt der letzten Tage)
+- **Volumen ist** deutlich niedriger als üblich (-37,51 % ggü. Schnitt der letzten Tage)
 - **Marktwert:** 33,4 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,42 % davon entfernt
-- **30 Tage:** 🔴 ▼ -15,67 %
+- **Allzeithoch:** 285,60 € – aktuell -80,41 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,15 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 16 (1 positiv, 2 negativ) – eher negativ
+- **Meldungen 24 Std:** 19 (3 positiv, 2 negativ) – gemischt
 - **Wichtige Personen:** Anatoly Yakovenko (Solana) (2)
-  - 🟢 [Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUZGUGFQZTNzM2xDbmtubHFnSGN5Q1BPdEJPakJhdERreUR5UVhaUVlOaFo3Ykt4SzJxSGFkVEVIOFl0dnpMV3VIS2tfYWtBZFo0UzV1VERyMEpLMEFOY3k2NkZXSG1Ca0VmZC1BeHNESjdJeWw1TjVoUy1zRF9iY01YMUROYVM2WGtsNGxIbzE1Zk4wWXhhLTgxUFRDaFdyLWpJaFdRSXhieEVGeVB2ag?oc=5) – _CoinDesk_
-  - ⚪ [Solana (SOL) Price Today | Quotes & News](https://news.google.com/rss/articles/CBMingJBVV95cUxOTk1KYjdqc3RCX1Nja1ZrWmZnOTRrdEpRR042NnFSbEhYb1VuT0hIWUVaMjZweFlKYUdGdmhCQW83ZW5kZU9LM290SndYeDFWaW5JTlZBNUlkOTItQlhJSmRNVGhVc0hqSFloNlpYUjhJbVJaN1JIYV84ZC1SSzB1eVNoNVQ0QjM2aUN0d3JldDIxRkVEbnZSWkhEZTR1WnFNMm1UQXBaYWc1Uk55eHRUVVlKNXFrbFVjdmlBc2J4OU9ZeGVrVzhkUHg2VTFHTnB3cVY5ZWJKNHp3N1NlcTdIX1F3TEhVMTRIdUEtRy1zRlU3Q2Jlb2hTZ0ZPdzEzZU1fejdoYlFhTTdjNlkySkpZOWRuMU85bGhJY1JKTlFn?oc=5) – _Moomoo_
-  - 🔴 [Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObk1odHJOM1hHUUwzLXd3eExjUXJHVE5VX2tadExyVmlPcjR1LUJpLUQ1YTU0RUtTcWpHZmpDSFN0b3MxV015SnNHaW1ELWY0NmZhNWotSGM5WE9FbWZtYjNuSTVUb1hXcUFzUzRMcmpmbHZUMXowcXBXMUpqaHpuNllzUkxDaDV6ZHdEOXhqNmU1WlBxOS0zQ1hHbmo4allGY3N4YlBuNXpsT0VzeHNNaVlDQzZjVXR4LWZubFBYNjhLdm5BdmFVOXhMRm40d3hpb0FRd25rejVsQ1VqTG1wSlhB?oc=5) – _FXStreet_
+  - 🟢 [Solana price gains 2.6% as SOL eyes a $62 breakout](https://news.google.com/rss/articles/CBMic0FVX3lxTE5zY0hoaGtJQlVyV1gtM3BmMHJGUnM5aXNQd0dKZVNURVNQZmhtSzJxNEtHcXpZVWlWWjFQM3ljaGxSSTkxakZlSTNCcVhKWHZTS2k3R1VDWUpxeC1rSU80MHF0dWVqeXFqRzhFdDNiR1pxVU0?oc=5) – _Crypto News_
+  - 🟢 [Solana-Preisvorhersage: Kann SOL bis 2027 ansteigen, wenn die Abwärtswetten steigen?](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85elNMYXBvT1R4TUVURWFQNXVPWWltSi1xT01OcHNSMUVUZ3RWVHBDRjUwU3pEZkk1bE9CeFdaWkdncFJQZlFtLVNuZHM5bE5hNG8zRDAtWVB5ZFE2RTE0?oc=5) – _Cryptonews.net_
+  - ⚪ [Solana stablecoin transfers top $6 trillion in 2026 as uptime hits 100%](https://news.google.com/rss/articles/CBMickFVX3lxTFBWN3BGTVFyNTlLNndUTk1BRkNnZEROZThoLUQzNnZOeG1ncTlvRExjbVZQQnVRbjNiZVBMclR1MlN2UGFWaV9xSmt2cXJzYXV2UFFFLUxOeFE3SDZvbVl1eUI5YXdLc0NfMWJhTlVHMy1udw?oc=5) – _Crypto News_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

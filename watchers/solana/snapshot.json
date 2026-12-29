@@ -2,73 +2,73 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-29T08:15:39+00:00",
-  "price": 55.93,
+  "timestamp": "2026-12-29T16:40:41+00:00",
+  "price": 55.95,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,93 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,08 % und über 7 Tage gestiegen um 3,59 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,42 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,08 %)",
+  "summary": "Solana steht bei 55,95 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,12 % und über 7 Tage gestiegen um 4,17 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,41 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,12 %)",
   "changes_pct": {
-    "15 Min": -0.017876296031458724,
-    "1 Std": -0.017876296031458724,
-    "24 Std": 1.0844026748599338,
-    "7 Tage": 3.593258010742726
+    "15 Min": 0.035758984444847354,
+    "1 Std": 0.035758984444847354,
+    "24 Std": 1.120549430688604,
+    "7 Tage": 4.170545522249119
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1277933164,
-    "market_cap": 33370402681,
+    "volume_24h": 1270338710,
+    "market_cap": 33388200842,
     "market_cap_rank": 7,
-    "high_24h": 56.59,
-    "low_24h": 54.81,
-    "change_1h_pct": -0.7593,
-    "change_24h_pct": 2.19403,
-    "change_7d_pct": 5.19,
-    "change_30d_pct": -15.6722,
+    "high_24h": 56.72,
+    "low_24h": 55.36,
+    "change_1h_pct": -0.3569,
+    "change_24h_pct": 1.66445,
+    "change_7d_pct": 3.4396,
+    "change_30d_pct": -17.1471,
     "ath": 285.6,
-    "ath_change_pct": -80.41687
+    "ath_change_pct": -80.41135
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 16,
-    "positiv": 1,
+    "anzahl": 19,
+    "positiv": 3,
     "negativ": 2,
-    "neutral": 13,
-    "tendenz": "eher negativ",
+    "neutral": 14,
+    "tendenz": "gemischt",
     "kategorien": {},
     "personen": {
       "Anatoly Yakovenko (Solana)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-        "quelle": "CoinDesk",
+        "titel": "Solana price gains 2.6% as SOL eyes a $62 breakout",
+        "quelle": "Crypto News",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUZGUGFQZTNzM2xDbmtubHFnSGN5Q1BPdEJPakJhdERreUR5UVhaUVlOaFo3Ykt4SzJxSGFkVEVIOFl0dnpMV3VIS2tfYWtBZFo0UzV1VERyMEpLMEFOY3k2NkZXSG1Ca0VmZC1BeHNESjdJeWw1TjVoUy1zRF9iY01YMUROYVM2WGtsNGxIbzE1Zk4wWXhhLTgxUFRDaFdyLWpJaFdRSXhieEVGeVB2ag?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zY0hoaGtJQlVyV1gtM3BmMHJGUnM5aXNQd0dKZVNURVNQZmhtSzJxNEtHcXpZVWlWWjFQM3ljaGxSSTkxakZlSTNCcVhKWHZTS2k3R1VDWUpxeC1rSU80MHF0dWVqeXFqRzhFdDNiR1pxVU0?oc=5"
       },
       {
-        "titel": "Solana (SOL) Price Today | Quotes & News",
-        "quelle": "Moomoo",
+        "titel": "Solana-Preisvorhersage: Kann SOL bis 2027 ansteigen, wenn die Abwärtswetten steigen?",
+        "quelle": "Cryptonews.net",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85elNMYXBvT1R4TUVURWFQNXVPWWltSi1xT01OcHNSMUVUZ3RWVHBDRjUwU3pEZkk1bE9CeFdaWkdncFJQZlFtLVNuZHM5bE5hNG8zRDAtWVB5ZFE2RTE0?oc=5"
+      },
+      {
+        "titel": "Solana stablecoin transfers top $6 trillion in 2026 as uptime hits 100%",
+        "quelle": "Crypto News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTk1KYjdqc3RCX1Nja1ZrWmZnOTRrdEpRR042NnFSbEhYb1VuT0hIWUVaMjZweFlKYUdGdmhCQW83ZW5kZU9LM290SndYeDFWaW5JTlZBNUlkOTItQlhJSmRNVGhVc0hqSFloNlpYUjhJbVJaN1JIYV84ZC1SSzB1eVNoNVQ0QjM2aUN0d3JldDIxRkVEbnZSWkhEZTR1WnFNMm1UQXBaYWc1Uk55eHRUVVlKNXFrbFVjdmlBc2J4OU9ZeGVrVzhkUHg2VTFHTnB3cVY5ZWJKNHp3N1NlcTdIX1F3TEhVMTRIdUEtRy1zRlU3Q2Jlb2hTZ0ZPdzEzZU1fejdoYlFhTTdjNlkySkpZOWRuMU85bGhJY1JKTlFn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWN3BGTVFyNTlLNndUTk1BRkNnZEROZThoLUQzNnZOeG1ncTlvRExjbVZQQnVRbjNiZVBMclR1MlN2UGFWaV9xSmt2cXJzYXV2UFFFLUxOeFE3SDZvbVl1eUI5YXdLc0NfMWJhTlVHMy1udw?oc=5"
       },
       {
-        "titel": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December",
-        "quelle": "FXStreet",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObk1odHJOM1hHUUwzLXd3eExjUXJHVE5VX2tadExyVmlPcjR1LUJpLUQ1YTU0RUtTcWpHZmpDSFN0b3MxV015SnNHaW1ELWY0NmZhNWotSGM5WE9FbWZtYjNuSTVUb1hXcUFzUzRMcmpmbHZUMXowcXBXMUpqaHpuNllzUkxDaDV6ZHdEOXhqNmU1WlBxOS0zQ1hHbmo4allGY3N4YlBuNXpsT0VzeHNNaVlDQzZjVXR4LWZubFBYNjhLdm5BdmFVOXhMRm40d3hpb0FRd25rejVsQ1VqTG1wSlhB?oc=5"
-      },
-      {
-        "titel": "Which Could Return to $100 First: Solana or Litecoin?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
+        "quelle": "CCN.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkVPN0V1aFlFUThlMGJQS3hfSGx6MjcxU2RXU21VM1ZXVlpMUjRTOVZpaTBOYnJfUXdOOUZKRDNfelRjV0p2T2U3VGtqeExhQk41WWhsV0lNYTFBamVIdDlubFBYWHduOWY2T1hWc24tM0loeXBRb29XX3oyanlCOXJvdnBwQTVBT3BwOXdMR0JZWC1OM0pnSjFTN0h0cXRIai1tWEExVHN0TlExeXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnlFQ216R0JfTVpVOFo2NjlTYWZ6ZFdhR3V0NndiTDZ5YmdxMjJxaEtUaTVMSFQyY0VhZTJvelRlZGxvYkVCQ1h2UTIwYi1ENGt4cm5RUWd1T3FNQnJ3NmVoVXppMXBOS3EtcTcxcHllcC1ndDRkeHMyaWdtS01NQy10dWlhYUk?oc=5"
       },
       {
-        "titel": "After a 2% drop in the S&P 500: 91 cases in ten years for SP:SPX by viprasol",
-        "quelle": "TradingView",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWRtOXZUWXQxR1o1azFFcGx1MnNCenRSRW9YMEFiR1lQaWVvVE9YTENOU3FWZGRVTFZsVGZhZ3Rmam1UZHBUNUdqbGdMSWdPOHZua2RickRtM0JyWTI5c29ETnpIRF9ZOUtldHp3NHA2UkNNNGVvRF93YUJqWWZMTUluYXFyUG15LUlKOFpNWWZDMDBJUFZhTU1zMm5WcmRt?oc=5"
+        "titel": "Solana: Apps verdienen 30% mehr als bei Ethereum",
+        "quelle": "sharedeals.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbENqNl9uRDFVWVpFWGpOWEdBMGhiTWRmajJ6T003Y0tnRVJTeHk3QkpVeVB4VVRZNDd3Q2czbHRlTnhpM1l0YWtyNjEyZFgydE9mRW9pNzVDQ2RLS200X3AxQnl5SEhlTFFTcjVrVE9KM21xMHlBT0R2dnBGZw?oc=5"
       }
     ]
   },

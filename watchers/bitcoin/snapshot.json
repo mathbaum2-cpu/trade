@@ -2,77 +2,78 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-29T08:15:39+00:00",
-  "price": 45477.0,
+  "timestamp": "2026-12-29T16:40:41+00:00",
+  "price": 45164.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.477,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,39 % und über 7 Tage gestiegen um 8,00 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,76 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 294 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,39 %)",
+  "summary": "Bitcoin steht bei 45.164,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,30 % und über 7 Tage gestiegen um 6,30 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 58,05 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 243 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,30 %)",
   "changes_pct": {
-    "15 Min": -0.7464152425849538,
-    "1 Std": -0.7464152425849538,
-    "24 Std": 0.39072847682119205,
-    "7 Tage": 8.003419858930819
+    "15 Min": -0.6882599995602172,
+    "1 Std": -0.6882599995602172,
+    "24 Std": -0.30022075055187636,
+    "7 Tage": 6.295747134552472
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 19799731640,
-    "market_cap": 914783792219,
+    "volume_24h": 19965905056,
+    "market_cap": 908890111987,
     "market_cap_rank": 1,
-    "high_24h": 46159,
-    "low_24h": 45078,
-    "change_1h_pct": -0.8993,
-    "change_24h_pct": 1.26947,
-    "change_7d_pct": 8.1958,
-    "change_30d_pct": -18.414,
+    "high_24h": 46263,
+    "low_24h": 45038,
+    "change_1h_pct": -0.2732,
+    "change_24h_pct": -0.40553,
+    "change_7d_pct": 6.1741,
+    "change_30d_pct": -19.4479,
     "ath": 107662,
-    "ath_change_pct": -57.75952
+    "ath_change_pct": -58.05041
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 294,
-    "positiv": 25,
-    "negativ": 71,
-    "neutral": 198,
+    "anzahl": 243,
+    "positiv": 27,
+    "negativ": 53,
+    "neutral": 163,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 12,
-      "Regulierung": 21
+      "Regulierung": 26,
+      "schwerer Schaden": 15
     },
     "personen": {
-      "Donald Trump": 34,
-      "Michael Saylor (Strategy)": 18
+      "Donald Trump": 12,
+      "Michael Saylor (Strategy)": 6,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "So sollen Bitcoin-Wallets vor Quantencomputern geschützt werden",
-        "quelle": "BTC-ECHO",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelpyOXowZkwtM09tQjdjN1FEZ0RvRVpFaEdXZmV3Qk1ybmZ4RElsRDFFQmlPZVVORGQ2YUlNakJGS0lRS1YyaU9jcEFNWG13cGY3N1ZveTZOa1pSbnJzMTN0SlRVR3VONnRVOGNEMG15aFpFelhEeUJBWjl2dWxBcjdsR0JOVDVMaFhHbEZZbllqMUVGdXRyM3RFVUw?oc=5"
-      },
-      {
-        "titel": "Bitcoin: Volljährig und immer noch wild",
+        "titel": "Kryptomarkt 29. Dezember 2026: Bitcoin-Kurs aktuell: Terminmarkt und Fed-Protokoll im Blick",
         "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0dMRzZrOHdWODZCZGxXZnFxWS1TQ2Y4ZGs0QXpKZzhSVlVfQUFFOHl4bVAtazZGQmdwMU9KNnhxNUs2T1Jvakh1Zlp2elp4NHU3QUlQcUlSQUR0OUEzSVJLbU16bjFRT2pUQ2FWZzRKcms5WC1NV0xwZGZPU0l2SG5UVGVBSmJOV0ZKMXlQaWpJTXJud09TOXJ4eDN1SUlsOFd5SVBEbWNBRFRZNWVwTFRxZ0pScjJqNFJ3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc09vUFg1QlVFMkxPSUhxYk1VM09ZRVp1UFZDMVRMcXc4X3l3dmlVSW1oT1JZT2NkOFBENnlobDBjdXVNZWpvWGFHSVNyRjNjZkVNZjdIWG1aV1c3X2ZMZmtsWWhJUldUVVA1T05LNHFzU1M0cThQQ1I0U3I4NTBKOU1YZ1V5THRzYVphY2hXbmVJZEo4TXVLN0QwUm9mNGZER2FNQVhwaUxPc1lQOHBMRVpyMl9jTVY3ck5sQjltNERKdC1CVUZWY2RlSGJlZDA?oc=5"
       },
       {
-        "titel": "BTC price range on Dec 29, 2026 at 4am EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcW9WVC1LNzhpS1MyWUJjV0Q1aFk0NEgyTVY2U29LSDdYNlp5bXg3azVjRF9SZHQ2Q2ttY19jenU4VUNITzRyelZQVEdvQW94ekRqcm8wZTRrVVF6elpCRE5TR2pJdEhJekluZEVmWFJhYUpSWmZETkpqSWRxaGs1TEZsU2xxYmgwbzlONl80UVh1cGFxUHRCc09DMWJBMm12dlRDdEt3RWhBekpkcVhNUGROenpuZw?oc=5"
+        "titel": "Brasil Bitcoin suspends platform access as suspected losses top $6.5m",
+        "quelle": "Crypto News",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByNEZQQjJwaGxRTFpfbVE3ZkZVMXp3cUUtSXpPRlNaMFRjUXRDODhyY0xhN040Ymp5SFI2RFIwZEFmd0Uxa3lhNDNzMUstNG51azVGemRRbVo1TWJxYUJlcGxsLUVMejBQTnVfRF9n?oc=5"
       },
       {
-        "titel": "Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC",
-        "quelle": "FinanceFeeds",
+        "titel": "Bitcoin, Ripple & Co.: Die Kursentwicklungen am Dienstagnachmittag",
+        "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQmM2aWt1UEFyT3ZTWEgzQnNtWjNqeTlKN2dxdHdTeWNKc1MzbE4wQnFkOVloamV1YUh2Mmw5aGpfSTZGX283R010b0tEMXJaYm03dk51bWk3UDlpc1FpSVFOR1RVQnQzSXYza0NTVTRUNmdlSVAxRVNtSEdmM1N5RFZNUlhKaHpnRXZvbjZrNC1FUHd0d3V4Yi1zUF9tekZMNDFRNGwxZHlwb2x3MG1HeG04N1BEbTdkX3Vv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLTRQR2Y5clpINm43dDJWVlg2clNtWUY3NS10VE1qM0hXTFEyWS1raHZoUWhiZ0t4cXJub3doWHZCV2pLR2F4YVQybTdiX1JxVHlxSW1iQ20xUURtSkx0LVhCeEVaUU5BMUFtQzlaaExYaGllam1Gb2xIbHZqelN6XzhuZjNYRjltUWE4eVZkT1EwWmtLdkZOQ3Nn?oc=5"
       },
       {
-        "titel": "Key facts: Strategy sells shares, buys STRC; pauses Bitcoin buys; reserve pays dividends",
-        "quelle": "TradingView",
+        "titel": "Bitcoin, Dogecoin, Ethereum & Co. am Nachmittag",
+        "quelle": "finanzen.ch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVQ1VUM3N0Y4T3FhS1ZGQ3dhSWVER290LU5WbUdTV3Z6eEFMS3FaN0o5VUdPTGg0RzNtN0lPNzVOUTNsd0Utb09EWGI3NWNnZjk5VW1sRHl5cXVDWlIzQ3JLcmFlMFFHTEI2RGtncHY3T3JCRC1zNDFyVVROZmdjS0tKNWYwOFQ5NHFnZGs2QUFtenVvcVZQTXY3YkZNdUQtVUdSVldITUcwRXJCeTJCMWp5S055OUMxZWlub1pra2NfSGJXcVlvMWhOWktLLXB2SVFNSWZMdEw3Nl9STkp3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGVXeHdTYjJiVVduTnVSSGVQYnppOWVaSV9JYmZWLV9lWTQ2X0wxQlJjaTVGdE1FM3pnVjZMalRROURfYWdrWThfdkVVLVJWZHZ6VGcyTHVqWlNDTzhKR0x0VUM3VVVMYjRISm1qV1ZvdXIwM2NZWmotYTBQWGlKX3E4ajE4X0p5ckQ0TEZiYWtidDVyTFpBaVA0U1JwNktH?oc=5"
+      },
+      {
+        "titel": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZkk3enl2SlVnY3N3U2c2blB0T1gyOHNTRFR5WDZ6V2YzM0RHRVRTQXR2WUVHQnJNMzltYmtsZmxrOTMtTVRTUTRMcm9DRi1RRnI5Mmo0QVJHT0ZxSlZ6VDNISmZBU1F2TUZKNEFzcUZZR1VTSnpWM0ktdFQ4dUJBZ2R3YTFDa1hjWHB2dEpnVkdmZS1mN1FhRkMxNzROWDBVX0JLRHBqaHNrNlVpeHRqbklBalNFU0d0Rk4tZFhLUGFEY3ktT3FJaUdxVGZEbndP?oc=5"
       }
     ]
   },
