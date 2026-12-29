@@ -2,77 +2,77 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-28T17:01:07+00:00",
-  "price": 7406.55,
+  "timestamp": "2026-12-29T01:03:49+00:00",
+  "price": 7418.97,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.407 Punkten. Gegenüber dem Vortag ist er gefallen um 0,33 %, über einen Monat gestiegen um 0,84 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,91 %. In den Medien gab es in den letzten 24 Stunden 144 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,33 %)",
+  "summary": "Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,16 %, über einen Monat gestiegen um 1,01 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,74 %. In den Medien gab es in den letzten 24 Stunden 163 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,16 %)",
   "changes_pct": {
-    "15 Min": -0.32808813970795186,
-    "1 Std": -0.32808813970795186,
-    "24 Std": -0.32808813970795186,
-    "7 Tage": 1.441107305107429
+    "15 Min": 0.16768941004921417,
+    "1 Std": 0.16768941004921417,
+    "24 Std": -0.1609488987246554,
+    "7 Tage": 1.1311356749395853
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 632536232,
+    "volume_day": 1866570000,
     "volume_avg_1mo": 5471605789.473684,
-    "day_high": 7408.61,
+    "day_high": 7422.55,
     "day_low": 7379.1,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -0.32809049748185276,
-    "change_5d_pct": 1.4411062196769073,
-    "change_1mo_pct": 0.8416922023769858,
-    "market_open": true
+    "change_day_pct": -0.16095126045229344,
+    "change_5d_pct": 1.6112122122440804,
+    "change_1mo_pct": 1.0107930411147963,
+    "market_open": false
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 144,
-    "positiv": 20,
-    "negativ": 20,
-    "neutral": 104,
+    "anzahl": 163,
+    "positiv": 16,
+    "negativ": 21,
+    "neutral": 126,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 2,
-      "Regulierung": 7
+      "Regulierung": 12,
+      "schwerer Schaden": 2
     },
     "personen": {
-      "Donald Trump": 19,
+      "Donald Trump": 20,
       "Jerome Powell (Fed)": 1,
       "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Stock market sinks after U.S. airstrikes against Cuba",
-        "quelle": "CBS News",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5"
-      },
-      {
-        "titel": "Wells Fargo sets S&P 500 target at 8,200–8,400 for 2027",
-        "quelle": "Seeking Alpha",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFFjdW84UEM1dGVTOW9VMnh4b1VmM1ZZR2N1VDcybmJsNWVNajdFczJ3NlYxUHBkZHEtVEh4d0xVeTJmLXVjQnhBcmFiLVpmZ3lFaHBEM1REdUdjMGVqdUdqSUN3TlhBaFdGNldFTXNmS3dZcUtpcUdqTlQyUnB3VjBoS0hiT2M3enM1dGZBVUNIUFE?oc=5"
-      },
-      {
-        "titel": "Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too",
-        "quelle": "PYMNTS.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUl1MzR0bU1TZFZ3SVRGUjhDbWNSOVlrTmNqbnFWaFlXSEZDdURmX0pPLUtIWVYxdlFmQVl5X3Boc295VzJIc1VqZS16ZTBBTlVjNXNUazJ0OThCLWhtQVpjMGNwY1B1VnRIbkpERnVpVkJOVjhOcVA2UjNOLUhmVGdYRlB1UUtqTl95VVl1VlNKazdQUE9XSGJDbnVCNzRoWEJVcVNaOTBLdG9hUGlQNVVXd1NxclpUR29ENERuRTlGOGZLQUE?oc=5"
-      },
-      {
-        "titel": "Missiles Hit Havana, and the Stock Market Barely Blinked. Why the Rally Is Still at Risk.",
+        "titel": "Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index",
         "quelle": "Barron's",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdyVEQ3MlVKdTRuVTR3c1ZCdXcxalZvd01fejRuQ1EwTEttRUs1RWxLcGZSeVE4NzFOcTc0bGdIYWxEWHhZSTZSMHYzREVrMFBCbWRQcDJRSEUyNWo4aFlWMDZPSFB3YkFCUU9oSHMySHRGbllOQll4d1pGUWRUX19seVBqUQ?oc=5"
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWhCZVF6RHNKVGxqR1RVUHp6N3ljeE1FTjhiZDVfUUtzWHl3S1Q4N2FOWWZsNC1FbG1na0I1VUdMdGI3YXVLZkpwQ2dSTFRlVW5jaFpLLXlUUFZscXdMZTkteGY0UW9vU1JCS0lUV1hEdVA3Qko3MlVXSHhpTU9mX3NraXk?oc=5"
       },
       {
-        "titel": "GS: Goldman notes tied to S&P 500 offer capped upside and 20% buffer",
-        "quelle": "Quantisnow",
+        "titel": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNzRtcmUtUDRrenFqNXNpTnQyY2lLVUNoTDFHWGd6XzBrNHR4YTU5N3E2akhUajd2UHZuT1E2T1dMXzdkUEF4ems4aGphXzRTRmE1NXEwUXVvWjJ1RndlcXdfbHFPRzFiQTZibjVHZXZFbV8zeWVaSlFoY2xsY2YwMTdiVFI2Q3laNUdJcXIzb214Zw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5"
+      },
+      {
+        "titel": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+        "quelle": "TheStreet",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb21nY2Zrbngxb0NUSFJpR3VuWWtmM2RIeGlOLThyU1RRclVjMGlsUXZKdkNuXzlsRFBwY0JMR1ZMc2x1ckdYU2Fwa1BYSGxHREtyTTF6N0xfZTRzVW1ZT1RtOWd5M1BHSFZaeXg2cnNuOHRrbWcweXBIZEl1djU0UVRjcjFwY3R0cmRPUTdHOHEzVkE?oc=5"
+      },
+      {
+        "titel": "Monday’s Charts – The S&P 500 Holds Its 200-DMA Even as a Death Cross Looms",
+        "quelle": "RealMoney Pro",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTVxeXRfeTlrN2NZTHRJTW9Yd09pOWFkUWp0UVhNQktPaC16Nk5CcXg3MDRrSmRHcVUwRjlNS3Z0X09jRlRwZFcwanJUbGE1YXRxMW5QSE1VLUxQMmVSNkVmSURrckpiR0psTzROWnhWWVZ3N3FzV1dzd0U1cU1LRWJZckpWTHdxSWRnRURFekdkc0FnZmIyUjhiLVI3TFFzWExqUmF5Y2JFd3NJWXV3dlE0bGJ2UQ?oc=5"
+      },
+      {
+        "titel": "Stock Market Eases After U.S. Attack On Cuba; Why A Big Wad Of Cash Still Benefits Portfolios",
+        "quelle": "Investor's Business Daily",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaVFoeEV0OVI1YXpNUklRMExXZUtSMHJGV3h4M3U3NnhhSkVoMV9VTkxaQjJtWnZTMDhKdjZNcDV3dV9fUHFVNEZwSXE0cWRQekpnVU5qYkh2QjdFRHJrNnlpeDZfMHRHMXBqWlZZYVFRSEk4S3p2YzNDam9SQURzSF9PdmJfUjUweW9mbGF2UDA1R2oxOUxYUXBxbDA5dG5DbFFScTdha2trUDZoWjNYNUUwejBwWXF6V0lSTDZfd2dhbXB1NTZrX1Y1MWxDUVIwM3JxTEhySDdZSERyWmozMQ?oc=5"
       }
     ]
   },

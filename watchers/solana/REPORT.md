@@ -1,40 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **28.12.2026 18:01 Uhr** (deutsche Zeit)
+Stand: **29.12.2026 02:03 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,32 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,19 % und über 7 Tage gestiegen um 1,93 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,94 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,25 % und über 7 Tage gestiegen um 4,74 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,41 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,32 €
+## Aktueller Kurs: 55,94 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,19 %)
-- **Letzte 24 Std:** Hoch 57,44 € · Tief 54,47 €
+- **Trend:** ➡️ seitwärts (24 Std: +0,25 %)
+- **Letzte 24 Std:** Hoch 56,35 € · Tief 54,44 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,02 % |
-| 1 Std | 🔴 ▼ -0,02 % |
-| 24 Std | 🔴 ▼ -2,19 % |
-| 7 Tage | 🟢 ▲ +1,93 % |
+| 15 Min | 🟢 ▲ +1,12 % |
+| 1 Std | 🟢 ▲ +1,12 % |
+| 24 Std | 🟢 ▲ +0,25 % |
+| 7 Tage | 🟢 ▲ +4,74 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 1,5 Mrd. €
-- **Volumen ist** etwas niedriger als üblich (-25,84 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,0 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,63 % davon entfernt
-- **30 Tage:** 🔴 ▼ -16,44 %
+- **Volumen ist** etwas niedriger als üblich (-28,26 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,4 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,41 % davon entfernt
+- **30 Tage:** 🔴 ▼ -15,21 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 13/100 – extreme Angst
-- **Meldungen 24 Std:** 11 (0 positiv, 2 negativ) – eher negativ
-  - ⚪ [Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUdxQ0tzaGplYWtGRGN3Y2s1LV9idGd6dXNMcEkzend2NWUwTjk5VFdFU1J0QlRRSl9uOF9DWk50LVNqVEk1dGt2YTN5N2dxTjU5V0staTRLN29TcnpVNVpEODBOOE9xRmthV19tWV9FV09zcUxUczktMnJBR1dmeWhOVzVqTmZrNFlzR21NUU1EQW5CZ0tqb09mSUZPUXltOEpGcUZWektzV2d0akk4THFQNmhqY2NGRTFv?oc=5) – _CryptoSlate_
-  - ⚪ [SOL price on Dec 28, 2026 at 12pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFNfQW1TTnlVbldpOW5HUmU5bENUeXZkVkp2U2VGN19BTXZsWE12eDNsS0lvZk9MRU9tOTdicWVfLTBWUW9UdW5kZlB4RS1HLVo4b3d5T2dmZ3YySEZnMkswa1dEZ3JDZHQ3elM0eGVsbHd2RWFjZVlSNWtXb3AzejJPa3BISEQybVp2Vk5ReGFDY3lmZjJETDcwY0ZfQ1NTT0R3YTM5cUxrWTVzZ0kw?oc=5) – _Robinhood_
-  - ⚪ [Circle Aktie: USDC rutscht auf Solana unter 50 Prozent – Zufall oder Trend?](https://news.google.com/rss/articles/CBMipAFBVV95cUxORmdqaThGenpudjVlaG1IbmhwQ2h6OUc5ajltdV9lWkhaQUpOMmNqNFgyc0JaUkZKb3dQRjdJMkVNbG1OT0xEU3paWVR4ekk1dF9KVDZPaklkV2w4M0hIWHhqTGtxUkRXNXBraUNrY2IwNTY4YUpKQ2RWX1Q0Xzg5RjZwODZOY3Q1ZE5BVzVWZGFwWTJaTUdXUUdJYkd4UmgtakhKUQ?oc=5) – _AktienCheck.de_
+- **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
+- **Meldungen 24 Std:** 15 (0 positiv, 1 negativ) – gemischt
+- **Wichtige Personen:** Anatoly Yakovenko (Solana) (2)
+  - ⚪ [Which Could Return to $100 First: Solana or Litecoin?](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkVPN0V1aFlFUThlMGJQS3hfSGx6MjcxU2RXU21VM1ZXVlpMUjRTOVZpaTBOYnJfUXdOOUZKRDNfelRjV0p2T2U3VGtqeExhQk41WWhsV0lNYTFBamVIdDlubFBYWHduOWY2T1hWc24tM0loeXBRb29XX3oyanlCOXJvdnBwQTVBT3BwOXdMR0JZWC1OM0pnSjFTN0h0cXRIai1tWEExVHN0TlExeXc?oc=5) – _24/7 Wall St._
+  - 🔴 [After a 2% drop in the S&P 500: 91 cases in ten years for SP:SPX by viprasol](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWRtOXZUWXQxR1o1azFFcGx1MnNCenRSRW9YMEFiR1lQaWVvVE9YTENOU3FWZGRVTFZsVGZhZ3Rmam1UZHBUNUdqbGdMSWdPOHZua2RickRtM0JyWTI5c29ETnpIRF9ZOUtldHp3NHA2UkNNNGVvRF93YUJqWWZMTUluYXFyUG15LUlKOFpNWWZDMDBJUFZhTU1zMm5WcmRt?oc=5) – _TradingView_
+  - ⚪ [Securitize pays Apple dividend in USDC to 20 Solana wallets](https://news.google.com/rss/articles/CBMijwFBVV95cUxONG9paTQwekdQSUQ4VmtZR25ZNVRnRFl0aUoyWnp4dmJWbjVHSUZwQ3ZDRFZoZGxCVDBsa1VvWEFCb3NXWkVNNXc4bGt6OHE2Y19ublV0SkFaX1BZM3VyY3lwQlRPd0JOaDItSlhleFBwLTFaR2N2U2JDSUJmNXNicUk5eGgwekxQMFBfaEdYZw?oc=5) – _PrimeXBT_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

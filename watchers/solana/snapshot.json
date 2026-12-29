@@ -2,77 +2,79 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-28T17:01:07+00:00",
-  "price": 55.32,
+  "timestamp": "2026-12-29T01:03:49+00:00",
+  "price": 55.94,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,32 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,19 % und über 7 Tage gestiegen um 1,93 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 11 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,19 %)",
+  "summary": "Solana steht bei 55,94 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,25 % und über 7 Tage gestiegen um 4,74 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,41 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,25 %)",
   "changes_pct": {
-    "15 Min": -0.018073377914328594,
-    "1 Std": -0.018073377914328594,
-    "24 Std": -2.192362093352196,
-    "7 Tage": 1.9347705914870041
+    "15 Min": 1.1207519884309425,
+    "1 Std": 1.1207519884309425,
+    "24 Std": 0.2508960573476713,
+    "7 Tage": 4.736940647818763
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1530364994,
-    "market_cap": 33014601073,
+    "volume_24h": 1476517316,
+    "market_cap": 33389479055,
     "market_cap_rank": 7,
-    "high_24h": 57.44,
-    "low_24h": 54.47,
-    "change_1h_pct": 0.3303,
-    "change_24h_pct": -2.11899,
-    "change_7d_pct": 2.2506,
-    "change_30d_pct": -16.4449,
+    "high_24h": 56.35,
+    "low_24h": 54.44,
+    "change_1h_pct": -0.4756,
+    "change_24h_pct": -0.02985,
+    "change_7d_pct": 3.0317,
+    "change_30d_pct": -15.2134,
     "ath": 285.6,
-    "ath_change_pct": -80.62877
+    "ath_change_pct": -80.41167
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 11,
+    "anzahl": 15,
     "positiv": 0,
-    "negativ": 2,
-    "neutral": 9,
-    "tendenz": "eher negativ",
+    "negativ": 1,
+    "neutral": 14,
+    "tendenz": "gemischt",
     "kategorien": {},
-    "personen": {},
+    "personen": {
+      "Anatoly Yakovenko (Solana)": 2
+    },
     "schlagzeilen": [
       {
-        "titel": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
+        "titel": "Which Could Return to $100 First: Solana or Litecoin?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkVPN0V1aFlFUThlMGJQS3hfSGx6MjcxU2RXU21VM1ZXVlpMUjRTOVZpaTBOYnJfUXdOOUZKRDNfelRjV0p2T2U3VGtqeExhQk41WWhsV0lNYTFBamVIdDlubFBYWHduOWY2T1hWc24tM0loeXBRb29XX3oyanlCOXJvdnBwQTVBT3BwOXdMR0JZWC1OM0pnSjFTN0h0cXRIai1tWEExVHN0TlExeXc?oc=5"
+      },
+      {
+        "titel": "After a 2% drop in the S&P 500: 91 cases in ten years for SP:SPX by viprasol",
+        "quelle": "TradingView",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWRtOXZUWXQxR1o1azFFcGx1MnNCenRSRW9YMEFiR1lQaWVvVE9YTENOU3FWZGRVTFZsVGZhZ3Rmam1UZHBUNUdqbGdMSWdPOHZua2RickRtM0JyWTI5c29ETnpIRF9ZOUtldHp3NHA2UkNNNGVvRF93YUJqWWZMTUluYXFyUG15LUlKOFpNWWZDMDBJUFZhTU1zMm5WcmRt?oc=5"
+      },
+      {
+        "titel": "Securitize pays Apple dividend in USDC to 20 Solana wallets",
+        "quelle": "PrimeXBT",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONG9paTQwekdQSUQ4VmtZR25ZNVRnRFl0aUoyWnp4dmJWbjVHSUZwQ3ZDRFZoZGxCVDBsa1VvWEFCb3NXWkVNNXc4bGt6OHE2Y19ublV0SkFaX1BZM3VyY3lwQlRPd0JOaDItSlhleFBwLTFaR2N2U2JDSUJmNXNicUk5eGgwekxQMFBfaEdYZw?oc=5"
+      },
+      {
+        "titel": "Coinbase closes third Solana transfer alert since Christmas Day",
         "quelle": "CryptoSlate",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUdxQ0tzaGplYWtGRGN3Y2s1LV9idGd6dXNMcEkzend2NWUwTjk5VFdFU1J0QlRRSl9uOF9DWk50LVNqVEk1dGt2YTN5N2dxTjU5V0staTRLN29TcnpVNVpEODBOOE9xRmthV19tWV9FV09zcUxUczktMnJBR1dmeWhOVzVqTmZrNFlzR21NUU1EQW5CZ0tqb09mSUZPUXltOEpGcUZWektzV2d0akk4THFQNmhqY2NGRTFv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjVndksycWNpTF9LNXhrNGhqbF8yNXNTQV9BMDBJYTdEb2NDVjQ0aHRaZG9EQnpDVW1mMjd5MUFCNjA5NGFyYmlXblUxZXFDc2pKNDBoMDZTX1IwTGVWYkViQWd0b3FrY1gxVkRPWHZvb0Zxbkw1ZXpIcmYyNlpEamU0SVZURVllcUlQS2N3eHYwZw?oc=5"
       },
       {
-        "titel": "SOL price on Dec 28, 2026 at 12pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFNfQW1TTnlVbldpOW5HUmU5bENUeXZkVkp2U2VGN19BTXZsWE12eDNsS0lvZk9MRU9tOTdicWVfLTBWUW9UdW5kZlB4RS1HLVo4b3d5T2dmZ3YySEZnMkswa1dEZ3JDZHQ3elM0eGVsbHd2RWFjZVlSNWtXb3AzejJPa3BISEQybVp2Vk5ReGFDY3lmZjJETDcwY0ZfQ1NTT0R3YTM5cUxrWTVzZ0kw?oc=5"
-      },
-      {
-        "titel": "Circle Aktie: USDC rutscht auf Solana unter 50 Prozent – Zufall oder Trend?",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmdqaThGenpudjVlaG1IbmhwQ2h6OUc5ajltdV9lWkhaQUpOMmNqNFgyc0JaUkZKb3dQRjdJMkVNbG1OT0xEU3paWVR4ekk1dF9KVDZPaklkV2w4M0hIWHhqTGtxUkRXNXBraUNrY2IwNTY4YUpKQ2RWX1Q0Xzg5RjZwODZOY3Q1ZE5BVzVWZGFwWTJaTUdXUUdJYkd4UmgtakhKUQ?oc=5"
-      },
-      {
-        "titel": "Solana price in 2027 and how much ground SOL could realistically recover",
+        "titel": "Apple dividend paid in USDC on Solana as Circle reveals how it worked",
         "quelle": "Crypto News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlpyeDdqS2l0N1B6Q05yZ3Y0dGV1UHFBeUZxQXJuQnFXRE9kdHZUR3RqT1BaNXV1NS1yM0RHLXVxSWwxbDF2cWphNFozb3AtVVNUV2VCYnU3TlRkWTdZcERHYmJReFVKN05WYzVyZmphQmZPbDdUaFRsRHdReTdvNzVRdzRSaUVGS09SZXB6Q2VJODJNNnpKdQ?oc=5"
-      },
-      {
-        "titel": "Solana-Gründer sagt für 2027 KI-Risiken, Roboter und Quantencomputing voraus",
-        "quelle": "CoinMarketCap",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTUxUeDZSaUp5YjJsZU1sendzOXdWVm5FTEg5bEE2U2xqLTFUX045d2JjVEpfOEYtTUlad3d4N3BFM0c0ODNITjI3YlFTcDBkekF2TTlqa0ZOb1YxZnNPZGl6NkZ6RTMzVUh4ME9LN3dHNjlXQXI5OUVQVlBjQXBUcEU5Y3hkejVLM3NqUFZ1VE9MZVVRaldR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GSEs2MVBCMUwtVnNfeFRib3A2LTRjUG5BOUljc0JCTktYaUlCMHBRX3NLSlVuOVNXU3d3cHp0ZjJ2NjhTdzJHa2VqV0g4Y0hWQmFLQ2R3azVJM2k4T0lrSGRiWEZiVVJITVE?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 13,
+    "wert": 12,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 14
+    "vor_einer_woche": 12
   }
 }

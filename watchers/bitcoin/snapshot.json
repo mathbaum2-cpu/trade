@@ -2,83 +2,83 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-28T17:01:07+00:00",
-  "price": 45518.0,
+  "timestamp": "2026-12-29T01:03:49+00:00",
+  "price": 45819.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.518,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,12 % und über 7 Tage gestiegen um 7,34 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 287 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (13 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,12 %)",
+  "summary": "Bitcoin steht bei 45.819,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,31 % und über 7 Tage gestiegen um 9,51 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 304 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,31 %)",
   "changes_pct": {
-    "15 Min": 0.48123620309050774,
-    "1 Std": 0.48123620309050774,
-    "24 Std": -2.1202477206261827,
-    "7 Tage": 7.336053010116254
+    "15 Min": 0.6612768575069203,
+    "1 Std": 0.6612768575069203,
+    "24 Std": -0.31112658282929373,
+    "7 Tage": 9.507420950742095
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21776045342,
-    "market_cap": 916015498554,
+    "volume_24h": 21715366903,
+    "market_cap": 922140653766,
     "market_cap_rank": 1,
-    "high_24h": 47132,
-    "low_24h": 44727,
-    "change_1h_pct": 0.1179,
-    "change_24h_pct": -2.158,
-    "change_7d_pct": 7.599,
-    "change_30d_pct": -18.304,
+    "high_24h": 46030,
+    "low_24h": 44706,
+    "change_1h_pct": -0.1601,
+    "change_24h_pct": -0.38507,
+    "change_7d_pct": 8.7057,
+    "change_30d_pct": -17.5605,
     "ath": 107662,
-    "ath_change_pct": -57.72154
+    "ath_change_pct": -57.44152
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 287,
-    "positiv": 34,
-    "negativ": 54,
-    "neutral": 199,
+    "anzahl": 304,
+    "positiv": 28,
+    "negativ": 72,
+    "neutral": 204,
     "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 8,
-      "Regulierung": 17
+      "Regulierung": 17,
+      "schwerer Schaden": 13
     },
     "personen": {
-      "Donald Trump": 39,
-      "Michael Saylor (Strategy)": 13
+      "Donald Trump": 44,
+      "Michael Saylor (Strategy)": 18
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-        "quelle": "Cointelegraph",
+        "titel": "Trump Cuba Strikes Spark BTC Volatility and Congressional Backlash",
+        "quelle": "Cryptonews.net",
         "stimmung": "neutral",
-        "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TGJpcldjazFWdlh3MW1jVjRoUWRhbmF0dXhKbjNEczA3cUR3X3FiUFNrMTh4c1RFb2VjSkcxRVdjU2VNWXBZUlpVcDM1VW1vLVV3NXpMMnQ?oc=5"
       },
       {
-        "titel": "Midday Need to Know: Bitcoin falls below $50K, travel stocks retreat & more (SPY)",
-        "quelle": "Seeking Alpha",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFIxWDRuSUwwQTVzQTc4a3BhNEw3N2tsSFNjTERYeFlSa1RCSHZYNjdRNjV3Sl9MUm9kV3FYNTdId2NTanozTkdJblN3eGE4ODlWa3VybkU0dmdzb3FSWXMxYmJqWW5iRW9DbXo2dERTZll1dnZFY3RkeVplYVZaeXh1MzBiSnh1T0FwMEFtaDAyTFNSTVd2NXZ5QlRnZkZiVHZ2eURoR0pSejdW?oc=5"
+        "titel": "Bitcoin holders could pay twice to solve a problem they never face",
+        "quelle": "CryptoSlate",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnExSHhpM3pDTERPRXQzWnRJSnVwRUt3UDF4NUFCM0VibzJ6Ti1hV1lFbjMyTjFDNEU4ZTF6T0JiR1pBd0VMaGZGSDN5cmp6NkRsZWNoZ242TUQtRnA2SEZXMVJnUjNPdmNnb25zOUJYb2NPYkVHOFdrTVVoQ1RXYWVkejF0NkZFUjV5ZmtrWGx5SXNlT0E?oc=5"
       },
       {
-        "titel": "Peter Schiff Questions Stock Buybacks As Michael Saylor’s Strategy Halts Buying Bitcoin",
-        "quelle": "the deep dive",
+        "titel": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+        "quelle": "CNBC",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDJZWDNlYUppUWREZW1ZMUtyN3JpczludHNhb19tNnZQRFhFRUpWcjhUSVdYaDVsUDVQOWdBRGUwTFhQcFRiY2NPay1LemJnQmx5V1BqRDF4NE1jRzFWWWNJVklnOGlpM1plVXY5V3dRRWlqM2lIMmQ4eWRxcjhEYzNJdUFPT0FDaG9CZWkzRk5yajNWOVEzMHN6eVJVRzk3Ykhfc3J4dGFIeVFBaENZ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c?oc=5"
       },
       {
-        "titel": "Kryptomarkt 28. Dezember 2026: Bitcoin-Kurs aktuell: Mt. Gox und Fed-Protokoll im Fokus",
-        "quelle": "Finanzen.net",
+        "titel": "Why Bukele Could End El Salvador’s $1 Million Bitcoin Citizenship Program Within Months.",
+        "quelle": "CEOWORLD magazine",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUldPcjZqM1ZkRF9zTng4dFB2eGE1ai1ra0MyUGxxQmZpdVdNRkprdDdidi15MHczc3hmU1hlQUs3NHkzRjlpMlhMNGhmdDVnb0lGQnhwc2hmMXRpaFdEUnRTZHNRMm9SRm4wQ0ZKZkxsOHFMRWk2T1N2Y0VyZlR2TlY0UWVmNHNiaHRob3FaaFl4WnpLNHhyS2xYUmpUeUQycGJNaW83WFU3QW5vNVFYV2d0NDJRc2pSeTcxbkFlbk13bzRSczlCT2owVjVGQk9U?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NJME9YR1Z2d2F0UjRiNjBfRzhSRk9Md1N2eGM1dGpxUG5GTl9wQ0xNS3lPdHQ0eTNPbUN6SVZLdmVYVzM5dlM1TFFEUHhQcHZ2Z3MzbS1ZYjBlRGNZX0hxUHZnMnotMUZlZzljVVBtZlpsMFpuaVJQbEMydlBMWTNGaTNyczZ1RGZVQV91Y0hiSDQ2dHdjcXhUeHBLWEZpTmItM1BNaVdJc2t4Y3RJWWxQTU5hLVZHc3c?oc=5"
       },
       {
-        "titel": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-        "quelle": "Yahoo Finance",
+        "titel": "What can investors expect from Bitcoin in 2027?",
+        "quelle": "Burlington Times-News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGlPUnVGVHJPRjRSX0hyemlsN0d5WUh2YWJjRW1ZeHVfbERvVVU4eXc0LXNXUmg0VDRZbjhwOGwyVXItM2FkS05MUjRoWnJzS2JmNzZIT0tQWWxrUW5QdnVra2g3b2o3d1AzUWhvczlnQ081ZklrM0kzaHJsVnFoYkxWdWgyTjFDd0xNZnlaeWEtOUdPQVNPX2VKTTBRU1lr?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObE9XeUtjS3l0ZDFOZ0tBQ2NuVF9aLXo1dzBVSElrOG0zSlJDelV5Y2dyRFlBVWdvdEVxWGwyZDlZY3RURWlWYVFOWTcxYzlzOFZTUk4zdXdIWmVCOU16a1VwOXBraTFndjhkbzJERXg0aDdMS0pPalc2VXVmWlNkdVFOdll3UFpIcHFwWXpZbHptQUlYWU5xUEU1RzkxTWhnWDU0SGc1c1hEUWJMUXZOb3l5cGVBblBhb1VsTHc1ZmpuZmRoRnhJOXF2V3ZZVklz?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 13,
+    "wert": 12,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 14
+    "vor_einer_woche": 12
   }
 }

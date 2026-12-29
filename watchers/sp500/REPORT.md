@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **28.12.2026 18:01 Uhr** (deutsche Zeit)
+Stand: **29.12.2026 02:03 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.407 Punkten. Gegenüber dem Vortag ist er gefallen um 0,33 %, über einen Monat gestiegen um 0,84 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,91 %. In den Medien gab es in den letzten 24 Stunden 144 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,16 %, über einen Monat gestiegen um 1,01 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,74 %. In den Medien gab es in den letzten 24 Stunden 163 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.406,55 Pkt
+## Aktueller Kurs: 7.418,97 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,33 %)
-- **Heute:** Hoch 7.408,61 Pkt · Tief 7.379,10 Pkt
-- **Börse:** geöffnet
+- **Trend:** ➡️ seitwärts (24 Std: -0,16 %)
+- **Heute:** Hoch 7.422,55 Pkt · Tief 7.379,10 Pkt
+- **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,33 % |
-| 1 Std | 🔴 ▼ -0,33 % |
-| 24 Std | 🔴 ▼ -0,33 % |
-| 7 Tage | 🟢 ▲ +1,44 % |
+| 15 Min | 🟢 ▲ +0,17 % |
+| 1 Std | 🟢 ▲ +0,17 % |
+| 24 Std | 🔴 ▼ -0,16 % |
+| 7 Tage | 🟢 ▲ +1,13 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 632,5 Mio. Stück (Monatsschnitt 5,5 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-88,44 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 1,9 Mrd. Stück (Monatsschnitt 5,5 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-65,89 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🔴 ▼ -0,33 %
-- **5 Handelstage:** 🟢 ▲ +1,44 %
-- **1 Monat:** 🟢 ▲ +0,84 %
+- **Heute (ggü. Vortag):** 🔴 ▼ -0,16 %
+- **5 Handelstage:** 🟢 ▲ +1,61 %
+- **1 Monat:** 🟢 ▲ +1,01 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 144 (20 positiv, 20 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (2), Regulierung (7)
-- **Wichtige Personen:** Donald Trump (19), Jerome Powell (Fed) (1), Michael Saylor (Strategy) (1)
-  - 🔴 [Stock market sinks after U.S. airstrikes against Cuba](https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5) – _CBS News_
-  - ⚪ [Wells Fargo sets S&P 500 target at 8,200–8,400 for 2027](https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFFjdW84UEM1dGVTOW9VMnh4b1VmM1ZZR2N1VDcybmJsNWVNajdFczJ3NlYxUHBkZHEtVEh4d0xVeTJmLXVjQnhBcmFiLVpmZ3lFaHBEM1REdUdjMGVqdUdqSUN3TlhBaFdGNldFTXNmS3dZcUtpcUdqTlQyUnB3VjBoS0hiT2M3enM1dGZBVUNIUFE?oc=5) – _Seeking Alpha_
-  - ⚪ [Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too](https://news.google.com/rss/articles/CBMixgFBVV95cUxQaUl1MzR0bU1TZFZ3SVRGUjhDbWNSOVlrTmNqbnFWaFlXSEZDdURmX0pPLUtIWVYxdlFmQVl5X3Boc295VzJIc1VqZS16ZTBBTlVjNXNUazJ0OThCLWhtQVpjMGNwY1B1VnRIbkpERnVpVkJOVjhOcVA2UjNOLUhmVGdYRlB1UUtqTl95VVl1VlNKazdQUE9XSGJDbnVCNzRoWEJVcVNaOTBLdG9hUGlQNVVXd1NxclpUR29ENERuRTlGOGZLQUE?oc=5) – _PYMNTS.com_
+- **Meldungen 24 Std:** 163 (16 positiv, 21 negativ) – gemischt
+- **Kategorien:** Regulierung (12), schwerer Schaden (2)
+- **Wichtige Personen:** Donald Trump (20), Jerome Powell (Fed) (1), Michael Saylor (Strategy) (1)
+  - ⚪ [Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWhCZVF6RHNKVGxqR1RVUHp6N3ljeE1FTjhiZDVfUUtzWHl3S1Q4N2FOWWZsNC1FbG1na0I1VUdMdGI3YXVLZkpwQ2dSTFRlVW5jaFpLLXlUUFZscXdMZTkteGY0UW9vU1JCS0lUV1hEdVA3Qko3MlVXSHhpTU9mX3NraXk?oc=5) – _Barron's_
+  - ⚪ [S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5) – _Yahoo Finance_
+  - ⚪ [Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb21nY2Zrbngxb0NUSFJpR3VuWWtmM2RIeGlOLThyU1RRclVjMGlsUXZKdkNuXzlsRFBwY0JMR1ZMc2x1ckdYU2Fwa1BYSGxHREtyTTF6N0xfZTRzVW1ZT1RtOWd5M1BHSFZaeXg2cnNuOHRrbWcweXBIZEl1djU0UVRjcjFwY3R0cmRPUTdHOHEzVkE?oc=5) – _TheStreet_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
