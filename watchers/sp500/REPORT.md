@@ -1,43 +1,43 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **29.12.2026 17:40 Uhr** (deutsche Zeit)
+Stand: **29.12.2026 23:31 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.396 Punkten. Gegenüber dem Vortag ist er gefallen um 0,31 %, über einen Monat gestiegen um 0,70 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,07 %. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 205 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 7.395,84 Pkt
+## Aktueller Kurs: 7.393,40 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,47 %)
-- **Heute:** Hoch 7.418,03 Pkt · Tief 7.393,84 Pkt
-- **Börse:** geöffnet
+- **Trend:** ➡️ seitwärts (24 Std: -0,18 %)
+- **Heute:** Hoch 7.418,03 Pkt · Tief 7.376,74 Pkt
+- **Börse:** geschlossen
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,31 % |
-| 1 Std | 🔴 ▼ -0,31 % |
-| 24 Std | 🔴 ▼ -0,47 % |
-| 7 Tage | 🟢 ▲ +1,30 % |
+| 15 Min | 🔴 ▼ -0,03 % |
+| 1 Std | 🔴 ▼ -0,03 % |
+| 24 Std | 🔴 ▼ -0,18 % |
+| 7 Tage | 🟢 ▲ +1,03 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen heute:** 522,6 Mio. Stück (Monatsschnitt 5,4 Mrd.)
-- **Volumen ist** deutlich niedriger als üblich (-90,31 % ggü. Monatsschnitt)
+- **Handelsvolumen heute:** 1,8 Mrd. Stück (Monatsschnitt 5,4 Mrd.)
+- **Volumen ist** deutlich niedriger als üblich (-65,79 % ggü. Monatsschnitt)
 - **52 Wochen:** Hoch 7.844,52 Pkt · Tief 6.316,91 Pkt
-- **Heute (ggü. Vortag):** 🔴 ▼ -0,31 %
-- **5 Handelstage:** 🟢 ▲ +0,64 %
-- **1 Monat:** 🟢 ▲ +0,70 %
+- **Heute (ggü. Vortag):** 🔴 ▼ -0,34 %
+- **5 Handelstage:** 🟢 ▲ +0,60 %
+- **1 Monat:** 🟢 ▲ +0,66 %
 
 ## Medien
 
-- **Meldungen 24 Std:** 186 (22 positiv, 18 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (2), Regulierung (9)
-- **Wichtige Personen:** Donald Trump (14), Jerome Powell (Fed) (1)
-  - ⚪ [Is the S&P 500 About to Avoid an 85-Year Historical Anomaly?](https://news.google.com/rss/articles/CBMigwFBVV95cUxORzU4czg2OGtuXzFvZVRJbFEzdDlUTHpPcmg3SVBZVzVYcGs1OE1Nc0RLTHBxQ2kzcHBFUU94RnIwMmZ4TmtTa0hlaHgydmRVdnQ3cmg4N0R4X2NJSURjYTZlWm9xWnpvaXQ0MWgteWRldTliNWdzYVpuVXZGM0xEZWVtUQ?oc=5) – _Nasdaq_
-  - ⚪ [Wells Fargo revamps S&P 500 price target for 2027](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlV1UjVlQ0RwRUFJeXZneHZBZU9wU2hGMTRnREIzUkRhaFRwSDFEdTBEb3hEUXVxbE1EOGIyMFdaWjNvaHc4WVJwWmNKTE5NRkYxWjU5TlJHNnZrM2dna3lhS2VEcGFLVzNFUndTYndyU2x1c2oxakdkb2tKektFRUhhRnRpQ25zZTlrU0ExZng?oc=5) – _TheStreet_
-  - 🔴 [Prediction: This Stock Market Bubble Will Burst in 2027, and 1 Popular Stock Could Crash With It](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEFURHhLLUVfNFdUeWhoZ3N6WjdURjZ1TlJjeGVtZzhYWGZ3Vmp6d2FLeVZKMm4zS3RNdk11ZmtwS3lrd0NhSFZ0aDVSNUMyMTJXRk9EZWxDdm9BZ3Q5a01NMnViTnpETWE3bDZwSHplSGVCU1RxUzExdEdKNi1NZ2RRWndXMTAzNEowQjl5ckNLemhOSUJPMUJ6aGJOMlpnakdmc2dIY2x5UXZkUUZGRmI2S1JwbWhjT0czRGZkcThPUl91R2VRcFN1eXRTV2lrWFNN?oc=5) – _The Motley Fool_
+- **Meldungen 24 Std:** 205 (31 positiv, 23 negativ) – gemischt
+- **Kategorien:** Regulierung (10), Social Media (4), schwerer Schaden (5)
+- **Wichtige Personen:** Donald Trump (22), Elon Musk (2), Jerome Powell (Fed) (1)
+  - ⚪ [Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5) – _Quantisnow_
+  - 🟢 [Stock Market Today, Dec. 29: Rigetti Rises on Deployment of India's Largest Working Quantum System](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWEVaMnhic18wWHRaN3EyVEh5U2RxMTgxRXk1ZDVlb1FsZEpuT1FnWXp1YkZwMHlMd0RlLUo1a3BOWnh5Yk1WVU52Mm80WlNoajFnaXNIbHFNYnVMV3ZHQWg3dG5MbGMyX1JnOGFJcVljLXNXb0ZXeUliVzk2dTlqcVpYcnNvOS1lcFRTd3JyR25UcGJWc1JzMmpDMTU2UUQzUnNoOGdaUUs5SGpTZVhNMzZELU5ENVpkZ2R5dy1HNUtLMzk5QlpJOEFwbF9RVktTWXZsMUxfWW5CdDZicDBib3hYM1N4eW5sa0FnRw?oc=5) – _The Motley Fool_
+  - ⚪ [S&P 500: Anleihenrendite bremst Wall Street](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZeEZWbEh0RFRLVFlLV1VETlpwM0ZrRHhwdllKeDZLbVdOemtBYjJfbmE3ZXBfNGlfd0RJQXRha1JKcGxTcU9FYlkwQ2FQMV9ra1lLSFdnVmdFcmVkMVVIajVaVTJlZUVIVUMtSzFZRHlDUFlQQnpQeHJ5cnE?oc=5) – _AktienCheck.de_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

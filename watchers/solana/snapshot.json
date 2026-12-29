@@ -2,73 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-29T16:40:41+00:00",
-  "price": 55.95,
+  "timestamp": "2026-12-29T22:31:29+00:00",
+  "price": 56.07,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,95 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,12 % und über 7 Tage gestiegen um 4,17 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,41 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 19 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,12 %)",
+  "summary": "Solana steht bei 56,07 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,36 % und über 7 Tage gefallen um 0,90 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,36 %)",
   "changes_pct": {
-    "15 Min": 0.035758984444847354,
-    "1 Std": 0.035758984444847354,
-    "24 Std": 1.120549430688604,
-    "7 Tage": 4.170545522249119
+    "15 Min": 0.21447721179624207,
+    "1 Std": 0.21447721179624207,
+    "24 Std": 1.3557483731019524,
+    "7 Tage": -0.9013785790031777
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1270338710,
-    "market_cap": 33388200842,
+    "volume_24h": 1242597324,
+    "market_cap": 33461909425,
     "market_cap_rank": 7,
-    "high_24h": 56.72,
-    "low_24h": 55.36,
-    "change_1h_pct": -0.3569,
-    "change_24h_pct": 1.66445,
-    "change_7d_pct": 3.4396,
-    "change_30d_pct": -17.1471,
+    "high_24h": 56.8,
+    "low_24h": 55.22,
+    "change_1h_pct": 0.5573,
+    "change_24h_pct": 0.96378,
+    "change_7d_pct": -0.7408,
+    "change_30d_pct": -17.5425,
     "ath": 285.6,
-    "ath_change_pct": -80.41135
+    "ath_change_pct": -80.3681
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 19,
-    "positiv": 3,
-    "negativ": 2,
-    "neutral": 14,
+    "anzahl": 26,
+    "positiv": 4,
+    "negativ": 4,
+    "neutral": 18,
     "tendenz": "gemischt",
-    "kategorien": {},
-    "personen": {
-      "Anatoly Yakovenko (Solana)": 2
+    "kategorien": {
+      "schwerer Schaden": 2,
+      "Regulierung": 4
     },
+    "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Solana price gains 2.6% as SOL eyes a $62 breakout",
-        "quelle": "Crypto News",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zY0hoaGtJQlVyV1gtM3BmMHJGUnM5aXNQd0dKZVNURVNQZmhtSzJxNEtHcXpZVWlWWjFQM3ljaGxSSTkxakZlSTNCcVhKWHZTS2k3R1VDWUpxeC1rSU80MHF0dWVqeXFqRzhFdDNiR1pxVU0?oc=5"
+        "titel": "Solana-Kreditgeber Save schließt nach Exploit und verweist auf Sicherheitsrisiken durch KI",
+        "quelle": "TradingView",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yYzQ5dXlpS3pWNzVuSVVYTTloUVVrdHNUYzNKOWZLMThQSXREMWtLWFVLUmZYekdmX0NoS2NIT2VoS01Qd1AyUFdmb1k1RjVtTUZmY2JLZ05Gd3ltWllidTlXSk1OSl9BMU1oRzBLQQ?oc=5"
       },
       {
-        "titel": "Solana-Preisvorhersage: Kann SOL bis 2027 ansteigen, wenn die Abwärtswetten steigen?",
-        "quelle": "Cryptonews.net",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85elNMYXBvT1R4TUVURWFQNXVPWWltSi1xT01OcHNSMUVUZ3RWVHBDRjUwU3pEZkk1bE9CeFdaWkdncFJQZlFtLVNuZHM5bE5hNG8zRDAtWVB5ZFE2RTE0?oc=5"
+        "titel": "Solana lender Save to shut down after exploit, citing AI security risks",
+        "quelle": "Cointelegraph",
+        "stimmung": "negativ",
+        "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
-        "titel": "Solana stablecoin transfers top $6 trillion in 2026 as uptime hits 100%",
-        "quelle": "Crypto News",
+        "titel": "Canary Marinade Solana ETF schüttet Staking-Erträge an Anteilsinhaber aus",
+        "quelle": "Investing.com Deutsch",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWN3BGTVFyNTlLNndUTk1BRkNnZEROZThoLUQzNnZOeG1ncTlvRExjbVZQQnVRbjNiZVBMclR1MlN2UGFWaV9xSmt2cXJzYXV2UFFFLUxOeFE3SDZvbVl1eUI5YXdLc0NfMWJhTlVHMy1udw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdFVYSE5WSG50X19hNWZJNnpPRUtqdTJUV3E0TTFwWWh4aUZIWjlMQ252aDBhZ1hfZlRQVE16VjlpbXZUSGpTZU9hS1FIRUtoQmdkS2tQOFBVTW4zYlI0d0pfUVNHNkxITVd3VjZqbzVjcm1uZmpHa25adDJQY1h0UVppNF8xWk5WVkI5bk5mZWtSbTQtUWtHWUdIVmpIa2dNTmIwNXRzSkFQdEo4TmVVQUU5bGVuM0hnWkl2aXRxUnJlVXJaN3c?oc=5"
       },
       {
-        "titel": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
-        "quelle": "CCN.com",
+        "titel": "What Could 100 Solana Be Worth if SOL Recovered Its Previous Market Value?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNnlFQ216R0JfTVpVOFo2NjlTYWZ6ZFdhR3V0NndiTDZ5YmdxMjJxaEtUaTVMSFQyY0VhZTJvelRlZGxvYkVCQ1h2UTIwYi1ENGt4cm5RUWd1T3FNQnJ3NmVoVXppMXBOS3EtcTcxcHllcC1ndDRkeHMyaWdtS01NQy10dWlhYUk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYTBBMmxhNUpZUmN5U3dUTFhuTHlHUmZQY00wVWc2QV9QWjJXZ1A0NklSNlR4blVqT3cwMXA2dUE1d0QzMVc5QXlFQ1FLemdZNGRlbW1VOXVYcWRKTFk2bk40QWx6NFZRNXd2ZWdlUVhCT05UcXlDM3BwNFRJUzU4eWVBTUQ5ZzRHYjgtQnI3NW5ZbUEwdEpmREtPYkJ4bEx4WnlBb1duY2FKU1FfemtmZ3BBR0phMGFqUlJqc0cwYV9lTmR4Vk9VaFBtT1Q?oc=5"
       },
       {
-        "titel": "Solana: Apps verdienen 30% mehr als bei Ethereum",
-        "quelle": "sharedeals.de",
+        "titel": "Canary Marinade Solana ETF to Distribute Net Staking Income to Shareholders",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbENqNl9uRDFVWVpFWGpOWEdBMGhiTWRmajJ6T003Y0tnRVJTeHk3QkpVeVB4VVRZNDd3Q2czbHRlTnhpM1l0YWtyNjEyZFgydE9mRW9pNzVDQ2RLS200X3AxQnl5SEhlTFFTcjVrVE9KM21xMHlBT0R2dnBGZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONUIyYmtoYzcxRTF4ZHEwM2h1ellvWS12eWh0QlFXenJZMlVSNERybEdjamFadC1DTGpSc2IxU1hxUURqMHRxNXZSSml5cEp1V2NtTU1NTWRxV3ZwLWtMbVhJYlVCRTNCSDRHS1BTSjFaM09UODJEdVRpMXF2MVRNaGU4NXFSRXhzUklVUjBZZS15a1R0cGhMVDlpZHZQTllOTGJ6M3h4b092Z28yR2ZTR2pzMDJHNGxmb1ZjQmN4RXVnalIzeU8ydm1ENXZJZkplSnlJ?oc=5"
       }
     ]
   },
