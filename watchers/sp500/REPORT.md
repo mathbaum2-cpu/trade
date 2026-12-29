@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **29.12.2026 02:03 Uhr** (deutsche Zeit)
+Stand: **29.12.2026 09:15 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,16 %, über einen Monat gestiegen um 1,01 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,74 %. In den Medien gab es in den letzten 24 Stunden 163 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,16 %, über einen Monat gestiegen um 1,01 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,74 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.418,97 Pkt
 
@@ -16,10 +16,10 @@ Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,17 % |
-| 1 Std | 🟢 ▲ +0,17 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🔴 ▼ -0,16 % |
-| 7 Tage | 🟢 ▲ +1,13 % |
+| 7 Tage | 🟢 ▲ +0,95 % |
 
 ## Markt & Faktoren
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 163 (16 positiv, 21 negativ) – gemischt
-- **Kategorien:** Regulierung (12), schwerer Schaden (2)
-- **Wichtige Personen:** Donald Trump (20), Jerome Powell (Fed) (1), Michael Saylor (Strategy) (1)
-  - ⚪ [Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index](https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWhCZVF6RHNKVGxqR1RVUHp6N3ljeE1FTjhiZDVfUUtzWHl3S1Q4N2FOWWZsNC1FbG1na0I1VUdMdGI3YXVLZkpwQ2dSTFRlVW5jaFpLLXlUUFZscXdMZTkteGY0UW9vU1JCS0lUV1hEdVA3Qko3MlVXSHhpTU9mX3NraXk?oc=5) – _Barron's_
-  - ⚪ [S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5) – _Yahoo Finance_
-  - ⚪ [Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate](https://news.google.com/rss/articles/CBMikwFBVV95cUxPb21nY2Zrbngxb0NUSFJpR3VuWWtmM2RIeGlOLThyU1RRclVjMGlsUXZKdkNuXzlsRFBwY0JMR1ZMc2x1ckdYU2Fwa1BYSGxHREtyTTF6N0xfZTRzVW1ZT1RtOWd5M1BHSFZaeXg2cnNuOHRrbWcweXBIZEl1djU0UVRjcjFwY3R0cmRPUTdHOHEzVkE?oc=5) – _TheStreet_
+- **Meldungen 24 Std:** 182 (18 positiv, 24 negativ) – gemischt
+- **Kategorien:** Regulierung (12), schwerer Schaden (1)
+- **Wichtige Personen:** Donald Trump (19), Jerome Powell (Fed) (1), Michael Saylor (Strategy) (1)
+  - 🟢 [Ist der Gold-Bullenmarkt vorbei? Das erwartet die Wall Street für 2027](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0FiZnk0T1N4a2tobWs1blBqbm9VN09BQnRTODNoeHZmdkNsOUpkRWhLRWJuR2xDcmYzVnVZRVdwLS0yZUxyYVJyXy1EY2hzelRDcFNpQ2xjdWJYWmE3MjNPZ0oyYkhycE02azdTYWFjUTh1dXg4dkpfQ3o5MzBYVjBSeVE4VWZycW85emVsVXE5bWlpV0tKYTlqX2NFRkFJangza29mMDFiSlJVaHdMTTBDZk5lUHBfdjBPeTNRWF9BYTAtY1N1dnIzWUt4TUQ1?oc=5) – _Börse Online_
+  - 🟢 [ES: S&P 500 Futures Steady with Five Sessions Left for Santa Rally to Clock In](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQVlWT1dCX3dxemtPemNjYkV6NDBqWHh1SkRiUHZaUFg3aG5aNFhCTE9Oc1NGV05wSE9tVjBMVzk3V3ZYTGl3OU9sUmtJMGNack0wWW9vaGtEVUdpS3VlcThZMTB1Sm0wY0FxLXgwVXJpb0Mtd2xOeTItd0FEXy1wbnpXQmZvaTNKaC1Ud3dETDhJX3FHUzA5OU9maWhxUFJyVWZQWGdxbzlRWWtmU3hCZWpMQXlwU0R3NWpxN1E4bnVaeEc1d3I5V09WSGJHWUw1S3NRaDd3?oc=5) – _TradingView_
+  - ⚪ [UK Stock Market Today: FTSE 100 Futures Steady As Higher For Longer Rates Linger](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMm1pVkxWTEFGdUF3SVZuZVExbFoxUmpGR1laMjhqQ19FTDJGV1dGenZJa0I0SS1qRzV5ZEs4NTlaSFNKbThaWTZaTXpteXhpYkZQcmd5Xzhpek5XelVreXhYR0tSd0ttSElidVAyMzVGbXZFa1dlQS1JX1RUbWUzZVo2OG5xV2F6aWxrRi13UHBlQmI4bFE?oc=5) – _Yahoo Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

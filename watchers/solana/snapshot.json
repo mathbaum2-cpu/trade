@@ -2,44 +2,62 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-29T01:03:49+00:00",
-  "price": 55.94,
+  "timestamp": "2026-12-29T08:15:39+00:00",
+  "price": 55.93,
   "currency": "EUR",
-  "summary": "Solana steht bei 55,94 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,25 % und über 7 Tage gestiegen um 4,74 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,41 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, gemischt. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,25 %)",
+  "summary": "Solana steht bei 55,93 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,08 % und über 7 Tage gestiegen um 3,59 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,42 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, eher negativ. Besonders im Gespräch: Anatoly Yakovenko. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,08 %)",
   "changes_pct": {
-    "15 Min": 1.1207519884309425,
-    "1 Std": 1.1207519884309425,
-    "24 Std": 0.2508960573476713,
-    "7 Tage": 4.736940647818763
+    "15 Min": -0.017876296031458724,
+    "1 Std": -0.017876296031458724,
+    "24 Std": 1.0844026748599338,
+    "7 Tage": 3.593258010742726
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1476517316,
-    "market_cap": 33389479055,
+    "volume_24h": 1277933164,
+    "market_cap": 33370402681,
     "market_cap_rank": 7,
-    "high_24h": 56.35,
-    "low_24h": 54.44,
-    "change_1h_pct": -0.4756,
-    "change_24h_pct": -0.02985,
-    "change_7d_pct": 3.0317,
-    "change_30d_pct": -15.2134,
+    "high_24h": 56.59,
+    "low_24h": 54.81,
+    "change_1h_pct": -0.7593,
+    "change_24h_pct": 2.19403,
+    "change_7d_pct": 5.19,
+    "change_30d_pct": -15.6722,
     "ath": 285.6,
-    "ath_change_pct": -80.41167
+    "ath_change_pct": -80.41687
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 15,
-    "positiv": 0,
-    "negativ": 1,
-    "neutral": 14,
-    "tendenz": "gemischt",
+    "anzahl": 16,
+    "positiv": 1,
+    "negativ": 2,
+    "neutral": 13,
+    "tendenz": "eher negativ",
     "kategorien": {},
     "personen": {
       "Anatoly Yakovenko (Solana)": 2
     },
     "schlagzeilen": [
+      {
+        "titel": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+        "quelle": "CoinDesk",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUZGUGFQZTNzM2xDbmtubHFnSGN5Q1BPdEJPakJhdERreUR5UVhaUVlOaFo3Ykt4SzJxSGFkVEVIOFl0dnpMV3VIS2tfYWtBZFo0UzV1VERyMEpLMEFOY3k2NkZXSG1Ca0VmZC1BeHNESjdJeWw1TjVoUy1zRF9iY01YMUROYVM2WGtsNGxIbzE1Zk4wWXhhLTgxUFRDaFdyLWpJaFdRSXhieEVGeVB2ag?oc=5"
+      },
+      {
+        "titel": "Solana (SOL) Price Today | Quotes & News",
+        "quelle": "Moomoo",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOTk1KYjdqc3RCX1Nja1ZrWmZnOTRrdEpRR042NnFSbEhYb1VuT0hIWUVaMjZweFlKYUdGdmhCQW83ZW5kZU9LM290SndYeDFWaW5JTlZBNUlkOTItQlhJSmRNVGhVc0hqSFloNlpYUjhJbVJaN1JIYV84ZC1SSzB1eVNoNVQ0QjM2aUN0d3JldDIxRkVEbnZSWkhEZTR1WnFNMm1UQXBaYWc1Uk55eHRUVVlKNXFrbFVjdmlBc2J4OU9ZeGVrVzhkUHg2VTFHTnB3cVY5ZWJKNHp3N1NlcTdIX1F3TEhVMTRIdUEtRy1zRlU3Q2Jlb2hTZ0ZPdzEzZU1fejdoYlFhTTdjNlkySkpZOWRuMU85bGhJY1JKTlFn?oc=5"
+      },
+      {
+        "titel": "Top Altcoins Price Forecast: Ripple, Cardano, and Solana risk a new bearish leg in December",
+        "quelle": "FXStreet",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObk1odHJOM1hHUUwzLXd3eExjUXJHVE5VX2tadExyVmlPcjR1LUJpLUQ1YTU0RUtTcWpHZmpDSFN0b3MxV015SnNHaW1ELWY0NmZhNWotSGM5WE9FbWZtYjNuSTVUb1hXcUFzUzRMcmpmbHZUMXowcXBXMUpqaHpuNllzUkxDaDV6ZHdEOXhqNmU1WlBxOS0zQ1hHbmo4allGY3N4YlBuNXpsT0VzeHNNaVlDQzZjVXR4LWZubFBYNjhLdm5BdmFVOXhMRm40d3hpb0FRd25rejVsQ1VqTG1wSlhB?oc=5"
+      },
       {
         "titel": "Which Could Return to $100 First: Solana or Litecoin?",
         "quelle": "24/7 Wall St.",
@@ -51,24 +69,6 @@
         "quelle": "TradingView",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWRtOXZUWXQxR1o1azFFcGx1MnNCenRSRW9YMEFiR1lQaWVvVE9YTENOU3FWZGRVTFZsVGZhZ3Rmam1UZHBUNUdqbGdMSWdPOHZua2RickRtM0JyWTI5c29ETnpIRF9ZOUtldHp3NHA2UkNNNGVvRF93YUJqWWZMTUluYXFyUG15LUlKOFpNWWZDMDBJUFZhTU1zMm5WcmRt?oc=5"
-      },
-      {
-        "titel": "Securitize pays Apple dividend in USDC to 20 Solana wallets",
-        "quelle": "PrimeXBT",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONG9paTQwekdQSUQ4VmtZR25ZNVRnRFl0aUoyWnp4dmJWbjVHSUZwQ3ZDRFZoZGxCVDBsa1VvWEFCb3NXWkVNNXc4bGt6OHE2Y19ublV0SkFaX1BZM3VyY3lwQlRPd0JOaDItSlhleFBwLTFaR2N2U2JDSUJmNXNicUk5eGgwekxQMFBfaEdYZw?oc=5"
-      },
-      {
-        "titel": "Coinbase closes third Solana transfer alert since Christmas Day",
-        "quelle": "CryptoSlate",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjVndksycWNpTF9LNXhrNGhqbF8yNXNTQV9BMDBJYTdEb2NDVjQ0aHRaZG9EQnpDVW1mMjd5MUFCNjA5NGFyYmlXblUxZXFDc2pKNDBoMDZTX1IwTGVWYkViQWd0b3FrY1gxVkRPWHZvb0Zxbkw1ZXpIcmYyNlpEamU0SVZURVllcUlQS2N3eHYwZw?oc=5"
-      },
-      {
-        "titel": "Apple dividend paid in USDC on Solana as Circle reveals how it worked",
-        "quelle": "Crypto News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GSEs2MVBCMUwtVnNfeFRib3A2LTRjUG5BOUljc0JCTktYaUlCMHBRX3NLSlVuOVNXU3d3cHp0ZjJ2NjhTdzJHa2VqV0g4Y0hWQmFLQ2R3azVJM2k4T0lrSGRiWEZiVVJITVE?oc=5"
       }
     ]
   },

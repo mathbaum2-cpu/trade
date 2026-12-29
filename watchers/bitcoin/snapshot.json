@@ -2,77 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-29T01:03:49+00:00",
-  "price": 45819.0,
+  "timestamp": "2026-12-29T08:15:39+00:00",
+  "price": 45477.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.819,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,31 % und über 7 Tage gestiegen um 9,51 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 304 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,31 %)",
+  "summary": "Bitcoin steht bei 45.477,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,39 % und über 7 Tage gestiegen um 8,00 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,76 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 294 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,39 %)",
   "changes_pct": {
-    "15 Min": 0.6612768575069203,
-    "1 Std": 0.6612768575069203,
-    "24 Std": -0.31112658282929373,
-    "7 Tage": 9.507420950742095
+    "15 Min": -0.7464152425849538,
+    "1 Std": -0.7464152425849538,
+    "24 Std": 0.39072847682119205,
+    "7 Tage": 8.003419858930819
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21715366903,
-    "market_cap": 922140653766,
+    "volume_24h": 19799731640,
+    "market_cap": 914783792219,
     "market_cap_rank": 1,
-    "high_24h": 46030,
-    "low_24h": 44706,
-    "change_1h_pct": -0.1601,
-    "change_24h_pct": -0.38507,
-    "change_7d_pct": 8.7057,
-    "change_30d_pct": -17.5605,
+    "high_24h": 46159,
+    "low_24h": 45078,
+    "change_1h_pct": -0.8993,
+    "change_24h_pct": 1.26947,
+    "change_7d_pct": 8.1958,
+    "change_30d_pct": -18.414,
     "ath": 107662,
-    "ath_change_pct": -57.44152
+    "ath_change_pct": -57.75952
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 304,
-    "positiv": 28,
-    "negativ": 72,
-    "neutral": 204,
+    "anzahl": 294,
+    "positiv": 25,
+    "negativ": 71,
+    "neutral": 198,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 17,
-      "schwerer Schaden": 13
+      "schwerer Schaden": 12,
+      "Regulierung": 21
     },
     "personen": {
-      "Donald Trump": 44,
+      "Donald Trump": 34,
       "Michael Saylor (Strategy)": 18
     },
     "schlagzeilen": [
       {
-        "titel": "Trump Cuba Strikes Spark BTC Volatility and Congressional Backlash",
-        "quelle": "Cryptonews.net",
+        "titel": "So sollen Bitcoin-Wallets vor Quantencomputern geschützt werden",
+        "quelle": "BTC-ECHO",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10TGJpcldjazFWdlh3MW1jVjRoUWRhbmF0dXhKbjNEczA3cUR3X3FiUFNrMTh4c1RFb2VjSkcxRVdjU2VNWXBZUlpVcDM1VW1vLVV3NXpMMnQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelpyOXowZkwtM09tQjdjN1FEZ0RvRVpFaEdXZmV3Qk1ybmZ4RElsRDFFQmlPZVVORGQ2YUlNakJGS0lRS1YyaU9jcEFNWG13cGY3N1ZveTZOa1pSbnJzMTN0SlRVR3VONnRVOGNEMG15aFpFelhEeUJBWjl2dWxBcjdsR0JOVDVMaFhHbEZZbllqMUVGdXRyM3RFVUw?oc=5"
       },
       {
-        "titel": "Bitcoin holders could pay twice to solve a problem they never face",
-        "quelle": "CryptoSlate",
+        "titel": "Bitcoin: Volljährig und immer noch wild",
+        "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnExSHhpM3pDTERPRXQzWnRJSnVwRUt3UDF4NUFCM0VibzJ6Ti1hV1lFbjMyTjFDNEU4ZTF6T0JiR1pBd0VMaGZGSDN5cmp6NkRsZWNoZ242TUQtRnA2SEZXMVJnUjNPdmNnb25zOUJYb2NPYkVHOFdrTVVoQ1RXYWVkejF0NkZFUjV5ZmtrWGx5SXNlT0E?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0dMRzZrOHdWODZCZGxXZnFxWS1TQ2Y4ZGs0QXpKZzhSVlVfQUFFOHl4bVAtazZGQmdwMU9KNnhxNUs2T1Jvakh1Zlp2elp4NHU3QUlQcUlSQUR0OUEzSVJLbU16bjFRT2pUQ2FWZzRKcms5WC1NV0xwZGZPU0l2SG5UVGVBSmJOV0ZKMXlQaWpJTXJud09TOXJ4eDN1SUlsOFd5SVBEbWNBRFRZNWVwTFRxZ0pScjJqNFJ3?oc=5"
       },
       {
-        "titel": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-        "quelle": "CNBC",
+        "titel": "BTC price range on Dec 29, 2026 at 4am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcW9WVC1LNzhpS1MyWUJjV0Q1aFk0NEgyTVY2U29LSDdYNlp5bXg3azVjRF9SZHQ2Q2ttY19jenU4VUNITzRyelZQVEdvQW94ekRqcm8wZTRrVVF6elpCRE5TR2pJdEhJekluZEVmWFJhYUpSWmZETkpqSWRxaGs1TEZsU2xxYmgwbzlONl80UVh1cGFxUHRCc09DMWJBMm12dlRDdEt3RWhBekpkcVhNUGROenpuZw?oc=5"
       },
       {
-        "titel": "Why Bukele Could End El Salvador’s $1 Million Bitcoin Citizenship Program Within Months.",
-        "quelle": "CEOWORLD magazine",
+        "titel": "Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC",
+        "quelle": "FinanceFeeds",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NJME9YR1Z2d2F0UjRiNjBfRzhSRk9Md1N2eGM1dGpxUG5GTl9wQ0xNS3lPdHQ0eTNPbUN6SVZLdmVYVzM5dlM1TFFEUHhQcHZ2Z3MzbS1ZYjBlRGNZX0hxUHZnMnotMUZlZzljVVBtZlpsMFpuaVJQbEMydlBMWTNGaTNyczZ1RGZVQV91Y0hiSDQ2dHdjcXhUeHBLWEZpTmItM1BNaVdJc2t4Y3RJWWxQTU5hLVZHc3c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQmM2aWt1UEFyT3ZTWEgzQnNtWjNqeTlKN2dxdHdTeWNKc1MzbE4wQnFkOVloamV1YUh2Mmw5aGpfSTZGX283R010b0tEMXJaYm03dk51bWk3UDlpc1FpSVFOR1RVQnQzSXYza0NTVTRUNmdlSVAxRVNtSEdmM1N5RFZNUlhKaHpnRXZvbjZrNC1FUHd0d3V4Yi1zUF9tekZMNDFRNGwxZHlwb2x3MG1HeG04N1BEbTdkX3Vv?oc=5"
       },
       {
-        "titel": "What can investors expect from Bitcoin in 2027?",
-        "quelle": "Burlington Times-News",
+        "titel": "Key facts: Strategy sells shares, buys STRC; pauses Bitcoin buys; reserve pays dividends",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObE9XeUtjS3l0ZDFOZ0tBQ2NuVF9aLXo1dzBVSElrOG0zSlJDelV5Y2dyRFlBVWdvdEVxWGwyZDlZY3RURWlWYVFOWTcxYzlzOFZTUk4zdXdIWmVCOU16a1VwOXBraTFndjhkbzJERXg0aDdMS0pPalc2VXVmWlNkdVFOdll3UFpIcHFwWXpZbHptQUlYWU5xUEU1RzkxTWhnWDU0SGc1c1hEUWJMUXZOb3l5cGVBblBhb1VsTHc1ZmpuZmRoRnhJOXF2V3ZZVklz?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVQ1VUM3N0Y4T3FhS1ZGQ3dhSWVER290LU5WbUdTV3Z6eEFMS3FaN0o5VUdPTGg0RzNtN0lPNzVOUTNsd0Utb09EWGI3NWNnZjk5VW1sRHl5cXVDWlIzQ3JLcmFlMFFHTEI2RGtncHY3T3JCRC1zNDFyVVROZmdjS0tKNWYwOFQ5NHFnZGs2QUFtenVvcVZQTXY3YkZNdUQtVUdSVldITUcwRXJCeTJCMWp5S055OUMxZWlub1pra2NfSGJXcVlvMWhOWktLLXB2SVFNSWZMdEw3Nl9STkp3?oc=5"
       }
     ]
   },

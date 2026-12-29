@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-29T01:03:49+00:00",
+  "timestamp": "2026-12-29T08:15:39+00:00",
   "price": 7418.97,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,16 %, über einen Monat gestiegen um 1,01 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,74 %. In den Medien gab es in den letzten 24 Stunden 163 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.419 Punkten. Gegenüber dem Vortag ist er gefallen um 0,16 %, über einen Monat gestiegen um 1,01 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 5,74 %. In den Medien gab es in den letzten 24 Stunden 182 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Jerome Powell. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: -0,16 %)",
   "changes_pct": {
-    "15 Min": 0.16768941004921417,
-    "1 Std": 0.16768941004921417,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": -0.1609488987246554,
-    "7 Tage": 1.1311356749395853
+    "7 Tage": 0.9499044788792244
   },
   "market_open": false,
   "factors": {
@@ -29,50 +29,50 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 163,
-    "positiv": 16,
-    "negativ": 21,
-    "neutral": 126,
+    "anzahl": 182,
+    "positiv": 18,
+    "negativ": 24,
+    "neutral": 140,
     "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 12,
-      "schwerer Schaden": 2
+      "schwerer Schaden": 1
     },
     "personen": {
-      "Donald Trump": 20,
+      "Donald Trump": 19,
       "Jerome Powell (Fed)": 1,
       "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Flex Spinoff to Join S&P 500 as IonQ Enters Midcap Index",
-        "quelle": "Barron's",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWWhCZVF6RHNKVGxqR1RVUHp6N3ljeE1FTjhiZDVfUUtzWHl3S1Q4N2FOWWZsNC1FbG1na0I1VUdMdGI3YXVLZkpwQ2dSTFRlVW5jaFpLLXlUUFZscXdMZTkteGY0UW9vU1JCS0lUV1hEdVA3Qko3MlVXSHhpTU9mX3NraXk?oc=5"
+        "titel": "Ist der Gold-Bullenmarkt vorbei? Das erwartet die Wall Street für 2027",
+        "quelle": "Börse Online",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0FiZnk0T1N4a2tobWs1blBqbm9VN09BQnRTODNoeHZmdkNsOUpkRWhLRWJuR2xDcmYzVnVZRVdwLS0yZUxyYVJyXy1EY2hzelRDcFNpQ2xjdWJYWmE3MjNPZ0oyYkhycE02azdTYWFjUTh1dXg4dkpfQ3o5MzBYVjBSeVE4VWZycW85emVsVXE5bWlpV0tKYTlqX2NFRkFJangza29mMDFiSlJVaHdMTTBDZk5lUHBfdjBPeTNRWF9BYTAtY1N1dnIzWUt4TUQ1?oc=5"
       },
       {
-        "titel": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
+        "titel": "ES: S&P 500 Futures Steady with Five Sessions Left for Santa Rally to Clock In",
+        "quelle": "TradingView",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQVlWT1dCX3dxemtPemNjYkV6NDBqWHh1SkRiUHZaUFg3aG5aNFhCTE9Oc1NGV05wSE9tVjBMVzk3V3ZYTGl3OU9sUmtJMGNack0wWW9vaGtEVUdpS3VlcThZMTB1Sm0wY0FxLXgwVXJpb0Mtd2xOeTItd0FEXy1wbnpXQmZvaTNKaC1Ud3dETDhJX3FHUzA5OU9maWhxUFJyVWZQWGdxbzlRWWtmU3hCZWpMQXlwU0R3NWpxN1E4bnVaeEc1d3I5V09WSGJHWUw1S3NRaDd3?oc=5"
+      },
+      {
+        "titel": "UK Stock Market Today: FTSE 100 Futures Steady As Higher For Longer Rates Linger",
         "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMm1pVkxWTEFGdUF3SVZuZVExbFoxUmpGR1laMjhqQ19FTDJGV1dGenZJa0I0SS1qRzV5ZEs4NTlaSFNKbThaWTZaTXpteXhpYkZQcmd5Xzhpek5XelVreXhYR0tSd0ttSElidVAyMzVGbXZFa1dlQS1JX1RUbWUzZVo2OG5xV2F6aWxrRi13UHBlQmI4bFE?oc=5"
       },
       {
-        "titel": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
-        "quelle": "TheStreet",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb21nY2Zrbngxb0NUSFJpR3VuWWtmM2RIeGlOLThyU1RRclVjMGlsUXZKdkNuXzlsRFBwY0JMR1ZMc2x1ckdYU2Fwa1BYSGxHREtyTTF6N0xfZTRzVW1ZT1RtOWd5M1BHSFZaeXg2cnNuOHRrbWcweXBIZEl1djU0UVRjcjFwY3R0cmRPUTdHOHEzVkE?oc=5"
+        "titel": "S&P 500 futures hold flat after Wall Street opens final week of 2026 with losses",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEIwRmhuclluSU1ySGRzVTRuT0dwb0RubXBvY2VfZk1fNm8za3Q4cFV1V01ERVNVQlFnYWZ0a1R4RzdzR09QcDRkS2dMcERRYjJadjdDdF9qdFoyeUhZQUkyNHBhdU1GRExBQkdHZkViZ1U5dmtKTHctMXo2a3BLaVBpWFJqQU1BZ3laalY4OXY2aDNIck9KMzJkXzczZEc0RGlQQzBERk5Idw?oc=5"
       },
       {
-        "titel": "Monday’s Charts – The S&P 500 Holds Its 200-DMA Even as a Death Cross Looms",
-        "quelle": "RealMoney Pro",
+        "titel": "PRESSESCHAU - Wall Street Journal - 29. Dezember",
+        "quelle": "MarketScreener Schweiz",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTVxeXRfeTlrN2NZTHRJTW9Yd09pOWFkUWp0UVhNQktPaC16Nk5CcXg3MDRrSmRHcVUwRjlNS3Z0X09jRlRwZFcwanJUbGE1YXRxMW5QSE1VLUxQMmVSNkVmSURrckpiR0psTzROWnhWWVZ3N3FzV1dzd0U1cU1LRWJZckpWTHdxSWRnRURFekdkc0FnZmIyUjhiLVI3TFFzWExqUmF5Y2JFd3NJWXV3dlE0bGJ2UQ?oc=5"
-      },
-      {
-        "titel": "Stock Market Eases After U.S. Attack On Cuba; Why A Big Wad Of Cash Still Benefits Portfolios",
-        "quelle": "Investor's Business Daily",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaVFoeEV0OVI1YXpNUklRMExXZUtSMHJGV3h4M3U3NnhhSkVoMV9VTkxaQjJtWnZTMDhKdjZNcDV3dV9fUHFVNEZwSXE0cWRQekpnVU5qYkh2QjdFRHJrNnlpeDZfMHRHMXBqWlZZYVFRSEk4S3p2YzNDam9SQURzSF9PdmJfUjUweW9mbGF2UDA1R2oxOUxYUXBxbDA5dG5DbFFScTdha2trUDZoWjNYNUUwejBwWXF6V0lSTDZfd2dhbXB1NTZrX1Y1MWxDUVIwM3JxTEhySDdZSERyWmozMQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN05UT2p4TzF2eTlJMkVacTZ4YXhWZml2dXROSTRURUdCX0dsMHlPSHAxbDlZUU9kNUNEcnJvdFJfekNhY2JBRmtnTHVFMHZHWlBXeEExQ0pEazNuNjBRTTRCZ2JpYWVJMzR2ZXphU2ZfR2NHTWpobWM2TDkxQ2RoYUVkM1JxeC14cDJfcmRkWmpRc1JIWF85aDhCYW9TUHNIMktZeDJhLWswczJhaGc?oc=5"
       }
     ]
   },
