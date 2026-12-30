@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **29.12.2026 23:31 Uhr** (deutsche Zeit)
+Stand: **30.12.2026 04:00 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 56,07 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,36 % und über 7 Tage gefallen um 0,90 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 26 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 55,87 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,13 % und über 7 Tage gestiegen um 1,49 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 28 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 56,07 €
+## Aktueller Kurs: 55,87 €
 
-- **Trend:** ➡️ seitwärts (24 Std: +1,36 %)
-- **Letzte 24 Std:** Hoch 56,80 € · Tief 55,22 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,13 %)
+- **Letzte 24 Std:** Hoch 56,80 € · Tief 55,21 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,21 % |
-| 1 Std | 🟢 ▲ +0,21 % |
-| 24 Std | 🟢 ▲ +1,36 % |
-| 7 Tage | 🔴 ▼ -0,90 % |
+| 15 Min | 🔴 ▼ -0,36 % |
+| 1 Std | 🔴 ▼ -0,36 % |
+| 24 Std | 🔴 ▼ -0,13 % |
+| 7 Tage | 🟢 ▲ +1,49 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 1,2 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-37,49 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,5 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,37 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,54 %
+- **Volumen ist** deutlich niedriger als üblich (-36,81 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,3 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,44 % davon entfernt
+- **30 Tage:** 🔴 ▼ -16,68 %
 
 ## Medien
 
-- **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 26 (4 positiv, 4 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (2), Regulierung (4)
-  - 🔴 [Solana-Kreditgeber Save schließt nach Exploit und verweist auf Sicherheitsrisiken durch KI](https://news.google.com/rss/articles/CBMib0FVX3lxTE1yYzQ5dXlpS3pWNzVuSVVYTTloUVVrdHNUYzNKOWZLMThQSXREMWtLWFVLUmZYekdmX0NoS2NIT2VoS01Qd1AyUFdmb1k1RjVtTUZmY2JLZ05Gd3ltWllidTlXSk1OSl9BMU1oRzBLQQ?oc=5) – _TradingView_
-  - 🔴 [Solana lender Save to shut down after exploit, citing AI security risks](https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound) – _Cointelegraph_
-  - ⚪ [Canary Marinade Solana ETF schüttet Staking-Erträge an Anteilsinhaber aus](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdFVYSE5WSG50X19hNWZJNnpPRUtqdTJUV3E0TTFwWWh4aUZIWjlMQ252aDBhZ1hfZlRQVE16VjlpbXZUSGpTZU9hS1FIRUtoQmdkS2tQOFBVTW4zYlI0d0pfUVNHNkxITVd3VjZqbzVjcm1uZmpHa25adDJQY1h0UVppNF8xWk5WVkI5bk5mZWtSbTQtUWtHWUdIVmpIa2dNTmIwNXRzSkFQdEo4TmVVQUU5bGVuM0hnWkl2aXRxUnJlVXJaN3c?oc=5) – _Investing.com Deutsch_
+- **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
+- **Meldungen 24 Std:** 28 (4 positiv, 4 negativ) – gemischt
+- **Kategorien:** Regulierung (7), schwerer Schaden (2)
+  - 🔴 [21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1BPZzA5UmN3VFByQmhnQU5pWkZoSWlrU0VqZjV0WE51bGY4bjh1bERYT1BUWEd0dDBaWHFjM200MHZRTUFpWC1xbV8wNGUyOWIzZjVZMWtuNi1UaWNQejNPSFV2V0M0RF9nXzVrZjlFV3V5VlREZ1E0SUZnUFFuczVyNWpqZ1Nrd2dtYWFPRWxxNUEwSVc1cUszbWVhUGEzam5USXVTcmg?oc=5) – _The Defiant_
+  - ⚪ [21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU2andveGg3eUJkcU5vWS16OE1WaFpZRnZEQW52d1BwYjktUm96amtjeThJcTQ2T0RQTURLczRIT0Q4OXlQZG1tOTRmY0Y3M09BbER5TFpfOUtUaldWYnRjaTFGdWVpUndfTkNSalZ1Wkw2Mkxwb180VDQ2LUtCd3JzX04tOVVfTnZuWmJCM2ppZEtmLWVhYUZsT2FyY1VKSFZDLThCNA?oc=5) – _Yahoo Finance_
+  - ⚪ [Canary Marinade Solana ETF to distribute staking income to shareholders](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ1Zaajd2VzhKT3FfSXR6ZklhVE04QW9GVmdJc1pQay1JZ0pSbFhCa190V2plU1BvalBuWEVENXBHb1RyOUJHQUg1TThyUGdPckZBUGM1TUF6WDNKanFMTVAwTnlDY1llY0NfdkE0T0psdkY4dGREN0YtVWwxMERXREZSQ2hXZkVXNVlUTUl2MFduNmh5d2FDTnVEMUxfdU0?oc=5) – _PrimeXBT_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

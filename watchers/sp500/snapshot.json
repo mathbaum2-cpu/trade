@@ -2,15 +2,15 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-29T22:31:29+00:00",
+  "timestamp": "2026-12-30T03:00:42+00:00",
   "price": 7393.4,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 205 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,18 %)",
+  "summary": "Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,34 %)",
   "changes_pct": {
-    "15 Min": -0.032991519556947006,
-    "1 Std": -0.032991519556947006,
-    "24 Std": -0.17754555089752377,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
+    "24 Std": -0.34465700764392654,
     "7 Tage": 1.029369765525609
   },
   "market_open": false,
@@ -29,51 +29,51 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 205,
-    "positiv": 31,
-    "negativ": 23,
-    "neutral": 151,
+    "anzahl": 223,
+    "positiv": 36,
+    "negativ": 24,
+    "neutral": 163,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 10,
-      "Social Media": 4,
-      "schwerer Schaden": 5
+      "Social Media": 10,
+      "schwerer Schaden": 7,
+      "Regulierung": 10
     },
     "personen": {
-      "Donald Trump": 22,
-      "Elon Musk": 2,
+      "Donald Trump": 32,
+      "Elon Musk": 3,
       "Jerome Powell (Fed)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
-        "quelle": "Quantisnow",
+        "titel": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+        "quelle": "Idaho State Journal",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPX19rb1c3TkJsSWFpWHdGWTRNeGhkaTgycUhFQTVETmozQzFaLV9qZk9Hc2xoYWxxc3J1d3NBbzhMWDB3RDdBU0ZyR3dWOE5fOVhiX19xN2JUZFBWbXdUWVZnYTNPWWNOQktIS09jZFZEZ2hHa212WUNkT1ZXYm9obGFvbmdvZEhUWG9tWlFmcWl4UFhzbFdvaUIxZU5xaFhKZFYxa1dHV3daR19Cc1dfd0ZmYXVBQ3pCeHloVkFaNU83OFZZQnM5TE90TEdEOHpwbXp0ZGxyNnZGSEtUT1JBa1lOMlp0aVFLYWZXVHIzUXVBUVh5ZUpRX0ZJZUdnaXloMlUxR2hxWVQwZkU3bm5wZUhaRGJZbk0tZnBB?oc=5"
       },
       {
-        "titel": "Stock Market Today, Dec. 29: Rigetti Rises on Deployment of India's Largest Working Quantum System",
-        "quelle": "The Motley Fool",
+        "titel": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
+        "quelle": "GV Wire",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWEVaMnhic18wWHRaN3EyVEh5U2RxMTgxRXk1ZDVlb1FsZEpuT1FnWXp1YkZwMHlMd0RlLUo1a3BOWnh5Yk1WVU52Mm80WlNoajFnaXNIbHFNYnVMV3ZHQWg3dG5MbGMyX1JnOGFJcVljLXNXb0ZXeUliVzk2dTlqcVpYcnNvOS1lcFRTd3JyR25UcGJWc1JzMmpDMTU2UUQzUnNoOGdaUUs5SGpTZVhNMzZELU5ENVpkZ2R5dy1HNUtLMzk5QlpJOEFwbF9RVktTWXZsMUxfWW5CdDZicDBib3hYM1N4eW5sa0FnRw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5"
       },
       {
-        "titel": "S&P 500: Anleihenrendite bremst Wall Street",
-        "quelle": "AktienCheck.de",
+        "titel": "Thai Stock Market May Open In The Red On Wednesday",
+        "quelle": "Nasdaq",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZeEZWbEh0RFRLVFlLV1VETlpwM0ZrRHhwdllKeDZLbVdOemtBYjJfbmE3ZXBfNGlfd0RJQXRha1JKcGxTcU9FYlkwQ2FQMV9ra1lLSFdnVmdFcmVkMVVIajVaVTJlZUVIVUMtSzFZRHlDUFlQQnpQeHJ5cnE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eUNCMXBFZXBic0hUVXR6V3J5UFV3dW91WWVTbGdxeXpvaWZnX1dXZVFOLUY2c1F0dmxrTDlTSUZTRDJmSkI4TlNmdlh3b0lOaE5PU0Y1VmJ1R0dJV0IxNEVUSzFWbjB5a1hfcWttaDdBNDJibVVBRHdER2VvMFk?oc=5"
       },
       {
-        "titel": "The S&P 500 Death Crossed as Wall Street's AI Hangover Deepens",
-        "quelle": "The Dark Side Of The Boom",
+        "titel": "Japanese stock market suffers worst year for listings in over a decade",
+        "quelle": "Financial Times",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVE5cVZVQzRfSVdhdmlSTm5fQTdIZDVHUEZwSzJTeFFSR2RKMmRPNXB2eURud3ZRdnZmQnpfQ3NMWUlJWmpGOU1FTDBNRC02cU5ER0JKQi1OcERhWEVGbDdBQUlxOV9TdjUxdkFlNnF2RXAtcmIzZVdxRi1PU1ZyQ2RB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTDl2NzlMcTRLZzJoV0RyN0pEZWNCRjlZM2hMRVpXVkdJdnYyalZsSEpVaE52XzhrWTdWTTVsYnBQNWRWbmR2Wlp4TV9USVZVcWRhbG12WkVvOG9IVXk4dkQ0bmtuUXBuTjI5TEs5aUZJMjdRUlRGWlZOSDRqQk5HMk5qZHo?oc=5"
       },
       {
-        "titel": "Bank Of Montreal (BMO): Notes tied to weaker of S&P 500 and Russell 2000, capped at 16.50%",
-        "quelle": "Quantisnow",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaEpXOHduNEpXbDlhUVktYVQ5NlhhTXdULUVkcUk4OWxvYzVXem94bnpodm1CZXFlRzQ1blhUMC1Mc0lwUFE2ZnJTTXJtbTVoT3pHMmoxZzV2OV9ZNnNzTDJYV3RhbUNpNnRSdjY0blkwZXVSczNFVHhSdWNQT3N3VThDUnFMVjI5?oc=5"
+        "titel": "Trump faces legal heat over paid early access to Truth Social posts for Wall Street",
+        "quelle": "The Times of India",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYUItcWJjeVhZN2NQTzdhc0pJTmliLW1BeFd2Q2loRHBsNTVob3puTy1XVjNrX2NGUWdfamhhX2pJQUx6d0xsUTIwWDFUc3Y4ZDJfOXJDWHZndE1pbUNRSExyTmR2dmw1dWtpUEpyenB1Tk1IU3dNdldyMFFjc0ppak1YemdLUzAyWTlmUXNaTE92aktkSTRUYWp2Wjc5YnN1YXF5QUZ4OFd2RkI1eV9iUVctR0VEdWF6TVREYklzUkZtTkROd0lsRHFIVWk2cDUwbXZWRUpDWjFZOEluaVFpXzN0ZUxoR0Q4RVHSAe8BQVVfeXFMTzJUcWZ5bFpwSUhudEJYLTNpZVFUVU1OTHh6UGF1R2N0QlVBbUJNaUF6NktnM212NVFrUWZ5YzdrX3U4YlJCR0VxNzlKNFpkMGQ3S0ExTDRlSWZPWTVzbDRXem01blVWN0FPUG9aTEo4aDRpdl9jblJMNmtHbUxQUUhnRDdUQjlxdVFrRUNmVWh0aVZ6ZHVZbk5NanlPQm1JM0MyaVJqdVoySGNubEJYcFZ0NlQzLWZuMVlEdl9rcVF1dVBpOHNIdkVMUzh0VmFOeEx5N2pPMzZ0SU5tS3FuZkdVd1FTUENkQlk0VUtqVFk?oc=5"
       }
     ]
   },

@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **29.12.2026 23:31 Uhr** (deutsche Zeit)
+Stand: **30.12.2026 04:00 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 205 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.393,40 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,18 %)
+- **Trend:** ➡️ seitwärts (24 Std: -0,34 %)
 - **Heute:** Hoch 7.418,03 Pkt · Tief 7.376,74 Pkt
 - **Börse:** geschlossen
 
@@ -16,9 +16,9 @@ Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,03 % |
-| 1 Std | 🔴 ▼ -0,03 % |
-| 24 Std | 🔴 ▼ -0,18 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
+| 24 Std | 🔴 ▼ -0,34 % |
 | 7 Tage | 🟢 ▲ +1,03 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 205 (31 positiv, 23 negativ) – gemischt
-- **Kategorien:** Regulierung (10), Social Media (4), schwerer Schaden (5)
-- **Wichtige Personen:** Donald Trump (22), Elon Musk (2), Jerome Powell (Fed) (1)
-  - ⚪ [Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5) – _Quantisnow_
-  - 🟢 [Stock Market Today, Dec. 29: Rigetti Rises on Deployment of India's Largest Working Quantum System](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWEVaMnhic18wWHRaN3EyVEh5U2RxMTgxRXk1ZDVlb1FsZEpuT1FnWXp1YkZwMHlMd0RlLUo1a3BOWnh5Yk1WVU52Mm80WlNoajFnaXNIbHFNYnVMV3ZHQWg3dG5MbGMyX1JnOGFJcVljLXNXb0ZXeUliVzk2dTlqcVpYcnNvOS1lcFRTd3JyR25UcGJWc1JzMmpDMTU2UUQzUnNoOGdaUUs5SGpTZVhNMzZELU5ENVpkZ2R5dy1HNUtLMzk5QlpJOEFwbF9RVktTWXZsMUxfWW5CdDZicDBib3hYM1N4eW5sa0FnRw?oc=5) – _The Motley Fool_
-  - ⚪ [S&P 500: Anleihenrendite bremst Wall Street](https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZeEZWbEh0RFRLVFlLV1VETlpwM0ZrRHhwdllKeDZLbVdOemtBYjJfbmE3ZXBfNGlfd0RJQXRha1JKcGxTcU9FYlkwQ2FQMV9ra1lLSFdnVmdFcmVkMVVIajVaVTJlZUVIVUMtSzFZRHlDUFlQQnpQeHJ5cnE?oc=5) – _AktienCheck.de_
+- **Meldungen 24 Std:** 223 (36 positiv, 24 negativ) – gemischt
+- **Kategorien:** Social Media (10), schwerer Schaden (7), Regulierung (10)
+- **Wichtige Personen:** Donald Trump (32), Elon Musk (3), Jerome Powell (Fed) (1)
+  - ⚪ [Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street](https://news.google.com/rss/articles/CBMimwJBVV95cUxPX19rb1c3TkJsSWFpWHdGWTRNeGhkaTgycUhFQTVETmozQzFaLV9qZk9Hc2xoYWxxc3J1d3NBbzhMWDB3RDdBU0ZyR3dWOE5fOVhiX19xN2JUZFBWbXdUWVZnYTNPWWNOQktIS09jZFZEZ2hHa212WUNkT1ZXYm9obGFvbmdvZEhUWG9tWlFmcWl4UFhzbFdvaUIxZU5xaFhKZFYxa1dHV3daR19Cc1dfd0ZmYXVBQ3pCeHloVkFaNU83OFZZQnM5TE90TEdEOHpwbXp0ZGxyNnZGSEtUT1JBa1lOMlp0aVFLYWZXVHIzUXVBUVh5ZUpRX0ZJZUdnaXloMlUxR2hxWVQwZkU3bm5wZUhaRGJZbk0tZnBB?oc=5) – _Idaho State Journal_
+  - 🟢 [Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5) – _GV Wire_
+  - ⚪ [Thai Stock Market May Open In The Red On Wednesday](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eUNCMXBFZXBic0hUVXR6V3J5UFV3dW91WWVTbGdxeXpvaWZnX1dXZVFOLUY2c1F0dmxrTDlTSUZTRDJmSkI4TlNmdlh3b0lOaE5PU0Y1VmJ1R0dJV0IxNEVUSzFWbjB5a1hfcWttaDdBNDJibVVBRHdER2VvMFk?oc=5) – _Nasdaq_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

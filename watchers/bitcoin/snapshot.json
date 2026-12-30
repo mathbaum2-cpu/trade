@@ -2,84 +2,84 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-29T22:31:29+00:00",
-  "price": 45341.0,
+  "timestamp": "2026-12-30T03:00:42+00:00",
+  "price": 45351.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.341,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,39 % und über 7 Tage gestiegen um 1,58 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,89 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 241 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -0,39 %)",
+  "summary": "Bitcoin steht bei 45.351,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,02 % und über 7 Tage gestiegen um 2,79 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,88 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 240 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -1,02 %)",
   "changes_pct": {
-    "15 Min": 0.3919050571251439,
-    "1 Std": 0.3919050571251439,
-    "24 Std": -0.3888571554110462,
-    "7 Tage": 1.577166924300468
+    "15 Min": 0.022055093623872434,
+    "1 Std": 0.022055093623872434,
+    "24 Std": -1.0214103319583578,
+    "7 Tage": 2.794777641778866
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 20416180256,
-    "market_cap": 912466996436,
+    "volume_24h": 19257428943,
+    "market_cap": 912665153742,
     "market_cap_rank": 1,
-    "high_24h": 46332,
-    "low_24h": 44904,
-    "change_1h_pct": 0.3425,
-    "change_24h_pct": -0.28144,
-    "change_7d_pct": 2.4241,
-    "change_30d_pct": -20.1271,
+    "high_24h": 46328,
+    "low_24h": 44900,
+    "change_1h_pct": 0.0567,
+    "change_24h_pct": -0.8793,
+    "change_7d_pct": 2.1569,
+    "change_30d_pct": -19.5189,
     "ath": 107662,
-    "ath_change_pct": -57.88532
+    "ath_change_pct": -57.87618
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 241,
-    "positiv": 30,
-    "negativ": 38,
-    "neutral": 173,
-    "tendenz": "gemischt",
+    "anzahl": 240,
+    "positiv": 26,
+    "negativ": 42,
+    "neutral": 172,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 30,
-      "schwerer Schaden": 14
+      "Regulierung": 32,
+      "schwerer Schaden": 16
     },
     "personen": {
-      "Donald Trump": 9,
-      "Michael Saylor (Strategy)": 5,
+      "Donald Trump": 6,
+      "Michael Saylor (Strategy)": 3,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "What happens to bitcoin if Satoshi's $53 billion stash finally moves?",
-        "quelle": "investingLive",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHFzWEZNR0hjR0lfVXoyeFY0X1J6OWozYnJWN21WcUxBd2pOeUhLZXZUdV9vWWxmZEJkMXVqSDRCMEZzQlB5MW9qeTlGOV9hNlVRejY0cXlHSHFWMG9Qbi1NTG9ZaUg5WGlQblNSQk5zaGtqTFIxQ1lYRmhfYll4dzhZb0lRMWdNVGNwRGNVVktHUVcwTGhGUnh2RXlEUkNaZHlfbWdJYw?oc=5"
-      },
-      {
-        "titel": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "quelle": "TradingView",
+        "titel": "Bitcoin ATM Laws by State: Bans, Restrictions and New Rules for 2027",
+        "quelle": "Newsweek",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcllMTXNYcGJxMHRPSk5pQnc5N2V4V2JBbHYxWmIwR0l5U2VaT1Y0TDBPdkhHQ2lfZnhrVkhwd3hFVThlTkRRNkp2UC1xTGpRVlB4XzFRYUtLelQxZXVQN0VjM3lRTVU1bjhMWGFYd0QtTExzVXRMYWtTTERvb0RHV1c1b3R2OHFLei1wRkRDRTg2d2dDcXBFZ1doMzh5R3pOdDRpb05lUXFyOF96UWtMU1dkVzNsdmhNUFdUUnA3MG1WOEk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CWnF2V1RINWl6UFR3eWV4elloUVE2T0tpM2k2UWtwZUtOSW5sRnRwTEpWX0Q0QUlxYllPRTZaNEtiYmU5cUlGNXlCTVY0UzlFX1VXQzhud0NIM3MwREo1U0VnNlNFSXNz?oc=5"
       },
       {
-        "titel": "BTC price range on Dec 29, 2026 at 6pm EST Crypto Prediction Market",
+        "titel": "Bitcoin, Ethereum, XRP, Dogecoin Edge Lower Ahead of Fed Meeting Minutes: Here's Why This Analyst Remains",
+        "quelle": "Benzinga",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNU16WTN4ZWR3ZFBaNUtiS0NHOVk2ZUtOZ1YxYUZFZzdyRWNlUEp5TmotVnlOby1IQzJDR1JjbXA0dGxZeTRXSkgzSFI0NVRsbkZDa3JyZWU0STF4ZmZJcEt3WVJhR25qTVJDUGFpM2R2WmJGY3hRR0tfdEMxVVhoZnhXMlBfeENHMjJIdS1qMkQwS1FGM3I3STdWOGNfODR5UjdjeklfZDN1ZjFk?oc=5"
+      },
+      {
+        "titel": "BTC price range on Dec 29, 2026 at 10pm EST Crypto Prediction Market",
         "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUg0aFl1U01vOWNHV0w3RmFudnFSSEQ1c3BLdEZLZlAwSXA5ODc3a2FEdEhpdUh3QXRia1Y2ak9YRGVJTkxjRjRfNjRacUdERjlTaE82X2VxdVdjSnJHTVVJN0czNGtocml6a0dlTS02ekFPRXh4VnFfVERqNXpydzU3aGl6YnVXQVJEXzViWENUZTItUkEwZng3Y193R1J5aVJVUm1NWGE2QVFSUllEOUxzZ21IQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEVYZkdfQ1ZTR2w5czFkMUt5OS1wZ3hXRlp3NHdjODJmQkgzNy10LUF4ZnBGUWkwRGtZT3R2QmxFVmVzU2M2RXVGVXpXSW9QRTA3RVBuOWJ6eUdMQzlXTzBxVHpHdDFPZEMyVjc5ZFlpbDhISjZHSzhKTE1GYjlqcGxRQWdvWnBQX0IyVEpfTWpsM3dwM192MW9OSm1zc1VqXzZLanUzWVFqOVVMV0RKYm1XVU93T0U?oc=5"
       },
       {
-        "titel": "Satoshi Reemergence Risk Hangs Over Beleaguered Bitcoin",
-        "quelle": "Bloomberg.com",
+        "titel": "Metaplanet Aktie: Bitcoin-Prämien per Kreditkarte rücken näher",
+        "quelle": "Börse Express",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnRzTmpHaElQbHBYcmRXdTVHcGpYQlZKRXFzdVd4UlVZSlpTX3huTHZlRVJ4emduZ1Z0MmFfRHl1UFlqeXRmTlctX1hTMzNSSWRHX1AwX25ackFZaEo3Nnl1YXNJMVA3UGEwVmFQdkFTaDVsem1Bc1BTRTZaSnQ1Q2tuTFQ4czdYbk00ZEsxcy1qeWRFbHVOckVlVlZuMHZZcTdSaVZyeEFTdC1RRlE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMmxBaEd0eXpVYURMa25ORjFQdzR3Ynk2UUNlOVkzLTZNQV9QZFd0bHBydUtFY19UWEo2eENhWkMwbVJKTW9JVzlNTHBlNXV5TnppRkJFQlE0Wk1Td1dDODE4eWtMZlNkaXhCbGNjUkFYa0REcldPT1dkRzdWdFZkN2p2NmZXRDlfd2ZUbHoyT3pSZElIM0RNTWZTVmdLcndnT1NYZVR2RjNGZFhObnJDMC1WU3FSZDQ?oc=5"
       },
       {
-        "titel": "FT Vest Bitcoin Strategy Floor15 - October Getting Very Oversold",
-        "quelle": "Nasdaq",
+        "titel": "Bitcoin: US-ETFs sammeln wieder Geld ein",
+        "quelle": "Börse Express",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDlPZ2hHd213dGplX2tjNTJYWkhPektLUXlDUWFRcFo5TXpnZ093cEFTdkxFQmc4T19xRVVXUXlVMkRLNzBRS0p0RW5qZndmWkZkM1JPVElVV1NUQUdqVThUa2pQa1FjaFYyZUdkN1ZNQnVoSkJzZVlZaGNoWS1rM0pGc2R4cERRRC1kQUtIeXhXNXBVdWI2dS13?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU21EcW9mSE9NT2dLT3JxSWM2dEJsQVlfQWlOcm9wQks5aS04dFhXYm9fQlF0Y0lSQW9XOFdLcS04UU9PVHVRWGVfMEtIZWtzZW5qWFRGY3JZVVNJUVlna1pPRmotWU5Mckt2UnA1R1BmdldjZ1RBY2NTRHVRTFhqczFwbjNBWEZlZ215ZTFNal80Z0JnTnc?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 12,
+    "wert": 10,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 12
+    "vor_einer_woche": 10
   }
 }
