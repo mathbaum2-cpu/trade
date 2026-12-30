@@ -2,77 +2,80 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-30T18:03:34+00:00",
-  "price": 45619.0,
+  "timestamp": "2026-12-30T23:33:11+00:00",
+  "price": 46978.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.619,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,01 % und über 7 Tage gestiegen um 5,02 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 192 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,01 %)",
+  "summary": "Bitcoin steht bei 46.978,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,61 % und über 7 Tage gestiegen um 6,52 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 206 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 15 Min um 2,98 % gestiegen (Grenze: 1,5 %).",
+  "trend": "📈 aufwärts (24 Std: +3,61 %)",
   "changes_pct": {
-    "15 Min": -0.2710797280458212,
-    "1 Std": -0.2710797280458212,
-    "24 Std": 1.0074395536267824,
-    "7 Tage": 5.018531734155943
+    "15 Min": 2.9790218987702493,
+    "1 Std": 2.9790218987702493,
+    "24 Std": 3.6104188262279173,
+    "7 Tage": 6.521246201986304
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21328387144,
-    "market_cap": 918010142590,
+    "volume_24h": 23853937135,
+    "market_cap": 945140107566,
     "market_cap_rank": 1,
-    "high_24h": 46359,
-    "low_24h": 44959,
-    "change_1h_pct": -0.6316,
-    "change_24h_pct": 1.16141,
-    "change_7d_pct": 3.5668,
-    "change_30d_pct": -17.8843,
+    "high_24h": 46978,
+    "low_24h": 44990,
+    "change_1h_pct": 1.534,
+    "change_24h_pct": 3.83146,
+    "change_7d_pct": 5.6866,
+    "change_30d_pct": -15.8937,
     "ath": 107662,
-    "ath_change_pct": -57.62703
+    "ath_change_pct": -56.36518
   },
-  "alerts": [],
+  "alerts": [
+    "Bitcoin ist in 15 Min um 2,98 % gestiegen (Grenze: 1,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 192,
+    "anzahl": 206,
     "positiv": 25,
-    "negativ": 28,
-    "neutral": 139,
+    "negativ": 34,
+    "neutral": 147,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 20,
+      "Regulierung": 17,
       "schwerer Schaden": 7
     },
     "personen": {
       "Donald Trump": 5,
-      "Michael Saylor (Strategy)": 2
+      "Brian Armstrong (Coinbase)": 1,
+      "Michael Saylor (Strategy)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Kurs: Erstes Doppelverlustjahr droht, ETFs erstmals mit Abflüssen – bricht der Vier-Jahres-Zyklus?",
-        "quelle": "AktienCheck.de",
+        "titel": "Bitcoin.Tax: mutmaßlich gesamte Kundendatenbank bei Cloud-Key-Verstoß gestohlen",
+        "quelle": "Cryptopolitan",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUEySmpTbHEyOFYxT29pUkNIR0gzT1BfMHo2UnZhTkJUOHhRUnJka012bk1vaFlaOU9JZmRnMFNnZExZOFp6NFpTcGNFU2RjUGxVZE5kRzlWeGhyNUFyUHVlYmV5dC1DT1ZzdUVFeFBfV2phejZPY08zTDhISE5PZDFXZG4tejQxb2RKeXAwQUhGUnZMSDIxMkJXX1BodlNlVHQtSEVNTHJ3Mm52?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3VSSHJQTndWT1d5b2R4cWJUTk9DMG5pTWpHR1JqRVd2SWo2MUwtQUhLdVNVYWxtdFVORTE2M0VhNUNGV3Z5eGJjendoanRWOVR4QlZTQ2NlSjRILTFTRkR0WkpOZENTYUd5NXZ6djlMYnQyMW15ZGNlTDh5SmFvd25raw?oc=5"
       },
       {
-        "titel": "Bitcoin Price Nears $49K as Donald Trump Says Putin Wants to End Russia-Ukraine War",
-        "quelle": "CoinGape",
+        "titel": "AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGROdHlrM0dwSXQyRUc1U2VRU25UZGJOdlJWb3FkNmlBaUkyMU5YWkNNbVBzQTZ1VEt1RW5GVGsybF82c3pfeWJNUFVLbnA5d1dSczJUeDcyd3ZIQ2l3QVBOY0NKa3BuZTF0R0JfV18zM0dvVHpiOUxwNG9xdU1MenNlZ0JUZ3hWZUREZHJPOTc3OGpFNkItWDdCaF9zLXdqdkc1Tmtpbw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOem9UR3k5aFAtY05XTmV0SC1ibzBMNndBUjJ1ZHpGZ0FrSFp2NlVvemsxaHF1RndyaDBKbVl1blBpN2xUZ0g1dE1FcWkwbllYX2JGZmhHcmJ5SzhzbzRaN3p6Ql95YzJOczdGTW56X1h0OTIwQjNmTnpEOUo3Rkd1dklQaG5PY3pvSFEzQldZeWJ1a3k2dFkwZTZHamt3ZDkydjBIZTRB?oc=5"
       },
       {
-        "titel": "Bitcoin Kurs bei 45.918,00 Euro – 0,14 % gestiegen - tixio",
-        "quelle": "tixio - Nachrichten",
+        "titel": "How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply?",
+        "quelle": "Yahoo Finance",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXVUX19QcFFVOXdsUHEtdTVtdWUxNUsyOWEwV2J4Y1pMbjRFc2lIbzc5RjFwaHFNVW9vNDlKMlZXWklkQ1dXc2lmZlJJZFE1Z0tMaXVxWElRUkpDWDR3a2ZkSjI1blN0QmpkcUdFcWlPTlh6c1hlV3N5QmdVODUzd2ZJamM?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXR5RVBHUVdYcnZJYWZaVmhDRlJYblh6NWRGYjZXb21yOEp4dGJna1hxSmp2UThmcnNJS1YxRmRPRzQ2SkE5U2RPdDlqYy1KVWhQVlpDUlJpV0h5WE9JbGxJSndRcmlQNEMyUDJrdjMtOFhfREhoY2FRZ0R0X2c4LTM3UHl2Z3FtTkduNENyUjRPWVljOEJMczk0Rlgxc3FTamc?oc=5"
       },
       {
-        "titel": "Bitcoin-Käufer vergisst 5.000 BTC: War diese Wohnung sein größter Fehler?",
-        "quelle": "BTC-ECHO",
+        "titel": "BOS vs CHoCH: Bitcoin Flipped Twice in One Day (15M) for BITSTAMP:BTCUSD by officialjackofalltrades",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHNUYVkyamVDWFQ0VnB4M3VQaS15TEtPcnl1bHRhTWVvMVJNRjlucFFOTkZrS3FBeDFfb0I3em9lMC02ZkwyX2FTd0Ywc09lNmxvWGNrck83QlVaakJNU1BiMUJlb01NSWhfUFlLcE5DUmkxT1c3ZFU4eEhHYzdQb0FWcEE2cXZGQnBOU1FvYmZFOWpEeFBQeHIwUG5lLTg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLU94Tk9SWlU0UXEwV21BMFVzOTJ4eFNFWGNJVXlodGR4RVpNblRyT2diMFpTQTljQlhSUTJMZFZNUnVONEhTOVFyN1pYd1NIb2dSQTFBM3FrUkpjVFJsTE92ZGxHTHpRbXNCeDFxZ25rdW9EUVRaOGdvdzN3WlctWkprMkNVNVA4X1AwV2NRM28xQm9kOVlUOXRfdWszWDJ1WHc?oc=5"
       },
       {
-        "titel": "Wie Aktien und Bitcoin auf das Ukraine-Friedenssignal von US-Präsident Trump reagierten",
-        "quelle": "Yahoo! Finanzen Deutschland",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZORlA3cHEtNmNRQWc2T3ZkajJrRmtHelVUaWlnZjVsU25TQ0J6eUZxenFkaDFiTWFYVDY1VzhCaUgycmlSUDJtSjVNSGtVQ2VUblZzMHVpa2gxOGFhMWJneS00b1d5RlQ1dWZ4ZnVpVy0tNGtBcXZvUjNpeVlfaFJUeWFKSWFTT2ZyNnpDMnZudjRmd1BhSzh4Wlc?oc=5"
+        "titel": "Bitcoin Climbs to Within $54 of $50,000 in Late Wednesday Rally",
+        "quelle": "PrimeXBT",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenVxN2RsNnBxUjlrSFB1S0thNlNkVG4yRGlVSjA2bUdtLXZWN2Y5dkZLUEVrV3I3cldYUnBWMzhxZGpfR1ZPWFlNM1lsUUhxbzRpanZWeWNvei1OZUxuSnhHWERaejhsQ1dsckpSRWpVWEZ5UW5ScXZXcXVDemJlMHNFT25aSmd6UGZLWUdrdw?oc=5"
       }
     ]
   },

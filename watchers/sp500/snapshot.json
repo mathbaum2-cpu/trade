@@ -2,79 +2,77 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-30T18:03:34+00:00",
-  "price": 7334.98,
+  "timestamp": "2026-12-30T23:33:11+00:00",
+  "price": 7331.44,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.335 Punkten. Gegenüber dem Vortag ist er gefallen um 0,79 %, über einen Monat gefallen um 0,13 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,95 %. In den Medien gab es in den letzten 24 Stunden 215 Meldungen, eher positiv. Besonders im Gespräch: Donald Trump und Elon Musk. Achtung: S&P 500 ist in 15 Min um 0,79 % gefallen (Grenze: 0,5 %).",
-  "trend": "📉 abwärts (24 Std: -0,82 %)",
+  "summary": "Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 231 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -0,84 %)",
   "changes_pct": {
-    "15 Min": -0.7901642005031524,
-    "1 Std": -0.7901642005031524,
-    "24 Std": -0.8228950328833584,
-    "7 Tage": 0.0626160408927661
+    "15 Min": -0.048261890284635595,
+    "1 Std": -0.048261890284635595,
+    "24 Std": -0.8380447426082728,
+    "7 Tage": -0.6124756324712443
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 769915160,
+    "volume_day": 1974604000,
     "volume_avg_1mo": 5328334761.904762,
     "day_high": 7401.7,
-    "day_low": 7327.51,
+    "day_low": 7300.64,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -0.7901628900829643,
-    "change_5d_pct": 0.23107426121142305,
-    "change_1mo_pct": -0.1327479770485474,
-    "market_open": true
+    "change_day_pct": -0.8380434328205181,
+    "change_5d_pct": 0.18270085012036558,
+    "change_1mo_pct": -0.18094580065014476,
+    "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 0,79 % gefallen (Grenze: 0,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 215,
-    "positiv": 34,
-    "negativ": 18,
-    "neutral": 163,
-    "tendenz": "eher positiv",
+    "anzahl": 231,
+    "positiv": 32,
+    "negativ": 24,
+    "neutral": 175,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Social Media": 13,
-      "Regulierung": 12,
-      "schwerer Schaden": 7
+      "schwerer Schaden": 8,
+      "Regulierung": 11,
+      "Social Media": 10
     },
     "personen": {
-      "Donald Trump": 31,
-      "Elon Musk": 5
+      "Donald Trump": 30,
+      "Elon Musk": 3
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street Sees 40% Upside in Amazon. Here’s Why.",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlRJYzBzMHJ1d0N6Snk2eHJvek9VNVRYNHJTRkVncHJXYUZBSFdqaU9hMXZBWTdXQ3JWZ05kb0F2OEhfbW9qellRc0hZRDczWmF4RVhnWXV0ay1CMDhBVmN1ektnaDRzQUoyNG5ja2ZVUER3MmJIWm42Z1B0QkpmWWRrMjdYSjVFRDg2VHpLTzhOS28w?oc=5"
+        "titel": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall",
+        "quelle": "Toledo Blade",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpUdWJnc1pUellLOHM2VkxXU0lsLTR4R0h4cURoa2l0RktHbnZwNG9rZ3VBMUlIQ3VZNWZjdlNjRjlELVp4b0NucklIdkhCaTZxTl9JUndiU1VMR2tHVTd4WnZydWM4c0FJdVB5N1ZqMmVGVnNmNjExTkl6Q3laZ3ozV3lrQnNLWTA1cHRKUVhGSkNUcmJxQzdkZXdmWElXS2dYUmI1NndpY1RNUWhIbnBEdTVNcndJdEZERWJtTDl4Vzh4VmJIU25raXRIR1Z0Vk1KY0R1MA?oc=5"
       },
       {
-        "titel": "Wall Street bigwigs are rooting for a Trump family scandal to save them: WSJ",
-        "quelle": "Raw Story",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YV1hrblM0NWYtV0RJUUZIbDY3dXdidVBHVl9faW1vNE1FWlVNTWszYlJ3aVo4RTBJZVRLUk5icFMwNHZMeXhTYXRTVWc4ZlBXTVY5TC0td3JSNmR50gFvQVVfeXFMT2RDaEJzS2t0bnhaRHNXQzVSSWhhbk55RjFkUzVPNVI0YVVQQ3NtZHNvcXNWZDdJeTZXSWppTmhDOGgzR011LWNYbTcwQ3kxWDJvVTFHSU5LaDFKelRhbHBxbHRFWG1iZktoVVdrck1v?oc=5"
-      },
-      {
-        "titel": "GCU students get a taste of Wall Street",
-        "quelle": "AZ Family",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGdjVEhzaVBDSU5ELVF5akNBaXBPLVotMXg0TV9VOFBwYVhRLW5YQk02aEQ0YVdUSWNKUkdfX3NNSVZPNXAtNkt2bzU1T2xyN0N6ek5mN1ZQeDVvMThtQl8zWWRnUkh2QXV2d3hmbHNSbzFub3YySm5DSDhZTGxtcHZiWQ?oc=5"
-      },
-      {
-        "titel": "What 'Santa Claus rally' means in the stock market",
-        "quelle": "WBIR",
+        "titel": "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb",
+        "quelle": "RealMoney Pro",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORUpCQWVEMUJMVENpeGxSNHlIWFoxdlNHakJWWmF5UldFYmxlLVJjejY3UFV3dko1d2duSDFQX0VWRUl0RmlsM0FnSWdFVVN6dC1KVGJubW5fUE1kOVd2UTVpSGpRendtLUNmWGo4cFI4ajZjMXpfUjBVaUt0Sm5BSEw3VUlITVRlc05SakpqNUE4SmlLUUZBb0k2TzdJdWxNLWJ2enRRTUJUS01ocHk1YURVejZuZnJiMnZGc0Nn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5"
       },
       {
-        "titel": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026",
-        "quelle": "Idaho State Journal",
+        "titel": "Trump likely violates Constitution with posts fed to Wall Street – judge",
+        "quelle": "1News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLThqbGl6cHBwVmtobHQ2bm1UQzdDWDRiT3hvODBqRnZpSzdHSWwtMWExR1JYVlJmcFotbjJtZTdCZGhBcmxtR2hPVENxM1h4aGRuVkRIV2kzQTJqUFl2b1ZvZHl2cU04VmVXaVh6QzUzMUt3ZW9rSWh6MFI4S1hMOUJVWTRRd0NjbHNHMnhKc2NfTlBzZU9tVUFqbTlDMlFmbk95WkprVjRoSng3S0tySVhISi1YSzBjelpHYVFWRWRZcnRyT2lWQXJLd2hpTVlaTTJqVjRQdXNQYmFpcXpDalBVQnFEZFJzZGhIazFSbEt3QUwtLXB0SVl3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEg5dWRWUWJQM1Y0b0ZieFVDVkpvREMtT2trOVR3T1pLejVqMTZaUXM4RE91M0tKT0h1Zmp3dUYwRzNwSlVfWkV0TFQtV2NVWEIyMlVycTVyUGNMSGtyTFlzUHZMY3Jyc1lqS052c2V4RnBIT3JWTVV6TDZfcjNyRkM4blV0d3FCWFZZNWU4Z1FmWkFnRzRudXF2d19iWTRET21FbVd3N0wzZw?oc=5"
+      },
+      {
+        "titel": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEFXYVJIejhYaGNvQlVObEQ4bFN3X3UtSUxESDR1eXBHeDZiT2pnM2x0dVpBOW5wano1MzJMbWJvR3NVeURVYzY3dUh0dDdjOERBTm9kWDVDR0h6Z1lyelNScTF0U1doOEJvLXZUWWt1M3VWbUJvYUdudHFET0QwaXg2Y1k1dWFXTlQ4blBiX1hxQkQ4emlpOUZsT25SZDVrZmw3S3VtLXZfWmxMbjdEdlVHbDREZ3ZvYmNFd1BoTUtqWXNY?oc=5"
+      },
+      {
+        "titel": "A Broad Selloff Wipes Out the S&P 500’s December Gain With One Day to Go",
+        "quelle": "RealMoney Pro",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVXVWdJZ3haQnRtR0o0WjREY0ZmbjcyczljLXpjZzlBTGJYcFludkxiV2c1Q3hEYmJIYm5BbzJKOEplSVVzNExRaktaaktTbUk5bzI3X0dLQUdQOFMwM3IzVFNGVHdtWmd5YjRlcnhHbkVHeWFpcnFPWW1oMWhNTVRfT3Ztb25ZVXBtQjFNbVl3cjFLbjZYU1ZXbnhhbHdJb2FaUzJuc1BEeG1WUHdQTkFpdlg?oc=5"
       }
     ]
   },
