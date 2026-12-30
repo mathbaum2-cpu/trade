@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-30T03:00:42+00:00",
+  "timestamp": "2026-12-30T10:37:33+00:00",
   "price": 7393.4,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 235 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: -0,34 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,51 +29,51 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 223,
-    "positiv": 36,
+    "anzahl": 235,
+    "positiv": 35,
     "negativ": 24,
-    "neutral": 163,
+    "neutral": 176,
     "tendenz": "gemischt",
     "kategorien": {
-      "Social Media": 10,
+      "Regulierung": 12,
       "schwerer Schaden": 7,
-      "Regulierung": 10
+      "Social Media": 12
     },
     "personen": {
       "Donald Trump": 32,
-      "Elon Musk": 3,
+      "Elon Musk": 5,
       "Jerome Powell (Fed)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-        "quelle": "Idaho State Journal",
+        "titel": "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?",
+        "quelle": "24/7 Wall St.",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPX19rb1c3TkJsSWFpWHdGWTRNeGhkaTgycUhFQTVETmozQzFaLV9qZk9Hc2xoYWxxc3J1d3NBbzhMWDB3RDdBU0ZyR3dWOE5fOVhiX19xN2JUZFBWbXdUWVZnYTNPWWNOQktIS09jZFZEZ2hHa212WUNkT1ZXYm9obGFvbmdvZEhUWG9tWlFmcWl4UFhzbFdvaUIxZU5xaFhKZFYxa1dHV3daR19Cc1dfd0ZmYXVBQ3pCeHloVkFaNU83OFZZQnM5TE90TEdEOHpwbXp0ZGxyNnZGSEtUT1JBa1lOMlp0aVFLYWZXVHIzUXVBUVh5ZUpRX0ZJZUdnaXloMlUxR2hxWVQwZkU3bm5wZUhaRGJZbk0tZnBB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHVhMDhRWC1RMDdtWXNNZE1mRGRFUXZFenRTT1E4NHUtMTNKbU9YaWpVM2hFb0tsZDlOWGJyMnBWMmI1djFfOFFaa3pGSUZkSkVzVHZJSGlEUHBjUFZtQzROUnhIRmlxNHE3SldsYURLUGdlZUtKV18xZXYyd2ZLUldpbkVCdUs5MVdRMzFVSWRwUjI3M0FleW05VzNGU2ZOam15U2Zn?oc=5"
       },
       {
-        "titel": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
-        "quelle": "GV Wire",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5"
+        "titel": "Attraktive Renditen - Open End Turbos auf NVIDIA, Dow Jones und Bitcoin",
+        "quelle": "Finanzen.net",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZG9ad1NzNWxnTmozUVNqZlFZRW5FeEtrdzlUa3dXUjIzbWJWV2p3eks5eGNRU0RVSURDZEFnREhWZW5IU1pwNzdKM1JhR25WTWpGTkdEdms4RDRiT0d6Vm03UHZFN0lUTVBVSi1mbUxkQmNvT2NWMHdTOHg2S1VpTFVZUG85bVQ4b2JiMnVvLXdoU0hiclYyelNsTEFjemRWT21ncXZFbUh4aThJNGttY2VLZV9QQTg5VUt1dDQwZnpIdw?oc=5"
       },
       {
-        "titel": "Thai Stock Market May Open In The Red On Wednesday",
-        "quelle": "Nasdaq",
+        "titel": "Zcash 2026: Datenschutzkrise, ZEC-Boom, Wall Street begeistert",
+        "quelle": "Bitcoin News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eUNCMXBFZXBic0hUVXR6V3J5UFV3dW91WWVTbGdxeXpvaWZnX1dXZVFOLUY2c1F0dmxrTDlTSUZTRDJmSkI4TlNmdlh3b0lOaE5PU0Y1VmJ1R0dJV0IxNEVUSzFWbjB5a1hfcWttaDdBNDJibVVBRHdER2VvMFk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTNITlB6RXVPeGFCbTRYNjFTVW02ODFPbkVGWlo0SUhKTDFUdnBKRml1XzRjX2Z6a0FjZm1hVV9FSEh5OFJQak1kU2dOS0NYYmZBNHByVnktNlNZQVk4a3M1ZW5WN05UeGN1N2xzcDh4NWt1cGV6T2NLQWZWN0UtZl9HdkZ6X2d1WnZrY0w3WkdsZ0VSS29QM29URUFBdw?oc=5"
       },
       {
-        "titel": "Japanese stock market suffers worst year for listings in over a decade",
-        "quelle": "Financial Times",
+        "titel": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO",
+        "quelle": "Benzinga",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTDl2NzlMcTRLZzJoV0RyN0pEZWNCRjlZM2hMRVpXVkdJdnYyalZsSEpVaE52XzhrWTdWTTVsYnBQNWRWbmR2Wlp4TV9USVZVcWRhbG12WkVvOG9IVXk4dkQ0bmtuUXBuTjI5TEs5aUZJMjdRUlRGWlZOSDRqQk5HMk5qZHo?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGEzbmtBMURoSDc0S2lMaE9qZDVIcXA0YkhudklDbEF6MG1MWmwzYTh1djkzU2E1TGNJMml0dTh2aTFfMktQYk9HWnEzRVFaNlpOYmNzZW8wdXZtMWFsN0xJTzM4S05SaElhbmtKRlpIeWhIM191cDN5ZUc4bVZWd1VCUGc4OUNVMEpjbkozY3lvNnVuS0pPWnVrWU1xS1RpZHhlRUlobjQ3bzBrSmd2dERnWDNsbVlzVnJjNngwd3k5QW9Felp0WkYtSm0zZ3dtUVYtQTc2aXVyTVZ1VlBrV0VHcXRwcWk0cDdnMWhLczVZY1FucFE?oc=5"
       },
       {
-        "titel": "Trump faces legal heat over paid early access to Truth Social posts for Wall Street",
-        "quelle": "The Times of India",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYUItcWJjeVhZN2NQTzdhc0pJTmliLW1BeFd2Q2loRHBsNTVob3puTy1XVjNrX2NGUWdfamhhX2pJQUx6d0xsUTIwWDFUc3Y4ZDJfOXJDWHZndE1pbUNRSExyTmR2dmw1dWtpUEpyenB1Tk1IU3dNdldyMFFjc0ppak1YemdLUzAyWTlmUXNaTE92aktkSTRUYWp2Wjc5YnN1YXF5QUZ4OFd2RkI1eV9iUVctR0VEdWF6TVREYklzUkZtTkROd0lsRHFIVWk2cDUwbXZWRUpDWjFZOEluaVFpXzN0ZUxoR0Q4RVHSAe8BQVVfeXFMTzJUcWZ5bFpwSUhudEJYLTNpZVFUVU1OTHh6UGF1R2N0QlVBbUJNaUF6NktnM212NVFrUWZ5YzdrX3U4YlJCR0VxNzlKNFpkMGQ3S0ExTDRlSWZPWTVzbDRXem01blVWN0FPUG9aTEo4aDRpdl9jblJMNmtHbUxQUUhnRDdUQjlxdVFrRUNmVWh0aVZ6ZHVZbk5NanlPQm1JM0MyaVJqdVoySGNubEJYcFZ0NlQzLWZuMVlEdl9rcVF1dVBpOHNIdkVMUzh0VmFOeEx5N2pPMzZ0SU5tS3FuZkdVd1FTUENkQlk0VUtqVFk?oc=5"
+        "titel": "Warnsignal an der Wall Street: S&P 500 bildet \"Todeskreuz\"",
+        "quelle": "Institutional Money",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHA0WGRRM1pWMGs3YkRRLWx2UEdoQWwzQ2hobl94T1NTZnpmZmtKajJBSDBzTDJsM2dqa1RCV2FMYWxtRHdCeGV0TzluTG5GVlhqd3BVa0daOTVpeHloRFlMeklockd1OS1jYjVzMzMzeFRpWnJXOU80TmpQSnp0THgzZk5oYVlJeDlEM1d1alY4X3o0SW1pazdsTlBLRlBublpKUw?oc=5"
       }
     ]
   },

@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **30.12.2026 04:00 Uhr** (deutsche Zeit)
+Stand: **30.12.2026 11:37 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 223 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,34 %, über einen Monat gestiegen um 0,66 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 6,10 %. In den Medien gab es in den letzten 24 Stunden 235 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.393,40 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.393 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 223 (36 positiv, 24 negativ) – gemischt
-- **Kategorien:** Social Media (10), schwerer Schaden (7), Regulierung (10)
-- **Wichtige Personen:** Donald Trump (32), Elon Musk (3), Jerome Powell (Fed) (1)
-  - ⚪ [Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street](https://news.google.com/rss/articles/CBMimwJBVV95cUxPX19rb1c3TkJsSWFpWHdGWTRNeGhkaTgycUhFQTVETmozQzFaLV9qZk9Hc2xoYWxxc3J1d3NBbzhMWDB3RDdBU0ZyR3dWOE5fOVhiX19xN2JUZFBWbXdUWVZnYTNPWWNOQktIS09jZFZEZ2hHa212WUNkT1ZXYm9obGFvbmdvZEhUWG9tWlFmcWl4UFhzbFdvaUIxZU5xaFhKZFYxa1dHV3daR19Cc1dfd0ZmYXVBQ3pCeHloVkFaNU83OFZZQnM5TE90TEdEOHpwbXp0ZGxyNnZGSEtUT1JBa1lOMlp0aVFLYWZXVHIzUXVBUVh5ZUpRX0ZJZUdnaXloMlUxR2hxWVQwZkU3bm5wZUhaRGJZbk0tZnBB?oc=5) – _Idaho State Journal_
-  - 🟢 [Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5) – _GV Wire_
-  - ⚪ [Thai Stock Market May Open In The Red On Wednesday](https://news.google.com/rss/articles/CBMif0FVX3lxTFA5eUNCMXBFZXBic0hUVXR6V3J5UFV3dW91WWVTbGdxeXpvaWZnX1dXZVFOLUY2c1F0dmxrTDlTSUZTRDJmSkI4TlNmdlh3b0lOaE5PU0Y1VmJ1R0dJV0IxNEVUSzFWbjB5a1hfcWttaDdBNDJibVVBRHdER2VvMFk?oc=5) – _Nasdaq_
+- **Meldungen 24 Std:** 235 (35 positiv, 24 negativ) – gemischt
+- **Kategorien:** Regulierung (12), schwerer Schaden (7), Social Media (12)
+- **Wichtige Personen:** Donald Trump (32), Elon Musk (5), Jerome Powell (Fed) (1)
+  - ⚪ [SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?](https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHVhMDhRWC1RMDdtWXNNZE1mRGRFUXZFenRTT1E4NHUtMTNKbU9YaWpVM2hFb0tsZDlOWGJyMnBWMmI1djFfOFFaa3pGSUZkSkVzVHZJSGlEUHBjUFZtQzROUnhIRmlxNHE3SldsYURLUGdlZUtKV18xZXYyd2ZLUldpbkVCdUs5MVdRMzFVSWRwUjI3M0FleW05VzNGU2ZOam15U2Zn?oc=5) – _24/7 Wall St._
+  - ⚪ [Attraktive Renditen - Open End Turbos auf NVIDIA, Dow Jones und Bitcoin](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZG9ad1NzNWxnTmozUVNqZlFZRW5FeEtrdzlUa3dXUjIzbWJWV2p3eks5eGNRU0RVSURDZEFnREhWZW5IU1pwNzdKM1JhR25WTWpGTkdEdms4RDRiT0d6Vm03UHZFN0lUTVBVSi1mbUxkQmNvT2NWMHdTOHg2S1VpTFVZUG85bVQ4b2JiMnVvLXdoU0hiclYyelNsTEFjemRWT21ncXZFbUh4aThJNGttY2VLZV9QQTg5VUt1dDQwZnpIdw?oc=5) – _Finanzen.net_
+  - ⚪ [Zcash 2026: Datenschutzkrise, ZEC-Boom, Wall Street begeistert](https://news.google.com/rss/articles/CBMingFBVV95cUxPSTNITlB6RXVPeGFCbTRYNjFTVW02ODFPbkVGWlo0SUhKTDFUdnBKRml1XzRjX2Z6a0FjZm1hVV9FSEh5OFJQak1kU2dOS0NYYmZBNHByVnktNlNZQVk4a3M1ZW5WN05UeGN1N2xzcDh4NWt1cGV6T2NLQWZWN0UtZl9HdkZ6X2d1WnZrY0w3WkdsZ0VSS29QM29URUFBdw?oc=5) – _Bitcoin News_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

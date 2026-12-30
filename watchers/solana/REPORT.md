@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **30.12.2026 04:00 Uhr** (deutsche Zeit)
+Stand: **30.12.2026 11:37 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 55,87 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,13 % und über 7 Tage gestiegen um 1,49 %. Das Handelsvolumen ist deutlich niedriger als üblich. Der Kurs liegt 80,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 28 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 56,67 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,32 % und über 7 Tage gestiegen um 2,50 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 38 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 55,87 €
+## Aktueller Kurs: 56,67 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,13 %)
-- **Letzte 24 Std:** Hoch 56,80 € · Tief 55,21 €
+- **Trend:** ➡️ seitwärts (24 Std: +1,32 %)
+- **Letzte 24 Std:** Hoch 57,30 € · Tief 55,31 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,36 % |
-| 1 Std | 🔴 ▼ -0,36 % |
-| 24 Std | 🔴 ▼ -0,13 % |
-| 7 Tage | 🟢 ▲ +1,49 % |
+| 15 Min | 🟢 ▲ +1,43 % |
+| 1 Std | 🟢 ▲ +1,43 % |
+| 24 Std | 🟢 ▲ +1,32 % |
+| 7 Tage | 🟢 ▲ +2,50 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 1,2 Mrd. €
-- **Volumen ist** deutlich niedriger als üblich (-36,81 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 33,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,44 % davon entfernt
-- **30 Tage:** 🔴 ▼ -16,68 %
+- **Handelsvolumen 24 Std:** 1,4 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-21,96 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,8 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,16 % davon entfernt
+- **30 Tage:** 🔴 ▼ -15,83 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 10/100 – extreme Angst
-- **Meldungen 24 Std:** 28 (4 positiv, 4 negativ) – gemischt
-- **Kategorien:** Regulierung (7), schwerer Schaden (2)
-  - 🔴 [21Shares to Liquidate Ethereum, Solana and Dogecoin ETFs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1BPZzA5UmN3VFByQmhnQU5pWkZoSWlrU0VqZjV0WE51bGY4bjh1bERYT1BUWEd0dDBaWHFjM200MHZRTUFpWC1xbV8wNGUyOWIzZjVZMWtuNi1UaWNQejNPSFV2V0M0RF9nXzVrZjlFV3V5VlREZ1E0SUZnUFFuczVyNWpqZ1Nrd2dtYWFPRWxxNUEwSVc1cUszbWVhUGEzam5USXVTcmg?oc=5) – _The Defiant_
-  - ⚪ [21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU2andveGg3eUJkcU5vWS16OE1WaFpZRnZEQW52d1BwYjktUm96amtjeThJcTQ2T0RQTURLczRIT0Q4OXlQZG1tOTRmY0Y3M09BbER5TFpfOUtUaldWYnRjaTFGdWVpUndfTkNSalZ1Wkw2Mkxwb180VDQ2LUtCd3JzX04tOVVfTnZuWmJCM2ppZEtmLWVhYUZsT2FyY1VKSFZDLThCNA?oc=5) – _Yahoo Finance_
-  - ⚪ [Canary Marinade Solana ETF to distribute staking income to shareholders](https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ1Zaajd2VzhKT3FfSXR6ZklhVE04QW9GVmdJc1pQay1JZ0pSbFhCa190V2plU1BvalBuWEVENXBHb1RyOUJHQUg1TThyUGdPckZBUGM1TUF6WDNKanFMTVAwTnlDY1llY0NfdkE0T0psdkY4dGREN0YtVWwxMERXREZSQ2hXZkVXNVlUTUl2MFduNmh5d2FDTnVEMUxfdU0?oc=5) – _PrimeXBT_
+- **Meldungen 24 Std:** 38 (3 positiv, 11 negativ) – eher negativ
+- **Kategorien:** Regulierung (11), schwerer Schaden (4)
+  - 🔴 [Solana lending protocol Save shuts down as DeFi TVL falls](https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXpzdmszSnNJV3JHWGFjYTFEWDE4akFSQjlia3UzMXFuWjJiM2pVc29KMGpTS1lBWGx4OENlNkFtWHk4bDItZHVDTlBvNXJiMnJ3UXp3dHNXaHhvVlUzaTlldWFQUjBaQWZKWXJqVkZGZGU1OTg0RnBXVFFvR3NuSUlEOE9ZdDhQZE81bA?oc=5) – _PrimeXBT_
+  - ⚪ [21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGpvUmJ6R0JEM0ZSUTkzTDVmTmV2M2pLNF9SbG9NVWtpWTNlQ3ZkWDNiT1pIUUdZc25idXhRUHNZblZHSzNfWmw4THcxUERLZmxZSktoU0dJNllLS2NwUFNpU3BMazd5OTg4OUQ5cFBxNk5mT3N4NjJOeU5ta2VacVhNTFhKM0NLbGlGRHVwb2hteGdGNXFyUnRKZUtVcXFrc3FJUmxrSlFuVlh2X3c?oc=5) – _unchainedcrypto.com_
+  - 🔴 [CASE STUDY | A $10,000 Hack Hit This Solana Lender - Its Revenue Was Already Down Over 80%](https://news.google.com/rss/articles/CBMibkFVX3lxTE9hQmV0OEJYaW11MHhPbzVWUTZwVHNlYkxBbmpQd2VPZDJaU0ZLNmdqU1FiUjVkbnE0SzBmODRCT01Jd0pFNGtMSFNXQndVUEJDWTlKX0ZnTkluWGZPRnc3N3hpVVNIVmNEaS1FZERR?oc=5) – _BitKE_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
