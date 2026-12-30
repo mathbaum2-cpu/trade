@@ -2,74 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-30T10:37:33+00:00",
-  "price": 56.67,
+  "timestamp": "2026-12-30T18:03:34+00:00",
+  "price": 55.43,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,67 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,32 % und über 7 Tage gestiegen um 2,50 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,16 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 38 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +1,32 %)",
+  "summary": "Solana steht bei 55,43 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,93 % und über 7 Tage gestiegen um 1,59 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 80,59 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 35 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,93 %)",
   "changes_pct": {
-    "15 Min": 1.4318954716305787,
-    "1 Std": 1.4318954716305787,
-    "24 Std": 1.323082424459149,
-    "7 Tage": 2.495930548019538
+    "15 Min": -2.18810658196577,
+    "1 Std": -2.18810658196577,
+    "24 Std": -0.9294012511170744,
+    "7 Tage": 1.594574780058646
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1435433770,
-    "market_cap": 33827878909,
+    "volume_24h": 1487001706,
+    "market_cap": 33088837017,
     "market_cap_rank": 7,
-    "high_24h": 57.3,
-    "low_24h": 55.31,
-    "change_1h_pct": -0.7316,
-    "change_24h_pct": 1.40661,
-    "change_7d_pct": 2.0732,
-    "change_30d_pct": -15.8345,
+    "high_24h": 57.32,
+    "low_24h": 55.33,
+    "change_1h_pct": -1.1474,
+    "change_24h_pct": 0.00711,
+    "change_7d_pct": 0.5133,
+    "change_30d_pct": -16.9422,
     "ath": 285.6,
-    "ath_change_pct": -80.15609
+    "ath_change_pct": -80.59094
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 38,
-    "positiv": 3,
-    "negativ": 11,
-    "neutral": 24,
+    "anzahl": 35,
+    "positiv": 1,
+    "negativ": 12,
+    "neutral": 22,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 11,
-      "schwerer Schaden": 4
+      "schwerer Schaden": 5,
+      "Regulierung": 10
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Forward Industries Aktie: 60 Prozent der Solana sind verpfändet",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGwwdUx4NjJZcTVyTFlHcnIwVUN4ZmREQm1YWXI3SC15Nzk1cnJ1RnZ5V2xmeWd5UDVHZERQV3dVNzg0aWtrdUtQcHo5YlFPdkxUNmpjc1dXUzQxeWo1YmhSR0hiTzdyejJVcTRRZy1fNUUtOFRlLS03S21NRW94S1pIdS1fNEhCc0E?oc=5"
+      },
+      {
+        "titel": "Solana verzeichnet schlechtesten Quartalsverlust seit vier Jahren",
+        "quelle": "Cryptopolitan",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWxscy1EZGF6V3BaUG5WNzZlaFlaUjZBcF9mMmk0WUVVUk0zQzVHTDE2a1N3YXhpemxqQUpDc1hrRTM1Unc2dXJPMnpWUjdCVDBRZGJnOVhucER5UjBXS0JZTGFTSnRMMGVUTENOQVJjT1JuQTNzS0YxOUtoNVZOX3Y4Z2s?oc=5"
+      },
+      {
+        "titel": "Bitcoin Kurs: 21Shares schließt auch Ether-, Solana- und Dogecoin-Fonds – wie viel Nachfrage fehlt dem Markt?",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUh1aUxfak5GV0Z5WFFudnk1ZWJFUUhocVZKZHFwSGg4YVBfVWFoUDdWV0V6YTg3ZUNDODM4X2lxUTd2b05oVXVvSjlWMlRZeXdsSGJLZTRFQi1ENGZEQ0pzc3BNcHhXMWRLYUFJbndOVWRYd2FzNFVNb2otTy13VktzRXdxNVZqR29fWEQ1bXI2S3VxdUlpc1dlVkJQLVdycFRHTlBuckFBQQ?oc=5"
+      },
+      {
+        "titel": "Coinbase: Fehler bei Solana-Einzahlungen ermöglichte Hack, bei dem 87,5 Millionen US-Dollar an Firmengeldern erbeutet wurden",
+        "quelle": "CoinDesk",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUh3QTRzbHhnTmltM0ZPMmhhaUtiSUpsWkIyV2xpMl9XNmFHekQ0WVlfaEIxREZtMC1kYV8wdTlhRUxtaWZlU0dGX0JhemdHd0lzQ3Q5YmFYQ0thQWZ4ZDU0eUw0OThCdzlBRUZGUzh6WkRXT3V6YkN5czdSeTNOQVhWMlNDS1ZCMHRheUFMNEd3R0NaUVNBMGU4dk9GNGJlSW1nZmpiRFVoWWxCTUdnR0wtYjVyYk5sQ0xJaDBpNUF5U01HcWc?oc=5"
+      },
       {
         "titel": "Solana lending protocol Save shuts down as DeFi TVL falls",
         "quelle": "PrimeXBT",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdXpzdmszSnNJV3JHWGFjYTFEWDE4akFSQjlia3UzMXFuWjJiM2pVc29KMGpTS1lBWGx4OENlNkFtWHk4bDItZHVDTlBvNXJiMnJ3UXp3dHNXaHhvVlUzaTlldWFQUjBaQWZKWXJqVkZGZGU1OTg0RnBXVFFvR3NuSUlEOE9ZdDhQZE81bA?oc=5"
-      },
-      {
-        "titel": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures",
-        "quelle": "unchainedcrypto.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGpvUmJ6R0JEM0ZSUTkzTDVmTmV2M2pLNF9SbG9NVWtpWTNlQ3ZkWDNiT1pIUUdZc25idXhRUHNZblZHSzNfWmw4THcxUERLZmxZSktoU0dJNllLS2NwUFNpU3BMazd5OTg4OUQ5cFBxNk5mT3N4NjJOeU5ta2VacVhNTFhKM0NLbGlGRHVwb2hteGdGNXFyUnRKZUtVcXFrc3FJUmxrSlFuVlh2X3c?oc=5"
-      },
-      {
-        "titel": "CASE STUDY | A $10,000 Hack Hit This Solana Lender - Its Revenue Was Already Down Over 80%",
-        "quelle": "BitKE",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hQmV0OEJYaW11MHhPbzVWUTZwVHNlYkxBbmpQd2VPZDJaU0ZLNmdqU1FiUjVkbnE0SzBmODRCT01Jd0pFNGtMSFNXQndVUEJDWTlKX0ZnTkluWGZPRnc3N3hpVVNIVmNEaS1FZERR?oc=5"
-      },
-      {
-        "titel": "Can Solana clear $60.62 as its daily trend stays bearish?",
-        "quelle": "Cryptonews.net",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42VU1JeG1EYUdIeVpsNUdOTzg4cnZlNUFLS3N5N1VmNS1Kb0NNYlRrVERJeVc1UWwzY0ZUbm1mRkhKanN0RTExZk5tUG5kQW1EWE1kcHdEYWVkckE?oc=5"
-      },
-      {
-        "titel": "Save stellt Betrieb ein: Solana DeFi-Protokoll schließt",
-        "quelle": "FinanceFeeds",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNTVBvNU12MnRNUlVvWFlYVzBHOEpsdldsVlRsMzAyOUk5cDlHRkZWOU1aaVRvdDRwV2dwTHVYX0t0b3RIUlhqNkZSLVpjOExSZ25Da2xOTWpjMS1WN2RydU13?oc=5"
       }
     ]
   },

@@ -2,78 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-30T10:37:33+00:00",
-  "price": 45743.0,
+  "timestamp": "2026-12-30T18:03:34+00:00",
+  "price": 45619.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.743,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,58 % und über 7 Tage gestiegen um 3,24 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,51 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 247 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,58 %)",
+  "summary": "Bitcoin steht bei 45.619,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,01 % und über 7 Tage gestiegen um 5,02 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 57,63 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 192 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +1,01 %)",
   "changes_pct": {
-    "15 Min": 0.8643690326563912,
-    "1 Std": 0.8643690326563912,
-    "24 Std": 0.5849110539393539,
-    "7 Tage": 3.2433530447343477
+    "15 Min": -0.2710797280458212,
+    "1 Std": -0.2710797280458212,
+    "24 Std": 1.0074395536267824,
+    "7 Tage": 5.018531734155943
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 21443086548,
-    "market_cap": 920624645704,
+    "volume_24h": 21328387144,
+    "market_cap": 918010142590,
     "market_cap_rank": 1,
-    "high_24h": 46078,
-    "low_24h": 44943,
-    "change_1h_pct": -0.2984,
-    "change_24h_pct": 0.77614,
-    "change_7d_pct": 2.937,
-    "change_30d_pct": -18.2852,
+    "high_24h": 46359,
+    "low_24h": 44959,
+    "change_1h_pct": -0.6316,
+    "change_24h_pct": 1.16141,
+    "change_7d_pct": 3.5668,
+    "change_30d_pct": -17.8843,
     "ath": 107662,
-    "ath_change_pct": -57.51198
+    "ath_change_pct": -57.62703
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 247,
-    "positiv": 33,
-    "negativ": 43,
-    "neutral": 171,
+    "anzahl": 192,
+    "positiv": 25,
+    "negativ": 28,
+    "neutral": 139,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 17,
-      "Regulierung": 28
+      "Regulierung": 20,
+      "schwerer Schaden": 7
     },
     "personen": {
-      "Donald Trump": 4,
-      "Michael Saylor (Strategy)": 2,
-      "Elon Musk": 1
+      "Donald Trump": 5,
+      "Michael Saylor (Strategy)": 2
     },
     "schlagzeilen": [
       {
-        "titel": "How Bitcoin Lost Its Mojo",
-        "quelle": "WSJ",
+        "titel": "Bitcoin Kurs: Erstes Doppelverlustjahr droht, ETFs erstmals mit Abflüssen – bricht der Vier-Jahres-Zyklus?",
+        "quelle": "AktienCheck.de",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTd09pcGZvdC1SRXdZYjBQUmx4b2tlRXJlazlqRDByeXdlV3lyTE9kMFg0UUVqRldaUzQ5Q0VCR3NTb1ZvaFZTNzFJTmo3VFplbFB4ZXBrRDJ3Qm1waHF5ZU1KTTNoNHRsUWVmWFlzcGVPYTFMdG1DUWRMOUJPdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUEySmpTbHEyOFYxT29pUkNIR0gzT1BfMHo2UnZhTkJUOHhRUnJka012bk1vaFlaOU9JZmRnMFNnZExZOFp6NFpTcGNFU2RjUGxVZE5kRzlWeGhyNUFyUHVlYmV5dC1DT1ZzdUVFeFBfV2phejZPY08zTDhISE5PZDFXZG4tejQxb2RKeXAwQUhGUnZMSDIxMkJXX1BodlNlVHQtSEVNTHJ3Mm52?oc=5"
       },
       {
-        "titel": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-        "quelle": "Cointelegraph",
-        "stimmung": "positiv",
-        "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "titel": "Bitcoin Price Nears $49K as Donald Trump Says Putin Wants to End Russia-Ukraine War",
+        "quelle": "CoinGape",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGROdHlrM0dwSXQyRUc1U2VRU25UZGJOdlJWb3FkNmlBaUkyMU5YWkNNbVBzQTZ1VEt1RW5GVGsybF82c3pfeWJNUFVLbnA5d1dSczJUeDcyd3ZIQ2l3QVBOY0NKa3BuZTF0R0JfV18zM0dvVHpiOUxwNG9xdU1MenNlZ0JUZ3hWZUREZHJPOTc3OGpFNkItWDdCaF9zLXdqdkc1Tmtpbw?oc=5"
       },
       {
-        "titel": "Attraktive Renditen - Open End Turbos auf NVIDIA, Dow Jones und Bitcoin",
-        "quelle": "Finanzen.net",
+        "titel": "Bitcoin Kurs bei 45.918,00 Euro – 0,14 % gestiegen - tixio",
+        "quelle": "tixio - Nachrichten",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZG9ad1NzNWxnTmozUVNqZlFZRW5FeEtrdzlUa3dXUjIzbWJWV2p3eks5eGNRU0RVSURDZEFnREhWZW5IU1pwNzdKM1JhR25WTWpGTkdEdms4RDRiT0d6Vm03UHZFN0lUTVBVSi1mbUxkQmNvT2NWMHdTOHg2S1VpTFVZUG85bVQ4b2JiMnVvLXdoU0hiclYyelNsTEFjemRWT21ncXZFbUh4aThJNGttY2VLZV9QQTg5VUt1dDQwZnpIdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXVUX19QcFFVOXdsUHEtdTVtdWUxNUsyOWEwV2J4Y1pMbjRFc2lIbzc5RjFwaHFNVW9vNDlKMlZXWklkQ1dXc2lmZlJJZFE1Z0tMaXVxWElRUkpDWDR3a2ZkSjI1blN0QmpkcUdFcWlPTlh6c1hlV3N5QmdVODUzd2ZJamM?oc=5"
       },
       {
-        "titel": "Metaplanet-Aktie: Kreditkarte soll Bitcoin in den Alltag bringen",
-        "quelle": "sharedeals.de",
+        "titel": "Bitcoin-Käufer vergisst 5.000 BTC: War diese Wohnung sein größter Fehler?",
+        "quelle": "BTC-ECHO",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjNPVS05ZzZPeFQ2OG1lejQzdGVRb1VaNU5SY1ZfVTV5WE1PejR1R0MwYUozajJRT204TWRuQUhXeVd0T2xHOHZ2UENiTHdRMzlvTU1ud1pNdFFqSUlNMk5qc1pwSl9sVmthSTdicTNuOUZaREpSdFpmUi1LUjJHQkpiY0hWWGhqeHkyTDZ5Y1BiU1Aw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHNUYVkyamVDWFQ0VnB4M3VQaS15TEtPcnl1bHRhTWVvMVJNRjlucFFOTkZrS3FBeDFfb0I3em9lMC02ZkwyX2FTd0Ywc09lNmxvWGNrck83QlVaakJNU1BiMUJlb01NSWhfUFlLcE5DUmkxT1c3ZFU4eEhHYzdQb0FWcEE2cXZGQnBOU1FvYmZFOWpEeFBQeHIwUG5lLTg?oc=5"
       },
       {
-        "titel": "Coinbase Exec Finds 20,700 More BTC Tied to Satoshi Nakamoto",
-        "quelle": "Bitcoin News",
+        "titel": "Wie Aktien und Bitcoin auf das Ukraine-Friedenssignal von US-Präsident Trump reagierten",
+        "quelle": "Yahoo! Finanzen Deutschland",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ09mOW9Nd2pfdm9BTkZBMTlXTURiY21hRXprTXRXcmhhd25jazVaNTQxeDE3UTRFM2VPMUFzdDM0bHo2MWdFSHVqcVVyNTdnVEMzZmk4dlI5M2RSaF9sNHZmazA0eWxaeXlYa3FJOWhNUDRTOFpSSlNIQ2hPczllZnBLZGhLa3lnMWl0TzdEZ050ODRLNEVpV1lyUm1IVzA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZORlA3cHEtNmNRQWc2T3ZkajJrRmtHelVUaWlnZjVsU25TQ0J6eUZxenFkaDFiTWFYVDY1VzhCaUgycmlSUDJtSjVNSGtVQ2VUblZzMHVpa2gxOGFhMWJneS00b1d5RlQ1dWZ4ZnVpVy0tNGtBcXZvUjNpeVlfaFJUeWFKSWFTT2ZyNnpDMnZudjRmd1BhSzh4Wlc?oc=5"
       }
     ]
   },
