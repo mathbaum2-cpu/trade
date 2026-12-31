@@ -2,76 +2,79 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-31T11:55:08+00:00",
-  "price": 7331.44,
+  "timestamp": "2026-12-31T19:48:56+00:00",
+  "price": 7245.72,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 218 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -0,84 %)",
+  "summary": "Der S&P 500 steht bei 7.246 Punkten. Gegenüber dem Vortag ist er gefallen um 1,17 %, über einen Monat gefallen um 1,35 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,26 %. In den Medien gab es in den letzten 24 Stunden 196 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Achtung: S&P 500 ist in 15 Min um 1,17 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,17 % gefallen (Grenze: 1,0 %).",
+  "trend": "📉 abwärts (24 Std: -1,22 %)",
   "changes_pct": {
-    "15 Min": 0.0,
-    "1 Std": 0.0,
-    "24 Std": -0.8380447426082728,
-    "7 Tage": -0.6369910170713593
+    "15 Min": -1.1692109599205525,
+    "1 Std": -1.1692109599205525,
+    "24 Std": -1.2169085668945152,
+    "7 Tage": -2.468926416785793
   },
-  "market_open": false,
+  "market_open": true,
   "factors": {
-    "volume_day": 1974604000,
-    "volume_avg_1mo": 5328334761.904762,
-    "day_high": 7401.7,
-    "day_low": 7300.64,
+    "volume_day": 1032548000,
+    "volume_avg_1mo": 5273455000.0,
+    "day_high": 7322.6,
+    "day_low": 7217.92,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -0.8380434328205181,
-    "change_5d_pct": 0.18270085012036558,
-    "change_1mo_pct": -0.18094580065014476,
-    "market_open": false
+    "change_day_pct": -1.1692101700530022,
+    "change_5d_pct": -1.7987534283697753,
+    "change_1mo_pct": -1.3480411224379798,
+    "market_open": true
   },
-  "alerts": [],
+  "alerts": [
+    "S&P 500 ist in 15 Min um 1,17 % gefallen (Grenze: 0,5 %)",
+    "S&P 500 ist in 1 Std um 1,17 % gefallen (Grenze: 1,0 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 218,
-    "positiv": 32,
-    "negativ": 29,
-    "neutral": 157,
+    "anzahl": 196,
+    "positiv": 28,
+    "negativ": 26,
+    "neutral": 142,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 14,
-      "schwerer Schaden": 7,
-      "Social Media": 3
+      "schwerer Schaden": 5,
+      "Social Media": 3,
+      "Regulierung": 10
     },
     "personen": {
-      "Donald Trump": 20
+      "Donald Trump": 17
     },
     "schlagzeilen": [
       {
-        "titel": "Cisco is up 40% in December as the S&P 500 slips",
-        "quelle": "Opening Bell Daily",
+        "titel": "STOXX 600 beats S&P 500 in 2026 — would you move your money?",
+        "quelle": "moneywise.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wc2RvV2YzaXZ0V3otQlZ2N01wNzNGZUtBNTM5eDlaVzlTWnVqN01kTS1YR0ZVMDBGRnRIU2Y2WnpLR2FsbGZmVzBNOHd5dHRVMGRSYklMSm5PNVJXaGc0Y3VnYjhOY0RJYkhVYTNSLURiQ3JOdE10THVuVQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGs3RlQ0a3pobWhHamVHQTBpSTNjeVA0bXViWk9jMUNVTlNxY2hGc0l2S254TG1UVER1MG9CZTIxOWpmLVhvMkpMMUQ0LVFSeEN3UDNLQXhPTEtJR0wtYjZXODFEQS1iVlRLVkZwbG94MlZWVEZvaHJxaEVQY0MtdG9XcWVwWXlPNjlFOXdWWk0?oc=5"
       },
       {
-        "titel": "Wall Street vor schwächstem Jahr seit 2022, da KI-Sorgen und Zinserhöhungen die Risikobereitschaft dämpfen",
-        "quelle": "MarketScreener Deutschland",
+        "titel": "Wall Street startet schwächer in letzten Handelstag des Jahres",
+        "quelle": "Cash",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSEllYUdSaUpQZFh0bk9FQU9OaHRrd3AyZXZGbEVpM0VKTVoxaFNCN3IwbkVHTms2RFRKWEtNamw4M2dhVHVVUkRob3o1UFFBeXFjSHNja0s0TXI5VXhLTXNlWmM0MVVsUTFOM3ZmTHpnOWZUMjVfSWF2Y0toSXlxTjBWUW96b19VZnpKWVp1MnlkSzFDQms0OTgzTDhUVkpZVzNWNWlWM2Vpc3FPQThhNVpPUjl3aFFjWnFGRFg0c1FsSE5oNFpSNW9rYXp4MktwekUxSVZFdVltZ1ZEMlJuS2NFbG9Nc0V2R25EaXZYZHFTWEJ3dEpwcHEwbw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGhNaU1VR1VqSlhNS0x1b2E1OVlhQ2tCZ3VVTE85dlVtSmdFb1NTdERpbjBpbmxYZnhZWGFzT0pVRDFlcjZCelRrNGhaZXdmUzRJOG5vRUJsb3ZwcnlVa1NHUGc0NHB2REd3OVFmWGhmN3U5U0RRTDJOenRfTmEzODBDZXBsdmh1R1NMZVVXUVg2NG93a0ZNMS13?oc=5"
       },
       {
-        "titel": "Wall Street vor schwächstem Jahr seit 2022 - KI-Sorgen und Zinserhöhungen dämpfen Risikobereitschaft",
-        "quelle": "TradingView",
+        "titel": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
+        "quelle": "Nasdaq",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tS3drN2lHRXFmdldFYjBqWkxJM0t3anJ1UklXZW54VTRFZkd3NEJxWVg3WHB4QkpNanBuOURkVldReUhaYUFKQ1hPeXJPYUprY3BUcm5CZmJwTDlubXNUb3N6NmREdE1NNVd6ZTZUQUpoMGhDTlRv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWNrUm5MZmdkRUQ0M2RWdUlidXBOWjBTaUlBMTRJempNaEZRUHQ3bzlmT2loZUtHcE9JeHpncUNmVnl0VGQ4elJJRWRDbmNwMWw1Q1kzNVgwbDYyS3B2X0JwSnlOUmhvcWxLbGpWVGRDdEhXRHlZNHJDaG43SkxzSW5aNUlxbGZLUnBOcERldFZUOUZVZjFLZzdSeXJNbU9FSlpsRzRTT1F3VkE?oc=5"
       },
       {
-        "titel": "S&P 500 Vorbörse: Teures Öl trifft Airlines und Reeder",
-        "quelle": "AktienCheck.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yNE1WTi16R0hqZGptX1hqaWFoYmwxY1dTNjJ3bldQaUE3aDJhWXZqWXN4eG5kaVZFcTNxQlNZMGdOOVhOQzRwdVVCTTN2THZmS21yY281blNTdjVzNm9DYkx1VHFwaEktTnc?oc=5"
-      },
-      {
-        "titel": "S&P 500 futures slip again as Trump’s 15% copper tariff sends metal prices soaring",
-        "quelle": "Crypto Briefing",
+        "titel": "Most Active S&P 500 Stocks in Latest Session: NVDA Leads Volume, FCX Jumps 12.45%",
+        "quelle": "ChartMill",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UX2x3dGVHNDdhTHN3U0t2cWFhdFQ3cm5VSzdiM3ZWM2loWDVBNUZPSkVUendiWVNIb05xbnViUHIzMDVpVEpRXzUyVUhSVWtsTklNZXNZc0NhZFF1Sy00QjVTcDQzUGNOVEVfX0lFVk50Zk1GRUE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkV3R2hfcTN5ZEtMb1BaVlpOQzdDS0NpN0ZqZDJZZkxfT2tCaWxXaklFMll4V05BYzd6aVdRWEJ4N2MzTWd4Q3A3b0FrY2FXQi1sSl9VakZsTDA1c2dkZFlUaEtYd0N4WkF4YkE1bmlUZjFHZzM0VGR4d09xWk9zT1FMcTFKM0ZrZ080WGQ1TkVDZVZ2NTd5bUVCR3MzUHZUSFl5a2s1M3VuR3RlZmZ1NExweVMxaUw2eVJXTW5NTUtrNjA?oc=5"
+      },
+      {
+        "titel": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
+        "quelle": "moneywise.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5"
       }
     ]
   },

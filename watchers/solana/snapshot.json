@@ -2,74 +2,75 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-31T11:55:08+00:00",
-  "price": 57.91,
+  "timestamp": "2026-12-31T19:48:56+00:00",
+  "price": 56.27,
   "currency": "EUR",
-  "summary": "Solana steht bei 57,91 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,19 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 12 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +2,19 %)",
+  "summary": "Solana steht bei 56,27 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,52 % und über 7 Tage gefallen um 1,93 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 17 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Solana ist in 15 Min um 2,83 % gefallen (Grenze: 2,5 %).",
+  "trend": "➡️ seitwärts (24 Std: +1,52 %)",
   "changes_pct": {
-    "15 Min": 0.2423403150423982,
-    "1 Std": 0.2423403150423982,
-    "24 Std": 2.1881065819657577,
-    "7 Tage": 3.6698890082348683
+    "15 Min": -2.8319806596442643,
+    "1 Std": -2.8319806596442643,
+    "24 Std": 1.5154248601840221,
+    "7 Tage": -1.9344719414430105
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2343515925,
-    "market_cap": 34575909676,
+    "volume_24h": 3142734001,
+    "market_cap": 33591072060,
     "market_cap_rank": 7,
-    "high_24h": 58.51,
-    "low_24h": 55.23,
-    "change_1h_pct": 0.1732,
-    "change_24h_pct": 1.76008,
-    "change_7d_pct": 0.5125,
-    "change_30d_pct": -17.2824,
+    "high_24h": 59.59,
+    "low_24h": 55.63,
+    "change_1h_pct": -0.0936,
+    "change_24h_pct": 1.70753,
+    "change_7d_pct": -3.0641,
+    "change_30d_pct": -18.9871,
     "ath": 285.6,
-    "ath_change_pct": -79.72237
+    "ath_change_pct": -80.29658
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 2,83 % gefallen (Grenze: 2,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 12,
-    "positiv": 1,
+    "anzahl": 17,
+    "positiv": 3,
     "negativ": 2,
-    "neutral": 9,
-    "tendenz": "eher negativ",
+    "neutral": 12,
+    "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 1,
-      "schwerer Schaden": 2
+      "Regulierung": 2
     },
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Solana: 6 Billionen US$ und kein Netzwerkausfall",
-        "quelle": "sharedeals.de",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50c3ZSZnI4V2ZfdzJLTXNGUW5ocmw1WTQzSXBCdmJxRVFkRVc3Mjd6LTVWS3JJT1BSSmZBUkVGV3QzNzY4bF9rSlpaRjk0dVhDLXFnRUk2UUE0aTMzRlZVX2xINFFLckhyck1ZaTBsRjBBVm1SX0t3Z3k4Z3R3UQ?oc=5"
+        "titel": "Wie viel Verlust eine Solana-Investition von vor 5 Jahren bedeutet hätte",
+        "quelle": "finanzen.at",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1NQdHFLSVd4dXhNZENIQ20wMGlmVWRPTFZZQXlzVXFTazkwT21qWUpPZlNGbkwzV0ZPRzVqQk5Qb2hLYmI2bDBXV1Y1Tkx3R0ZDTFhHSjJyMmdYQnRSbjZfR1dkWmhZeGZXeXZkU2NBd19EV0dONkJDN09XekxyVm82aFB2TFFCcHU5RTU3dURRcFBMTDBPUU04RXRBMmNjS1hkTHZ0cHM1UFVFTk9nanhaUkJTNFhQWmFjQ3Q3NGJUZVJKNHc?oc=5"
       },
       {
-        "titel": "Kann Solana seine Gewinne angesichts der anhaltenden Unterstützung durch Käufer behaupten?",
-        "quelle": "Traders Union",
+        "titel": "So viel Wert wäre mit einem Investment in Solana von vor 5 Jahren verloren gegangen",
+        "quelle": "finanzen.ch",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYU95R09icExLM2lNUDlwbkV6dm9JNlpyWjJtLTN4THZlb08zb3hiUm4tQUIyLVJtU09RamlzNEtUMDFodVBVaGNTRlVCMWR4SE5SejZ0WlJHTXk1SlF5enI1ZG9IS2V1UGJLd0xxc0x5Rm40TEFJMUFBMklld3Y5YktxTFVKT1hLZk9jb0RNaW9wdGZKNjk0TUZTX0R0Rm9xZjhKMl9TOXhCbWtPcUg0SlhmY3BMcW9uYkhwZThWbm1HdEpJYy1BZ3lVV1hqam1waFI3XzZR?oc=5"
+      },
+      {
+        "titel": "Solana: Wie viel Verlust ein Investment von vor 5 Jahren bedeutet hätte",
+        "quelle": "Finanzen.net",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVY1SkoxU3Bndks5TFZrekVGb3Y5clRhdUNxY3hkaXRsZ0c2a2NnamFVREZGU3pRZkoySWRma0hWRmtNelpuSElXcW9WQWMtR0wxN2Zhc1h5UjVyYWhKMlgwSjN6UDF1YTd5aXBiakw5TGlzMXJPalYxMkRDSkVYMEh4YWFCQjRpMmI5WUJMN2traEhEbTJWOExFdG9RaGx3LTlwVHN2ZkRxa1hqTnlXZWlVajRVbmtWNjBDTndON2k?oc=5"
+      },
+      {
+        "titel": "XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVpiN1REenU5aGxjSmZmWWliQUhUZmpEMkJUQ3BwTHpNWVJhQWdjWEF6VHJmLWJNc2pQd25aNEU4SUNNLXFMWDB4Y2hwS2xmWWZvT1daWjJHUlRhRUNrRGk0YkVGNFRtT0pWLS1SNE5GZXQxbElSaklrQWJXVy13MV8yUXZscmtHUUxTUkctMDJrVHFkNkkyVjNRUENSSHJTVUVIN3YxdDhWTHBpbEZSLWZTXzcyUVB6M0FuRQ?oc=5"
+      },
+      {
+        "titel": "Most large cryptocurrencies rise on Cardano, Solana increases",
+        "quelle": "MarketWatch",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzRBOE96NEd3QTdha25QN1U2Q0t4WTVIbnhaR3ZHdjJfdTRac2NUMUNTRlNYdXIzTmJZQlQ3QnB5ZUhoWDc0Yk5PNURsc1hEaThONmVyb1d2SWpzdE5nRU05RFJydV9oUVBwM1FXN2t6dmg3WTE4UzFXb2ROTHdYWUlNWERuSEhERWpKS3U1eXhKYnlzVkJsdVdETVlSS3F2STBNelJ3?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 30, 2026 at 7pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeGJkN3pydXhEYXFlNGZfTHJlR3dzai1pMnBudXpxQjNxRG5pdGpndENuVUFUY3FMb0x4TEVTY0tYdEFCUk9Ub1hmd1QyNk44UmlWdUp1bklQcVA3dDNadVEybjVIVnJRMkdFd1JGelFwMGtFQVFBRTdkbE1UeS1GSWRGVVVfY0Y3OEVXUkV6N0d3Q3pYeHZqaTVWNjM0Xzd6ak1KS2YxNjd5NTJTM2c?oc=5"
-      },
-      {
-        "titel": "We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRUJnSi1SNGtaVlpfVkJUTHlmSWZhbUJsbkVZbDEzVVhRQVRmc243R1B4RmZXUXNzakRXTHFNUDY1N0N5anptcEJDUEdJZGlseXVnQkRxN1A1SjJWMDlRZFBFUlNPMUhzYjl6bnViUFVFODJJZDdkSDhUdlFkdHNLOW12bDhMdUo4T1R3Z1ZuVVNRUERUcFB3Tm84RjVzT0h1eWJETmczaVA3NmNGajVSLW5EeVlkRlZaV0k4N203VXR5WVNtYU5MSE1LRFg1aFM0Z0pwT1R5SXBUSlhIM09FcnJ6SGZEbGtKaWVtMA?oc=5"
-      },
-      {
-        "titel": "Gefälschte Solana-Einzahlungen kosten Coinbase am ersten Weihnachtstag 87,5 Millionen US-Dollar",
-        "quelle": "CoinMarketCap",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGpuTEo5SGRadkRxbnUzRWljVEptbnRGcmY0U0p1aTZXbkJwY0p2SnFWOXRtSUxsUnRuR21Damt4dTJKOG9GUk1Ga1hQUUZWX3pNM1R1ZnhibmY4U3hwSTAxUjFLeUk1WFMxSDI1M1NBcWpYOWJCT09YVVdSNVhMUDFick9xM0VFTGo2cDdhRkl6YWlvVTNv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmRjWEUzWGhDSUtHamZxYjMzVHhvYVBQTDhEcTFHSjN2LXhZeEtXSTFkZFVSVEJJZllhcVFveEpQYk1rMTFnZGNtNGtfLXhKbnh5clJlLWVEbzFqcW9EQ2F4SV92UkU0REJybDcxcllrQlBta1FhOThYZVFDSVRHejhnazMyY0gyWUliT215bGlUMkpCZ0dSQ2VHZXRLYVBDd2lycmk3TW11NGd4ZE5jd1F6SGxUWnFDeUN0bA?oc=5"
       }
     ]
   },

@@ -2,79 +2,80 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-31T11:55:08+00:00",
-  "price": 48189.0,
+  "timestamp": "2026-12-31T19:48:56+00:00",
+  "price": 46728.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 48.189,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,35 % und über 7 Tage gestiegen um 7,77 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 55,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 158 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 24 Std um 5,35 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +5,35 %)",
+  "summary": "Bitcoin steht bei 46.728,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,43 % und über 7 Tage gestiegen um 1,66 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 56,60 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 178 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 15 Min um 3,03 % gefallen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 3,03 % gefallen (Grenze: 3,0 %).",
+  "trend": "📈 aufwärts (24 Std: +2,43 %)",
   "changes_pct": {
-    "15 Min": 0.012452524749392938,
-    "1 Std": 0.012452524749392938,
-    "24 Std": 5.347266248387732,
-    "7 Tage": 7.7716151540904415
+    "15 Min": -3.0318122393077256,
+    "1 Std": -3.0318122393077256,
+    "24 Std": 2.431004625265788,
+    "7 Tage": 1.6599586642010227
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 29518047517,
-    "market_cap": 970041618196,
+    "volume_24h": 31476429019,
+    "market_cap": 940478024835,
     "market_cap_rank": 1,
-    "high_24h": 48720,
-    "low_24h": 45512,
-    "change_1h_pct": 0.0269,
-    "change_24h_pct": 5.09533,
-    "change_7d_pct": 5.5026,
-    "change_30d_pct": -16.5148,
+    "high_24h": 48913,
+    "low_24h": 45705,
+    "change_1h_pct": 0.1241,
+    "change_24h_pct": 2.54455,
+    "change_7d_pct": -0.8734,
+    "change_30d_pct": -18.7875,
     "ath": 107662,
-    "ath_change_pct": -55.24059
+    "ath_change_pct": -56.59703
   },
   "alerts": [
-    "Bitcoin ist in 24 Std um 5,35 % gestiegen (Grenze: 5,0 %)"
+    "Bitcoin ist in 15 Min um 3,03 % gefallen (Grenze: 1,5 %)",
+    "Bitcoin ist in 1 Std um 3,03 % gefallen (Grenze: 3,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 158,
-    "positiv": 20,
-    "negativ": 24,
-    "neutral": 114,
+    "anzahl": 178,
+    "positiv": 36,
+    "negativ": 30,
+    "neutral": 112,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 13,
-      "schwerer Schaden": 3
+      "schwerer Schaden": 7,
+      "Regulierung": 11
     },
     "personen": {
-      "Donald Trump": 6,
-      "Brian Armstrong (Coinbase)": 1
+      "Donald Trump": 7,
+      "Michael Saylor (Strategy)": 3
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
-        "quelle": "WSJ",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5"
-      },
-      {
-        "titel": "Nordkoreanischer Krypto-Verdächtiger in Kambodscha wegen 1,2 Mrd. BTC",
-        "quelle": "FinanceFeeds",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVU4S2VNMExpamNqOHkyWUN3RC1aTkxIX3hrQTNCZHVrQURQMm5SektVREpiRGlLRlItaE5JLU1ZSmk0ZnQ2OUFETHpvSmJJNUdWNGtiUVhOVmh0bVU2elVfSkhUN09lNmZlWmI1TTZqd015RGtfelBhLXh6alRIQkJ1b21KUjgyYU9SdjVMWWtaV00?oc=5"
-      },
-      {
-        "titel": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-        "quelle": "Cointelegraph",
+        "titel": "Why is Bitcoin Falling? Trump’s Iran Move Shakes Markets!",
+        "quelle": "Cryptonews.net",
         "stimmung": "negativ",
-        "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yLWt1el95Y0J2RnlaNEdBS3NDNVBOOFgyMWxCVHFuY0x1c1NFeF9jUldSejdlTWozdEUtZzdNcTVuMm1UTXBEc0ozeHFwMUt4SjJtc0NlSmo?oc=5"
       },
       {
-        "titel": "‚Der Boden ist drin‘: Den Bitcoin-Bären gehen die Verkäufer aus",
-        "quelle": "Bitcoin News",
+        "titel": "Bitcoin May Still Be a 'Falling Knife, Michael Howell Argues",
+        "quelle": "Benzinga",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNU1JNFBWNDdCSzh4OU1ZZlBveU9LUjBTTEp0TTg4THh1VXpXcjc4NHBYNE9Lc1h5SDd5WGRHamtfTDFyZW1USUJZSGk2bk5wU0JobUY5RlJUa1p1Q2Z2MGxGQ0VVSnJNWFNwcXFXcTZzU1BnZktUbzRHMnUzd1paSmQxX051djlMT3FSakJadWdTSmhGUmVfbl9LNDBNczRfd3pyZmtOY0pLMXFoNHhQVjVlaERhMDF2aXRaeA?oc=5"
+      },
+      {
+        "titel": "Bitcoin-Kurssignal verbessert sich, während Wallet-Transfers die Daten verzerren",
+        "quelle": "CoinMarketCap",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTB6VlgwTEZUM05oNDhJNWsweHkyTk9RbWw5cm1uOVVkblU4WEp6VzdfbzBtUFN2SXVIWU1nWmIzQy1EYnM0R0wxc3RiRTZKaWJXQ3ROcXJmUXZMeEdBU0J5Ul9JQjFabVg1RmtsTUNiRFlKa1NNRWtyeVJycC1uZk9OOWxvQjgzdWJSOVNKNmw2OUd6Nk5VYWFkam10VUJWUlY0UkxGOA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmN0aDY0OGJPUGU3TnJlQjBGS1JiTnhuSW4xQVZXSlVLS2E0NUN1YVdMODNETUtpdW1pYm96OXdnejhMTG85Rl9HLVQ1NmNNVHRMejVwMzBvcmxWVGJsY0lrQTVrVmNjcGlHNWR2X1ZzODBKUUJ1cXRadUJaMVpONDduSzQ?oc=5"
       },
       {
-        "titel": "Bitcoin steigt über 51.000 Dollar – Quantensicherheit treibt Rallye an",
-        "quelle": "aktien.news",
+        "titel": "Strategy Aktie steigt nach Bitcoin-Erholung",
+        "quelle": "FinanceFeeds",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzI5dFdIREZWSlFEeTFvWXhMNTUzQ0xUaHJYY2c1aVhhTUpETjM1Ujg2Wm9QaEZRRzVLdW9XQnpBM19uZHJocnJUNG9RaVpCOEVzck1MZWtiMnJTSWNPVDdvVjNUV0pNQ21Ialotb3prV19EZjhVTzBqUTYtUUNnZU9ReW5XZDhJOHM0czFIenJxWDNqdFE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeDF5RkpyRjU1V1RLeVV4U0RhQ1FNZUxNMW9TcW1FbGFSVWl4cDdEZFZBRXFWcXptQ0R1aFdqZTF6Z0J0VWF0anhBLWdZVThKSXlOUU9ZODlFWEo2S0VoTC16NGc1S2ptbzZ4ZmNCT2ducmdHTi1Ra2JwUzRaa1RLTw?oc=5"
+      },
+      {
+        "titel": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+        "quelle": "The Block",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMzNiUUlQLXg2YkhFTEJ5U2FQV3VHOE1HWTBSNi14Mkc3NWxzbmJUQno5b2R5dWtXTjF0anc1cGNmUGZGeDZjTUtDX0wyZ1p3VmZ4RzNuZmVKWFBxblVPMzhoaXhveUFWeEs2SWozNFFVaU4yeGRXaGl6UnVUdFRkX0NlU3pJQnM1X0phSmxoSVR3Nm1URk54bW8yX1RGLWFZdVlFUlFZandPeG45cGxBRGp1YUVMVmVyeUtOejFVeWtpUDRESjBQMEduTWNNM0xPWVR6d21qYjVHbnN2amt6NTkzaFpQdw?oc=5"
       }
     ]
   },
