@@ -2,16 +2,16 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-30T23:33:11+00:00",
+  "timestamp": "2026-12-31T03:55:16+00:00",
   "price": 7331.44,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 231 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 201 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "📉 abwärts (24 Std: -0,84 %)",
   "changes_pct": {
-    "15 Min": -0.048261890284635595,
-    "1 Std": -0.048261890284635595,
+    "15 Min": 0.0,
+    "1 Std": 0.0,
     "24 Std": -0.8380447426082728,
-    "7 Tage": -0.6124756324712443
+    "7 Tage": -0.6369910170713593
   },
   "market_open": false,
   "factors": {
@@ -29,19 +29,19 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 231,
-    "positiv": 32,
-    "negativ": 24,
-    "neutral": 175,
+    "anzahl": 201,
+    "positiv": 28,
+    "negativ": 22,
+    "neutral": 151,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 8,
-      "Regulierung": 11,
-      "Social Media": 10
+      "schwerer Schaden": 6,
+      "Regulierung": 9,
+      "Social Media": 5
     },
     "personen": {
-      "Donald Trump": 30,
-      "Elon Musk": 3
+      "Donald Trump": 21,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {

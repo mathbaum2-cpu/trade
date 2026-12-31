@@ -2,41 +2,41 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-30T23:33:11+00:00",
-  "price": 56.62,
+  "timestamp": "2026-12-31T03:55:16+00:00",
+  "price": 57.77,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,62 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,98 % und über 7 Tage gestiegen um 2,04 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,18 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 30 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,98 %)",
+  "summary": "Solana steht bei 57,77 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,40 % und über 7 Tage gestiegen um 4,41 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,77 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +3,40 %)",
   "changes_pct": {
-    "15 Min": 2.146851885260685,
-    "1 Std": 2.146851885260685,
-    "24 Std": 0.9809167112537848,
-    "7 Tage": 2.0364029554874667
+    "15 Min": 2.03108442246557,
+    "1 Std": 2.03108442246557,
+    "24 Std": 3.400751745122616,
+    "7 Tage": 4.4099042110970625
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1748620841,
-    "market_cap": 33789581464,
+    "volume_24h": 2283168312,
+    "market_cap": 34478802839,
     "market_cap_rank": 7,
-    "high_24h": 57.35,
-    "low_24h": 55.17,
-    "change_1h_pct": 1.2393,
-    "change_24h_pct": 1.32377,
-    "change_7d_pct": 1.7144,
-    "change_30d_pct": -16.2013,
+    "high_24h": 58.47,
+    "low_24h": 55.2,
+    "change_1h_pct": 0.8129,
+    "change_24h_pct": 3.92396,
+    "change_7d_pct": 4.0835,
+    "change_30d_pct": -14.7589,
     "ath": 285.6,
-    "ath_change_pct": -80.17529
+    "ath_change_pct": -79.77352
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 30,
+    "anzahl": 27,
     "positiv": 0,
-    "negativ": 12,
-    "neutral": 18,
+    "negativ": 10,
+    "neutral": 17,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 7,
+      "Regulierung": 5,
       "schwerer Schaden": 5
     },
     "personen": {},
@@ -74,8 +74,8 @@
     ]
   },
   "fear_greed": {
-    "wert": 10,
+    "wert": 19,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 10
+    "vor_einer_woche": 13
   }
 }

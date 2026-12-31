@@ -2,51 +2,57 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-30T23:33:11+00:00",
-  "price": 46978.0,
+  "timestamp": "2026-12-31T03:55:16+00:00",
+  "price": 48183.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.978,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,61 % und über 7 Tage gestiegen um 6,52 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,37 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 206 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (10 von 100). Achtung: Bitcoin ist in 15 Min um 2,98 % gestiegen (Grenze: 1,5 %).",
-  "trend": "📈 aufwärts (24 Std: +3,61 %)",
+  "summary": "Bitcoin steht bei 48.183,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,24 % und über 7 Tage gestiegen um 9,12 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 55,25 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 187 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 15 Min um 2,57 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 6,24 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +6,24 %)",
   "changes_pct": {
-    "15 Min": 2.9790218987702493,
-    "1 Std": 2.9790218987702493,
-    "24 Std": 3.6104188262279173,
-    "7 Tage": 6.521246201986304
+    "15 Min": 2.5650304397803225,
+    "1 Std": 2.5650304397803225,
+    "24 Std": 6.244625256333928,
+    "7 Tage": 9.119938400217412
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 23853937135,
-    "market_cap": 945140107566,
+    "volume_24h": 29844269587,
+    "market_cap": 969679136073,
     "market_cap_rank": 1,
-    "high_24h": 46978,
-    "low_24h": 44990,
-    "change_1h_pct": 1.534,
-    "change_24h_pct": 3.83146,
-    "change_7d_pct": 5.6866,
-    "change_30d_pct": -15.8937,
+    "high_24h": 48692,
+    "low_24h": 45011,
+    "change_1h_pct": 0.3233,
+    "change_24h_pct": 6.90611,
+    "change_7d_pct": 8.3218,
+    "change_30d_pct": -14.0827,
     "ath": 107662,
-    "ath_change_pct": -56.36518
+    "ath_change_pct": -55.24625
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 2,98 % gestiegen (Grenze: 1,5 %)"
+    "Bitcoin ist in 15 Min um 2,57 % gestiegen (Grenze: 1,5 %)",
+    "Bitcoin ist in 24 Std um 6,24 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 206,
-    "positiv": 25,
-    "negativ": 34,
-    "neutral": 147,
+    "anzahl": 187,
+    "positiv": 22,
+    "negativ": 30,
+    "neutral": 135,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 17,
-      "schwerer Schaden": 7
+      "Regulierung": 15,
+      "schwerer Schaden": 5
     },
     "personen": {
       "Donald Trump": 5,
-      "Brian Armstrong (Coinbase)": 1,
-      "Michael Saylor (Strategy)": 1
+      "Brian Armstrong (Coinbase)": 1
     },
     "schlagzeilen": [
+      {
+        "titel": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "quelle": "Cointelegraph",
+        "stimmung": "negativ",
+        "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
       {
         "titel": "Bitcoin.Tax: mutmaßlich gesamte Kundendatenbank bei Cloud-Key-Verstoß gestohlen",
         "quelle": "Cryptopolitan",
@@ -70,18 +76,12 @@
         "quelle": "TradingView",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLU94Tk9SWlU0UXEwV21BMFVzOTJ4eFNFWGNJVXlodGR4RVpNblRyT2diMFpTQTljQlhSUTJMZFZNUnVONEhTOVFyN1pYd1NIb2dSQTFBM3FrUkpjVFJsTE92ZGxHTHpRbXNCeDFxZ25rdW9EUVRaOGdvdzN3WlctWkprMkNVNVA4X1AwV2NRM28xQm9kOVlUOXRfdWszWDJ1WHc?oc=5"
-      },
-      {
-        "titel": "Bitcoin Climbs to Within $54 of $50,000 in Late Wednesday Rally",
-        "quelle": "PrimeXBT",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenVxN2RsNnBxUjlrSFB1S0thNlNkVG4yRGlVSjA2bUdtLXZWN2Y5dkZLUEVrV3I3cldYUnBWMzhxZGpfR1ZPWFlNM1lsUUhxbzRpanZWeWNvei1OZUxuSnhHWERaejhsQ1dsckpSRWpVWEZ5UW5ScXZXcXVDemJlMHNFT25aSmd6UGZLWUdrdw?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 10,
+    "wert": 19,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 10
+    "vor_einer_woche": 13
   }
 }
