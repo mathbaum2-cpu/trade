@@ -2,80 +2,79 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-31T03:55:16+00:00",
-  "price": 48183.0,
+  "timestamp": "2026-12-31T11:55:08+00:00",
+  "price": 48189.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 48.183,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 6,24 % und über 7 Tage gestiegen um 9,12 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 55,25 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 187 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 15 Min um 2,57 % gestiegen (Grenze: 1,5 %); Bitcoin ist in 24 Std um 6,24 % gestiegen (Grenze: 5,0 %).",
-  "trend": "📈 aufwärts (24 Std: +6,24 %)",
+  "summary": "Bitcoin steht bei 48.189,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 5,35 % und über 7 Tage gestiegen um 7,77 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 55,24 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 158 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Brian Armstrong. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 24 Std um 5,35 % gestiegen (Grenze: 5,0 %).",
+  "trend": "📈 aufwärts (24 Std: +5,35 %)",
   "changes_pct": {
-    "15 Min": 2.5650304397803225,
-    "1 Std": 2.5650304397803225,
-    "24 Std": 6.244625256333928,
-    "7 Tage": 9.119938400217412
+    "15 Min": 0.012452524749392938,
+    "1 Std": 0.012452524749392938,
+    "24 Std": 5.347266248387732,
+    "7 Tage": 7.7716151540904415
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 29844269587,
-    "market_cap": 969679136073,
+    "volume_24h": 29518047517,
+    "market_cap": 970041618196,
     "market_cap_rank": 1,
-    "high_24h": 48692,
-    "low_24h": 45011,
-    "change_1h_pct": 0.3233,
-    "change_24h_pct": 6.90611,
-    "change_7d_pct": 8.3218,
-    "change_30d_pct": -14.0827,
+    "high_24h": 48720,
+    "low_24h": 45512,
+    "change_1h_pct": 0.0269,
+    "change_24h_pct": 5.09533,
+    "change_7d_pct": 5.5026,
+    "change_30d_pct": -16.5148,
     "ath": 107662,
-    "ath_change_pct": -55.24625
+    "ath_change_pct": -55.24059
   },
   "alerts": [
-    "Bitcoin ist in 15 Min um 2,57 % gestiegen (Grenze: 1,5 %)",
-    "Bitcoin ist in 24 Std um 6,24 % gestiegen (Grenze: 5,0 %)"
+    "Bitcoin ist in 24 Std um 5,35 % gestiegen (Grenze: 5,0 %)"
   ],
   "rules": [],
   "media": {
-    "anzahl": 187,
-    "positiv": 22,
-    "negativ": 30,
-    "neutral": 135,
+    "anzahl": 158,
+    "positiv": 20,
+    "negativ": 24,
+    "neutral": 114,
     "tendenz": "gemischt",
     "kategorien": {
-      "Regulierung": 15,
-      "schwerer Schaden": 5
+      "Regulierung": 13,
+      "schwerer Schaden": 3
     },
     "personen": {
-      "Donald Trump": 5,
+      "Donald Trump": 6,
       "Brian Armstrong (Coinbase)": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "titel": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+        "quelle": "WSJ",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5"
+      },
+      {
+        "titel": "Nordkoreanischer Krypto-Verdächtiger in Kambodscha wegen 1,2 Mrd. BTC",
+        "quelle": "FinanceFeeds",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVU4S2VNMExpamNqOHkyWUN3RC1aTkxIX3hrQTNCZHVrQURQMm5SektVREpiRGlLRlItaE5JLU1ZSmk0ZnQ2OUFETHpvSmJJNUdWNGtiUVhOVmh0bVU2elVfSkhUN09lNmZlWmI1TTZqd015RGtfelBhLXh6alRIQkJ1b21KUjgyYU9SdjVMWWtaV00?oc=5"
+      },
+      {
+        "titel": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
         "quelle": "Cointelegraph",
         "stimmung": "negativ",
-        "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
-        "titel": "Bitcoin.Tax: mutmaßlich gesamte Kundendatenbank bei Cloud-Key-Verstoß gestohlen",
-        "quelle": "Cryptopolitan",
+        "titel": "‚Der Boden ist drin‘: Den Bitcoin-Bären gehen die Verkäufer aus",
+        "quelle": "Bitcoin News",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3VSSHJQTndWT1d5b2R4cWJUTk9DMG5pTWpHR1JqRVd2SWo2MUwtQUhLdVNVYWxtdFVORTE2M0VhNUNGV3Z5eGJjendoanRWOVR4QlZTQ2NlSjRILTFTRkR0WkpOZENTYUd5NXZ6djlMYnQyMW15ZGNlTDh5SmFvd25raw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTB6VlgwTEZUM05oNDhJNWsweHkyTk9RbWw5cm1uOVVkblU4WEp6VzdfbzBtUFN2SXVIWU1nWmIzQy1EYnM0R0wxc3RiRTZKaWJXQ3ROcXJmUXZMeEdBU0J5Ul9JQjFabVg1RmtsTUNiRFlKa1NNRWtyeVJycC1uZk9OOWxvQjgzdWJSOVNKNmw2OUd6Nk5VYWFkam10VUJWUlY0UkxGOA?oc=5"
       },
       {
-        "titel": "AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOem9UR3k5aFAtY05XTmV0SC1ibzBMNndBUjJ1ZHpGZ0FrSFp2NlVvemsxaHF1RndyaDBKbVl1blBpN2xUZ0g1dE1FcWkwbllYX2JGZmhHcmJ5SzhzbzRaN3p6Ql95YzJOczdGTW56X1h0OTIwQjNmTnpEOUo3Rkd1dklQaG5PY3pvSFEzQldZeWJ1a3k2dFkwZTZHamt3ZDkydjBIZTRB?oc=5"
-      },
-      {
-        "titel": "How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXR5RVBHUVdYcnZJYWZaVmhDRlJYblh6NWRGYjZXb21yOEp4dGJna1hxSmp2UThmcnNJS1YxRmRPRzQ2SkE5U2RPdDlqYy1KVWhQVlpDUlJpV0h5WE9JbGxJSndRcmlQNEMyUDJrdjMtOFhfREhoY2FRZ0R0X2c4LTM3UHl2Z3FtTkduNENyUjRPWVljOEJMczk0Rlgxc3FTamc?oc=5"
-      },
-      {
-        "titel": "BOS vs CHoCH: Bitcoin Flipped Twice in One Day (15M) for BITSTAMP:BTCUSD by officialjackofalltrades",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLU94Tk9SWlU0UXEwV21BMFVzOTJ4eFNFWGNJVXlodGR4RVpNblRyT2diMFpTQTljQlhSUTJMZFZNUnVONEhTOVFyN1pYd1NIb2dSQTFBM3FrUkpjVFJsTE92ZGxHTHpRbXNCeDFxZ25rdW9EUVRaOGdvdzN3WlctWkprMkNVNVA4X1AwV2NRM28xQm9kOVlUOXRfdWszWDJ1WHc?oc=5"
+        "titel": "Bitcoin steigt über 51.000 Dollar – Quantensicherheit treibt Rallye an",
+        "quelle": "aktien.news",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzI5dFdIREZWSlFEeTFvWXhMNTUzQ0xUaHJYY2c1aVhhTUpETjM1Ujg2Wm9QaEZRRzVLdW9XQnpBM19uZHJocnJUNG9RaVpCOEVzck1MZWtiMnJTSWNPVDdvVjNUV0pNQ21Ialotb3prV19EZjhVTzBqUTYtUUNnZU9ReW5XZDhJOHM0czFIenJxWDNqdFE?oc=5"
       }
     ]
   },

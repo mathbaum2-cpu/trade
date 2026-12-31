@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **31.12.2026 04:55 Uhr** (deutsche Zeit)
+Stand: **31.12.2026 12:55 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 201 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 218 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.331,44 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 201 (28 positiv, 22 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (6), Regulierung (9), Social Media (5)
-- **Wichtige Personen:** Donald Trump (21), Elon Musk (1)
-  - 🔴 [Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpUdWJnc1pUellLOHM2VkxXU0lsLTR4R0h4cURoa2l0RktHbnZwNG9rZ3VBMUlIQ3VZNWZjdlNjRjlELVp4b0NucklIdkhCaTZxTl9JUndiU1VMR2tHVTd4WnZydWM4c0FJdVB5N1ZqMmVGVnNmNjExTkl6Q3laZ3ozV3lrQnNLWTA1cHRKUVhGSkNUcmJxQzdkZXdmWElXS2dYUmI1NndpY1RNUWhIbnBEdTVNcndJdEZERWJtTDl4Vzh4VmJIU25raXRIR1Z0Vk1KY0R1MA?oc=5) – _Toledo Blade_
-  - 🟢 [Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5) – _RealMoney Pro_
-  - ⚪ [Trump likely violates Constitution with posts fed to Wall Street – judge](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEg5dWRWUWJQM1Y0b0ZieFVDVkpvREMtT2trOVR3T1pLejVqMTZaUXM4RE91M0tKT0h1Zmp3dUYwRzNwSlVfWkV0TFQtV2NVWEIyMlVycTVyUGNMSGtyTFlzUHZMY3Jyc1lqS052c2V4RnBIT3JWTVV6TDZfcjNyRkM4blV0d3FCWFZZNWU4Z1FmWkFnRzRudXF2d19iWTRET21FbVd3N0wzZw?oc=5) – _1News_
+- **Meldungen 24 Std:** 218 (32 positiv, 29 negativ) – gemischt
+- **Kategorien:** Regulierung (14), schwerer Schaden (7), Social Media (3)
+- **Wichtige Personen:** Donald Trump (20)
+  - ⚪ [Cisco is up 40% in December as the S&P 500 slips](https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wc2RvV2YzaXZ0V3otQlZ2N01wNzNGZUtBNTM5eDlaVzlTWnVqN01kTS1YR0ZVMDBGRnRIU2Y2WnpLR2FsbGZmVzBNOHd5dHRVMGRSYklMSm5PNVJXaGc0Y3VnYjhOY0RJYkhVYTNSLURiQ3JOdE10THVuVQ?oc=5) – _Opening Bell Daily_
+  - ⚪ [Wall Street vor schwächstem Jahr seit 2022, da KI-Sorgen und Zinserhöhungen die Risikobereitschaft dämpfen](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSEllYUdSaUpQZFh0bk9FQU9OaHRrd3AyZXZGbEVpM0VKTVoxaFNCN3IwbkVHTms2RFRKWEtNamw4M2dhVHVVUkRob3o1UFFBeXFjSHNja0s0TXI5VXhLTXNlWmM0MVVsUTFOM3ZmTHpnOWZUMjVfSWF2Y0toSXlxTjBWUW96b19VZnpKWVp1MnlkSzFDQms0OTgzTDhUVkpZVzNWNWlWM2Vpc3FPQThhNVpPUjl3aFFjWnFGRFg0c1FsSE5oNFpSNW9rYXp4MktwekUxSVZFdVltZ1ZEMlJuS2NFbG9Nc0V2R25EaXZYZHFTWEJ3dEpwcHEwbw?oc=5) – _MarketScreener Deutschland_
+  - ⚪ [Wall Street vor schwächstem Jahr seit 2022 - KI-Sorgen und Zinserhöhungen dämpfen Risikobereitschaft](https://news.google.com/rss/articles/CBMid0FVX3lxTE9tS3drN2lHRXFmdldFYjBqWkxJM0t3anJ1UklXZW54VTRFZkd3NEJxWVg3WHB4QkpNanBuOURkVldReUhaYUFKQ1hPeXJPYUprY3BUcm5CZmJwTDlubXNUb3N6NmREdE1NNVd6ZTZUQUpoMGhDTlRv?oc=5) – _TradingView_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

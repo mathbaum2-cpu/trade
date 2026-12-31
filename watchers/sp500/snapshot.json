@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-31T03:55:16+00:00",
+  "timestamp": "2026-12-31T11:55:08+00:00",
   "price": 7331.44,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 201 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.331 Punkten. Gegenüber dem Vortag ist er gefallen um 0,84 %, über einen Monat gefallen um 0,18 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,00 %. In den Medien gab es in den letzten 24 Stunden 218 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "📉 abwärts (24 Std: -0,84 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,50 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 201,
-    "positiv": 28,
-    "negativ": 22,
-    "neutral": 151,
+    "anzahl": 218,
+    "positiv": 32,
+    "negativ": 29,
+    "neutral": 157,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 6,
-      "Regulierung": 9,
-      "Social Media": 5
+      "Regulierung": 14,
+      "schwerer Schaden": 7,
+      "Social Media": 3
     },
     "personen": {
-      "Donald Trump": 21,
-      "Elon Musk": 1
+      "Donald Trump": 20
     },
     "schlagzeilen": [
       {
-        "titel": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall",
-        "quelle": "Toledo Blade",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpUdWJnc1pUellLOHM2VkxXU0lsLTR4R0h4cURoa2l0RktHbnZwNG9rZ3VBMUlIQ3VZNWZjdlNjRjlELVp4b0NucklIdkhCaTZxTl9JUndiU1VMR2tHVTd4WnZydWM4c0FJdVB5N1ZqMmVGVnNmNjExTkl6Q3laZ3ozV3lrQnNLWTA1cHRKUVhGSkNUcmJxQzdkZXdmWElXS2dYUmI1NndpY1RNUWhIbnBEdTVNcndJdEZERWJtTDl4Vzh4VmJIU25raXRIR1Z0Vk1KY0R1MA?oc=5"
+        "titel": "Cisco is up 40% in December as the S&P 500 slips",
+        "quelle": "Opening Bell Daily",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wc2RvV2YzaXZ0V3otQlZ2N01wNzNGZUtBNTM5eDlaVzlTWnVqN01kTS1YR0ZVMDBGRnRIU2Y2WnpLR2FsbGZmVzBNOHd5dHRVMGRSYklMSm5PNVJXaGc0Y3VnYjhOY0RJYkhVYTNSLURiQ3JOdE10THVuVQ?oc=5"
       },
       {
-        "titel": "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb",
-        "quelle": "RealMoney Pro",
+        "titel": "Wall Street vor schwächstem Jahr seit 2022, da KI-Sorgen und Zinserhöhungen die Risikobereitschaft dämpfen",
+        "quelle": "MarketScreener Deutschland",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSEllYUdSaUpQZFh0bk9FQU9OaHRrd3AyZXZGbEVpM0VKTVoxaFNCN3IwbkVHTms2RFRKWEtNamw4M2dhVHVVUkRob3o1UFFBeXFjSHNja0s0TXI5VXhLTXNlWmM0MVVsUTFOM3ZmTHpnOWZUMjVfSWF2Y0toSXlxTjBWUW96b19VZnpKWVp1MnlkSzFDQms0OTgzTDhUVkpZVzNWNWlWM2Vpc3FPQThhNVpPUjl3aFFjWnFGRFg0c1FsSE5oNFpSNW9rYXp4MktwekUxSVZFdVltZ1ZEMlJuS2NFbG9Nc0V2R25EaXZYZHFTWEJ3dEpwcHEwbw?oc=5"
+      },
+      {
+        "titel": "Wall Street vor schwächstem Jahr seit 2022 - KI-Sorgen und Zinserhöhungen dämpfen Risikobereitschaft",
+        "quelle": "TradingView",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tS3drN2lHRXFmdldFYjBqWkxJM0t3anJ1UklXZW54VTRFZkd3NEJxWVg3WHB4QkpNanBuOURkVldReUhaYUFKQ1hPeXJPYUprY3BUcm5CZmJwTDlubXNUb3N6NmREdE1NNVd6ZTZUQUpoMGhDTlRv?oc=5"
+      },
+      {
+        "titel": "S&P 500 Vorbörse: Teures Öl trifft Airlines und Reeder",
+        "quelle": "AktienCheck.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yNE1WTi16R0hqZGptX1hqaWFoYmwxY1dTNjJ3bldQaUE3aDJhWXZqWXN4eG5kaVZFcTNxQlNZMGdOOVhOQzRwdVVCTTN2THZmS21yY281blNTdjVzNm9DYkx1VHFwaEktTnc?oc=5"
+      },
+      {
+        "titel": "S&P 500 futures slip again as Trump’s 15% copper tariff sends metal prices soaring",
+        "quelle": "Crypto Briefing",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5"
-      },
-      {
-        "titel": "Trump likely violates Constitution with posts fed to Wall Street – judge",
-        "quelle": "1News",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEg5dWRWUWJQM1Y0b0ZieFVDVkpvREMtT2trOVR3T1pLejVqMTZaUXM4RE91M0tKT0h1Zmp3dUYwRzNwSlVfWkV0TFQtV2NVWEIyMlVycTVyUGNMSGtyTFlzUHZMY3Jyc1lqS052c2V4RnBIT3JWTVV6TDZfcjNyRkM4blV0d3FCWFZZNWU4Z1FmWkFnRzRudXF2d19iWTRET21FbVd3N0wzZw?oc=5"
-      },
-      {
-        "titel": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-        "quelle": "The Motley Fool",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEFXYVJIejhYaGNvQlVObEQ4bFN3X3UtSUxESDR1eXBHeDZiT2pnM2x0dVpBOW5wano1MzJMbWJvR3NVeURVYzY3dUh0dDdjOERBTm9kWDVDR0h6Z1lyelNScTF0U1doOEJvLXZUWWt1M3VWbUJvYUdudHFET0QwaXg2Y1k1dWFXTlQ4blBiX1hxQkQ4emlpOUZsT25SZDVrZmw3S3VtLXZfWmxMbjdEdlVHbDREZ3ZvYmNFd1BoTUtqWXNY?oc=5"
-      },
-      {
-        "titel": "A Broad Selloff Wipes Out the S&P 500’s December Gain With One Day to Go",
-        "quelle": "RealMoney Pro",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVXVWdJZ3haQnRtR0o0WjREY0ZmbjcyczljLXpjZzlBTGJYcFludkxiV2c1Q3hEYmJIYm5BbzJKOEplSVVzNExRaktaaktTbUk5bzI3X0dLQUdQOFMwM3IzVFNGVHdtWmd5YjRlcnhHbkVHeWFpcnFPWW1oMWhNTVRfT3Ztb25ZVXBtQjFNbVl3cjFLbjZYU1ZXbnhhbHdJb2FaUzJuc1BEeG1WUHdQTkFpdlg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UX2x3dGVHNDdhTHN3U0t2cWFhdFQ3cm5VSzdiM3ZWM2loWDVBNUZPSkVUendiWVNIb05xbnViUHIzMDVpVEpRXzUyVUhSVWtsTklNZXNZc0NhZFF1Sy00QjVTcDQzUGNOVEVfX0lFVk50Zk1GRUE?oc=5"
       }
     ]
   },

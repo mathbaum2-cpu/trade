@@ -2,45 +2,57 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-31T03:55:16+00:00",
-  "price": 57.77,
+  "timestamp": "2026-12-31T11:55:08+00:00",
+  "price": 57.91,
   "currency": "EUR",
-  "summary": "Solana steht bei 57,77 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,40 % und über 7 Tage gestiegen um 4,41 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,77 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📈 aufwärts (24 Std: +3,40 %)",
+  "summary": "Solana steht bei 57,91 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,19 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 12 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📈 aufwärts (24 Std: +2,19 %)",
   "changes_pct": {
-    "15 Min": 2.03108442246557,
-    "1 Std": 2.03108442246557,
-    "24 Std": 3.400751745122616,
-    "7 Tage": 4.4099042110970625
+    "15 Min": 0.2423403150423982,
+    "1 Std": 0.2423403150423982,
+    "24 Std": 2.1881065819657577,
+    "7 Tage": 3.6698890082348683
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2283168312,
-    "market_cap": 34478802839,
+    "volume_24h": 2343515925,
+    "market_cap": 34575909676,
     "market_cap_rank": 7,
-    "high_24h": 58.47,
-    "low_24h": 55.2,
-    "change_1h_pct": 0.8129,
-    "change_24h_pct": 3.92396,
-    "change_7d_pct": 4.0835,
-    "change_30d_pct": -14.7589,
+    "high_24h": 58.51,
+    "low_24h": 55.23,
+    "change_1h_pct": 0.1732,
+    "change_24h_pct": 1.76008,
+    "change_7d_pct": 0.5125,
+    "change_30d_pct": -17.2824,
     "ath": 285.6,
-    "ath_change_pct": -79.77352
+    "ath_change_pct": -79.72237
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 27,
-    "positiv": 0,
-    "negativ": 10,
-    "neutral": 17,
+    "anzahl": 12,
+    "positiv": 1,
+    "negativ": 2,
+    "neutral": 9,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 5,
-      "schwerer Schaden": 5
+      "Regulierung": 1,
+      "schwerer Schaden": 2
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Solana: 6 Billionen US$ und kein Netzwerkausfall",
+        "quelle": "sharedeals.de",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50c3ZSZnI4V2ZfdzJLTXNGUW5ocmw1WTQzSXBCdmJxRVFkRVc3Mjd6LTVWS3JJT1BSSmZBUkVGV3QzNzY4bF9rSlpaRjk0dVhDLXFnRUk2UUE0aTMzRlZVX2xINFFLckhyck1ZaTBsRjBBVm1SX0t3Z3k4Z3R3UQ?oc=5"
+      },
+      {
+        "titel": "Kann Solana seine Gewinne angesichts der anhaltenden Unterstützung durch Käufer behaupten?",
+        "quelle": "Traders Union",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzRBOE96NEd3QTdha25QN1U2Q0t4WTVIbnhaR3ZHdjJfdTRac2NUMUNTRlNYdXIzTmJZQlQ3QnB5ZUhoWDc0Yk5PNURsc1hEaThONmVyb1d2SWpzdE5nRU05RFJydV9oUVBwM1FXN2t6dmg3WTE4UzFXb2ROTHdYWUlNWERuSEhERWpKS3U1eXhKYnlzVkJsdVdETVlSS3F2STBNelJ3?oc=5"
+      },
       {
         "titel": "SOL price on Dec 30, 2026 at 7pm EST Crypto Prediction Market",
         "quelle": "Robinhood",
@@ -58,18 +70,6 @@
         "quelle": "CoinMarketCap",
         "stimmung": "neutral",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGpuTEo5SGRadkRxbnUzRWljVEptbnRGcmY0U0p1aTZXbkJwY0p2SnFWOXRtSUxsUnRuR21Damt4dTJKOG9GUk1Ga1hQUUZWX3pNM1R1ZnhibmY4U3hwSTAxUjFLeUk1WFMxSDI1M1NBcWpYOWJCT09YVVdSNVhMUDFick9xM0VFTGo2cDdhRkl6YWlvVTNv?oc=5"
-      },
-      {
-        "titel": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today?",
-        "quelle": "Yahoo Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2Rfc3BGYy1VTFNvamhzRXlzUUhyTnpuZFhhOG1lM01mNjZxWGRNdXBiaE5ZSVd5RUJ4cENyQjZzWEpFMlRRSXQ2RDUtOFpjTFZnVEdfU3pIa09nbS1na1FGeVhCc1I5elUwMWRIeExLV2I4UFhDNldXeTN4dGVCUGVJSkFDdWhNOVRFbElLUEY2MzE5dGxVeFBmTQ?oc=5"
-      },
-      {
-        "titel": "How Much Extra Staking Income Would Solana Have Needed to Beat Ethereum?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdTMyNk9OU2otX2VaWG9TZDBwVWRwR0VrelNSM3ZNMTZLYlJOdGV0LUhrRHNHVEZmcjFBZXJVeC0yNVhWNHZhRnEtOFljbmYwZTlsOUlncTNHNUJDNjVFcTQ3cDlHc2pGTTdNdjkwX1REQ0hlUWNjbmtkS1lhRHJSSGhLTWh6aUdudzBJVFVHd2NwbVNVaDFKYmxrSzlfRGt4RlhHRElBbEJ4QlpPTV83Q2hCUVVBZHRUclBBMHh5MXVka0U2ZUV0ak93?oc=5"
       }
     ]
   },

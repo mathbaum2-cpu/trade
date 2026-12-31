@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **31.12.2026 04:55 Uhr** (deutsche Zeit)
+Stand: **31.12.2026 12:55 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 57,77 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 3,40 % und über 7 Tage gestiegen um 4,41 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,77 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 57,91 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,19 % und über 7 Tage gestiegen um 3,67 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 79,72 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 12 Meldungen, eher negativ. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 57,77 €
+## Aktueller Kurs: 57,91 €
 
-- **Trend:** 📈 aufwärts (24 Std: +3,40 %)
-- **Letzte 24 Std:** Hoch 58,47 € · Tief 55,20 €
+- **Trend:** 📈 aufwärts (24 Std: +2,19 %)
+- **Letzte 24 Std:** Hoch 58,51 € · Tief 55,23 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +2,03 % |
-| 1 Std | 🟢 ▲ +2,03 % |
-| 24 Std | 🟢 ▲ +3,40 % |
-| 7 Tage | 🟢 ▲ +4,41 % |
+| 15 Min | 🟢 ▲ +0,24 % |
+| 1 Std | 🟢 ▲ +0,24 % |
+| 24 Std | 🟢 ▲ +2,19 % |
+| 7 Tage | 🟢 ▲ +3,67 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 2,3 Mrd. €
-- **Volumen ist** deutlich höher als üblich (+38,34 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 34,5 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -79,77 % davon entfernt
-- **30 Tage:** 🔴 ▼ -14,76 %
+- **Volumen ist** deutlich höher als üblich (+42,63 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 34,6 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -79,72 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,28 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
-- **Meldungen 24 Std:** 27 (0 positiv, 10 negativ) – eher negativ
-- **Kategorien:** Regulierung (5), schwerer Schaden (5)
+- **Meldungen 24 Std:** 12 (1 positiv, 2 negativ) – eher negativ
+- **Kategorien:** Regulierung (1), schwerer Schaden (2)
+  - ⚪ [Solana: 6 Billionen US$ und kein Netzwerkausfall](https://news.google.com/rss/articles/CBMifkFVX3lxTE50c3ZSZnI4V2ZfdzJLTXNGUW5ocmw1WTQzSXBCdmJxRVFkRVc3Mjd6LTVWS3JJT1BSSmZBUkVGV3QzNzY4bF9rSlpaRjk0dVhDLXFnRUk2UUE0aTMzRlZVX2xINFFLckhyck1ZaTBsRjBBVm1SX0t3Z3k4Z3R3UQ?oc=5) – _sharedeals.de_
+  - 🟢 [Kann Solana seine Gewinne angesichts der anhaltenden Unterstützung durch Käufer behaupten?](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzRBOE96NEd3QTdha25QN1U2Q0t4WTVIbnhaR3ZHdjJfdTRac2NUMUNTRlNYdXIzTmJZQlQ3QnB5ZUhoWDc0Yk5PNURsc1hEaThONmVyb1d2SWpzdE5nRU05RFJydV9oUVBwM1FXN2t6dmg3WTE4UzFXb2ROTHdYWUlNWERuSEhERWpKS3U1eXhKYnlzVkJsdVdETVlSS3F2STBNelJ3?oc=5) – _Traders Union_
   - ⚪ [SOL price on Dec 30, 2026 at 7pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeGJkN3pydXhEYXFlNGZfTHJlR3dzai1pMnBudXpxQjNxRG5pdGpndENuVUFUY3FMb0x4TEVTY0tYdEFCUk9Ub1hmd1QyNk44UmlWdUp1bklQcVA3dDNadVEybjVIVnJRMkdFd1JGelFwMGtFQVFBRTdkbE1UeS1GSWRGVVVfY0Y3OEVXUkV6N0d3Q3pYeHZqaTVWNjM0Xzd6ak1KS2YxNjd5NTJTM2c?oc=5) – _Robinhood_
-  - ⚪ [We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRUJnSi1SNGtaVlpfVkJUTHlmSWZhbUJsbkVZbDEzVVhRQVRmc243R1B4RmZXUXNzakRXTHFNUDY1N0N5anptcEJDUEdJZGlseXVnQkRxN1A1SjJWMDlRZFBFUlNPMUhzYjl6bnViUFVFODJJZDdkSDhUdlFkdHNLOW12bDhMdUo4T1R3Z1ZuVVNRUERUcFB3Tm84RjVzT0h1eWJETmczaVA3NmNGajVSLW5EeVlkRlZaV0k4N203VXR5WVNtYU5MSE1LRFg1aFM0Z0pwT1R5SXBUSlhIM09FcnJ6SGZEbGtKaWVtMA?oc=5) – _24/7 Wall St._
-  - ⚪ [Gefälschte Solana-Einzahlungen kosten Coinbase am ersten Weihnachtstag 87,5 Millionen US-Dollar](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVGpuTEo5SGRadkRxbnUzRWljVEptbnRGcmY0U0p1aTZXbkJwY0p2SnFWOXRtSUxsUnRuR21Damt4dTJKOG9GUk1Ga1hQUUZWX3pNM1R1ZnhibmY4U3hwSTAxUjFLeUk1WFMxSDI1M1NBcWpYOWJCT09YVVdSNVhMUDFick9xM0VFTGo2cDdhRkl6YWlvVTNv?oc=5) – _CoinMarketCap_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
