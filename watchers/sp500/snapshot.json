@@ -2,15 +2,15 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2027-01-01T16:42:22+00:00",
+  "timestamp": "2027-01-01T22:31:03+00:00",
   "price": 7265.61,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 140 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -0,90 %)",
+  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 114 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,27 %)",
   "changes_pct": {
     "15 Min": 0.0,
     "1 Std": 0.0,
-    "24 Std": -0.8979136431587782,
+    "24 Std": 0.2745068813037133,
     "7 Tage": -2.2247551786923117
   },
   "market_open": false,
@@ -29,10 +29,10 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 140,
-    "positiv": 21,
-    "negativ": 20,
-    "neutral": 99,
+    "anzahl": 114,
+    "positiv": 16,
+    "negativ": 19,
+    "neutral": 79,
     "tendenz": "gemischt",
     "kategorien": {
       "schwerer Schaden": 5,
@@ -40,38 +40,39 @@
       "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 6
+      "Donald Trump": 6,
+      "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-        "quelle": "Investing.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONVhRYmFoZE45MmRWSnBsd2JwTDA3dmo5NEVCZTdKdGRkajZlUFlQdE1KWW53U3lxZGc2RkwtMzU5UVBoVjMtMm5hOWNFTFF2V28zZVZVclZTNTJKTHprT1FDTm1JLWVleFBrOXFWVmFQSnBXeXpISDVsMzdoWXVwNW5kZFlkN0V2Tkc3a2tJdVIzU3BBa3hLeGtyMVhxOGxaZ0pnbWFhejBuVUYtOE1FYnNpYnFEVWNpOE14U045dVJoYm1ZSkpvTmgzS3JmbVE?oc=5"
-      },
-      {
-        "titel": "S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast",
-        "quelle": "NDTV Profit",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUU1SbElQa3JTanBnQmZLbVdLMTU2MHNUcE9KbnhJd2gzUXBLejNqSHRNR1lVMGZlRzg5R1Vxclp4RXMyX01yX2xid3lReHNGd1ZWWk1rUWRSRzBiby1BdF9BbmlHRmhSWHFKd0Fob0E2U3c5S241OVRCUFJkT1pfZTJ3eDh4U25sNTRMNHB6Wldzb1gtRGY3djVCckRwM3d4Y0lPV3NXNGZkc2QybzczY0QyeHB6bGM0dUdYQ1ZaT2R6ekRrR1drMFFrSdIB0wFBVV95cUxOWlROXy0tMlgzZDhqbGVuQWZSTWdUZVdVWGJ5cE0wbkZzZE1qR2ZLQk9rWTMzS0RoSkxZS1FWVmZSdE1DSTdMX1NiNldDUnJyODVfUDN2M0NUbDI0YlcwMFhLMjQzRXA2bWRZNjlOTWNhb25qaGdlQVdpcllIYldjM0UzcHhCZ210dzhrZldPVGFFaU9PQWh1MnEwRG1pMkZVeHlkcTV0aU1fTkppZnRzZFFLMFF3UEFRXzNtY19uMU1OZFkzblZ1TGprRjJ3X2JELUVF?oc=5"
-      },
-      {
-        "titel": "Wall Street sorta got 2026 right ... but also not really 🤨",
-        "quelle": "TKer by Sam Ro",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uc25DLUJUaUc1WmVOT3RyUEJoRmVWbWk0dE9TT2F6QTgtN1FXZERvUEQwYWNYWHdRZnBFWktFSjVRQW1sQmxwTzc2YjJ1dkt2RWs5YURmSkxjQnBnVVhFU1BCMWRoc3k5ZU44ckJUREl5LVRQalFaTGRxMEY?oc=5"
-      },
-      {
-        "titel": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+        "titel": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
         "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzBNT1RZVVRlbk5hd0s3a04tNG1lTzNkY2FWXzU0NjlrZHdrblZnbGFvb3dhTXVkZVpoZnRFQTFlZnFlVUJWUHlHZnhCYlFyYnVWcFlSNW54d3d4YUcybkhVa1JYazhOcmUwVG5tNHJQaG1ITXlWM2ktbkFNS1VfdWVUNmtJSVFyYU9Sam1YMmZwVF8yNWZlTTJhT0Z2bTM3ci05emNtOVg1djg5cmRyUDdxaE5rNHlwckZFSGhhcVo2QQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGROSE5zb2dEWTJvd2hsSkxJMUM2Z0dRRkdvSkR2OUtVemU1bmlyMHVNOWxGcVZGSkxCUzVFMGl3NE9HX0dJTXVPanNZaVA5eDZIaVoxOXIyTFlXMm5WdU53MGRaTV9RV1d1d05Jck5JQk4tVDBQOVFJWHBhY1JZR1B3WTd3Y1Uya0pHSjRYNDAzNTNybUstbGljM0tOc29CQldMNW1JNzV1am1LQ3BJMGVBd1F2UW02YjNzMXd3cjhlbDY2MlQ3alVHLThaSXl5UlJVazRFT0I4elY4R0pwQWZBWGNWSWp6YzFNSC1kZnF1MmJn?oc=5"
       },
       {
-        "titel": "Why Americans Missed Out on The European Stock Market Rally in 2026",
-        "quelle": "Yahoo Finance",
+        "titel": "Prediction: The Dow Will More Than Double Its 1,457-Point Gain in 2027. Here's What History and Wall Street Say",
+        "quelle": "Nasdaq",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGxPQ2JyWWEyNGNicGN4ZS01MG9XTFpxMDhFQjVUYTd5RDF6TFN6TG5uMkJQLXVlTHJNdjVFNDlNZmhXTVF4N3UxRUhRZkFEYjRPaGhQc3ZnUW5VYzVtSUF0WGhiZ0NZdlI3TmxZSU14X0x4U2ZpNFM4Z01PN2lyeFMzQ19YNElDWGFLVXNWUzBwQW1yOWNqQkdxZlAycmswTUJVUGNmYw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUpnTU5xUGQyMWF5SzlGYWdoMW5QWmMwOE05UmQzMGdUS1hqZkswYU9rNjB2anhCZ1kzZklrMnpxNjlsQ0pUbWNxVTVzWnFmRDZId1A3cU5EQjhtd29uZkEtd29hSlBOeEx1T2J6OUpySkxram9XZ1cyTmdJMHd0MEw5SnktV0hjaURRRkdkWG1zdTljdjhJSE8tRzgtQl9XbmoxVVlFTkt5NmpHOEp1TVo0elRMdEE?oc=5"
+      },
+      {
+        "titel": "Kirk Greene: Wall Street’s Crystal Ball Is No Substitute for Warren Buffett’s Timeless Wisdom",
+        "quelle": "Noozhawk",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzlLWjhUYWZfMjY1ejJQd2VlNFBPQmE4bXYtcDVWYXNFc3ZqVy10Unh4Q1o2TFYtM1dXdGRMOHZMYlEtYkR6WV9xWnN1NFRjYzVfaTB3SldxRzZOeG1kejBxSkxmbkd2T3d6Q18xTkE4Qk1TcFRMNlllQl9PN1F0dGhNY1pRWnhtWVQxbWFyWkVYZVlRMFkyQmtKajJONmYzT3hGSG96aFkxZ0Z1WDdYNDZuTmNWQWc?oc=5"
+      },
+      {
+        "titel": "Wall Street Posts Its Worst Year Since 2022, but These Stocks Were Among 2026's Biggest Winners",
+        "quelle": "NBC Palm Springs",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQ005QlR5YVdhTC1jb1FCeU0yYjhzbl9XM3RRRC02LVp0N0laYjNxcWVnc2ozVVUtUUkyRUw0OFVmdXdYeHVmNDZjc28tNVhSWWxjMmtuTjRkcXU2OFFxdkNxLU5ZTFdmM1gzMHRWT3Fua2dQZFJGbjJmSDNNdF9BQkd6UEhLSGQyVDB6d3QwNnZNd1ozYUQyc2p1VmR6amZHLUtVYzJobzdUUWN2bHA1OXVFbWhsdDBwVlpremdpM1pHQmNIWkJjX2t3aXBKRHZwOC1EM0NsR3pXQWNkeTJKbXFNXzJLNnFGTldHZ3ZGM044SUk?oc=5"
+      },
+      {
+        "titel": "S&P 500 ends 2026 up 6.1% despite four straight monthly losses",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORjlja1JuTERCM3Jkc0J1ZklyeWtVcVlpZFR6bXRSdUhKUWtoUjIzWDZHcm5hNjluN0VsYzg5cVFaeG0wMk03cHlONUNqY25UaVpVRFQySDI5MXRHX2ZZRFFsUVB4VzZNMndpVEJVRkxQMFZsUnQ1Z2x5UjAyYk00bmRlQzJ1cmZObjEwYkZkTQ?oc=5"
       }
     ]
   },

@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **01.01.2027 17:42 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 23:31 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 140 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 114 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.265,61 Pkt
 
-- **Trend:** 📉 abwärts (24 Std: -0,90 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,27 %)
 - **Heute:** Hoch 7.322,60 Pkt · Tief 7.217,92 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🔴 ▼ -0,90 % |
+| 24 Std | 🟢 ▲ +0,27 % |
 | 7 Tage | 🔴 ▼ -2,22 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 140 (21 positiv, 20 negativ) – gemischt
+- **Meldungen 24 Std:** 114 (16 positiv, 19 negativ) – gemischt
 - **Kategorien:** schwerer Schaden (5), Regulierung (2), Social Media (1)
-- **Wichtige Personen:** Donald Trump (6)
-  - ⚪ [Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers](https://news.google.com/rss/articles/CBMizwFBVV95cUxONVhRYmFoZE45MmRWSnBsd2JwTDA3dmo5NEVCZTdKdGRkajZlUFlQdE1KWW53U3lxZGc2RkwtMzU5UVBoVjMtMm5hOWNFTFF2V28zZVZVclZTNTJKTHprT1FDTm1JLWVleFBrOXFWVmFQSnBXeXpISDVsMzdoWXVwNW5kZFlkN0V2Tkc3a2tJdVIzU3BBa3hLeGtyMVhxOGxaZ0pnbWFhejBuVUYtOE1FYnNpYnFEVWNpOE14U045dVJoYm1ZSkpvTmgzS3JmbVE?oc=5) – _Investing.com_
-  - ⚪ [S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUU1SbElQa3JTanBnQmZLbVdLMTU2MHNUcE9KbnhJd2gzUXBLejNqSHRNR1lVMGZlRzg5R1Vxclp4RXMyX01yX2xid3lReHNGd1ZWWk1rUWRSRzBiby1BdF9BbmlHRmhSWHFKd0Fob0E2U3c5S241OVRCUFJkT1pfZTJ3eDh4U25sNTRMNHB6Wldzb1gtRGY3djVCckRwM3d4Y0lPV3NXNGZkc2QybzczY0QyeHB6bGM0dUdYQ1ZaT2R6ekRrR1drMFFrSdIB0wFBVV95cUxOWlROXy0tMlgzZDhqbGVuQWZSTWdUZVdVWGJ5cE0wbkZzZE1qR2ZLQk9rWTMzS0RoSkxZS1FWVmZSdE1DSTdMX1NiNldDUnJyODVfUDN2M0NUbDI0YlcwMFhLMjQzRXA2bWRZNjlOTWNhb25qaGdlQVdpcllIYldjM0UzcHhCZ210dzhrZldPVGFFaU9PQWh1MnEwRG1pMkZVeHlkcTV0aU1fTkppZnRzZFFLMFF3UEFRXzNtY19uMU1OZFkzblZ1TGprRjJ3X2JELUVF?oc=5) – _NDTV Profit_
-  - ⚪ [Wall Street sorta got 2026 right ... but also not really 🤨](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uc25DLUJUaUc1WmVOT3RyUEJoRmVWbWk0dE9TT2F6QTgtN1FXZERvUEQwYWNYWHdRZnBFWktFSjVRQW1sQmxwTzc2YjJ1dkt2RWs5YURmSkxjQnBnVVhFU1BCMWRoc3k5ZU44ckJUREl5LVRQalFaTGRxMEY?oc=5) – _TKer by Sam Ro_
+- **Wichtige Personen:** Donald Trump (6), Elon Musk (1)
+  - ⚪ [Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGROSE5zb2dEWTJvd2hsSkxJMUM2Z0dRRkdvSkR2OUtVemU1bmlyMHVNOWxGcVZGSkxCUzVFMGl3NE9HX0dJTXVPanNZaVA5eDZIaVoxOXIyTFlXMm5WdU53MGRaTV9RV1d1d05Jck5JQk4tVDBQOVFJWHBhY1JZR1B3WTd3Y1Uya0pHSjRYNDAzNTNybUstbGljM0tOc29CQldMNW1JNzV1am1LQ3BJMGVBd1F2UW02YjNzMXd3cjhlbDY2MlQ3alVHLThaSXl5UlJVazRFT0I4elY4R0pwQWZBWGNWSWp6YzFNSC1kZnF1MmJn?oc=5) – _The Motley Fool_
+  - 🟢 [Prediction: The Dow Will More Than Double Its 1,457-Point Gain in 2027. Here's What History and Wall Street Say](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUpnTU5xUGQyMWF5SzlGYWdoMW5QWmMwOE05UmQzMGdUS1hqZkswYU9rNjB2anhCZ1kzZklrMnpxNjlsQ0pUbWNxVTVzWnFmRDZId1A3cU5EQjhtd29uZkEtd29hSlBOeEx1T2J6OUpySkxram9XZ1cyTmdJMHd0MEw5SnktV0hjaURRRkdkWG1zdTljdjhJSE8tRzgtQl9XbmoxVVlFTkt5NmpHOEp1TVo0elRMdEE?oc=5) – _Nasdaq_
+  - ⚪ [Kirk Greene: Wall Street’s Crystal Ball Is No Substitute for Warren Buffett’s Timeless Wisdom](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzlLWjhUYWZfMjY1ejJQd2VlNFBPQmE4bXYtcDVWYXNFc3ZqVy10Unh4Q1o2TFYtM1dXdGRMOHZMYlEtYkR6WV9xWnN1NFRjYzVfaTB3SldxRzZOeG1kejBxSkxmbkd2T3d6Q18xTkE4Qk1TcFRMNlllQl9PN1F0dGhNY1pRWnhtWVQxbWFyWkVYZVlRMFkyQmtKajJONmYzT3hGSG96aFkxZ0Z1WDdYNDZuTmNWQWc?oc=5) – _Noozhawk_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

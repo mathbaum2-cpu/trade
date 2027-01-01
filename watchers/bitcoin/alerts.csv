@@ -47,3 +47,4 @@ timestamp,window,change_pct,price,text
 2026-12-31T03:55:16+00:00,24 Std,6.245,48183.0,"Bitcoin ist in 24 Std um 6,24 % gestiegen (Grenze: 5,0 %)"
 2026-12-31T19:48:56+00:00,15 Min,-3.032,46728.0,"Bitcoin ist in 15 Min um 3,03 % gefallen (Grenze: 1,5 %)"
 2026-12-31T19:48:56+00:00,1 Std,-3.032,46728.0,"Bitcoin ist in 1 Std um 3,03 % gefallen (Grenze: 3,0 %)"
+2027-01-01T22:31:03+00:00,15 Min,-2.503,45336.0,"Bitcoin ist in 15 Min um 2,50 % gefallen (Grenze: 1,5 %)"

@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **01.01.2027 17:42 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 23:31 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 57,50 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,71 % und über 7 Tage gestiegen um 1,09 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 79,87 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 56,32 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,09 % und über 7 Tage gefallen um 0,98 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,28 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 21 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 57,50 €
+## Aktueller Kurs: 56,32 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,71 %)
-- **Letzte 24 Std:** Hoch 57,95 € · Tief 56,03 €
+- **Trend:** ➡️ seitwärts (24 Std: +0,09 %)
+- **Letzte 24 Std:** Hoch 57,99 € · Tief 55,98 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,81 % |
-| 1 Std | 🟢 ▲ +0,81 % |
-| 24 Std | 🔴 ▼ -0,71 % |
-| 7 Tage | 🟢 ▲ +1,09 % |
+| 15 Min | 🔴 ▼ -2,05 % |
+| 1 Std | 🔴 ▼ -2,05 % |
+| 24 Std | 🟢 ▲ +0,09 % |
+| 7 Tage | 🔴 ▼ -0,98 % |
 
 ## Markt & Faktoren
 
 - **Handelsvolumen 24 Std:** 1,5 Mrd. €
-- **Volumen ist** im üblichen Bereich (-8,58 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 34,3 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -79,87 % davon entfernt
-- **30 Tage:** 🔴 ▼ -16,24 %
+- **Volumen ist** im üblichen Bereich (-8,13 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 33,6 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -80,28 % davon entfernt
+- **30 Tage:** 🔴 ▼ -18,09 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
-- **Meldungen 24 Std:** 20 (3 positiv, 4 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (1), Regulierung (3)
-  - 🔴 [Coinbase Exploit: $87.5M Solana Bug, What Is Confirmed](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZjBVWHhBSUhKN0JHWVR4aTlHTHVicDNnWExFb282eHZVTmljS3IwRXdjZEdmanA2UmZPR2Q3T1QtTGlMVUtqenhBdHFsY0g2MFN2QXZZN3lvaDNBT3NzSVRHUndubk11aWR0RERaa1JyOEVSRHpFRjZmT2JEYTF0aFBKUFJHaGJTNElYOV9naTg2cmFibGc?oc=5) – _shattered.io_
-  - 🟢 [Perplexity AI Predicts Solana Rebound to $125: SOL Outlook](https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5) – _Cryptonews_
-  - ⚪ [Solana 2026 Year in Review: 100% Uptime, $6 Trillion in Stablecoin Transfers, and Wall Street Moves Onchain](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYldaRVV3RENqRldhT3RDSkt2Qk02MlJINjYzc2kxek1RTnVpVFMtQklPUzMyejhXLVdVWVlGTjdVYkI5UmhZdHNSTDdNQnIxX21lc0tiVHJaYTRRQWRLZkRPUlBSWXBWQnBpY3Nkb3Y3VjU3eDF5eDZBZm1IZGVYb2M4dVVxUQ?oc=5) – _https://genfinity.io/_
+- **Meldungen 24 Std:** 21 (3 positiv, 3 negativ) – gemischt
+- **Kategorien:** Regulierung (5), schwerer Schaden (1)
+  - 🔴 [Bitcoin Falls Below $48,000 as Ether and Solana Slide](https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVFkOVUyNDdjbjM1N1V1NU11VjVhN0ZiYjNpNGl0WklXaVk2TWZxa21zbndoMXpNeURWTS1SQnVTNHVYQzdnZlhIT1RiX3d4STJ5dGJlNGhHLUNEakJZMlk1QVFVc0dyWjRmYzROZFZ5dWM1ZUo5ekVWRGNzb3c4Z21tSlIxRVlRODRTaHIzYlQ?oc=5) – _The Defiant_
+  - 🟢 [Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53](https://news.google.com/rss/articles/CBMivgFBVV95cUxNZldOZUNRblNnR2dWN3FZZHJnTnBHemFBWllwZTAzcFBtRVEyVnZBOGVjeU04TWZGMEJJVy00VzFRQ19TZUQ3RGFKMDVaQkFGajV0YzRWazhUUTJFeEgtRDdERDRTdEc0OWFKSXA1RkM0QmFJdF9QZkhMWXNKcDl3YjRmY3cySk52Y1d2R3FVNlZ6MGxIbUwtXzJlekdhRlluNWZuVWl1UHlkTVdIZk5PTXB2NnZOSnhrQVlWVFBR?oc=5) – _TradingNEWS_
+  - ⚪ [Spot ETF Flows: Bitcoin, Ether Out; Solana In](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDdvbXpmdzJDN3NOUUstSEFLUlNtenY5WjhnV3JRS0NLbGw3VzZOdzlXNmdfS2tNQ3NzaHhSQTRNUFJlQzVCbUlJWllCbzgwR0wxblIxYTExYkF6QS1yQk43RTVUNUdDMDR0cktyQm9JeUd0bzNuc2hBOFNCb3JPdEhtVEUtNExYQmI5aHU2eFZ5Zw?oc=5) – _Briefs Finance_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
