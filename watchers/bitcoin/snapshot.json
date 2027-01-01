@@ -2,45 +2,42 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2026-12-31T19:48:56+00:00",
-  "price": 46728.0,
+  "timestamp": "2027-01-01T01:01:09+00:00",
+  "price": 46656.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.728,00 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 2,43 % und über 7 Tage gestiegen um 1,66 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 56,60 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 178 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 15 Min um 3,03 % gefallen (Grenze: 1,5 %); Bitcoin ist in 1 Std um 3,03 % gefallen (Grenze: 3,0 %).",
-  "trend": "📈 aufwärts (24 Std: +2,43 %)",
+  "summary": "Bitcoin steht bei 46.656,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,69 % und über 7 Tage gestiegen um 1,33 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 56,66 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 177 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,69 %)",
   "changes_pct": {
-    "15 Min": -3.0318122393077256,
-    "1 Std": -3.0318122393077256,
-    "24 Std": 2.431004625265788,
-    "7 Tage": 1.6599586642010227
+    "15 Min": -0.15408320493066258,
+    "1 Std": -0.15408320493066258,
+    "24 Std": -0.6854272212525012,
+    "7 Tage": 1.3269627538277773
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 31476429019,
-    "market_cap": 940478024835,
+    "volume_24h": 26775332987,
+    "market_cap": 938652609153,
     "market_cap_rank": 1,
-    "high_24h": 48913,
-    "low_24h": 45705,
-    "change_1h_pct": 0.1241,
-    "change_24h_pct": 2.54455,
-    "change_7d_pct": -0.8734,
-    "change_30d_pct": -18.7875,
+    "high_24h": 48724,
+    "low_24h": 46417,
+    "change_1h_pct": -0.3028,
+    "change_24h_pct": -3.56203,
+    "change_7d_pct": -0.0553,
+    "change_30d_pct": -17.5374,
     "ath": 107662,
-    "ath_change_pct": -56.59703
+    "ath_change_pct": -56.66394
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 3,03 % gefallen (Grenze: 1,5 %)",
-    "Bitcoin ist in 1 Std um 3,03 % gefallen (Grenze: 3,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 178,
-    "positiv": 36,
-    "negativ": 30,
-    "neutral": 112,
+    "anzahl": 177,
+    "positiv": 37,
+    "negativ": 26,
+    "neutral": 114,
     "tendenz": "gemischt",
     "kategorien": {
       "schwerer Schaden": 7,
-      "Regulierung": 11
+      "Regulierung": 10
     },
     "personen": {
       "Donald Trump": 7,
@@ -48,40 +45,40 @@
     },
     "schlagzeilen": [
       {
-        "titel": "Why is Bitcoin Falling? Trump’s Iran Move Shakes Markets!",
-        "quelle": "Cryptonews.net",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yLWt1el95Y0J2RnlaNEdBS3NDNVBOOFgyMWxCVHFuY0x1c1NFeF9jUldSejdlTWozdEUtZzdNcTVuMm1UTXBEc0ozeHFwMUt4SjJtc0NlSmo?oc=5"
-      },
-      {
-        "titel": "Bitcoin May Still Be a 'Falling Knife, Michael Howell Argues",
-        "quelle": "Benzinga",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNU1JNFBWNDdCSzh4OU1ZZlBveU9LUjBTTEp0TTg4THh1VXpXcjc4NHBYNE9Lc1h5SDd5WGRHamtfTDFyZW1USUJZSGk2bk5wU0JobUY5RlJUa1p1Q2Z2MGxGQ0VVSnJNWFNwcXFXcTZzU1BnZktUbzRHMnUzd1paSmQxX051djlMT3FSakJadWdTSmhGUmVfbl9LNDBNczRfd3pyZmtOY0pLMXFoNHhQVjVlaERhMDF2aXRaeA?oc=5"
-      },
-      {
-        "titel": "Bitcoin-Kurssignal verbessert sich, während Wallet-Transfers die Daten verzerren",
-        "quelle": "CoinMarketCap",
+        "titel": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+        "quelle": "The Defiant",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmN0aDY0OGJPUGU3TnJlQjBGS1JiTnhuSW4xQVZXSlVLS2E0NUN1YVdMODNETUtpdW1pYm96OXdnejhMTG85Rl9HLVQ1NmNNVHRMejVwMzBvcmxWVGJsY0lrQTVrVmNjcGlHNWR2X1ZzODBKUUJ1cXRadUJaMVpONDduSzQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0JqRFdEeHZvRS1lYjdvVGlDbkRKMHlMNk9ZSEZLZ3E5QTFiUmJ4ZGFNMzk4MXItNnJheE42ZGItMGM2RzZ3NTVFZVhqTm9kRENBbGhyWER5NDE2MFhTNHNkR0dwQzh1LU9HaF9sUlctT250SF9wYXJvNkh4a0hwYmF2cWJCVnBOUlRSalFzd3J4NFF2YzBsWg?oc=5"
       },
       {
-        "titel": "Strategy Aktie steigt nach Bitcoin-Erholung",
-        "quelle": "FinanceFeeds",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeDF5RkpyRjU1V1RLeVV4U0RhQ1FNZUxNMW9TcW1FbGFSVWl4cDdEZFZBRXFWcXptQ0R1aFdqZTF6Z0J0VWF0anhBLWdZVThKSXlOUU9ZODlFWEo2S0VoTC16NGc1S2ptbzZ4ZmNCT2ducmdHTi1Ra2JwUzRaa1RLTw?oc=5"
+        "titel": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
+        "quelle": "The Defiant",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGtZanlSUGtMcEhUOGpFLVFlUGlveFRFRVNGQTRNaFpIaFBjaHpSVzFLam5JTVoxN3pIMW1Ib3BybHR5anEyMnpsa2diQWowYUhzQVRRM3VmeC04VzVjYlR5T2pzazNkRVhGQWNXMERHMjJZSXhua1Y1dTVXRW9pWnpRLWtlNW0zbVFQc2JLUjA1R2c?oc=5"
       },
       {
-        "titel": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-        "quelle": "The Block",
+        "titel": "5 Crypto Predictions For 2027 That Have Nothing To Do With Bitcoin Prices",
+        "quelle": "Forbes",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMzNiUUlQLXg2YkhFTEJ5U2FQV3VHOE1HWTBSNi14Mkc3NWxzbmJUQno5b2R5dWtXTjF0anc1cGNmUGZGeDZjTUtDX0wyZ1p3VmZ4RzNuZmVKWFBxblVPMzhoaXhveUFWeEs2SWozNFFVaU4yeGRXaGl6UnVUdFRkX0NlU3pJQnM1X0phSmxoSVR3Nm1URk54bW8yX1RGLWFZdVlFUlFZandPeG45cGxBRGp1YUVMVmVyeUtOejFVeWtpUDRESjBQMEduTWNNM0xPWVR6d21qYjVHbnN2amt6NTkzaFpQdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjE4c3VFZHVtN2JwUjVKVF9CcjBVZjFaT285Q0M0R2xwd3podGc0NGs0WHhrM0F5dExwRzVZSzlFVjA4ZFYtal90V3A1eGN0akpFODhmUG9DWExuLWQzNDFwVFRBS25oUndqMEJEMWN6eERyUEdkTTJNQWF6bnR4cnZoclZrNTNaWWF4bVBrWWx6NFRtUGZWV2NObXBoRENLakU1eVhndER1dXJwZy0wOGFmd1A5cjFwamx5M2tYQUlTeHIxMU83Mw?oc=5"
+      },
+      {
+        "titel": "NIP Group's Bitcoin strategy takes serious hit as BTC now costs NIP more to mine than its worth",
+        "quelle": "Dust2.us",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkw3R2lDdnAyS2piZ0x6dXhFdmwyZXQtbGhPNnRINnNLMVE0NUc3elhyd0kwbUd1STRpU0xOaks2Y2FZTGFvaTdoMlZsUnQ0R3BUQ3NLdjQzMjFJVjdrdm9lLTdYbldZcy1yMDUxQnRUenhRbGEwbkhmY3hzNHhhejFTQU0wbTNvMU1ndUtrVlRhSmRmTmRMX3RrT3duQTBBU28zY3MtQXlBc0RLMU12OEZaR254QzNmVzhCYVJibVVXSUFB?oc=5"
+      },
+      {
+        "titel": "BTC price range on Dec 31, 2026 at 8pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHQzTnNwaDlqMlN4a284N0ZwS3pBTy1FME5OQk1GQWQ0dGRhVTZ4bUpJTjhuTXc1RTkwREcza1ZxNTczbmE2d0xUS1F6ZXp0QWhITGRuX3lJV0lRbkd2R29NVlVJRFpoeEZUZng4Tl82N01XbGlWOTNJTFJWdE9IUzdqTm1Oc3d3TFh4Qk1pOUZucVpLendWZzZ6ZU5iVDRwREdFaDBiZzBQSm1LMEpGUXViaVFjQQ?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 19,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 13
+    "vor_einer_woche": 15
   }
 }

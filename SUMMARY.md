@@ -1,30 +1,26 @@
 # 📈 Kurs-Übersicht
 
-Stand: **31.12.2026 20:48 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 02:01 Uhr** (deutsche Zeit)
 
 | Watcher | Kurs | 15 Min | 1 Std | 24 Std | 7 Tage | Trend |
 |---|---:|---:|---:|---:|---:|---|
-| [Bitcoin](watchers/bitcoin/REPORT.md) | 46.728,00 € | 🔴 ▼ -3,03 % | 🔴 ▼ -3,03 % | 🟢 ▲ +2,43 % | 🟢 ▲ +1,66 % | 📈 aufwärts (24 Std: +2,43 %) |
-| [Solana](watchers/solana/REPORT.md) | 56,27 € | 🔴 ▼ -2,83 % | 🔴 ▼ -2,83 % | 🟢 ▲ +1,52 % | 🔴 ▼ -1,93 % | ➡️ seitwärts (24 Std: +1,52 %) |
-| [S&P 500](watchers/sp500/REPORT.md) | 7.245,72 Pkt | 🔴 ▼ -1,17 % | 🔴 ▼ -1,17 % | 🔴 ▼ -1,22 % | 🔴 ▼ -2,47 % | 📉 abwärts (24 Std: -1,22 %) |
+| [Bitcoin](watchers/bitcoin/REPORT.md) | 46.656,00 € | 🔴 ▼ -0,15 % | 🔴 ▼ -0,15 % | 🔴 ▼ -0,69 % | 🟢 ▲ +1,33 % | ➡️ seitwärts (24 Std: -0,69 %) |
+| [Solana](watchers/solana/REPORT.md) | 56,74 € | 🟢 ▲ +0,84 % | 🟢 ▲ +0,84 % | 🟢 ▲ +0,21 % | 🔴 ▼ -0,86 % | ➡️ seitwärts (24 Std: +0,21 %) |
+| [S&P 500](watchers/sp500/REPORT.md) | 7.265,61 Pkt | 🟢 ▲ +0,27 % | 🟢 ▲ +0,27 % | 🔴 ▼ -0,90 % | 🔴 ▼ -2,22 % | 📉 abwärts (24 Std: -0,90 %) |
 
-**Seit dem letzten Lauf:** am stärksten gefallen: Bitcoin (-3,03 %).
+**Seit dem letzten Lauf:** am stärksten gestiegen: Solana (+0,84 %), am stärksten gefallen: Bitcoin (-0,15 %).
 
 ## Warnungen
 
-- ⚠️ Bitcoin ist in 15 Min um 3,03 % gefallen (Grenze: 1,5 %)
-- ⚠️ Bitcoin ist in 1 Std um 3,03 % gefallen (Grenze: 3,0 %)
-- ⚠️ Solana ist in 15 Min um 2,83 % gefallen (Grenze: 2,5 %)
-- ⚠️ S&P 500 ist in 15 Min um 1,17 % gefallen (Grenze: 0,5 %)
-- ⚠️ S&P 500 ist in 1 Std um 1,17 % gefallen (Grenze: 1,0 %)
+- ✅ Keine auffälligen Bewegungen.
 
 ## [Medien](media/REPORT.md)
 
 - Krypto-Stimmung (Fear & Greed): **19/100 – extreme Angst**
-- Bitcoin: 178 Meldungen in 24 Std, gemischt
-- Solana: 17 Meldungen in 24 Std, gemischt
-- S&P 500: 196 Meldungen in 24 Std, gemischt
-- Allgemeiner Markt: 342 Meldungen in 24 Std, gemischt
+- Bitcoin: 177 Meldungen in 24 Std, gemischt
+- Solana: 16 Meldungen in 24 Std, eher positiv
+- S&P 500: 188 Meldungen in 24 Std, gemischt
+- Allgemeiner Markt: 388 Meldungen in 24 Std, eher positiv
 
 _Details zu jedem Asset: auf den Namen in der Tabelle klicken._  
 _– bedeutet: noch nicht genug Verlauf für diesen Zeitraum._

@@ -2,81 +2,79 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2026-12-31T19:48:56+00:00",
-  "price": 56.27,
+  "timestamp": "2027-01-01T01:01:09+00:00",
+  "price": 56.74,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,27 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 1,52 % und über 7 Tage gefallen um 1,93 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,30 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 17 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Solana ist in 15 Min um 2,83 % gefallen (Grenze: 2,5 %).",
-  "trend": "➡️ seitwärts (24 Std: +1,52 %)",
+  "summary": "Solana steht bei 56,74 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,21 % und über 7 Tage gefallen um 0,86 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,13 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 16 Meldungen, eher positiv. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: +0,21 %)",
   "changes_pct": {
-    "15 Min": -2.8319806596442643,
-    "1 Std": -2.8319806596442643,
-    "24 Std": 1.5154248601840221,
-    "7 Tage": -1.9344719414430105
+    "15 Min": 0.8352585747289831,
+    "1 Std": 0.8352585747289831,
+    "24 Std": 0.2119392440833708,
+    "7 Tage": -0.8561943036868686
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 3142734001,
-    "market_cap": 33591072060,
+    "volume_24h": 2860781844,
+    "market_cap": 33865818957,
     "market_cap_rank": 7,
-    "high_24h": 59.59,
-    "low_24h": 55.63,
-    "change_1h_pct": -0.0936,
-    "change_24h_pct": 1.70753,
-    "change_7d_pct": -3.0641,
-    "change_30d_pct": -18.9871,
+    "high_24h": 59.58,
+    "low_24h": 56.03,
+    "change_1h_pct": 0.1469,
+    "change_24h_pct": -2.58929,
+    "change_7d_pct": -2.2364,
+    "change_30d_pct": -17.3629,
     "ath": 285.6,
-    "ath_change_pct": -80.29658
+    "ath_change_pct": -80.13223
   },
-  "alerts": [
-    "Solana ist in 15 Min um 2,83 % gefallen (Grenze: 2,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 17,
-    "positiv": 3,
+    "anzahl": 16,
+    "positiv": 4,
     "negativ": 2,
-    "neutral": 12,
-    "tendenz": "gemischt",
+    "neutral": 10,
+    "tendenz": "eher positiv",
     "kategorien": {
-      "Regulierung": 2
+      "Regulierung": 3
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Could Solana’s Institutional Demand Overtake Ethereum’s in 2027?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNVFqU0FEcXlNVkJTQU42U3JOQlJ1dGhoelFRQTJ5V3Bfa19vZTdjU05iS18yT2JEaVEtdTFzY25hR190eWdUTzBTdWlJMWFuU3FIX3lsdWd0NFBlWkxRZ1hzY2h6VDdtQkJxbkppMUpzVS1WVkNIRGUyYU9wN0ZIT3Q2VklXa25qb3BTYkZ5MF9yQ004aHRtTjNSeWxZWGhMU1NxclFLU0Nxb3FTYzdoU24xLUJUVk5sR0I5bA?oc=5"
+      },
+      {
+        "titel": "Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut",
+        "quelle": "TradingNEWS",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGM0RFVwcVdVbnF0UVhtMDRjMDQ5RTh6RjVIN0lTMHAyZnVCbTB0d3U2WEFMZ0JCY3pTTWtwQUwtRGNLSnNnb3NPMlVQX1VCQkNjNHNQbHBSS3NlNnFXcFRLTG5haEt1bTM3MGpNSjY3NXBmTTZHQUpJM2o2M1B5ZE9qRW91TkZzUXpic1ZvdlZ3S0ltYW5YWDBnSlhjdU1zdzhfZm9VUlpNVnM?oc=5"
+      },
+      {
+        "titel": "SOL price on Dec 31, 2026 at 3pm EST Crypto Prediction Market",
+        "quelle": "Robinhood",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUlpVHNZT1VtMWs3alZfNVpEOTlyMVBpZU5LSlhqVkl1V0NRREpGSnpHa0VkVVQ3T0dvVkQ5LW1NUXJaZVFWSHNuQlk0V2hVVlVfb0dWUWdRZHpubDl2TWVYcS12VVRTeVUtcFZ0dHBzWlZsOHE3SWNjU3lfaG5QWnM1b1dOS1Y4MEhFNHZWemNjdUdpV1FzWUY0TUtkMjlYRnYxWUJvUUNpVzZIdVE?oc=5"
+      },
+      {
+        "titel": "Solana legt zu, während der branchenweite Marktrückgang die Krypto-Trader beschäftigt",
+        "quelle": "Traders Union",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTh0aWFiRzVJR1F1NTlZREdMNEw5T2MyX2pvNHVxOVVRZkRBem5lSzdYVzlHZWh3UjQ1dTJmbU04TC1sdkkxc0t2N3hnUUFMdEM4V0hfci1fVmlBM2ZSVEh4ejZ3VnRPSGFlMW5DQTZRaVpvNXVtQ1VZZUNJbWp3NlljVWcxb2kxWVVsakltbmpDMk1ucDFWSTZNSm9ET2psel9IbzdB?oc=5"
+      },
       {
         "titel": "Wie viel Verlust eine Solana-Investition von vor 5 Jahren bedeutet hätte",
         "quelle": "finanzen.at",
         "stimmung": "negativ",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1NQdHFLSVd4dXhNZENIQ20wMGlmVWRPTFZZQXlzVXFTazkwT21qWUpPZlNGbkwzV0ZPRzVqQk5Qb2hLYmI2bDBXV1Y1Tkx3R0ZDTFhHSjJyMmdYQnRSbjZfR1dkWmhZeGZXeXZkU2NBd19EV0dONkJDN09XekxyVm82aFB2TFFCcHU5RTU3dURRcFBMTDBPUU04RXRBMmNjS1hkTHZ0cHM1UFVFTk9nanhaUkJTNFhQWmFjQ3Q3NGJUZVJKNHc?oc=5"
-      },
-      {
-        "titel": "So viel Wert wäre mit einem Investment in Solana von vor 5 Jahren verloren gegangen",
-        "quelle": "finanzen.ch",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYU95R09icExLM2lNUDlwbkV6dm9JNlpyWjJtLTN4THZlb08zb3hiUm4tQUIyLVJtU09RamlzNEtUMDFodVBVaGNTRlVCMWR4SE5SejZ0WlJHTXk1SlF5enI1ZG9IS2V1UGJLd0xxc0x5Rm40TEFJMUFBMklld3Y5YktxTFVKT1hLZk9jb0RNaW9wdGZKNjk0TUZTX0R0Rm9xZjhKMl9TOXhCbWtPcUg0SlhmY3BMcW9uYkhwZThWbm1HdEpJYy1BZ3lVV1hqam1waFI3XzZR?oc=5"
-      },
-      {
-        "titel": "Solana: Wie viel Verlust ein Investment von vor 5 Jahren bedeutet hätte",
-        "quelle": "Finanzen.net",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVY1SkoxU3Bndks5TFZrekVGb3Y5clRhdUNxY3hkaXRsZ0c2a2NnamFVREZGU3pRZkoySWRma0hWRmtNelpuSElXcW9WQWMtR0wxN2Zhc1h5UjVyYWhKMlgwSjN6UDF1YTd5aXBiakw5TGlzMXJPalYxMkRDSkVYMEh4YWFCQjRpMmI5WUJMN2traEhEbTJWOExFdG9RaGx3LTlwVHN2ZkRxa1hqTnlXZWlVajRVbmtWNjBDTndON2k?oc=5"
-      },
-      {
-        "titel": "XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up",
-        "quelle": "TradingView",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVpiN1REenU5aGxjSmZmWWliQUhUZmpEMkJUQ3BwTHpNWVJhQWdjWEF6VHJmLWJNc2pQd25aNEU4SUNNLXFMWDB4Y2hwS2xmWWZvT1daWjJHUlRhRUNrRGk0YkVGNFRtT0pWLS1SNE5GZXQxbElSaklrQWJXVy13MV8yUXZscmtHUUxTUkctMDJrVHFkNkkyVjNRUENSSHJTVUVIN3YxdDhWTHBpbEZSLWZTXzcyUVB6M0FuRQ?oc=5"
-      },
-      {
-        "titel": "Most large cryptocurrencies rise on Cardano, Solana increases",
-        "quelle": "MarketWatch",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmRjWEUzWGhDSUtHamZxYjMzVHhvYVBQTDhEcTFHSjN2LXhZeEtXSTFkZFVSVEJJZllhcVFveEpQYk1rMTFnZGNtNGtfLXhKbnh5clJlLWVEbzFqcW9EQ2F4SV92UkU0REJybDcxcllrQlBta1FhOThYZVFDSVRHejhnazMyY0gyWUliT215bGlUMkpCZ0dSQ2VHZXRLYVBDd2lycmk3TW11NGd4ZE5jd1F6SGxUWnFDeUN0bA?oc=5"
       }
     ]
   },
   "fear_greed": {
     "wert": 19,
     "stimmung": "extreme Angst",
-    "vor_einer_woche": 13
+    "vor_einer_woche": 15
   }
 }

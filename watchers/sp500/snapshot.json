@@ -2,79 +2,76 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2026-12-31T19:48:56+00:00",
-  "price": 7245.72,
+  "timestamp": "2027-01-01T01:01:09+00:00",
+  "price": 7265.61,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.246 Punkten. Gegenüber dem Vortag ist er gefallen um 1,17 %, über einen Monat gefallen um 1,35 %. Die Börse ist gerade geöffnet. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 8,26 %. In den Medien gab es in den letzten 24 Stunden 196 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Achtung: S&P 500 ist in 15 Min um 1,17 % gefallen (Grenze: 0,5 %); S&P 500 ist in 1 Std um 1,17 % gefallen (Grenze: 1,0 %).",
-  "trend": "📉 abwärts (24 Std: -1,22 %)",
+  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 188 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -0,90 %)",
   "changes_pct": {
-    "15 Min": -1.1692109599205525,
-    "1 Std": -1.1692109599205525,
-    "24 Std": -1.2169085668945152,
-    "7 Tage": -2.468926416785793
+    "15 Min": 0.2745068813037133,
+    "1 Std": 0.2745068813037133,
+    "24 Std": -0.8979136431587782,
+    "7 Tage": -2.2247551786923117
   },
-  "market_open": true,
+  "market_open": false,
   "factors": {
-    "volume_day": 1032548000,
-    "volume_avg_1mo": 5273455000.0,
+    "volume_day": 2139651000,
+    "volume_avg_1mo": 5201865714.285714,
     "day_high": 7322.6,
     "day_low": 7217.92,
     "high_52w": 7844.52,
     "low_52w": 6316.91,
-    "change_day_pct": -1.1692101700530022,
-    "change_5d_pct": -1.7987534283697753,
-    "change_1mo_pct": -1.3480411224379798,
-    "market_open": true
+    "change_day_pct": -0.8979128511229872,
+    "change_5d_pct": -1.5291842490046232,
+    "change_1mo_pct": -1.8717780672683582,
+    "market_open": false
   },
-  "alerts": [
-    "S&P 500 ist in 15 Min um 1,17 % gefallen (Grenze: 0,5 %)",
-    "S&P 500 ist in 1 Std um 1,17 % gefallen (Grenze: 1,0 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 196,
-    "positiv": 28,
-    "negativ": 26,
-    "neutral": 142,
+    "anzahl": 188,
+    "positiv": 27,
+    "negativ": 24,
+    "neutral": 137,
     "tendenz": "gemischt",
     "kategorien": {
-      "schwerer Schaden": 5,
       "Social Media": 3,
-      "Regulierung": 10
+      "schwerer Schaden": 6,
+      "Regulierung": 9
     },
     "personen": {
-      "Donald Trump": 17
+      "Donald Trump": 9
     },
     "schlagzeilen": [
       {
-        "titel": "STOXX 600 beats S&P 500 in 2026 — would you move your money?",
-        "quelle": "moneywise.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGs3RlQ0a3pobWhHamVHQTBpSTNjeVA0bXViWk9jMUNVTlNxY2hGc0l2S254TG1UVER1MG9CZTIxOWpmLVhvMkpMMUQ0LVFSeEN3UDNLQXhPTEtJR0wtYjZXODFEQS1iVlRLVkZwbG94MlZWVEZvaHJxaEVQY0MtdG9XcWVwWXlPNjlFOXdWWk0?oc=5"
-      },
-      {
-        "titel": "Wall Street startet schwächer in letzten Handelstag des Jahres",
-        "quelle": "Cash",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGhNaU1VR1VqSlhNS0x1b2E1OVlhQ2tCZ3VVTE85dlVtSmdFb1NTdERpbjBpbmxYZnhZWGFzT0pVRDFlcjZCelRrNGhaZXdmUzRJOG5vRUJsb3ZwcnlVa1NHUGc0NHB2REd3OVFmWGhmN3U5U0RRTDJOenRfTmEzODBDZXBsdmh1R1NMZVVXUVg2NG93a0ZNMS13?oc=5"
-      },
-      {
-        "titel": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-        "quelle": "Nasdaq",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWNrUm5MZmdkRUQ0M2RWdUlidXBOWjBTaUlBMTRJempNaEZRUHQ3bzlmT2loZUtHcE9JeHpncUNmVnl0VGQ4elJJRWRDbmNwMWw1Q1kzNVgwbDYyS3B2X0JwSnlOUmhvcWxLbGpWVGRDdEhXRHlZNHJDaG43SkxzSW5aNUlxbGZLUnBOcERldFZUOUZVZjFLZzdSeXJNbU9FSlpsRzRTT1F3VkE?oc=5"
-      },
-      {
-        "titel": "Most Active S&P 500 Stocks in Latest Session: NVDA Leads Volume, FCX Jumps 12.45%",
-        "quelle": "ChartMill",
+        "titel": "S&P 500 Snapshot: Index Posts 6.1% Annual Gain",
+        "quelle": "Advisor Perspectives",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYkV3R2hfcTN5ZEtMb1BaVlpOQzdDS0NpN0ZqZDJZZkxfT2tCaWxXaklFMll4V05BYzd6aVdRWEJ4N2MzTWd4Q3A3b0FrY2FXQi1sSl9VakZsTDA1c2dkZFlUaEtYd0N4WkF4YkE1bmlUZjFHZzM0VGR4d09xWk9zT1FMcTFKM0ZrZ080WGQ1TkVDZVZ2NTd5bUVCR3MzUHZUSFl5a2s1M3VuR3RlZmZ1NExweVMxaUw2eVJXTW5NTUtrNjA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHRVbDdBVDJYcFpQaXAwZ1hqd2JUcWE5OW9neVpOLS12Wk4zdmJpWjhZeTZCSVUyZTlrWUxtX2lIam1PMElvTDVYV0tnc1E4QmotcWFZM2xYZlRhY3RxSS1sd1BNNGZHZDBMZGdPWEIxLVAzVWlwbVVsYUFnTk5vMjczTlZCVHIzMF92dEpiTThYZVczOFlSb3JCcXlFckF3a1gySVcwREdIQQ?oc=5"
       },
       {
-        "titel": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
-        "quelle": "moneywise.com",
+        "titel": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUd5d19zeFFIWGQ1MU4wQVdzdWkyUmFLaXpXaDZVVWRDZHRWTEh5ekFWaDNHWFdhSG5PRnZuSm9vYU95bGFYTENGay1ZdGUycUJkSGZoQlRFNm0tVkNhb1NiNnhOeGRuTnNWcWtSeVY1Y3VMRFZjcG5iU2Y3N0NJVno1YTkyd2dBTTBibWlnVWl4RlVEOWFSNWZYbVdYdFBYUG5rUmNtR01mV3A3NkJz?oc=5"
+      },
+      {
+        "titel": "Wall Street Ends Year on a Major Down Note",
+        "quelle": "Bloomberg",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0dSZVdXand2bm4wZjRBTXQwQ0ZQUXpHTWpNOURCdTVYYXVkcGNQX1BtTW5QQ2txX0ZlczRqbGpiYTNiOFlLa1hGdFdPVXNJM0wtVlEtOEw4VHpNay1qdGVMeDV3NEpzOFJxeHRDWHFra0RYcGV1Q2xEeEpYc0t6MEVNVFNvRldLWGh3ZGZnc000VXJFdTg5Y19saDBsQTdCLWJjanZmQjVDWkg1cml4SHdQWmprOGM?oc=5"
+      },
+      {
+        "titel": "Factbox-S&P 500 advances for 2026 despite losses in final four months By Reuters",
+        "quelle": "Investing.com",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdmg5dUFMR21JOWg1VVdhR0xnVm53Z3UxTUZYa3p1V3hZRXc4dEVwdnc0WVdxWDZQRmlXUWlvbGsxQ1VSc19KUFZXUktWTkQ2WmNhSXk4Z3RhcWp6M2lWQ2RwT1A1TkpmUDN4VEdLWExRUmpxTndibVBTaWR5UzRPTzR6bzNJWnRhWnFNUlN0V24xbzdyQXEtNTR6cDc2VnowcGdqVVM3bldXQWhpSUFGTTRudmp1MUF0YWdoVjVkQ2ZNZw?oc=5"
+      },
+      {
+        "titel": "S&P 500 advances for 2026 despite losses in final four months",
+        "quelle": "Reuters",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5"
       }
     ]
   },
