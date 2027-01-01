@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **01.01.2027 09:09 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 17:42 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 46.795,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,88 % und über 7 Tage gestiegen um 1,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 190 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 46.500,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,50 % und über 7 Tage gestiegen um 1,06 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 56,81 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 180 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 46.795,00 €
+## Aktueller Kurs: 46.500,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -2,88 %)
-- **Letzte 24 Std:** Hoch 48.468,00 € · Tief 46.417,00 €
+- **Trend:** 📉 abwärts (24 Std: -3,50 %)
+- **Letzte 24 Std:** Hoch 47.079,00 € · Tief 46.228,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,30 % |
-| 1 Std | 🟢 ▲ +0,30 % |
-| 24 Std | 🔴 ▼ -2,88 % |
-| 7 Tage | 🟢 ▲ +1,07 % |
+| 15 Min | 🔴 ▼ -0,63 % |
+| 1 Std | 🔴 ▼ -0,63 % |
+| 24 Std | 🔴 ▼ -3,50 % |
+| 7 Tage | 🟢 ▲ +1,06 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 22,6 Mrd. €
-- **Volumen ist** im üblichen Bereich (+5,51 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 942,1 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -56,53 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,47 %
+- **Handelsvolumen 24 Std:** 16,9 Mrd. €
+- **Volumen ist** etwas niedriger als üblich (-19,63 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 935,8 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -56,81 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,65 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
-- **Meldungen 24 Std:** 190 (35 positiv, 27 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (8), Regulierung (12)
-- **Wichtige Personen:** Donald Trump (10), Michael Saylor (Strategy) (3)
-  - ⚪ [BTC price range on Jan 1, 2027 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3A2b1FkTWpMWXJJdEZXSHFXWFNqV1BrcUtGaENkUXpfdFdGQnBKMUlxcDY1b1BwaWlONFhzMzJma2hzNUtZemdjVzRabVc4U3ZpSzNUXzg3Mmt5TGV6WFJZbjIzUWNBcHZxbUZYSUZiQlphZlRJUTJQS2pDQm45ckR4d2ZZMkxJZU9YSWRjZmJicUtXWG9kMmpJOXkyTV9qWGptanlpOEVQMGlxVFdlTmlGQWw?oc=5) – _Robinhood_
-  - ⚪ [Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5) – _Community Impact_
-  - 🟢 [[Analysis] 75% of Bitcoin Supply Excluding 10-Year-Old Coins Is Underwater, a Record High](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GN3RkbldibU9XOWV5YzBHaHdlbjZSRkZEQjdfNUpBUnduVkROX2JDSl82VE5jZm5uT1h0eGZDSHRKUWRjT2R0aEpuOU5MYThrc2JTQg?oc=5) – _bloomingbit_
+- **Meldungen 24 Std:** 180 (20 positiv, 34 negativ) – eher negativ
+- **Kategorien:** Regulierung (13), schwerer Schaden (5)
+- **Wichtige Personen:** Donald Trump (7), Michael Saylor (Strategy) (4)
+  - 🔴 [Bitcoin Mining Difficulty Posts Its First Annual Drop](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjNINE5lLXJVTmxMNl8zVFJIT09mWjhvVmJRZXMxWXZYYzlCaF9CTnlRUnRGZmJvcVpOa05PWkpGQnVMZ3lpUWtsVHhXLW5zVDlWUHg2QVcyM045eEcxRTh6Q0xjWEV3TGFib0c3em5BZmUtbVJUWDg0U19aMktXN2ZyUk1CUU1fNU1XXzNJWENVTTN4aVA4?oc=5) – _The Defiant_
+  - 🔴 [US Spot-Bitcoin ETFs See First Annual Net Outflow Since Launch, With About $8 Billion Exiting in 2026](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aeXFWNUJrWnIycHhoUmVBU3Z1enBMVmZSTDVIYjc0TXFDRjBQWEpDN1ltUlNfTkZKd2hnQ1pZUzIzdU1MWU9COWt6SElOb2VvdGFUSQ?oc=5) – _bloomingbit_
+  - 🟢 [Bitcoin Likely Bottomed, but Its 2027 Climb Faces Hurdles: CryptoQuant](https://news.google.com/rss/articles/CBMiygFBVV95cUxNRDA4N0FnX3prVXVXQ0JobkRETmRZcC0zQ1Vfem5fNzVlU3JtUEZXUVFlaFEyTGhrSUFTVHJZREpYQUtzOU9yc3VIVkRJb3NMS19KbmVMV2NKVW5CSjdOM0tQRGxoVXlEOE91SEJNV1M1OTEtelZuRm1uZjIzMHBueHZ5TS1rc0RDVVpVQmV4RXBvMERMbjFoXzVKV0NKdFRZc2ZENW1rOXpCcXc1al9aYmN5UGdmY1Jvbi1BZlVETV9SenNGdGFmRHln?oc=5) – _Benzinga_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

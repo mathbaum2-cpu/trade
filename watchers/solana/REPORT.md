@@ -1,41 +1,41 @@
 # 👁️ Watcher: Solana (SOL)
 
-Stand: **01.01.2027 09:09 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 17:42 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Solana steht bei 57,04 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,26 % und über 7 Tage gefallen um 0,71 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,03 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
+Solana steht bei 57,50 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,71 % und über 7 Tage gestiegen um 1,09 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 79,87 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 57,04 €
+## Aktueller Kurs: 57,50 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -1,26 %)
-- **Letzte 24 Std:** Hoch 59,58 € · Tief 56,03 €
+- **Trend:** ➡️ seitwärts (24 Std: -0,71 %)
+- **Letzte 24 Std:** Hoch 57,95 € · Tief 56,03 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,53 % |
-| 1 Std | 🟢 ▲ +0,53 % |
-| 24 Std | 🔴 ▼ -1,26 % |
-| 7 Tage | 🔴 ▼ -0,71 % |
+| 15 Min | 🟢 ▲ +0,81 % |
+| 1 Std | 🟢 ▲ +0,81 % |
+| 24 Std | 🔴 ▼ -0,71 % |
+| 7 Tage | 🟢 ▲ +1,09 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 2,4 Mrd. €
-- **Volumen ist** deutlich höher als üblich (+48,68 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 34,1 Mrd. € (Platz 7)
-- **Allzeithoch:** 285,60 € – aktuell -80,03 % davon entfernt
-- **30 Tage:** 🔴 ▼ -16,96 %
+- **Handelsvolumen 24 Std:** 1,5 Mrd. €
+- **Volumen ist** im üblichen Bereich (-8,58 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 34,3 Mrd. € (Platz 7)
+- **Allzeithoch:** 285,60 € – aktuell -79,87 % davon entfernt
+- **30 Tage:** 🔴 ▼ -16,24 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
-- **Meldungen 24 Std:** 15 (3 positiv, 2 negativ) – gemischt
-- **Kategorien:** Regulierung (3)
-  - ⚪ [Could Solana’s Institutional Demand Overtake Ethereum’s in 2027?](https://news.google.com/rss/articles/CBMivAFBVV95cUxQNVFqU0FEcXlNVkJTQU42U3JOQlJ1dGhoelFRQTJ5V3Bfa19vZTdjU05iS18yT2JEaVEtdTFzY25hR190eWdUTzBTdWlJMWFuU3FIX3lsdWd0NFBlWkxRZ1hzY2h6VDdtQkJxbkppMUpzVS1WVkNIRGUyYU9wN0ZIT3Q2VklXa25qb3BTYkZ5MF9yQ004aHRtTjNSeWxZWGhMU1NxclFLU0Nxb3FTYzdoU24xLUJUVk5sR0I5bA?oc=5) – _24/7 Wall St._
-  - 🟢 [Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGM0RFVwcVdVbnF0UVhtMDRjMDQ5RTh6RjVIN0lTMHAyZnVCbTB0d3U2WEFMZ0JCY3pTTWtwQUwtRGNLSnNnb3NPMlVQX1VCQkNjNHNQbHBSS3NlNnFXcFRLTG5haEt1bTM3MGpNSjY3NXBmTTZHQUpJM2o2M1B5ZE9qRW91TkZzUXpic1ZvdlZ3S0ltYW5YWDBnSlhjdU1zdzhfZm9VUlpNVnM?oc=5) – _TradingNEWS_
-  - ⚪ [SOL price on Dec 31, 2026 at 3pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUlpVHNZT1VtMWs3alZfNVpEOTlyMVBpZU5LSlhqVkl1V0NRREpGSnpHa0VkVVQ3T0dvVkQ5LW1NUXJaZVFWSHNuQlk0V2hVVlVfb0dWUWdRZHpubDl2TWVYcS12VVRTeVUtcFZ0dHBzWlZsOHE3SWNjU3lfaG5QWnM1b1dOS1Y4MEhFNHZWemNjdUdpV1FzWUY0TUtkMjlYRnYxWUJvUUNpVzZIdVE?oc=5) – _Robinhood_
+- **Meldungen 24 Std:** 20 (3 positiv, 4 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (1), Regulierung (3)
+  - 🔴 [Coinbase Exploit: $87.5M Solana Bug, What Is Confirmed](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZjBVWHhBSUhKN0JHWVR4aTlHTHVicDNnWExFb282eHZVTmljS3IwRXdjZEdmanA2UmZPR2Q3T1QtTGlMVUtqenhBdHFsY0g2MFN2QXZZN3lvaDNBT3NzSVRHUndubk11aWR0RERaa1JyOEVSRHpFRjZmT2JEYTF0aFBKUFJHaGJTNElYOV9naTg2cmFibGc?oc=5) – _shattered.io_
+  - 🟢 [Perplexity AI Predicts Solana Rebound to $125: SOL Outlook](https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5) – _Cryptonews_
+  - ⚪ [Solana 2026 Year in Review: 100% Uptime, $6 Trillion in Stablecoin Transfers, and Wall Street Moves Onchain](https://news.google.com/rss/articles/CBMihgFBVV95cUxNYldaRVV3RENqRldhT3RDSkt2Qk02MlJINjYzc2kxek1RTnVpVFMtQklPUzMyejhXLVdVWVlGTjdVYkI5UmhZdHNSTDdNQnIxX21lc0tiVHJaYTRRQWRLZkRPUlBSWXBWQnBpY3Nkb3Y3VjU3eDF5eDZBZm1IZGVYb2M4dVVxUQ?oc=5) – _https://genfinity.io/_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

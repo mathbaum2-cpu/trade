@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **01.01.2027 09:09 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 17:42 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 140 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.265,61 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 186 (25 positiv, 23 negativ) – gemischt
-- **Kategorien:** Social Media (2), schwerer Schaden (5), Regulierung (7)
-- **Wichtige Personen:** Donald Trump (9)
-  - ⚪ [Can the S&P 500 rise while the average stock falls for AMEX:SPY by chanceuponatrade](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEg1QWdjbWdVYXFLampuWlRibWZnVUlMSDUxS0dHSUw2a2pfNjRKTUktcTlMV250eTFyMWVfQmFfNlRWNzV5aWk0OWtuT2dON3VfdEpGck5SYUxQM0lIS3VWZW1GZHhvS3hNc2lUdnFJekREaGFhN1I5R0ZmV29ZTzRVTjB6Ulk4VVpNajl1Q2NNUFBoQjczaXFNbFotNEk?oc=5) – _TradingView_
-  - 🟢 [Wall Street 2026: Nvidia verliert 28 %, Apple gewinnt 24 %](https://news.google.com/rss/articles/CBMia0FVX3lxTE0ydXp4SXhQa29OVk84QjFINDlXN3lIeTlfS2M0Sks5allUNHlTZWVRSlZSSVhReF90R1VjeVZYeXBSSUQxRTBEMkV6LTZnUFVhOXJCMXBZUzREZW9BSWU2Vy1paW9zQzA4QlZr?oc=5) – _CEO Magazyn_
-  - ⚪ [Berkshire Beat the S&P 500 by Nearly 11 Points in Greg Abel's First Year](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW0wRkp3VEZmTjlwbmtObGtyUS00QnhBWllpQm5wSDJyY0JCTVQzT00xa1laV3dRazh5YzEzQW01T3dybDhFWXFOWkF0N0UzUmZTNTBJeVRqNlFVQ0JkQ2hxOHFuSXFPeDlfSmRDUUZ4eUUteVNleDFaTkdDT2Y4YlYxREdUWm9DcHVDbVB5Q1lUZnpLMFplNUhOMFpTRlE?oc=5) – _Startup Fortune_
+- **Meldungen 24 Std:** 140 (21 positiv, 20 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (5), Regulierung (2), Social Media (1)
+- **Wichtige Personen:** Donald Trump (6)
+  - ⚪ [Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers](https://news.google.com/rss/articles/CBMizwFBVV95cUxONVhRYmFoZE45MmRWSnBsd2JwTDA3dmo5NEVCZTdKdGRkajZlUFlQdE1KWW53U3lxZGc2RkwtMzU5UVBoVjMtMm5hOWNFTFF2V28zZVZVclZTNTJKTHprT1FDTm1JLWVleFBrOXFWVmFQSnBXeXpISDVsMzdoWXVwNW5kZFlkN0V2Tkc3a2tJdVIzU3BBa3hLeGtyMVhxOGxaZ0pnbWFhejBuVUYtOE1FYnNpYnFEVWNpOE14U045dVJoYm1ZSkpvTmgzS3JmbVE?oc=5) – _Investing.com_
+  - ⚪ [S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUU1SbElQa3JTanBnQmZLbVdLMTU2MHNUcE9KbnhJd2gzUXBLejNqSHRNR1lVMGZlRzg5R1Vxclp4RXMyX01yX2xid3lReHNGd1ZWWk1rUWRSRzBiby1BdF9BbmlHRmhSWHFKd0Fob0E2U3c5S241OVRCUFJkT1pfZTJ3eDh4U25sNTRMNHB6Wldzb1gtRGY3djVCckRwM3d4Y0lPV3NXNGZkc2QybzczY0QyeHB6bGM0dUdYQ1ZaT2R6ekRrR1drMFFrSdIB0wFBVV95cUxOWlROXy0tMlgzZDhqbGVuQWZSTWdUZVdVWGJ5cE0wbkZzZE1qR2ZLQk9rWTMzS0RoSkxZS1FWVmZSdE1DSTdMX1NiNldDUnJyODVfUDN2M0NUbDI0YlcwMFhLMjQzRXA2bWRZNjlOTWNhb25qaGdlQVdpcllIYldjM0UzcHhCZ210dzhrZldPVGFFaU9PQWh1MnEwRG1pMkZVeHlkcTV0aU1fTkppZnRzZFFLMFF3UEFRXzNtY19uMU1OZFkzblZ1TGprRjJ3X2JELUVF?oc=5) – _NDTV Profit_
+  - ⚪ [Wall Street sorta got 2026 right ... but also not really 🤨](https://news.google.com/rss/articles/CBMifEFVX3lxTE9uc25DLUJUaUc1WmVOT3RyUEJoRmVWbWk0dE9TT2F6QTgtN1FXZERvUEQwYWNYWHdRZnBFWktFSjVRQW1sQmxwTzc2YjJ1dkt2RWs5YURmSkxjQnBnVVhFU1BCMWRoc3k5ZU44ckJUREl5LVRQalFaTGRxMEY?oc=5) – _TKer by Sam Ro_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

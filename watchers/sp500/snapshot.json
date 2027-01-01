@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2027-01-01T08:09:10+00:00",
+  "timestamp": "2027-01-01T16:42:22+00:00",
   "price": 7265.61,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 140 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.",
   "trend": "📉 abwärts (24 Std: -0,90 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 186,
-    "positiv": 25,
-    "negativ": 23,
-    "neutral": 138,
+    "anzahl": 140,
+    "positiv": 21,
+    "negativ": 20,
+    "neutral": 99,
     "tendenz": "gemischt",
     "kategorien": {
-      "Social Media": 2,
       "schwerer Schaden": 5,
-      "Regulierung": 7
+      "Regulierung": 2,
+      "Social Media": 1
     },
     "personen": {
-      "Donald Trump": 9
+      "Donald Trump": 6
     },
     "schlagzeilen": [
       {
-        "titel": "Can the S&P 500 rise while the average stock falls for AMEX:SPY by chanceuponatrade",
-        "quelle": "TradingView",
+        "titel": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+        "quelle": "Investing.com",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEg1QWdjbWdVYXFLampuWlRibWZnVUlMSDUxS0dHSUw2a2pfNjRKTUktcTlMV250eTFyMWVfQmFfNlRWNzV5aWk0OWtuT2dON3VfdEpGck5SYUxQM0lIS3VWZW1GZHhvS3hNc2lUdnFJekREaGFhN1I5R0ZmV29ZTzRVTjB6Ulk4VVpNajl1Q2NNUFBoQjczaXFNbFotNEk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONVhRYmFoZE45MmRWSnBsd2JwTDA3dmo5NEVCZTdKdGRkajZlUFlQdE1KWW53U3lxZGc2RkwtMzU5UVBoVjMtMm5hOWNFTFF2V28zZVZVclZTNTJKTHprT1FDTm1JLWVleFBrOXFWVmFQSnBXeXpISDVsMzdoWXVwNW5kZFlkN0V2Tkc3a2tJdVIzU3BBa3hLeGtyMVhxOGxaZ0pnbWFhejBuVUYtOE1FYnNpYnFEVWNpOE14U045dVJoYm1ZSkpvTmgzS3JmbVE?oc=5"
       },
       {
-        "titel": "Wall Street 2026: Nvidia verliert 28 %, Apple gewinnt 24 %",
-        "quelle": "CEO Magazyn",
+        "titel": "S&P 500 Target 2027: Wall Street Is Split From 8,050 To 8,900. Here's Every Major Forecast",
+        "quelle": "NDTV Profit",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUU1SbElQa3JTanBnQmZLbVdLMTU2MHNUcE9KbnhJd2gzUXBLejNqSHRNR1lVMGZlRzg5R1Vxclp4RXMyX01yX2xid3lReHNGd1ZWWk1rUWRSRzBiby1BdF9BbmlHRmhSWHFKd0Fob0E2U3c5S241OVRCUFJkT1pfZTJ3eDh4U25sNTRMNHB6Wldzb1gtRGY3djVCckRwM3d4Y0lPV3NXNGZkc2QybzczY0QyeHB6bGM0dUdYQ1ZaT2R6ekRrR1drMFFrSdIB0wFBVV95cUxOWlROXy0tMlgzZDhqbGVuQWZSTWdUZVdVWGJ5cE0wbkZzZE1qR2ZLQk9rWTMzS0RoSkxZS1FWVmZSdE1DSTdMX1NiNldDUnJyODVfUDN2M0NUbDI0YlcwMFhLMjQzRXA2bWRZNjlOTWNhb25qaGdlQVdpcllIYldjM0UzcHhCZ210dzhrZldPVGFFaU9PQWh1MnEwRG1pMkZVeHlkcTV0aU1fTkppZnRzZFFLMFF3UEFRXzNtY19uMU1OZFkzblZ1TGprRjJ3X2JELUVF?oc=5"
+      },
+      {
+        "titel": "Wall Street sorta got 2026 right ... but also not really 🤨",
+        "quelle": "TKer by Sam Ro",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uc25DLUJUaUc1WmVOT3RyUEJoRmVWbWk0dE9TT2F6QTgtN1FXZERvUEQwYWNYWHdRZnBFWktFSjVRQW1sQmxwTzc2YjJ1dkt2RWs5YURmSkxjQnBnVVhFU1BCMWRoc3k5ZU44ckJUREl5LVRQalFaTGRxMEY?oc=5"
+      },
+      {
+        "titel": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+        "quelle": "The Motley Fool",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzBNT1RZVVRlbk5hd0s3a04tNG1lTzNkY2FWXzU0NjlrZHdrblZnbGFvb3dhTXVkZVpoZnRFQTFlZnFlVUJWUHlHZnhCYlFyYnVWcFlSNW54d3d4YUcybkhVa1JYazhOcmUwVG5tNHJQaG1ITXlWM2ktbkFNS1VfdWVUNmtJSVFyYU9Sam1YMmZwVF8yNWZlTTJhT0Z2bTM3ci05emNtOVg1djg5cmRyUDdxaE5rNHlwckZFSGhhcVo2QQ?oc=5"
+      },
+      {
+        "titel": "Why Americans Missed Out on The European Stock Market Rally in 2026",
+        "quelle": "Yahoo Finance",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ydXp4SXhQa29OVk84QjFINDlXN3lIeTlfS2M0Sks5allUNHlTZWVRSlZSSVhReF90R1VjeVZYeXBSSUQxRTBEMkV6LTZnUFVhOXJCMXBZUzREZW9BSWU2Vy1paW9zQzA4QlZr?oc=5"
-      },
-      {
-        "titel": "Berkshire Beat the S&P 500 by Nearly 11 Points in Greg Abel's First Year",
-        "quelle": "Startup Fortune",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW0wRkp3VEZmTjlwbmtObGtyUS00QnhBWllpQm5wSDJyY0JCTVQzT00xa1laV3dRazh5YzEzQW01T3dybDhFWXFOWkF0N0UzUmZTNTBJeVRqNlFVQ0JkQ2hxOHFuSXFPeDlfSmRDUUZ4eUUteVNleDFaTkdDT2Y4YlYxREdUWm9DcHVDbVB5Q1lUZnpLMFplNUhOMFpTRlE?oc=5"
-      },
-      {
-        "titel": "Micron-Aktie: Wall Street traut dem Speicherchip-Wert 2027 neue Dynamik zu",
-        "quelle": "aktien.news",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakRxSXE2ZEtaeUdiVzI3VHFpMVdyZ0dFYXdNaDRmWmQ4NUpTOHk5X0JyT0NSZFowMGw4NExUQ2xXbVk1R3N5eHpiYndPNWsxdzFOTDdMMFFLNlNJdElOY3ZHc3VRdnBGSjA0Z3d2YTAyMzVOX3ZnVFR2eFFmNUZrMkg5eUF6V3lUNFFqYXlXa3hYR1JTVEZwZ1ZQNlAtQQ?oc=5"
-      },
-      {
-        "titel": "Watch The Unforeseen Risks That Could Shake Wall Street in 2027",
-        "quelle": "Bloomberg.com",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU3plU1ZDRzBLbkY2LVoyNzFjRHZ0d0txa0hNSkJFeERBcVA5UFdHdGp6d1Y1S0VhYXBYS3ZFR0JCX2JVS09ONXdSaFh6SFp5Q1JBVTNSV2RNenR5ZDA4SHlsY1dyQnY3aDYtV1k2VWpSbFVoNzBhSklzZU9NMlBxS2lGa2JDTU0yNzVVNXQ5SGh6Smx0TXlXU0F1NXNaUXBuZlpRRmdtby1Edw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGxPQ2JyWWEyNGNicGN4ZS01MG9XTFpxMDhFQjVUYTd5RDF6TFN6TG5uMkJQLXVlTHJNdjVFNDlNZmhXTVF4N3UxRUhRZkFEYjRPaGhQc3ZnUW5VYzVtSUF0WGhiZ0NZdlI3TmxZSU14X0x4U2ZpNFM4Z01PN2lyeFMzQ19YNElDWGFLVXNWUzBwQW1yOWNqQkdxZlAycmswTUJVUGNmYw?oc=5"
       }
     ]
   },

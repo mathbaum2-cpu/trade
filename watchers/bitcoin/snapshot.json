@@ -2,77 +2,77 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2027-01-01T08:09:10+00:00",
-  "price": 46795.0,
+  "timestamp": "2027-01-01T16:42:22+00:00",
+  "price": 46500.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 46.795,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,88 % und über 7 Tage gestiegen um 1,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 190 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -2,88 %)",
+  "summary": "Bitcoin steht bei 46.500,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,50 % und über 7 Tage gestiegen um 1,06 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 56,81 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 180 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -3,50 %)",
   "changes_pct": {
-    "15 Min": 0.2979252400548697,
-    "1 Std": 0.2979252400548697,
-    "24 Std": -2.8806840586929,
-    "7 Tage": 1.0691144708423326
+    "15 Min": -0.6304092317555294,
+    "1 Std": -0.6304092317555294,
+    "24 Std": -3.5049492622797733,
+    "7 Tage": 1.0627893329855904
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 22612650057,
-    "market_cap": 942128087081,
+    "volume_24h": 16893908858,
+    "market_cap": 935783516468,
     "market_cap_rank": 1,
-    "high_24h": 48468,
-    "low_24h": 46417,
-    "change_1h_pct": 0.0613,
-    "change_24h_pct": -3.1722,
-    "change_7d_pct": -0.6721,
-    "change_30d_pct": -17.4713,
+    "high_24h": 47079,
+    "low_24h": 46228,
+    "change_1h_pct": 0.3468,
+    "change_24h_pct": -0.14327,
+    "change_7d_pct": -0.8429,
+    "change_30d_pct": -17.6471,
     "ath": 107662,
-    "ath_change_pct": -56.5348
+    "ath_change_pct": -56.80916
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 190,
-    "positiv": 35,
-    "negativ": 27,
-    "neutral": 128,
-    "tendenz": "gemischt",
+    "anzahl": 180,
+    "positiv": 20,
+    "negativ": 34,
+    "neutral": 126,
+    "tendenz": "eher negativ",
     "kategorien": {
-      "schwerer Schaden": 8,
-      "Regulierung": 12
+      "Regulierung": 13,
+      "schwerer Schaden": 5
     },
     "personen": {
-      "Donald Trump": 10,
-      "Michael Saylor (Strategy)": 3
+      "Donald Trump": 7,
+      "Michael Saylor (Strategy)": 4
     },
     "schlagzeilen": [
       {
-        "titel": "BTC price range on Jan 1, 2027 at 4am EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3A2b1FkTWpMWXJJdEZXSHFXWFNqV1BrcUtGaENkUXpfdFdGQnBKMUlxcDY1b1BwaWlONFhzMzJma2hzNUtZemdjVzRabVc4U3ZpSzNUXzg3Mmt5TGV6WFJZbjIzUWNBcHZxbUZYSUZiQlphZlRJUTJQS2pDQm45ckR4d2ZZMkxJZU9YSWRjZmJicUtXWG9kMmpJOXkyTV9qWGptanlpOEVQMGlxVFdlTmlGQWw?oc=5"
+        "titel": "Bitcoin Mining Difficulty Posts Its First Annual Drop",
+        "quelle": "The Defiant",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjNINE5lLXJVTmxMNl8zVFJIT09mWjhvVmJRZXMxWXZYYzlCaF9CTnlRUnRGZmJvcVpOa05PWkpGQnVMZ3lpUWtsVHhXLW5zVDlWUHg2QVcyM045eEcxRTh6Q0xjWEV3TGFib0c3em5BZmUtbVJUWDg0U19aMktXN2ZyUk1CUU1fNU1XXzNJWENVTTN4aVA4?oc=5"
       },
       {
-        "titel": "Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027",
-        "quelle": "Community Impact",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5"
-      },
-      {
-        "titel": "[Analysis] 75% of Bitcoin Supply Excluding 10-Year-Old Coins Is Underwater, a Record High",
+        "titel": "US Spot-Bitcoin ETFs See First Annual Net Outflow Since Launch, With About $8 Billion Exiting in 2026",
         "quelle": "bloomingbit",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aeXFWNUJrWnIycHhoUmVBU3Z1enBMVmZSTDVIYjc0TXFDRjBQWEpDN1ltUlNfTkZKd2hnQ1pZUzIzdU1MWU9COWt6SElOb2VvdGFUSQ?oc=5"
+      },
+      {
+        "titel": "Bitcoin Likely Bottomed, but Its 2027 Climb Faces Hurdles: CryptoQuant",
+        "quelle": "Benzinga",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GN3RkbldibU9XOWV5YzBHaHdlbjZSRkZEQjdfNUpBUnduVkROX2JDSl82VE5jZm5uT1h0eGZDSHRKUWRjT2R0aEpuOU5MYThrc2JTQg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRDA4N0FnX3prVXVXQ0JobkRETmRZcC0zQ1Vfem5fNzVlU3JtUEZXUVFlaFEyTGhrSUFTVHJZREpYQUtzOU9yc3VIVkRJb3NMS19KbmVMV2NKVW5CSjdOM0tQRGxoVXlEOE91SEJNV1M1OTEtelZuRm1uZjIzMHBueHZ5TS1rc0RDVVpVQmV4RXBvMERMbjFoXzVKV0NKdFRZc2ZENW1rOXpCcXc1al9aYmN5UGdmY1Jvbi1BZlVETV9SenNGdGFmRHln?oc=5"
       },
       {
-        "titel": "Bear Trap und Bull Trap: Jeder zweite Bitcoin-Ausbruch war ein Fehlsignal: Guest Post by CryptoTicker DE",
-        "quelle": "CoinMarketCap",
+        "titel": "Bitcoin Ends 2026 Down 43.7%, Its Worst Year Since 2022",
+        "quelle": "Cryptonews",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzNzh4RkVBNjNOTkxOMHNBSGNyc3JwMWd1c0tZTXRUSWlyc0FZS3ZXOEdad0NDMHdjck92VmtsVjlqbENEOFU5Y1FyWUpQbUF2blc1VkNaT200VXdoeUVCYmxyLXZfWHE0TTVKMk40dXlVUUd3anhtTkN3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXp0SVc1b2VpQlRCdTZYcklsS0FxZVBLR21RMDlpemZBQUZFNzlmdjRDM19TSXJweUpJRVRMZFBuWFk1Z284OHp2SGE2YmR2NDVUMEwwVnpnRVBuWk50LXpieGsyOUVhWWwxNXdqNkxxVVBucU1LZk5IUVV3UEEzVURwME8tN1dIMmNhUg?oc=5"
       },
       {
-        "titel": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.",
-        "quelle": "Yahoo Finance",
+        "titel": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "quelle": "TradingView",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaGJLQmVEdEFlQzlMdEhBUGRVZmdhYTJMcVgxSER1aks5TW1YclJaWkFGa2ZmNTA4MGpVYkxlYlhZVUhfcUI4b1FSdElueWRCcEhxc3labHg2d3pQNnhoeVVsczBLLWlkUFFwZEtDV181SVozMnpkclpaZ0dqTng0RnY4Sm4tb1l4UG5ZVmVQb2JicmdpREhiN2k5ZndDRWQwc3huNTh3ZHR0MHhjMmJrX2RCOUxacDhTeHQ4am1OV0U5NkR6MDFyNTlsbUJxVGNJaWR1YldXcnFsUFAx?oc=5"
       }
     ]
   },

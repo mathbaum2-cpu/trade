@@ -2,73 +2,74 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2027-01-01T08:09:10+00:00",
-  "price": 57.04,
+  "timestamp": "2027-01-01T16:42:22+00:00",
+  "price": 57.5,
   "currency": "EUR",
-  "summary": "Solana steht bei 57,04 €. Der Kurs ist in den letzten 24 Stunden gefallen um 1,26 % und über 7 Tage gefallen um 0,71 %. Das Handelsvolumen ist deutlich höher als üblich. Der Kurs liegt 80,03 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 15 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: -1,26 %)",
+  "summary": "Solana steht bei 57,50 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,71 % und über 7 Tage gestiegen um 1,09 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 79,87 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 20 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
+  "trend": "➡️ seitwärts (24 Std: -0,71 %)",
   "changes_pct": {
-    "15 Min": 0.5287275290800091,
-    "1 Std": 0.5287275290800091,
-    "24 Std": -1.2636316427211425,
-    "7 Tage": -0.7136640557006156
+    "15 Min": 0.8064516129032273,
+    "1 Std": 0.8064516129032273,
+    "24 Std": -0.7079951649110631,
+    "7 Tage": 1.0900140646976044
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 2393275519,
-    "market_cap": 34050394710,
+    "volume_24h": 1464250835,
+    "market_cap": 34325382554,
     "market_cap_rank": 7,
-    "high_24h": 59.58,
+    "high_24h": 57.95,
     "low_24h": 56.03,
-    "change_1h_pct": -0.0329,
-    "change_24h_pct": -0.91198,
-    "change_7d_pct": -2.5392,
-    "change_30d_pct": -16.9562,
+    "change_1h_pct": 0.2173,
+    "change_24h_pct": 2.55506,
+    "change_7d_pct": -1.0081,
+    "change_30d_pct": -16.2367,
     "ath": 285.6,
-    "ath_change_pct": -80.02937
+    "ath_change_pct": -79.86823
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 15,
+    "anzahl": 20,
     "positiv": 3,
-    "negativ": 2,
-    "neutral": 10,
+    "negativ": 4,
+    "neutral": 13,
     "tendenz": "gemischt",
     "kategorien": {
+      "schwerer Schaden": 1,
       "Regulierung": 3
     },
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Could Solana’s Institutional Demand Overtake Ethereum’s in 2027?",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNVFqU0FEcXlNVkJTQU42U3JOQlJ1dGhoelFRQTJ5V3Bfa19vZTdjU05iS18yT2JEaVEtdTFzY25hR190eWdUTzBTdWlJMWFuU3FIX3lsdWd0NFBlWkxRZ1hzY2h6VDdtQkJxbkppMUpzVS1WVkNIRGUyYU9wN0ZIT3Q2VklXa25qb3BTYkZ5MF9yQ004aHRtTjNSeWxZWGhMU1NxclFLU0Nxb3FTYzdoU24xLUJUVk5sR0I5bA?oc=5"
-      },
-      {
-        "titel": "Solana Price Forecast — SOL-USD ($62.49) $66.89 Upside Target on $5.4M ETF Inflow and Approved Inflation Cut",
-        "quelle": "TradingNEWS",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGM0RFVwcVdVbnF0UVhtMDRjMDQ5RTh6RjVIN0lTMHAyZnVCbTB0d3U2WEFMZ0JCY3pTTWtwQUwtRGNLSnNnb3NPMlVQX1VCQkNjNHNQbHBSS3NlNnFXcFRLTG5haEt1bTM3MGpNSjY3NXBmTTZHQUpJM2o2M1B5ZE9qRW91TkZzUXpic1ZvdlZ3S0ltYW5YWDBnSlhjdU1zdzhfZm9VUlpNVnM?oc=5"
-      },
-      {
-        "titel": "SOL price on Dec 31, 2026 at 3pm EST Crypto Prediction Market",
-        "quelle": "Robinhood",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUlpVHNZT1VtMWs3alZfNVpEOTlyMVBpZU5LSlhqVkl1V0NRREpGSnpHa0VkVVQ3T0dvVkQ5LW1NUXJaZVFWSHNuQlk0V2hVVlVfb0dWUWdRZHpubDl2TWVYcS12VVRTeVUtcFZ0dHBzWlZsOHE3SWNjU3lfaG5QWnM1b1dOS1Y4MEhFNHZWemNjdUdpV1FzWUY0TUtkMjlYRnYxWUJvUUNpVzZIdVE?oc=5"
-      },
-      {
-        "titel": "Solana legt zu, während der branchenweite Marktrückgang die Krypto-Trader beschäftigt",
-        "quelle": "Traders Union",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTh0aWFiRzVJR1F1NTlZREdMNEw5T2MyX2pvNHVxOVVRZkRBem5lSzdYVzlHZWh3UjQ1dTJmbU04TC1sdkkxc0t2N3hnUUFMdEM4V0hfci1fVmlBM2ZSVEh4ejZ3VnRPSGFlMW5DQTZRaVpvNXVtQ1VZZUNJbWp3NlljVWcxb2kxWVVsakltbmpDMk1ucDFWSTZNSm9ET2psel9IbzdB?oc=5"
-      },
-      {
-        "titel": "Wie viel Verlust eine Solana-Investition von vor 5 Jahren bedeutet hätte",
-        "quelle": "finanzen.at",
+        "titel": "Coinbase Exploit: $87.5M Solana Bug, What Is Confirmed",
+        "quelle": "shattered.io",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1NQdHFLSVd4dXhNZENIQ20wMGlmVWRPTFZZQXlzVXFTazkwT21qWUpPZlNGbkwzV0ZPRzVqQk5Qb2hLYmI2bDBXV1Y1Tkx3R0ZDTFhHSjJyMmdYQnRSbjZfR1dkWmhZeGZXeXZkU2NBd19EV0dONkJDN09XekxyVm82aFB2TFFCcHU5RTU3dURRcFBMTDBPUU04RXRBMmNjS1hkTHZ0cHM1UFVFTk9nanhaUkJTNFhQWmFjQ3Q3NGJUZVJKNHc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZjBVWHhBSUhKN0JHWVR4aTlHTHVicDNnWExFb282eHZVTmljS3IwRXdjZEdmanA2UmZPR2Q3T1QtTGlMVUtqenhBdHFsY0g2MFN2QXZZN3lvaDNBT3NzSVRHUndubk11aWR0RERaa1JyOEVSRHpFRjZmT2JEYTF0aFBKUFJHaGJTNElYOV9naTg2cmFibGc?oc=5"
+      },
+      {
+        "titel": "Perplexity AI Predicts Solana Rebound to $125: SOL Outlook",
+        "quelle": "Cryptonews",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5"
+      },
+      {
+        "titel": "Solana 2026 Year in Review: 100% Uptime, $6 Trillion in Stablecoin Transfers, and Wall Street Moves Onchain",
+        "quelle": "https://genfinity.io/",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYldaRVV3RENqRldhT3RDSkt2Qk02MlJINjYzc2kxek1RTnVpVFMtQklPUzMyejhXLVdVWVlGTjdVYkI5UmhZdHNSTDdNQnIxX21lc0tiVHJaYTRRQWRLZkRPUlBSWXBWQnBpY3Nkb3Y3VjU3eDF5eDZBZm1IZGVYb2M4dVVxUQ?oc=5"
+      },
+      {
+        "titel": "Solana holds $60 as weekly perps volume falls to lowest since January 2024",
+        "quelle": "PrimeXBT",
+        "stimmung": "negativ",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ2UtQXRpNlVOTkNFT1hHUG04OGVVLUNnYkxGaU93Z2d2NE9UM2Y3SUJGcDdFY1Fnd3hHTU5oLWhpUzNiV051TGVkYjViYm5TVUlCYzZTRFg3eU5XMFVKZWl3M2RXUFBRcHlsRTlzMkVyYXVMNm8zZHFBTGlrLXI3Z3VOUGVyZGMzOG5yaVM0RFZNWHEwdUl0Tlg1Z3U2T015?oc=5"
+      },
+      {
+        "titel": "Solana price holds $60 as onchain perps volume hits three-year low",
+        "quelle": "Crypto News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ta05RUkdCSXNPY1JRTXZzd21MXzRBczU5WGZLaUE1WVJKaTJONVJpX1JZQjhTc0ZFajhFOU52VXhFN2NTYnd4Mk9UbGoxMVZNRUJCZnc3elNHdVdxMzhIMWIyNGJLNXBiSmliQnNJblA1dw?oc=5"
       }
     ]
   },
