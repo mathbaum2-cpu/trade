@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **01.01.2027 02:01 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 09:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 188 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 186 Meldungen, gemischt. Besonders im Gespräch: Donald Trump. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.265,61 Pkt
 
@@ -16,8 +16,8 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🟢 ▲ +0,27 % |
-| 1 Std | 🟢 ▲ +0,27 % |
+| 15 Min | ⚪ ■ +0,00 % |
+| 1 Std | ⚪ ■ +0,00 % |
 | 24 Std | 🔴 ▼ -0,90 % |
 | 7 Tage | 🔴 ▼ -2,22 % |
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 188 (27 positiv, 24 negativ) – gemischt
-- **Kategorien:** Social Media (3), schwerer Schaden (6), Regulierung (9)
+- **Meldungen 24 Std:** 186 (25 positiv, 23 negativ) – gemischt
+- **Kategorien:** Social Media (2), schwerer Schaden (5), Regulierung (7)
 - **Wichtige Personen:** Donald Trump (9)
-  - 🟢 [S&P 500 Snapshot: Index Posts 6.1% Annual Gain](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHRVbDdBVDJYcFpQaXAwZ1hqd2JUcWE5OW9neVpOLS12Wk4zdmJpWjhZeTZCSVUyZTlrWUxtX2lIam1PMElvTDVYV0tnc1E4QmotcWFZM2xYZlRhY3RxSS1sd1BNNGZHZDBMZGdPWEIxLVAzVWlwbVVsYUFnTk5vMjczTlZCVHIzMF92dEpiTThYZVczOFlSb3JCcXlFckF3a1gySVcwREdIQQ?oc=5) – _Advisor Perspectives_
-  - ⚪ [This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUd5d19zeFFIWGQ1MU4wQVdzdWkyUmFLaXpXaDZVVWRDZHRWTEh5ekFWaDNHWFdhSG5PRnZuSm9vYU95bGFYTENGay1ZdGUycUJkSGZoQlRFNm0tVkNhb1NiNnhOeGRuTnNWcWtSeVY1Y3VMRFZjcG5iU2Y3N0NJVno1YTkyd2dBTTBibWlnVWl4RlVEOWFSNWZYbVdYdFBYUG5rUmNtR01mV3A3NkJz?oc=5) – _The Motley Fool_
-  - ⚪ [Wall Street Ends Year on a Major Down Note](https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0dSZVdXand2bm4wZjRBTXQwQ0ZQUXpHTWpNOURCdTVYYXVkcGNQX1BtTW5QQ2txX0ZlczRqbGpiYTNiOFlLa1hGdFdPVXNJM0wtVlEtOEw4VHpNay1qdGVMeDV3NEpzOFJxeHRDWHFra0RYcGV1Q2xEeEpYc0t6MEVNVFNvRldLWGh3ZGZnc000VXJFdTg5Y19saDBsQTdCLWJjanZmQjVDWkg1cml4SHdQWmprOGM?oc=5) – _Bloomberg_
+  - ⚪ [Can the S&P 500 rise while the average stock falls for AMEX:SPY by chanceuponatrade](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEg1QWdjbWdVYXFLampuWlRibWZnVUlMSDUxS0dHSUw2a2pfNjRKTUktcTlMV250eTFyMWVfQmFfNlRWNzV5aWk0OWtuT2dON3VfdEpGck5SYUxQM0lIS3VWZW1GZHhvS3hNc2lUdnFJekREaGFhN1I5R0ZmV29ZTzRVTjB6Ulk4VVpNajl1Q2NNUFBoQjczaXFNbFotNEk?oc=5) – _TradingView_
+  - 🟢 [Wall Street 2026: Nvidia verliert 28 %, Apple gewinnt 24 %](https://news.google.com/rss/articles/CBMia0FVX3lxTE0ydXp4SXhQa29OVk84QjFINDlXN3lIeTlfS2M0Sks5allUNHlTZWVRSlZSSVhReF90R1VjeVZYeXBSSUQxRTBEMkV6LTZnUFVhOXJCMXBZUzREZW9BSWU2Vy1paW9zQzA4QlZr?oc=5) – _CEO Magazyn_
+  - ⚪ [Berkshire Beat the S&P 500 by Nearly 11 Points in Greg Abel's First Year](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW0wRkp3VEZmTjlwbmtObGtyUS00QnhBWllpQm5wSDJyY0JCTVQzT00xa1laV3dRazh5YzEzQW01T3dybDhFWXFOWkF0N0UzUmZTNTBJeVRqNlFVQ0JkQ2hxOHFuSXFPeDlfSmRDUUZ4eUUteVNleDFaTkdDT2Y4YlYxREdUWm9DcHVDbVB5Q1lUZnpLMFplNUhOMFpTRlE?oc=5) – _Startup Fortune_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

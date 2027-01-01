@@ -1,6 +1,6 @@
 # 📰 Media Watcher
 
-Stand: **01.01.2027 01:59 Uhr** (deutsche Zeit) · 168 neue Meldungen in diesem Lauf
+Stand: **01.01.2027 09:07 Uhr** (deutsche Zeit) · 119 neue Meldungen in diesem Lauf
 
 **Krypto-Stimmung (Fear & Greed Index):** 19 von 100 – extreme Angst (vor einer Woche: 15)
 
@@ -8,19 +8,19 @@ Stand: **01.01.2027 01:59 Uhr** (deutsche Zeit) · 168 neue Meldungen in diesem 
 
 | Thema | Meldungen | 🟢 | 🔴 | Tendenz |
 |---|---:|---:|---:|---|
-| Bitcoin | 177 | 37 | 26 | gemischt |
-| Solana | 16 | 4 | 2 | eher positiv |
-| S&P 500 | 188 | 27 | 24 | gemischt |
-| Allgemeiner Markt | 388 | 69 | 42 | eher positiv |
+| Bitcoin | 190 | 35 | 27 | gemischt |
+| Solana | 15 | 3 | 2 | gemischt |
+| S&P 500 | 186 | 25 | 23 | gemischt |
+| Allgemeiner Markt | 399 | 66 | 36 | eher positiv |
 
 ## 🗣️ Wichtige Personen (24 Std)
 
-**Donald Trump** – 235 Meldungen
-- ⚪ [USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdW5TbzlMS3Q5Q3B5ajh1OHNtaVo3TUFmVkJGQ1hQUzRJa3lNbGZaVTBWakVyMWhHa0lqWmJxNjFoVUtjcUtIOW9pTXZIREwzVFc2TmFnc3FVMVVuMUxrSUVHTFlnYnl0dlJpVC1YQjBiaVdHazJwcUJLYnNKZ3JvYjI5WFM1dlE2enpF?oc=5) – _DIE ZEIT_ (Allgemeiner Markt)
-- ⚪ [Wyden Statement on Trump-Vance Admin Considering Higher Tariffs on Auto Parts from Canada](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTDVsUU1ybERFREJhMHRxZF93d0Zocy1iXzllenZOc1B3bEZzR200YjNDTjlhcy02Sl90MEdNWVlMdHg2d3h0YW9ranJKdzhDaVVneW93VmZwdEYzcGtpbVV6VDFYc0JxcFV4VmVlTzJHalN2NGwxaEJjN1BqNVh4Wm9xZV9ZWVhGcjNMazV5cmk4bDcxbVllYVFodnZwRUd0bzBfR0tJYkxjbTdtdVFVVlZZVTE2emZfVU9sOVFOUHNzVGVTdmtSNVlNX1pLaXY2ZjdJQURubGR2Zw?oc=5) – _U.S. Senate Committee On Finance (.gov)_ (Allgemeiner Markt)
-- ⚪ [Donald Trump: Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUl95UlhBZnVrSTE0M1F0UXY3ZzRHeGZzbTQ3WEpoMkxJc011VkdoMWl5dEVfQ3gyb245RGFHaGJYRUtIMjNyVjRfSjhGUmRadS1NbFpmRTVTa1I4Q0RSX3dmMEp3U2Q4OVN1WDMzdzYzRDU1eC1ZcV9FOW5FRzJZbDB2Z1J3d0RjbTJiQ2NiM1F5NXNrNTdkRDNyQUpHbHliaFlBeERISllyZDFyQjZXTkZuOUN6Um1zQ203Y1g5ZEFEa0gydlJocFNDUURta2R4OEJueERsRXFPb3FwTnRpckhCb0hQRl8welFn?oc=5) – _WELT_ (Allgemeiner Markt)
+**Donald Trump** – 230 Meldungen
+- ⚪ [Trump’s auto curbs on China and Canada bring opportunity, uncertainty for Korean carmakers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMl9GLVlrS2tuNWxKbjM5X2w1OHFOdThzNDJ3Tzh3cnM0N2RucTRzTmVmRVhLR3BtTVJfa1FjdlYwUmZienphTHBXX0NZUHVhSFhEUEpIVVQ0NXRpY1pfbW92bmhWbmc2T1RjVUVsYzI5b0FONEZZTHNubnJlZzJpb0U3MHdwU2VQT29ya1hwdGVaR1phMGtOSE9uQjBMdW55QWhGMUlKMTI0bGJteFpJZUFRT3B6Xy1QMUlYWmRvVWJkV2tVT0FWT3lrbmM3bVZzM2xkMlRyNXg?oc=5) – _Korea JoongAng Daily_ (Allgemeiner Markt)
+- ⚪ [Trump Raises Tariffs on Canadian Autos to 35% With No Start Date](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1JKR1ZBOE1VOV9PSHZNRG5tbGtQa1Rkbm5zMFhjN1QtOHFtWXQ2MHgyWEtqc0lWTGc5VE5pWW1oTzVOazZJaExtZjlYcEUwNElSUHNXNWgyeHBMTGdvd2IyZl82Zi1xaVFPdzgwaDBmRmtWU3YtanBCcGQwSW80X2dBY0RhTmVVNmhYSEIxajl6RVhq?oc=5) – _Altcoin Buzz_ (Allgemeiner Markt)
+- 🟢 [Warum erhöht Trump die Zölle auf Autos aus Kanada? Der Satz steigt von 25 auf 35 Prozent](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdVI2dm13YnAwZ2laRFducGRmaHBjNGZsaEJxVlBEdmludkw0VmhQbHhlelR1QVJJVUpxVlQyTU40bUMyTG1sbTNITTRPdWIzRWNaZkdlUzg5cUJhV1VRajgwNDZ0Q2k2Y3E1TjlNd1JucTJDV3dGcGN4YWc2TzFPVEVhUUYwc2l3bWZVWVNvUnFPell2UUlOZE5NS2o?oc=5) – _Nacionale_ (Allgemeiner Markt)
 
-**Michael Saylor (Strategy)** – 4 Meldungen
+**Michael Saylor (Strategy)** – 3 Meldungen
 - ⚪ [Saylor's 2140 Bitcoin Prediction: Satoshi's Stash Intact, Last Coin Mined, Network Stronger](https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEhZOTR2RnRROEZUYW1Yckg2eDZCMzZaV0ZWQ09SOXVoZTJTcjJnLUVBSENqeFozbEh5ZTRkS0Y0Nlp5MXNuWUk3NXZDZTFYaWN6cTJoN3djV0JHZXFvellHOWZxTUtiaG4xQlpOZWgxVEFidF9taVBHQ0FVUWt4NG9DNlJVeFNLdkdtMkpsT1Z1a1JWYlVZb1ZLQmlyWmY5Z3JvclFmSXZUMUxWT3hZV0JkZWxUS0oyUmNYT3ZR?oc=5) – _Bitcoin News_ (Bitcoin)
 - ⚪ [Saylor Says Bitcoin Network Will Grow Stronger Even After Final Coin Is Mined in 2140](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVTWpDRl9pSkJCX0QxMGRjUFlyRDV2TFROQjJCWHpRUzNHQ3VTZkRWU0Jfc1UtbjBRSlJZX2xuRHk0bWktMjlnb05UQXUxS3VfUnFpYQ?oc=5) – _bloomingbit_ (Bitcoin)
 - 🟢 [Michael Saylor's Strategy Paused Its Bitcoin Buying to Repurchase Preferred Stock. Today MSTR Is Climbing 6% as Bitcoin Rebounds](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZnZUdEdVZHNncVI2bVFuajdsY3hsazZCeTdaYVh5TG80aG5UR3dGNWZ5aTJmMXRjUEpvN0dhbWtSUFh1cDF6d0lpMmRDY0NlYjVZN3Q2T0V0UmVhOEdTME5UbTRHd1JVdHAzVUZZVHF1V1VlMFVtcmFsOTNtSE9iQ3R4WHRnVVAzckVBQlduWm9FUkJKbG00TUZwc0c2dTkwLThrcFQ1X1p0S3U4X0dDNnotUW9jQW1KY2szSWtIaHlXOGhNMTVvRWxWZDhpZE9TU25BbnM5a0NnMDNteTFBUWhSM2gxUGRSRkRyM0ZpT3Y1RXJOQjNSU3diWVk5Zw?oc=5) – _24/7 Wall St._ (Bitcoin)
@@ -31,13 +31,13 @@ Stand: **01.01.2027 01:59 Uhr** (deutsche Zeit) · 168 neue Meldungen in diesem 
 
 ### Bitcoin
 
-Kategorien: schwerer Schaden (7), Regulierung (10)
+Kategorien: schwerer Schaden (8), Regulierung (12)
 
-- ⚪ [Zcash Posts Highest Daily Close Against Bitcoin Since 2018](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0JqRFdEeHZvRS1lYjdvVGlDbkRKMHlMNk9ZSEZLZ3E5QTFiUmJ4ZGFNMzk4MXItNnJheE42ZGItMGM2RzZ3NTVFZVhqTm9kRENBbGhyWER5NDE2MFhTNHNkR0dwQzh1LU9HaF9sUlctT250SF9wYXJvNkh4a0hwYmF2cWJCVnBOUlRSalFzd3J4NFF2YzBsWg?oc=5) – _The Defiant_
-- 🔴 [Bitcoin Closes 2026 With a Second Straight Annual Loss](https://news.google.com/rss/articles/CBMikwFBVV95cUxORGtZanlSUGtMcEhUOGpFLVFlUGlveFRFRVNGQTRNaFpIaFBjaHpSVzFLam5JTVoxN3pIMW1Ib3BybHR5anEyMnpsa2diQWowYUhzQVRRM3VmeC04VzVjYlR5T2pzazNkRVhGQWNXMERHMjJZSXhua1Y1dTVXRW9pWnpRLWtlNW0zbVFQc2JLUjA1R2c?oc=5) – _The Defiant_
-- ⚪ [5 Crypto Predictions For 2027 That Have Nothing To Do With Bitcoin Prices](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjE4c3VFZHVtN2JwUjVKVF9CcjBVZjFaT285Q0M0R2xwd3podGc0NGs0WHhrM0F5dExwRzVZSzlFVjA4ZFYtal90V3A1eGN0akpFODhmUG9DWExuLWQzNDFwVFRBS25oUndqMEJEMWN6eERyUEdkTTJNQWF6bnR4cnZoclZrNTNaWWF4bVBrWWx6NFRtUGZWV2NObXBoRENLakU1eVhndER1dXJwZy0wOGFmd1A5cjFwamx5M2tYQUlTeHIxMU83Mw?oc=5) – _Forbes_
-- ⚪ [NIP Group's Bitcoin strategy takes serious hit as BTC now costs NIP more to mine than its worth](https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkw3R2lDdnAyS2piZ0x6dXhFdmwyZXQtbGhPNnRINnNLMVE0NUc3elhyd0kwbUd1STRpU0xOaks2Y2FZTGFvaTdoMlZsUnQ0R3BUQ3NLdjQzMjFJVjdrdm9lLTdYbldZcy1yMDUxQnRUenhRbGEwbkhmY3hzNHhhejFTQU0wbTNvMU1ndUtrVlRhSmRmTmRMX3RrT3duQTBBU28zY3MtQXlBc0RLMU12OEZaR254QzNmVzhCYVJibVVXSUFB?oc=5) – _Dust2.us_
-- ⚪ [BTC price range on Dec 31, 2026 at 8pm EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHQzTnNwaDlqMlN4a284N0ZwS3pBTy1FME5OQk1GQWQ0dGRhVTZ4bUpJTjhuTXc1RTkwREcza1ZxNTczbmE2d0xUS1F6ZXp0QWhITGRuX3lJV0lRbkd2R29NVlVJRFpoeEZUZng4Tl82N01XbGlWOTNJTFJWdE9IUzdqTm1Oc3d3TFh4Qk1pOUZucVpLendWZzZ6ZU5iVDRwREdFaDBiZzBQSm1LMEpGUXViaVFjQQ?oc=5) – _Robinhood_
+- ⚪ [BTC price range on Jan 1, 2027 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3A2b1FkTWpMWXJJdEZXSHFXWFNqV1BrcUtGaENkUXpfdFdGQnBKMUlxcDY1b1BwaWlONFhzMzJma2hzNUtZemdjVzRabVc4U3ZpSzNUXzg3Mmt5TGV6WFJZbjIzUWNBcHZxbUZYSUZiQlphZlRJUTJQS2pDQm45ckR4d2ZZMkxJZU9YSWRjZmJicUtXWG9kMmpJOXkyTV9qWGptanlpOEVQMGlxVFdlTmlGQWw?oc=5) – _Robinhood_
+- ⚪ [Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5) – _Community Impact_
+- 🟢 [[Analysis] 75% of Bitcoin Supply Excluding 10-Year-Old Coins Is Underwater, a Record High](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GN3RkbldibU9XOWV5YzBHaHdlbjZSRkZEQjdfNUpBUnduVkROX2JDSl82VE5jZm5uT1h0eGZDSHRKUWRjT2R0aEpuOU5MYThrc2JTQg?oc=5) – _bloomingbit_
+- ⚪ [Bear Trap und Bull Trap: Jeder zweite Bitcoin-Ausbruch war ein Fehlsignal: Guest Post by CryptoTicker DE](https://news.google.com/rss/articles/CBMiekFVX3lxTFBzNzh4RkVBNjNOTkxOMHNBSGNyc3JwMWd1c0tZTXRUSWlyc0FZS3ZXOEdad0NDMHdjck92VmtsVjlqbENEOFU5Y1FyWUpQbUF2blc1VkNaT200VXdoeUVCYmxyLXZfWHE0TTVKMk40dXlVUUd3anhtTkN3?oc=5) – _CoinMarketCap_
+- ⚪ [Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5) – _Yahoo Finance_
 
 ### Solana
 
@@ -51,23 +51,23 @@ Kategorien: Regulierung (3)
 
 ### S&P 500
 
-Kategorien: Social Media (3), schwerer Schaden (6), Regulierung (9)
+Kategorien: Social Media (2), schwerer Schaden (5), Regulierung (7)
 
-- 🟢 [S&P 500 Snapshot: Index Posts 6.1% Annual Gain](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHRVbDdBVDJYcFpQaXAwZ1hqd2JUcWE5OW9neVpOLS12Wk4zdmJpWjhZeTZCSVUyZTlrWUxtX2lIam1PMElvTDVYV0tnc1E4QmotcWFZM2xYZlRhY3RxSS1sd1BNNGZHZDBMZGdPWEIxLVAzVWlwbVVsYUFnTk5vMjczTlZCVHIzMF92dEpiTThYZVczOFlSb3JCcXlFckF3a1gySVcwREdIQQ?oc=5) – _Advisor Perspectives_
-- ⚪ [This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility](https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUd5d19zeFFIWGQ1MU4wQVdzdWkyUmFLaXpXaDZVVWRDZHRWTEh5ekFWaDNHWFdhSG5PRnZuSm9vYU95bGFYTENGay1ZdGUycUJkSGZoQlRFNm0tVkNhb1NiNnhOeGRuTnNWcWtSeVY1Y3VMRFZjcG5iU2Y3N0NJVno1YTkyd2dBTTBibWlnVWl4RlVEOWFSNWZYbVdYdFBYUG5rUmNtR01mV3A3NkJz?oc=5) – _The Motley Fool_
-- ⚪ [Wall Street Ends Year on a Major Down Note](https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0dSZVdXand2bm4wZjRBTXQwQ0ZQUXpHTWpNOURCdTVYYXVkcGNQX1BtTW5QQ2txX0ZlczRqbGpiYTNiOFlLa1hGdFdPVXNJM0wtVlEtOEw4VHpNay1qdGVMeDV3NEpzOFJxeHRDWHFra0RYcGV1Q2xEeEpYc0t6MEVNVFNvRldLWGh3ZGZnc000VXJFdTg5Y19saDBsQTdCLWJjanZmQjVDWkg1cml4SHdQWmprOGM?oc=5) – _Bloomberg_
-- 🔴 [Factbox-S&P 500 advances for 2026 despite losses in final four months By Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdmg5dUFMR21JOWg1VVdhR0xnVm53Z3UxTUZYa3p1V3hZRXc4dEVwdnc0WVdxWDZQRmlXUWlvbGsxQ1VSc19KUFZXUktWTkQ2WmNhSXk4Z3RhcWp6M2lWQ2RwT1A1TkpmUDN4VEdLWExRUmpxTndibVBTaWR5UzRPTzR6bzNJWnRhWnFNUlN0V24xbzdyQXEtNTR6cDc2VnowcGdqVVM3bldXQWhpSUFGTTRudmp1MUF0YWdoVjVkQ2ZNZw?oc=5) – _Investing.com_
-- 🔴 [S&P 500 advances for 2026 despite losses in final four months](https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5) – _Reuters_
+- ⚪ [Can the S&P 500 rise while the average stock falls for AMEX:SPY by chanceuponatrade](https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEg1QWdjbWdVYXFLampuWlRibWZnVUlMSDUxS0dHSUw2a2pfNjRKTUktcTlMV250eTFyMWVfQmFfNlRWNzV5aWk0OWtuT2dON3VfdEpGck5SYUxQM0lIS3VWZW1GZHhvS3hNc2lUdnFJekREaGFhN1I5R0ZmV29ZTzRVTjB6Ulk4VVpNajl1Q2NNUFBoQjczaXFNbFotNEk?oc=5) – _TradingView_
+- 🟢 [Wall Street 2026: Nvidia verliert 28 %, Apple gewinnt 24 %](https://news.google.com/rss/articles/CBMia0FVX3lxTE0ydXp4SXhQa29OVk84QjFINDlXN3lIeTlfS2M0Sks5allUNHlTZWVRSlZSSVhReF90R1VjeVZYeXBSSUQxRTBEMkV6LTZnUFVhOXJCMXBZUzREZW9BSWU2Vy1paW9zQzA4QlZr?oc=5) – _CEO Magazyn_
+- ⚪ [Berkshire Beat the S&P 500 by Nearly 11 Points in Greg Abel's First Year](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbW0wRkp3VEZmTjlwbmtObGtyUS00QnhBWllpQm5wSDJyY0JCTVQzT00xa1laV3dRazh5YzEzQW01T3dybDhFWXFOWkF0N0UzUmZTNTBJeVRqNlFVQ0JkQ2hxOHFuSXFPeDlfSmRDUUZ4eUUteVNleDFaTkdDT2Y4YlYxREdUWm9DcHVDbVB5Q1lUZnpLMFplNUhOMFpTRlE?oc=5) – _Startup Fortune_
+- ⚪ [Micron-Aktie: Wall Street traut dem Speicherchip-Wert 2027 neue Dynamik zu](https://news.google.com/rss/articles/CBMingFBVV95cUxQakRxSXE2ZEtaeUdiVzI3VHFpMVdyZ0dFYXdNaDRmWmQ4NUpTOHk5X0JyT0NSZFowMGw4NExUQ2xXbVk1R3N5eHpiYndPNWsxdzFOTDdMMFFLNlNJdElOY3ZHc3VRdnBGSjA0Z3d2YTAyMzVOX3ZnVFR2eFFmNUZrMkg5eUF6V3lUNFFqYXlXa3hYR1JTVEZwZ1ZQNlAtQQ?oc=5) – _aktien.news_
+- ⚪ [Watch The Unforeseen Risks That Could Shake Wall Street in 2027](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU3plU1ZDRzBLbkY2LVoyNzFjRHZ0d0txa0hNSkJFeERBcVA5UFdHdGp6d1Y1S0VhYXBYS3ZFR0JCX2JVS09ONXdSaFh6SFp5Q1JBVTNSV2RNenR5ZDA4SHlsY1dyQnY3aDYtV1k2VWpSbFVoNzBhSklzZU9NMlBxS2lGa2JDTU0yNzVVNXQ5SGh6Smx0TXlXU0F1NXNaUXBuZlpRRmdtby1Edw?oc=5) – _Bloomberg.com_
 
 ### Allgemeiner Markt
 
-Kategorien: Regulierung (47), schwerer Schaden (10), Social Media (6)
+Kategorien: Regulierung (43), schwerer Schaden (12), Social Media (3)
 
-- ⚪ [USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdW5TbzlMS3Q5Q3B5ajh1OHNtaVo3TUFmVkJGQ1hQUzRJa3lNbGZaVTBWakVyMWhHa0lqWmJxNjFoVUtjcUtIOW9pTXZIREwzVFc2TmFnc3FVMVVuMUxrSUVHTFlnYnl0dlJpVC1YQjBiaVdHazJwcUJLYnNKZ3JvYjI5WFM1dlE2enpF?oc=5) – _DIE ZEIT_
-- ⚪ [Wyden Statement on Trump-Vance Admin Considering Higher Tariffs on Auto Parts from Canada](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTDVsUU1ybERFREJhMHRxZF93d0Zocy1iXzllenZOc1B3bEZzR200YjNDTjlhcy02Sl90MEdNWVlMdHg2d3h0YW9ranJKdzhDaVVneW93VmZwdEYzcGtpbVV6VDFYc0JxcFV4VmVlTzJHalN2NGwxaEJjN1BqNVh4Wm9xZV9ZWVhGcjNMazV5cmk4bDcxbVllYVFodnZwRUd0bzBfR0tJYkxjbTdtdVFVVlZZVTE2emZfVU9sOVFOUHNzVGVTdmtSNVlNX1pLaXY2ZjdJQURubGR2Zw?oc=5) – _U.S. Senate Committee On Finance (.gov)_
-- ⚪ [Donald Trump: Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUl95UlhBZnVrSTE0M1F0UXY3ZzRHeGZzbTQ3WEpoMkxJc011VkdoMWl5dEVfQ3gyb245RGFHaGJYRUtIMjNyVjRfSjhGUmRadS1NbFpmRTVTa1I4Q0RSX3dmMEp3U2Q4OVN1WDMzdzYzRDU1eC1ZcV9FOW5FRzJZbDB2Z1J3d0RjbTJiQ2NiM1F5NXNrNTdkRDNyQUpHbHliaFlBeERISllyZDFyQjZXTkZuOUN6Um1zQ203Y1g5ZEFEa0gydlJocFNDUURta2R4OEJueERsRXFPb3FwTnRpckhCb0hQRl8welFn?oc=5) – _WELT_
-- ⚪ [Trump hikes tariffs on cars, auto parts from Canada](https://news.google.com/rss/articles/CBMimwFBVV95cUxNemxOSE42OEg2UjdUcm1hYm1mSUc3Rl9od2R5ZC1nTERSNVEzTEUxVUR5WkdqU0MwMDlNeE9DQUJhNGFpWWpXSWczSkFiejM1TGFUdzNST0NpYUU1VXpWR2MwZVVHV00xc3FsR29fR3ppVldWRE1mNEhyOGt3b0VPVEQxUFd5ZWRrT0N0YVd0LUdmNTBZVm94Qk9kZw?oc=5) – _Supply Chain Dive_
-- ⚪ [US raises tariff on Canadian autos, intensifying trade war](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5) – _Reuters_
+- ⚪ [BTC price range on Jan 1, 2027 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3A2b1FkTWpMWXJJdEZXSHFXWFNqV1BrcUtGaENkUXpfdFdGQnBKMUlxcDY1b1BwaWlONFhzMzJma2hzNUtZemdjVzRabVc4U3ZpSzNUXzg3Mmt5TGV6WFJZbjIzUWNBcHZxbUZYSUZiQlphZlRJUTJQS2pDQm45ckR4d2ZZMkxJZU9YSWRjZmJicUtXWG9kMmpJOXkyTV9qWGptanlpOEVQMGlxVFdlTmlGQWw?oc=5) – _Robinhood_
+- ⚪ [Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5) – _Community Impact_
+- ⚪ [Bear Trap und Bull Trap: Jeder zweite Bitcoin-Ausbruch war ein Fehlsignal: Guest Post by CryptoTicker DE](https://news.google.com/rss/articles/CBMiekFVX3lxTFBzNzh4RkVBNjNOTkxOMHNBSGNyc3JwMWd1c0tZTXRUSWlyc0FZS3ZXOEdad0NDMHdjck92VmtsVjlqbENEOFU5Y1FyWUpQbUF2blc1VkNaT200VXdoeUVCYmxyLXZfWHE0TTVKMk40dXlVUUd3anhtTkN3?oc=5) – _CoinMarketCap_
+- ⚪ [Trump’s auto curbs on China and Canada bring opportunity, uncertainty for Korean carmakers](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMl9GLVlrS2tuNWxKbjM5X2w1OHFOdThzNDJ3Tzh3cnM0N2RucTRzTmVmRVhLR3BtTVJfa1FjdlYwUmZienphTHBXX0NZUHVhSFhEUEpIVVQ0NXRpY1pfbW92bmhWbmc2T1RjVUVsYzI5b0FONEZZTHNubnJlZzJpb0U3MHdwU2VQT29ya1hwdGVaR1phMGtOSE9uQjBMdW55QWhGMUlKMTI0bGJteFpJZUFRT3B6Xy1QMUlYWmRvVWJkV2tVT0FWT3lrbmM3bVZzM2xkMlRyNXg?oc=5) – _Korea JoongAng Daily_
+- ⚪ [Trump Raises Tariffs on Canadian Autos to 35% With No Start Date](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1JKR1ZBOE1VOV9PSHZNRG5tbGtQa1Rkbm5zMFhjN1QtOHFtWXQ2MHgyWEtqc0lWTGc5VE5pWW1oTzVOazZJaExtZjlYcEUwNElSUHNXNWgyeHBMTGdvd2IyZl82Zi1xaVFPdzgwaDBmRmtWU3YtanBCcGQwSW80X2dBY0RhTmVVNmhYSEIxajl6RVhq?oc=5) – _Altcoin Buzz_
 
 _Stimmung = einfache Stichwort-Suche in den Überschriften (Wörter in `media/config.json`)._
 

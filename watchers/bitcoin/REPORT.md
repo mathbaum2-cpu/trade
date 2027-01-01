@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **01.01.2027 02:01 Uhr** (deutsche Zeit)
+Stand: **01.01.2027 09:09 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 46.656,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 0,69 % und über 7 Tage gestiegen um 1,33 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 56,66 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 177 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 46.795,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,88 % und über 7 Tage gestiegen um 1,07 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 56,53 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 190 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 46.656,00 €
+## Aktueller Kurs: 46.795,00 €
 
-- **Trend:** ➡️ seitwärts (24 Std: -0,69 %)
-- **Letzte 24 Std:** Hoch 48.724,00 € · Tief 46.417,00 €
+- **Trend:** 📉 abwärts (24 Std: -2,88 %)
+- **Letzte 24 Std:** Hoch 48.468,00 € · Tief 46.417,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -0,15 % |
-| 1 Std | 🔴 ▼ -0,15 % |
-| 24 Std | 🔴 ▼ -0,69 % |
-| 7 Tage | 🟢 ▲ +1,33 % |
+| 15 Min | 🟢 ▲ +0,30 % |
+| 1 Std | 🟢 ▲ +0,30 % |
+| 24 Std | 🔴 ▼ -2,88 % |
+| 7 Tage | 🟢 ▲ +1,07 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 26,8 Mrd. €
-- **Volumen ist** etwas höher als üblich (+23,24 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 938,7 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -56,66 % davon entfernt
-- **30 Tage:** 🔴 ▼ -17,54 %
+- **Handelsvolumen 24 Std:** 22,6 Mrd. €
+- **Volumen ist** im üblichen Bereich (+5,51 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 942,1 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -56,53 % davon entfernt
+- **30 Tage:** 🔴 ▼ -17,47 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 19/100 – extreme Angst
-- **Meldungen 24 Std:** 177 (37 positiv, 26 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (7), Regulierung (10)
-- **Wichtige Personen:** Donald Trump (7), Michael Saylor (Strategy) (3)
-  - ⚪ [Zcash Posts Highest Daily Close Against Bitcoin Since 2018](https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0JqRFdEeHZvRS1lYjdvVGlDbkRKMHlMNk9ZSEZLZ3E5QTFiUmJ4ZGFNMzk4MXItNnJheE42ZGItMGM2RzZ3NTVFZVhqTm9kRENBbGhyWER5NDE2MFhTNHNkR0dwQzh1LU9HaF9sUlctT250SF9wYXJvNkh4a0hwYmF2cWJCVnBOUlRSalFzd3J4NFF2YzBsWg?oc=5) – _The Defiant_
-  - 🔴 [Bitcoin Closes 2026 With a Second Straight Annual Loss](https://news.google.com/rss/articles/CBMikwFBVV95cUxORGtZanlSUGtMcEhUOGpFLVFlUGlveFRFRVNGQTRNaFpIaFBjaHpSVzFLam5JTVoxN3pIMW1Ib3BybHR5anEyMnpsa2diQWowYUhzQVRRM3VmeC04VzVjYlR5T2pzazNkRVhGQWNXMERHMjJZSXhua1Y1dTVXRW9pWnpRLWtlNW0zbVFQc2JLUjA1R2c?oc=5) – _The Defiant_
-  - ⚪ [5 Crypto Predictions For 2027 That Have Nothing To Do With Bitcoin Prices](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjE4c3VFZHVtN2JwUjVKVF9CcjBVZjFaT285Q0M0R2xwd3podGc0NGs0WHhrM0F5dExwRzVZSzlFVjA4ZFYtal90V3A1eGN0akpFODhmUG9DWExuLWQzNDFwVFRBS25oUndqMEJEMWN6eERyUEdkTTJNQWF6bnR4cnZoclZrNTNaWWF4bVBrWWx6NFRtUGZWV2NObXBoRENLakU1eVhndER1dXJwZy0wOGFmd1A5cjFwamx5M2tYQUlTeHIxMU83Mw?oc=5) – _Forbes_
+- **Meldungen 24 Std:** 190 (35 positiv, 27 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (8), Regulierung (12)
+- **Wichtige Personen:** Donald Trump (10), Michael Saylor (Strategy) (3)
+  - ⚪ [BTC price range on Jan 1, 2027 at 4am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxPS3A2b1FkTWpMWXJJdEZXSHFXWFNqV1BrcUtGaENkUXpfdFdGQnBKMUlxcDY1b1BwaWlONFhzMzJma2hzNUtZemdjVzRabVc4U3ZpSzNUXzg3Mmt5TGV6WFJZbjIzUWNBcHZxbUZYSUZiQlphZlRJUTJQS2pDQm45ckR4d2ZZMkxJZU9YSWRjZmJicUtXWG9kMmpJOXkyTV9qWGptanlpOEVQMGlxVFdlTmlGQWw?oc=5) – _Robinhood_
+  - ⚪ [Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5) – _Community Impact_
+  - 🟢 [[Analysis] 75% of Bitcoin Supply Excluding 10-Year-Old Coins Is Underwater, a Record High](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GN3RkbldibU9XOWV5YzBHaHdlbjZSRkZEQjdfNUpBUnduVkROX2JDSl82VE5jZm5uT1h0eGZDSHRKUWRjT2R0aEpuOU5MYThrc2JTQg?oc=5) – _bloomingbit_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
