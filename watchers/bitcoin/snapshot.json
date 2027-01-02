@@ -2,78 +2,78 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2027-01-02T02:56:33+00:00",
-  "price": 44740.0,
+  "timestamp": "2027-01-02T10:14:25+00:00",
+  "price": 44519.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 44.740,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,11 % und über 7 Tage gefallen um 3,75 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 173 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
-  "trend": "📉 abwärts (24 Std: -4,11 %)",
+  "summary": "Bitcoin steht bei 44.519,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,86 % und über 7 Tage gefallen um 2,33 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,65 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 175 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -4,86 %)",
   "changes_pct": {
-    "15 Min": -1.3146285512616904,
-    "1 Std": -1.3146285512616904,
-    "24 Std": -4.106652949245542,
-    "7 Tage": -3.751828586180191
+    "15 Min": -0.4939651318730443,
+    "1 Std": -0.4939651318730443,
+    "24 Std": -4.863767496527407,
+    "7 Tage": -2.3277753400614305
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 18772286222,
-    "market_cap": 900372496780,
+    "volume_24h": 20907353646,
+    "market_cap": 895923886733,
     "market_cap_rank": 1,
-    "high_24h": 46992,
-    "low_24h": 44051,
-    "change_1h_pct": 0.7587,
-    "change_24h_pct": -4.23773,
-    "change_7d_pct": -5.4822,
-    "change_30d_pct": -20.3519,
+    "high_24h": 47018,
+    "low_24h": 44075,
+    "change_1h_pct": 0.0237,
+    "change_24h_pct": -5.15146,
+    "change_7d_pct": -4.4766,
+    "change_30d_pct": -16.012,
     "ath": 107662,
-    "ath_change_pct": -58.44354
+    "ath_change_pct": -58.64887
   },
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 173,
-    "positiv": 11,
-    "negativ": 40,
-    "neutral": 122,
+    "anzahl": 175,
+    "positiv": 13,
+    "negativ": 49,
+    "neutral": 113,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 20,
+      "Regulierung": 23,
       "schwerer Schaden": 3
     },
     "personen": {
-      "Donald Trump": 7,
-      "Michael Saylor (Strategy)": 6,
+      "Donald Trump": 10,
+      "Michael Saylor (Strategy)": 3,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
-        "quelle": "CoinDesk",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5"
-      },
-      {
-        "titel": "Bitcoin, Ethereum & Co.: Gewinner und Verlierer - Die Top Flop Kryptowährungen in Q4 2026",
-        "quelle": "Finanzen.net",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wQm4tQUhFa0JQa3R6N2JzUWE5R0NwRWJnX292ZGREUDdMZnMwZ2ZUT1d3bUppMDFqV0wzZklYbmQzMlFPdU1VTEs5ZnRXVF9PZGhJ?oc=5"
-      },
-      {
-        "titel": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-        "quelle": "MarketWatch",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5"
-      },
-      {
-        "titel": "Bitcoin, Ether & Co.: So schnitten Kryptowährungen im 4. Quartal 2026 ab",
-        "quelle": "Finanzen.net",
+        "titel": "BTC price range on Jan 2, 2027 at 6am EST Crypto Prediction Market",
+        "quelle": "Robinhood",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUw5cHladmwwckphUEZ5VVI5aGV3NTZDRjhnSzB3R2NidFhkajBqV1lTcWlrZHJyS0VIdm1kM1ZHaTBpM09lTEVpcWFNNWRiVllvak9EZ3J6UXVoV1BlUEVDY3Zvck9oSE1yMjY5TnRoVVprSmhuMUFaT09VZ2syc0V5TzcxbHFhNlNyNGRjb2FoRERMenp0STJZV3pKWXRwM3lOdlR6WldOWEI0YmtVQlR0MkU2YkRna3A0T0V6MlViT3FFMVZ5ZXhsOVBFVFRWZzJZ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTB2UmtTYlZSaGVVX1ZNQXdybFQyaHN3UFEtT2VjYnZJOHZHb0xCSUpHYmZrdk1zMG5tY21FTndLT2UzOFJfeHdjQVhzQ0hkQVRrbEpaTmpfcUM5OXNNQm9jZ2pHLWxVRjNFUFhkak13WW1yTmM1eHREN1gwWE9SVUl5S2YwbFB5OURvcGgzNE8xYmppeWlwRk9NTDctOWRiUEJibDlkWlRmQ0lYN3ZFSEg0Z3g?oc=5"
       },
       {
-        "titel": "Bitcoin-Kurs heute: Iran-Sorgen drücken BTC unter $47.000",
-        "quelle": "Around Prague",
+        "titel": "Bitmax and Ionic Digital sell entire Bitcoin reserves for $200 million",
+        "quelle": "PrimeXBT",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS1c5cU52cFJyTTBKNGNlUktlclExTHR0SG5ZVzJTdmVaQWtTVFU0cEtiM1V3d2xhLXJRQ3RMNkJiX3NsWjdwdnR1cWkyUVl3dl9yS0s5QTIyREFpbVpDaDhKTWJTdXNhOHNnekhudzlKdGR5NW92Y2hXNXhLSllPT1J6UTVNZk1CTV9xQ1U3VzJmMVB6bkcwXzliV2NzQV9Lc2lIWWpydFQ2aV9KTVhV?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGNqcWQtUHNsVjVjdmNBQ1FQdmRiY25TTjFEX2RtdHpld0U3S2J5OWp6dFhZcG12Zm1MMExFOUFWSDhPdjVxMWF4cXVocGxPVHdWY3BWYVdHQjlDeUNhZDVxNUliN2VIU3M1REY0cXNEaEFXcV85VktTZzFHajlwOVhoZTJxaFFhamxra3dfYU0xMVJGR0l1X0d6Yw?oc=5"
+      },
+      {
+        "titel": "Researcher Links Satoshi's First Bitcoin to 5-GPU Nvidia Rig",
+        "quelle": "Bitcoin News",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVVRNjQxajlZb0ZNd0l2bjdaYm90ZktIVDN3a3JwSDhWSURfLUswT2lyUlBHeFR2X1BLWDBEU2FmWFo3SVB0bnkwQXBYZDFEcDZXT0FHTUozamFhblhmZ1BoVGRMUTFkTUN1ck56WDRzRUpKZXJ6UFBKVUluVmVFUFc3eXpNVnVKOWhoaXBralFWcldpTTdvdnRn?oc=5"
+      },
+      {
+        "titel": "Bitmax Completes Bitcoin Exit, Taking Payment in Tether",
+        "quelle": "The Defiant",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTV5Q2VONUIzc1AyS2ctNWc2RE5zaW50VjMtbmtycFFMcWJ0ek1kOVpXdU12Q005MzQ3aERpWFNUbmdic0NHaDhIS0lQbGM3QUtrUmRPZzJWV1FlUk9iX3dDUlNLLVQtZW1BRkxhN3JFaklFaWtEeW80Zi1WbnRhTk9sVnJheDJ5ejlna2M4cXE1Qk9VMmhGOWlJTUQ0eU9qbGdiY2cxZw?oc=5"
+      },
+      {
+        "titel": "Why two Bitcoin buyers at the same Swiss exchange can face different tax checks",
+        "quelle": "CryptoSlate",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTllHU3RPMFFUYjlEdDUtRHZJM3IxdDF6UVE5V18weDIwQi1PMUVHS0ZPTWttY3pOVFhmbnZDcUxUNUpoTlhweU9odFo0WVZSUkJGM3ZBOFA1dFR5cFhwdG5rQlRwVmdDM1BpRTVXUGlVSk92UFNKbG0zY3ZVcTkxTGhDSFNncURwSzVDZXFKUkJVNXBDOXl2WVQ5X1Z0V0Q5SVZGenExYw?oc=5"
       }
     ]
   },

@@ -2,40 +2,38 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2027-01-02T02:56:33+00:00",
-  "price": 54.83,
+  "timestamp": "2027-01-02T10:14:25+00:00",
+  "price": 54.47,
   "currency": "EUR",
-  "summary": "Solana steht bei 54,83 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,37 % und über 7 Tage gefallen um 3,99 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,80 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 23 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 15 Min um 2,65 % gefallen (Grenze: 2,5 %).",
-  "trend": "📉 abwärts (24 Std: -3,37 %)",
+  "summary": "Solana steht bei 54,47 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,51 % und über 7 Tage gefallen um 2,28 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,93 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 27 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -4,51 %)",
   "changes_pct": {
-    "15 Min": -2.6455965909090944,
-    "1 Std": -2.6455965909090944,
-    "24 Std": -3.3662319351427628,
-    "7 Tage": -3.9922955699527254
+    "15 Min": -0.6565748677731159,
+    "1 Std": -0.6565748677731159,
+    "24 Std": -4.505610098176718,
+    "7 Tage": -2.278435593828495
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1735366533,
-    "market_cap": 32732858891,
+    "volume_24h": 1950250821,
+    "market_cap": 32516181052,
     "market_cap_rank": 7,
-    "high_24h": 57.99,
-    "low_24h": 54.33,
-    "change_1h_pct": 1.1366,
-    "change_24h_pct": -3.65571,
-    "change_7d_pct": -5.056,
-    "change_30d_pct": -18.0026,
+    "high_24h": 58.02,
+    "low_24h": 54.19,
+    "change_1h_pct": -0.0616,
+    "change_24h_pct": -5.29958,
+    "change_7d_pct": -4.314,
+    "change_30d_pct": -14.1384,
     "ath": 285.6,
-    "ath_change_pct": -80.80223
+    "ath_change_pct": -80.92931
   },
-  "alerts": [
-    "Solana ist in 15 Min um 2,65 % gefallen (Grenze: 2,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 23,
+    "anzahl": 27,
     "positiv": 4,
     "negativ": 3,
-    "neutral": 16,
+    "neutral": 20,
     "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 5,
@@ -44,34 +42,34 @@
     "personen": {},
     "schlagzeilen": [
       {
-        "titel": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
-        "quelle": "24/7 Wall St.",
+        "titel": "Solana Has Skyrocketed in Value Before. Is Tokenization the Next Big Catalyst for a Massive Price Move?",
+        "quelle": "Nasdaq",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUJxbUpPTERfOHJYTU9aSUpIcWtMTVEzV2ZvWTE2SDRfam5OV2d1Y3hTWFhXZnA4ZUpqVTBySjJlOG5JTzBMTmtwY2hpaFpLc3JibWJaQlZvR0lqQmJKWEk3QlVFTTUxVWdoczRNaS1JQzBMMU41bGNqel9fWmpTZEhfeHhzbVlnRExVLWRBZG1wMU9yTnZVUlZnLWlOcnFrWWVKMkVGRGZNWmVKR1dMclZURQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVVBUlI2YTlwNEl1RHhKS1BRdFpNOTEtUDkzUmhJalkxSFozZXFBSlhTRkJxS0JNUk95UVRYQjhIVEpYd0ZXZURLRGI2aVBnakpQVktqQjJHaC1SVUxwMjZCTGFPcC1qLWFBRFdRUEtEOVE5YW82SkVTaEJQQWx0OW1ZM0MwMl84aWlYWGNKMzNTV3NOSnZMbDB3U3EzN3U3WHFpWlFYaEpyeWNsU3JV?oc=5"
       },
       {
-        "titel": "New participants welcome to join Solana Beach Community Connections Book Club",
-        "quelle": "San Diego Union-Tribune",
+        "titel": "Solana gibt angesichts erneuter Verkäufe nach, während überverkaufte Signale das Abwärtspotenzial begrenzen",
+        "quelle": "Traders Union",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0poS09vay1NNTlVd3hGaEVDTUxQOFhrbGY5YVVGV1JPZ2xuVXhYX3BwNE16MVM3WmZGQ3Y2RTdoaDZhd2RMY2ZTblo5WkxRTXpCVkpwNnVLMFF3dVdtbHlfcHFxdVgzYldzS2ZEYldBZWNMZzBHejE0SThZMi1tRTBTTi1mMmp5aFU4NDhYOTBaSjdHam1oeTM1MTlUb2dWQVlORGFHRWFhOTlPd01YNF9yZlgteXMwWGM3S3VLVUxTanJk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVGFTZ1V3UGdCZFVtUl94LTVfRVQ0QzY5WFAzS1owNS1udk11bll1WHJ1cC1RQ3lEdERoa2I2cXpOS1NnczlHdE1LeWtzak5aOWVvOXNvaXZYUmFmTHRXZE00MGo2NU9JY2ZRY2JYcnNIQ09HU0RjX2xxa1JjelRvNDdNWlNlOG8zY1Q0UnF0YW54d2dieDhrX3hxdF9mWUZiOGpaYmNn?oc=5"
       },
       {
-        "titel": "Stablecoin Adoption on Solana Expands with Key Partnerships",
-        "quelle": "Coinfomania",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlJIUHRDakY4Ny1uZ2hiUnQxTGpqNVBGVkFDYXQ1dVBkamE2XzMtZnlnYUNoMVg0YmdpWTdyTjhnTldBYmY1NDRxcVVLMGNjcWpvMFJDeWl0S1lzNUJwRGFSQ0RBQkRKTUlpeDViUWdGNDk1TWYyN2ZiVmJFRXpKbmZubnQxaVNPR3NIWQ?oc=5"
+        "titel": "Elise Mertens vs Solana Sierra · Round Robin · United Cup",
+        "quelle": "Tennis.com",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDVFaVFvMHl0V01kbDFEd3BGLXV6eGlIc291Y0V3R1BMOG1DMVkwQmlfbXAwR01DTU9CRW95bTBLZHA5d3MwT3FXTGs4TzRDWHVpeW15bklud2VQdzJuNXlwOVZ5c1UwNkxvRk1HY2pXQkNEcUx6a1ZrcEJrNG8xRXpPOGxpd0g0RFhGQmVKZw?oc=5"
       },
       {
-        "titel": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
-        "quelle": "The Defiant",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVFkOVUyNDdjbjM1N1V1NU11VjVhN0ZiYjNpNGl0WklXaVk2TWZxa21zbndoMXpNeURWTS1SQnVTNHVYQzdnZlhIT1RiX3d4STJ5dGJlNGhHLUNEakJZMlk1QVFVc0dyWjRmYzROZFZ5dWM1ZUo5ekVWRGNzb3c4Z21tSlIxRVlRODRTaHIzYlQ?oc=5"
+        "titel": "Solana Price Prediction – SOL Price Estimated to Reach $66.17 By Jan 06, 2027",
+        "quelle": "CoinCodex",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CUFZZczVqNnRJOUdUQ1VSTHQtazZJNEN4VDlEVzdsbjRJUXlQaDFvRXBqVnFJclhQeDV5amhxcFg5bFpZMVVYblhjcUt2OFlic3FncDI0X3FzU09CQlFzTzcySGEweGM2aGJVNU1QVjhpN3pfeFRKMC13?oc=5"
       },
       {
-        "titel": "Solana Price Forecast — SOL-USD ($60.15) $65 Upside Target on $5.4M ETF Inflow and Higher Lows Since $53",
-        "quelle": "TradingNEWS",
-        "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZldOZUNRblNnR2dWN3FZZHJnTnBHemFBWllwZTAzcFBtRVEyVnZBOGVjeU04TWZGMEJJVy00VzFRQ19TZUQ3RGFKMDVaQkFGajV0YzRWazhUUTJFeEgtRDdERDRTdEc0OWFKSXA1RkM0QmFJdF9QZkhMWXNKcDl3YjRmY3cySk52Y1d2R3FVNlZ6MGxIbUwtXzJlekdhRlluNWZuVWl1UHlkTVdIZk5PTXB2NnZOSnhrQVlWVFBR?oc=5"
+        "titel": "Solana (SOL/USD) CFD Trading",
+        "quelle": "ThinkMarkets",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91X3UwSmJ0RDhtXzYtS0FCNzZ1OXp6YmVUUDhaaXdjVm4yRWh2WWdJLVYtRERBMDRUMWhhZURCTUlwalgtWDBUMHF3bGI2MGtDbEFUOXNTY2l2aWtqczdGWmFyLUs3NHFSR2c?oc=5"
       }
     ]
   },

@@ -1,10 +1,10 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **02.01.2027 03:56 Uhr** (deutsche Zeit)
+Stand: **02.01.2027 11:14 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 98 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 88 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.265,61 Pkt
 
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 98 (16 positiv, 12 negativ) – gemischt
+- **Meldungen 24 Std:** 88 (16 positiv, 12 negativ) – gemischt
 - **Kategorien:** schwerer Schaden (3), Regulierung (2)
-- **Wichtige Personen:** Donald Trump (4), Elon Musk (1)
-  - 🟢 [Target Stock Surged 56% in 2026, Yet Wall Street Stays on the Sidelines](https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQk1ReFR5RFotM2tmZUxBdkFFVnd1R19aa2lJamtEdkVHNEJIVVFRR3F3dXdSclkzUWhzUFpMc29wcWVGcnkyc2dqQlhhMmo1LUpqODNZQ1AyWFFyd0xMRGRyWGFjYnAwdkJiTW9wWmZ2cHZ1SWc?oc=5) – _BigGo Finance_
-  - ⚪ [Wall Street investors face new restrictions on buying single-family homes](https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3FaTWYwVlpqM1oxOEhrNHZBcWRkWWFTcVYtLURIdlMtQXBlYm1JY0xjUVFDRkFvVXZwM3ZKUEJFbV9uUDY0VGJBNlR3T3ZrOFZ6ZHYzcW1LeFViYWR2S3FyWllCNm9uVHZIOGg4QUVZWG9DUDdNRWZGeEFnY2QwOXExcmh0dGtwOHFEVmY2OUtLUzROU3FweF9yQjFBcjZZM3VSQjZvT29NWGkwbnhqUnN1dDd4Rms?oc=5) – _TheStreet_
-  - 🟢 [This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFJoYTYwZktYdW1LZmEyQkxuRWxzdXdFVUt2cFpzYXF3LXZ0TzZ6MGZCbmpOREQwZE51MVpfU0FUdllpUjh6eFhfNldpaWhoVF9WNjhZQWJIOWswMzVSLXJ1bHczbFZDN194T05FRHp5Wkc0ZGdNekVLQ3V6NU1LeFkzaHF6aXRfVVl5eGxSUXZJamhoTklybzlkaWl5QjkyNnBPZElSMjFLUkVPNDFLTkdVRVp4NUFs?oc=5) – _The Motley Fool_
+- **Wichtige Personen:** Donald Trump (2), Elon Musk (1)
+  - 🟢 [S&P 500: Aus 422 Gewinnern werden 433 Verlierer](https://news.google.com/rss/articles/CBMidEFVX3lxTE5QWXR2UkJPbFk3UVNoU1U1WW1kREEtSHlwSTduRUJCaXNWUUdfcVVlRHRCSHM2Q1JPMS1kWDZlMGcxRXRLMHRqWmZDekdTVDA4UHN3ZzJMZVloamsydXpLU1VUUy1RUWx5UnVLbzVZSEdiSklZ?oc=5) – _AktienCheck.de_
+  - ⚪ [The Wall Street Journal reports: US military preparing for possible second attack on Cuba](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5) – _commonspace.eu_
+  - 🟢 [Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPNF9DRFlLdDJtTURRdTVLRGs0T1g0dDMwVHdaQm5WaVFNOGh0YzgzenlJdW5XQXBmQXhMYkN3VW9ETkNiUTlWeHY3eFU2ak9BWDJkNXZNLWdjLV93V0ZYMGVsa04tVnJjOV9HTnplQ2dWUmtMSnItaUVaNnVLX2tNb0tQMWFUQzhpZGhxRmt1bzJvUE96ZzZZ?oc=5) – _The Motley Fool_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

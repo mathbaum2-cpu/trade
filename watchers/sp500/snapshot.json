@@ -2,10 +2,10 @@
   "name": "S&P 500",
   "symbol": "SPX",
   "type": "index",
-  "timestamp": "2027-01-02T02:56:33+00:00",
+  "timestamp": "2027-01-02T10:14:25+00:00",
   "price": 7265.61,
   "currency": "USD",
-  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 98 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
+  "summary": "Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 88 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.",
   "trend": "➡️ seitwärts (24 Std: +0,00 %)",
   "changes_pct": {
     "15 Min": 0.0,
@@ -29,49 +29,49 @@
   "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 98,
+    "anzahl": 88,
     "positiv": 16,
     "negativ": 12,
-    "neutral": 70,
+    "neutral": 60,
     "tendenz": "gemischt",
     "kategorien": {
       "schwerer Schaden": 3,
       "Regulierung": 2
     },
     "personen": {
-      "Donald Trump": 4,
+      "Donald Trump": 2,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Target Stock Surged 56% in 2026, Yet Wall Street Stays on the Sidelines",
-        "quelle": "BigGo Finance",
+        "titel": "S&P 500: Aus 422 Gewinnern werden 433 Verlierer",
+        "quelle": "AktienCheck.de",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQk1ReFR5RFotM2tmZUxBdkFFVnd1R19aa2lJamtEdkVHNEJIVVFRR3F3dXdSclkzUWhzUFpMc29wcWVGcnkyc2dqQlhhMmo1LUpqODNZQ1AyWFFyd0xMRGRyWGFjYnAwdkJiTW9wWmZ2cHZ1SWc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QWXR2UkJPbFk3UVNoU1U1WW1kREEtSHlwSTduRUJCaXNWUUdfcVVlRHRCSHM2Q1JPMS1kWDZlMGcxRXRLMHRqWmZDekdTVDA4UHN3ZzJMZVloamsydXpLU1VUUy1RUWx5UnVLbzVZSEdiSklZ?oc=5"
       },
       {
-        "titel": "Wall Street investors face new restrictions on buying single-family homes",
-        "quelle": "TheStreet",
+        "titel": "The Wall Street Journal reports: US military preparing for possible second attack on Cuba",
+        "quelle": "commonspace.eu",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3FaTWYwVlpqM1oxOEhrNHZBcWRkWWFTcVYtLURIdlMtQXBlYm1JY0xjUVFDRkFvVXZwM3ZKUEJFbV9uUDY0VGJBNlR3T3ZrOFZ6ZHYzcW1LeFViYWR2S3FyWllCNm9uVHZIOGg4QUVZWG9DUDdNRWZGeEFnY2QwOXExcmh0dGtwOHFEVmY2OUtLUzROU3FweF9yQjFBcjZZM3VSQjZvT29NWGkwbnhqUnN1dDd4Rms?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5"
       },
       {
-        "titel": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+        "titel": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
         "quelle": "The Motley Fool",
         "stimmung": "positiv",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFJoYTYwZktYdW1LZmEyQkxuRWxzdXdFVUt2cFpzYXF3LXZ0TzZ6MGZCbmpOREQwZE51MVpfU0FUdllpUjh6eFhfNldpaWhoVF9WNjhZQWJIOWswMzVSLXJ1bHczbFZDN194T05FRHp5Wkc0ZGdNekVLQ3V6NU1LeFkzaHF6aXRfVVl5eGxSUXZJamhoTklybzlkaWl5QjkyNnBPZElSMjFLUkVPNDFLTkdVRVp4NUFs?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNF9DRFlLdDJtTURRdTVLRGs0T1g0dDMwVHdaQm5WaVFNOGh0YzgzenlJdW5XQXBmQXhMYkN3VW9ETkNiUTlWeHY3eFU2ak9BWDJkNXZNLWdjLV93V0ZYMGVsa04tVnJjOV9HTnplQ2dWUmtMSnItaUVaNnVLX2tNb0tQMWFUQzhpZGhxRmt1bzJvUE96ZzZZ?oc=5"
       },
       {
-        "titel": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
-        "quelle": "Investor's Business Daily",
+        "titel": "Is It Still Safe to Invest in the Stock Market in 2027? Here's My Honest Opinion.",
+        "quelle": "The Motley Fool",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0NGY1JCOTBhYTI5TjBJVWNaeDNFeXlSS28tYXhwZk9veDFVLTBQN3lvYU9vb1R0b0Z0UHg2ZHliR2Q4eW05ZTgwYTM5eWFjSmVyekhNWUpvVkZtQkFRd0Fjc0hLV1lpc3NJQVFPSVZLNUR4T25ibERGWkNaeFMyOXZ5VWlTMmxwZEhKTEZ4em5IN1hGTGZOS1NHU2xtTWNCRDBFSmhtWW1iMTdEMzFZRnQ5TEhaSzBvczYtV1Bn?oc=5"
       },
       {
-        "titel": "Von einer durch KI ausgelösten Finanzkrise bis hin zu fallenden Ölpreisen: Die Risiken für die Wall Street im neuen Jahr",
-        "quelle": "재경일보",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyTmg5NEtrQng4cVo5Z3dadUkybVQwUHBPcFFaX1o0RkxrUlllYzhQN21GeVFrck1SenRqUklYaFpTRnFIT185YmQ5YkNYb0NtblgxZGFhak9oQ3NQcHVrZg?oc=5"
+        "titel": "US-Botschaft in Riad getroffen, berichtet das Wall Street Journal",
+        "quelle": "MarketScreener Schweiz",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbU9wQVJYRXJjT1lqei1VRzN4azNyTlB3ajl2OUJYV0s4SlVVbXRURTVLbEJ0N0RIMkZiN01uVTdYUjFHVWx3YmM1Q3V4YXNuT0owU0xRUEExbnZFVk5SZlJwTkFwZXFmYm5QaWRYUG1BOVNWS2JXcExnZUZnZ3RUSl9yb3o2dXZhVGxXbWFzV1VURnI3eldQS2Nwc1owQmZ2UFVaanB6a2RCWE83TU0zY0U2VVZ0V24zdUtWeV9SamJMVmZCMExvQU5R?oc=5"
       }
     ]
   },

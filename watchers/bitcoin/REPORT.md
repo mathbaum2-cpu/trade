@@ -1,42 +1,42 @@
 # 👁️ Watcher: Bitcoin (BTC)
 
-Stand: **02.01.2027 03:56 Uhr** (deutsche Zeit)
+Stand: **02.01.2027 11:14 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Bitcoin steht bei 44.740,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,11 % und über 7 Tage gefallen um 3,75 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 173 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
+Bitcoin steht bei 44.519,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,86 % und über 7 Tage gefallen um 2,33 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,65 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 175 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.
 
-## Aktueller Kurs: 44.740,00 €
+## Aktueller Kurs: 44.519,00 €
 
-- **Trend:** 📉 abwärts (24 Std: -4,11 %)
-- **Letzte 24 Std:** Hoch 46.992,00 € · Tief 44.051,00 €
+- **Trend:** 📉 abwärts (24 Std: -4,86 %)
+- **Letzte 24 Std:** Hoch 47.018,00 € · Tief 44.075,00 €
 
 ## Veränderung
 
 | Zeitraum | Veränderung |
 |---|---:|
-| 15 Min | 🔴 ▼ -1,31 % |
-| 1 Std | 🔴 ▼ -1,31 % |
-| 24 Std | 🔴 ▼ -4,11 % |
-| 7 Tage | 🔴 ▼ -3,75 % |
+| 15 Min | 🔴 ▼ -0,49 % |
+| 1 Std | 🔴 ▼ -0,49 % |
+| 24 Std | 🔴 ▼ -4,86 % |
+| 7 Tage | 🔴 ▼ -2,33 % |
 
 ## Markt & Faktoren
 
-- **Handelsvolumen 24 Std:** 18,8 Mrd. €
-- **Volumen ist** im üblichen Bereich (-7,67 % ggü. Schnitt der letzten Tage)
-- **Marktwert:** 900,4 Mrd. € (Platz 1)
-- **Allzeithoch:** 107.662,00 € – aktuell -58,44 % davon entfernt
-- **30 Tage:** 🔴 ▼ -20,35 %
+- **Handelsvolumen 24 Std:** 20,9 Mrd. €
+- **Volumen ist** im üblichen Bereich (+4,04 % ggü. Schnitt der letzten Tage)
+- **Marktwert:** 895,9 Mrd. € (Platz 1)
+- **Allzeithoch:** 107.662,00 € – aktuell -58,65 % davon entfernt
+- **30 Tage:** 🔴 ▼ -16,01 %
 
 ## Medien
 
 - **Krypto-Stimmung (Fear & Greed):** 12/100 – extreme Angst
-- **Meldungen 24 Std:** 173 (11 positiv, 40 negativ) – eher negativ
-- **Kategorien:** Regulierung (20), schwerer Schaden (3)
-- **Wichtige Personen:** Donald Trump (7), Michael Saylor (Strategy) (6), Elon Musk (1)
-  - 🔴 [Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran](https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5) – _CoinDesk_
-  - 🟢 [Bitcoin, Ethereum & Co.: Gewinner und Verlierer - Die Top Flop Kryptowährungen in Q4 2026](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wQm4tQUhFa0JQa3R6N2JzUWE5R0NwRWJnX292ZGREUDdMZnMwZ2ZUT1d3bUppMDFqV0wzZklYbmQzMlFPdU1VTEs5ZnRXVF9PZGhJ?oc=5) – _Finanzen.net_
-  - 🟢 [Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5) – _MarketWatch_
+- **Meldungen 24 Std:** 175 (13 positiv, 49 negativ) – eher negativ
+- **Kategorien:** Regulierung (23), schwerer Schaden (3)
+- **Wichtige Personen:** Donald Trump (10), Michael Saylor (Strategy) (3), Elon Musk (1)
+  - ⚪ [BTC price range on Jan 2, 2027 at 6am EST Crypto Prediction Market](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTB2UmtTYlZSaGVVX1ZNQXdybFQyaHN3UFEtT2VjYnZJOHZHb0xCSUpHYmZrdk1zMG5tY21FTndLT2UzOFJfeHdjQVhzQ0hkQVRrbEpaTmpfcUM5OXNNQm9jZ2pHLWxVRjNFUFhkak13WW1yTmM1eHREN1gwWE9SVUl5S2YwbFB5OURvcGgzNE8xYmppeWlwRk9NTDctOWRiUEJibDlkWlRmQ0lYN3ZFSEg0Z3g?oc=5) – _Robinhood_
+  - ⚪ [Bitmax and Ionic Digital sell entire Bitcoin reserves for $200 million](https://news.google.com/rss/articles/CBMimwFBVV95cUxOaGNqcWQtUHNsVjVjdmNBQ1FQdmRiY25TTjFEX2RtdHpld0U3S2J5OWp6dFhZcG12Zm1MMExFOUFWSDhPdjVxMWF4cXVocGxPVHdWY3BWYVdHQjlDeUNhZDVxNUliN2VIU3M1REY0cXNEaEFXcV85VktTZzFHajlwOVhoZTJxaFFhamxra3dfYU0xMVJGR0l1X0d6Yw?oc=5) – _PrimeXBT_
+  - ⚪ [Researcher Links Satoshi's First Bitcoin to 5-GPU Nvidia Rig](https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVVRNjQxajlZb0ZNd0l2bjdaYm90ZktIVDN3a3JwSDhWSURfLUswT2lyUlBHeFR2X1BLWDBEU2FmWFo3SVB0bnkwQXBYZDFEcDZXT0FHTUozamFhblhmZ1BoVGRMUTFkTUN1ck56WDRzRUpKZXJ6UFBKVUluVmVFUFc3eXpNVnVKOWhoaXBralFWcldpTTdvdnRn?oc=5) – _Bitcoin News_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen
