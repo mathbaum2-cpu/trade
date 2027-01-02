@@ -2,85 +2,83 @@
   "name": "Bitcoin",
   "symbol": "BTC",
   "type": "krypto",
-  "timestamp": "2027-01-01T22:31:03+00:00",
-  "price": 45336.0,
+  "timestamp": "2027-01-02T02:56:33+00:00",
+  "price": 44740.0,
   "currency": "EUR",
-  "summary": "Bitcoin steht bei 45.336,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 2,98 % und über 7 Tage gefallen um 1,71 %. Das Handelsvolumen ist etwas niedriger als üblich. Der Kurs liegt 57,89 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 169 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Achtung: Bitcoin ist in 15 Min um 2,50 % gefallen (Grenze: 1,5 %).",
-  "trend": "📉 abwärts (24 Std: -2,98 %)",
+  "summary": "Bitcoin steht bei 44.740,00 €. Der Kurs ist in den letzten 24 Stunden gefallen um 4,11 % und über 7 Tage gefallen um 3,75 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 58,44 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 173 Meldungen, eher negativ. Besonders im Gespräch: Donald Trump und Michael Saylor. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Keine auffälligen Bewegungen.",
+  "trend": "📉 abwärts (24 Std: -4,11 %)",
   "changes_pct": {
-    "15 Min": -2.503225806451613,
-    "1 Std": -2.503225806451613,
-    "24 Std": -2.9789419619928097,
-    "7 Tage": -1.7063070485441103
+    "15 Min": -1.3146285512616904,
+    "1 Std": -1.3146285512616904,
+    "24 Std": -4.106652949245542,
+    "7 Tage": -3.751828586180191
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 16857475244,
-    "market_cap": 912366642940,
+    "volume_24h": 18772286222,
+    "market_cap": 900372496780,
     "market_cap_rank": 1,
     "high_24h": 46992,
-    "low_24h": 45061,
-    "change_1h_pct": -2.0362,
-    "change_24h_pct": -3.44951,
-    "change_7d_pct": -3.2017,
-    "change_30d_pct": -19.7995,
+    "low_24h": 44051,
+    "change_1h_pct": 0.7587,
+    "change_24h_pct": -4.23773,
+    "change_7d_pct": -5.4822,
+    "change_30d_pct": -20.3519,
     "ath": 107662,
-    "ath_change_pct": -57.88996
+    "ath_change_pct": -58.44354
   },
-  "alerts": [
-    "Bitcoin ist in 15 Min um 2,50 % gefallen (Grenze: 1,5 %)"
-  ],
+  "alerts": [],
   "rules": [],
   "media": {
-    "anzahl": 169,
+    "anzahl": 173,
     "positiv": 11,
-    "negativ": 36,
+    "negativ": 40,
     "neutral": 122,
     "tendenz": "eher negativ",
     "kategorien": {
-      "Regulierung": 17,
+      "Regulierung": 20,
       "schwerer Schaden": 3
     },
     "personen": {
       "Donald Trump": 7,
-      "Michael Saylor (Strategy)": 5,
+      "Michael Saylor (Strategy)": 6,
       "Elon Musk": 1
     },
     "schlagzeilen": [
       {
-        "titel": "Why is Bitcoin Falling? Allegations that Trump Decided to Attack Iran Are Making Headlines",
-        "quelle": "Bitcoin Sistemi",
+        "titel": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+        "quelle": "CoinDesk",
         "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSlBjWHFlNDZydkJ2aWhacEQtejlyOXhzV2VlNGdfRzNzWnRjMDVCZ2FydGY1SFdLWjFWRGF4V3RHakZPZlpLSjhSeTM1eEtkblJic0g0blBydFFQS080VFFLOWxORXI5YmJTbDhSYXNLdGFWMW9JcnhqN2w5UGhfdFBIZEJvSGFTYS1pRGVLaVRHVUZRVUNRRnV1Y3ZxOVdueFhEVmhFMV84SU4zU1hWSmJKZXFJTm5ZaHF3OA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5"
       },
       {
-        "titel": "Bitcoin drops under $47,500 as reports point to a possible US attack on Iran",
-        "quelle": "PrimeXBT",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV0Nua0JoUGlYQUlFN1AtTkppbjFMbnJDMGZpQlRvamJZMko5XzRmYl9RbzNteU4yRk9zNDVIM25taDVrYUVycEFJbGRMczg1dEN4MHIwdFJiQndOVmRRTHdZaHhVbUVvVmpPelh3MTdkUWJjS09UN1pGUVlOVHR0bHlUdHh1R1g0YmY3Q3c4b0J0dG5TcnpQdXJiOThfNTZSMnc?oc=5"
+        "titel": "Bitcoin, Ethereum & Co.: Gewinner und Verlierer - Die Top Flop Kryptowährungen in Q4 2026",
+        "quelle": "Finanzen.net",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wQm4tQUhFa0JQa3R6N2JzUWE5R0NwRWJnX292ZGREUDdMZnMwZ2ZUT1d3bUppMDFqV0wzZklYbmQzMlFPdU1VTEs5ZnRXVF9PZGhJ?oc=5"
       },
       {
-        "titel": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
-        "quelle": "Yahoo Finance",
+        "titel": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "quelle": "MarketWatch",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5"
+      },
+      {
+        "titel": "Bitcoin, Ether & Co.: So schnitten Kryptowährungen im 4. Quartal 2026 ab",
+        "quelle": "Finanzen.net",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0RINHpWVXB3MWlxWkFodVRGSGd5Z2xScTRnWC1xUHJwYXBnMHlUbHptZ2JCQjJsbS1vQi1zdl9ucUtEQ2wyU3JnS1p0WWRPdDZ1Qll3c1ZJRTJWQjVPRWVnYXhOV3ZJNUd1X1JqOVBoQU9ZUGtqeGxFUzFEcFp5YnNabzZ2bk5za21NcHZWeGhmdlhFSGhRb1lfVkhkdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUw5cHladmwwckphUEZ5VVI5aGV3NTZDRjhnSzB3R2NidFhkajBqV1lTcWlrZHJyS0VIdm1kM1ZHaTBpM09lTEVpcWFNNWRiVllvak9EZ3J6UXVoV1BlUEVDY3Zvck9oSE1yMjY5TnRoVVprSmhuMUFaT09VZ2syc0V5TzcxbHFhNlNyNGRjb2FoRERMenp0STJZV3pKWXRwM3lOdlR6WldOWEI0YmtVQlR0MkU2YkRna3A0T0V6MlViT3FFMVZ5ZXhsOVBFVFRWZzJZ?oc=5"
       },
       {
-        "titel": "Bitcoin mining difficulty falls year over year for the first time as miners shift to AI",
-        "quelle": "Superpower Daily",
-        "stimmung": "negativ",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWRxQ3Y4OWFlV3o1RV9wNnU3dWlRX1p1OTN6cVdBQnAwcVVsQTVuV3NPSUxKWlJvWU9uQ0ZWZkFKU2tGaGlMZjh1QWZnQmdURmM5ZDFkcHdONGJ2bExEcjAwM0ZBVXgtM3hhZ1ZMc3JyRVkxTlBjSmc5WG9kVjVBUVYxS2YzTTJxUm5JT3oxUDNkT2VGLWtaMkJ5NHJmT3Q1V1Z3ZXBIOWY1UmxpNTh3RURrMkVZZ21HS2xhb21n?oc=5"
-      },
-      {
-        "titel": "Coinbase Institutional Moves 2,048 BTC to Unknown Wallet",
-        "quelle": "Coinfomania",
+        "titel": "Bitcoin-Kurs heute: Iran-Sorgen drücken BTC unter $47.000",
+        "quelle": "Around Prague",
         "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFF4dDBWUlliN1Rfb2thdGF3Uno1emx0UE1vT3JHYTFrRGdDX2xlT2ZiRlZWdjV4dTZ1RDN4VzU1dUhGN2lhM3ktZ0t4S1N3dThXdkNIMEJZWS00SVFpMl8ydFU5aGVvNTlrZWxIdS02OG5OODIzZmxKUDFhbHNJTjM1SkhtTjg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS1c5cU52cFJyTTBKNGNlUktlclExTHR0SG5ZVzJTdmVaQWtTVFU0cEtiM1V3d2xhLXJRQ3RMNkJiX3NsWjdwdnR1cWkyUVl3dl9yS0s5QTIyREFpbVpDaDhKTWJTdXNhOHNnekhudzlKdGR5NW92Y2hXNXhLSllPT1J6UTVNZk1CTV9xQ1U3VzJmMVB6bkcwXzliV2NzQV9Lc2lIWWpydFQ2aV9KTVhV?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 19,
+    "wert": 12,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 15
   }

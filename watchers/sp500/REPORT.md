@@ -1,14 +1,14 @@
 # 👁️ Watcher: S&P 500 (SPX)
 
-Stand: **01.01.2027 23:31 Uhr** (deutsche Zeit)
+Stand: **02.01.2027 03:56 Uhr** (deutsche Zeit)
 
 ## Kurz gesagt
 
-Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 114 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
+Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,90 %, über einen Monat gefallen um 1,87 %. Die Börse ist gerade geschlossen. Das Handelsvolumen ist deutlich niedriger als üblich. Bis zum 52-Wochen-Hoch fehlen 7,97 %. In den Medien gab es in den letzten 24 Stunden 98 Meldungen, gemischt. Besonders im Gespräch: Donald Trump und Elon Musk. Keine auffälligen Bewegungen.
 
 ## Aktueller Kurs: 7.265,61 Pkt
 
-- **Trend:** ➡️ seitwärts (24 Std: +0,27 %)
+- **Trend:** ➡️ seitwärts (24 Std: +0,00 %)
 - **Heute:** Hoch 7.322,60 Pkt · Tief 7.217,92 Pkt
 - **Börse:** geschlossen
 
@@ -18,7 +18,7 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 |---|---:|
 | 15 Min | ⚪ ■ +0,00 % |
 | 1 Std | ⚪ ■ +0,00 % |
-| 24 Std | 🟢 ▲ +0,27 % |
+| 24 Std | ⚪ ■ +0,00 % |
 | 7 Tage | 🔴 ▼ -2,22 % |
 
 ## Markt & Faktoren
@@ -32,12 +32,12 @@ Der S&P 500 steht bei 7.266 Punkten. Gegenüber dem Vortag ist er gefallen um 0,
 
 ## Medien
 
-- **Meldungen 24 Std:** 114 (16 positiv, 19 negativ) – gemischt
-- **Kategorien:** schwerer Schaden (5), Regulierung (2), Social Media (1)
-- **Wichtige Personen:** Donald Trump (6), Elon Musk (1)
-  - ⚪ [Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGROSE5zb2dEWTJvd2hsSkxJMUM2Z0dRRkdvSkR2OUtVemU1bmlyMHVNOWxGcVZGSkxCUzVFMGl3NE9HX0dJTXVPanNZaVA5eDZIaVoxOXIyTFlXMm5WdU53MGRaTV9RV1d1d05Jck5JQk4tVDBQOVFJWHBhY1JZR1B3WTd3Y1Uya0pHSjRYNDAzNTNybUstbGljM0tOc29CQldMNW1JNzV1am1LQ3BJMGVBd1F2UW02YjNzMXd3cjhlbDY2MlQ3alVHLThaSXl5UlJVazRFT0I4elY4R0pwQWZBWGNWSWp6YzFNSC1kZnF1MmJn?oc=5) – _The Motley Fool_
-  - 🟢 [Prediction: The Dow Will More Than Double Its 1,457-Point Gain in 2027. Here's What History and Wall Street Say](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUpnTU5xUGQyMWF5SzlGYWdoMW5QWmMwOE05UmQzMGdUS1hqZkswYU9rNjB2anhCZ1kzZklrMnpxNjlsQ0pUbWNxVTVzWnFmRDZId1A3cU5EQjhtd29uZkEtd29hSlBOeEx1T2J6OUpySkxram9XZ1cyTmdJMHd0MEw5SnktV0hjaURRRkdkWG1zdTljdjhJSE8tRzgtQl9XbmoxVVlFTkt5NmpHOEp1TVo0elRMdEE?oc=5) – _Nasdaq_
-  - ⚪ [Kirk Greene: Wall Street’s Crystal Ball Is No Substitute for Warren Buffett’s Timeless Wisdom](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzlLWjhUYWZfMjY1ejJQd2VlNFBPQmE4bXYtcDVWYXNFc3ZqVy10Unh4Q1o2TFYtM1dXdGRMOHZMYlEtYkR6WV9xWnN1NFRjYzVfaTB3SldxRzZOeG1kejBxSkxmbkd2T3d6Q18xTkE4Qk1TcFRMNlllQl9PN1F0dGhNY1pRWnhtWVQxbWFyWkVYZVlRMFkyQmtKajJONmYzT3hGSG96aFkxZ0Z1WDdYNDZuTmNWQWc?oc=5) – _Noozhawk_
+- **Meldungen 24 Std:** 98 (16 positiv, 12 negativ) – gemischt
+- **Kategorien:** schwerer Schaden (3), Regulierung (2)
+- **Wichtige Personen:** Donald Trump (4), Elon Musk (1)
+  - 🟢 [Target Stock Surged 56% in 2026, Yet Wall Street Stays on the Sidelines](https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQk1ReFR5RFotM2tmZUxBdkFFVnd1R19aa2lJamtEdkVHNEJIVVFRR3F3dXdSclkzUWhzUFpMc29wcWVGcnkyc2dqQlhhMmo1LUpqODNZQ1AyWFFyd0xMRGRyWGFjYnAwdkJiTW9wWmZ2cHZ1SWc?oc=5) – _BigGo Finance_
+  - ⚪ [Wall Street investors face new restrictions on buying single-family homes](https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3FaTWYwVlpqM1oxOEhrNHZBcWRkWWFTcVYtLURIdlMtQXBlYm1JY0xjUVFDRkFvVXZwM3ZKUEJFbV9uUDY0VGJBNlR3T3ZrOFZ6ZHYzcW1LeFViYWR2S3FyWllCNm9uVHZIOGg4QUVZWG9DUDdNRWZGeEFnY2QwOXExcmh0dGtwOHFEVmY2OUtLUzROU3FweF9yQjFBcjZZM3VSQjZvT29NWGkwbnhqUnN1dDd4Rms?oc=5) – _TheStreet_
+  - 🟢 [This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFJoYTYwZktYdW1LZmEyQkxuRWxzdXdFVUt2cFpzYXF3LXZ0TzZ6MGZCbmpOREQwZE51MVpfU0FUdllpUjh6eFhfNldpaWhoVF9WNjhZQWJIOWswMzVSLXJ1bHczbFZDN194T05FRHp5Wkc0ZGdNekVLQ3V6NU1LeFkzaHF6aXRfVVl5eGxSUXZJamhoTklybzlkaWl5QjkyNnBPZElSMjFLUkVPNDFLTkdVRVp4NUFs?oc=5) – _The Motley Fool_
 - _Mehr im [Media Watcher](../../media/REPORT.md)._
 
 ## Warnungen

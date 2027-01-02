@@ -2,38 +2,40 @@
   "name": "Solana",
   "symbol": "SOL",
   "type": "krypto",
-  "timestamp": "2027-01-01T22:31:03+00:00",
-  "price": 56.32,
+  "timestamp": "2027-01-02T02:56:33+00:00",
+  "price": 54.83,
   "currency": "EUR",
-  "summary": "Solana steht bei 56,32 €. Der Kurs ist in den letzten 24 Stunden gestiegen um 0,09 % und über 7 Tage gefallen um 0,98 %. Das Handelsvolumen ist im üblichen Bereich. Der Kurs liegt 80,28 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 21 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (19 von 100). Keine auffälligen Bewegungen.",
-  "trend": "➡️ seitwärts (24 Std: +0,09 %)",
+  "summary": "Solana steht bei 54,83 €. Der Kurs ist in den letzten 24 Stunden gefallen um 3,37 % und über 7 Tage gefallen um 3,99 %. Das Handelsvolumen ist etwas höher als üblich. Der Kurs liegt 80,80 % unter dem Allzeithoch. In den Medien gab es in den letzten 24 Stunden 23 Meldungen, gemischt. Die Stimmung im Kryptomarkt steht auf extreme Angst (12 von 100). Achtung: Solana ist in 15 Min um 2,65 % gefallen (Grenze: 2,5 %).",
+  "trend": "📉 abwärts (24 Std: -3,37 %)",
   "changes_pct": {
-    "15 Min": -2.052173913043478,
-    "1 Std": -2.052173913043478,
-    "24 Std": 0.08885729518392954,
-    "7 Tage": -0.9845288326301024
+    "15 Min": -2.6455965909090944,
+    "1 Std": -2.6455965909090944,
+    "24 Std": -3.3662319351427628,
+    "7 Tage": -3.9922955699527254
   },
   "market_open": null,
   "factors": {
-    "volume_24h": 1453384279,
-    "market_cap": 33621605700,
+    "volume_24h": 1735366533,
+    "market_cap": 32732858891,
     "market_cap_rank": 7,
     "high_24h": 57.99,
-    "low_24h": 55.98,
-    "change_1h_pct": -1.7829,
-    "change_24h_pct": -1.41871,
-    "change_7d_pct": -2.5172,
-    "change_30d_pct": -18.0897,
+    "low_24h": 54.33,
+    "change_1h_pct": 1.1366,
+    "change_24h_pct": -3.65571,
+    "change_7d_pct": -5.056,
+    "change_30d_pct": -18.0026,
     "ath": 285.6,
-    "ath_change_pct": -80.28099
+    "ath_change_pct": -80.80223
   },
-  "alerts": [],
+  "alerts": [
+    "Solana ist in 15 Min um 2,65 % gefallen (Grenze: 2,5 %)"
+  ],
   "rules": [],
   "media": {
-    "anzahl": 21,
-    "positiv": 3,
+    "anzahl": 23,
+    "positiv": 4,
     "negativ": 3,
-    "neutral": 15,
+    "neutral": 16,
     "tendenz": "gemischt",
     "kategorien": {
       "Regulierung": 5,
@@ -41,6 +43,24 @@
     },
     "personen": {},
     "schlagzeilen": [
+      {
+        "titel": "Could $5,000 in Avalanche or Solana Become $25,000 by 2030?",
+        "quelle": "24/7 Wall St.",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUJxbUpPTERfOHJYTU9aSUpIcWtMTVEzV2ZvWTE2SDRfam5OV2d1Y3hTWFhXZnA4ZUpqVTBySjJlOG5JTzBMTmtwY2hpaFpLc3JibWJaQlZvR0lqQmJKWEk3QlVFTTUxVWdoczRNaS1JQzBMMU41bGNqel9fWmpTZEhfeHhzbVlnRExVLWRBZG1wMU9yTnZVUlZnLWlOcnFrWWVKMkVGRGZNWmVKR1dMclZURQ?oc=5"
+      },
+      {
+        "titel": "New participants welcome to join Solana Beach Community Connections Book Club",
+        "quelle": "San Diego Union-Tribune",
+        "stimmung": "neutral",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0poS09vay1NNTlVd3hGaEVDTUxQOFhrbGY5YVVGV1JPZ2xuVXhYX3BwNE16MVM3WmZGQ3Y2RTdoaDZhd2RMY2ZTblo5WkxRTXpCVkpwNnVLMFF3dVdtbHlfcHFxdVgzYldzS2ZEYldBZWNMZzBHejE0SThZMi1tRTBTTi1mMmp5aFU4NDhYOTBaSjdHam1oeTM1MTlUb2dWQVlORGFHRWFhOTlPd01YNF9yZlgteXMwWGM3S3VLVUxTanJk?oc=5"
+      },
+      {
+        "titel": "Stablecoin Adoption on Solana Expands with Key Partnerships",
+        "quelle": "Coinfomania",
+        "stimmung": "positiv",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlJIUHRDakY4Ny1uZ2hiUnQxTGpqNVBGVkFDYXQ1dVBkamE2XzMtZnlnYUNoMVg0YmdpWTdyTjhnTldBYmY1NDRxcVVLMGNjcWpvMFJDeWl0S1lzNUJwRGFSQ0RBQkRKTUlpeDViUWdGNDk1TWYyN2ZiVmJFRXpKbmZubnQxaVNPR3NIWQ?oc=5"
+      },
       {
         "titel": "Bitcoin Falls Below $48,000 as Ether and Solana Slide",
         "quelle": "The Defiant",
@@ -52,29 +72,11 @@
         "quelle": "TradingNEWS",
         "stimmung": "positiv",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZldOZUNRblNnR2dWN3FZZHJnTnBHemFBWllwZTAzcFBtRVEyVnZBOGVjeU04TWZGMEJJVy00VzFRQ19TZUQ3RGFKMDVaQkFGajV0YzRWazhUUTJFeEgtRDdERDRTdEc0OWFKSXA1RkM0QmFJdF9QZkhMWXNKcDl3YjRmY3cySk52Y1d2R3FVNlZ6MGxIbUwtXzJlekdhRlluNWZuVWl1UHlkTVdIZk5PTXB2NnZOSnhrQVlWVFBR?oc=5"
-      },
-      {
-        "titel": "Spot ETF Flows: Bitcoin, Ether Out; Solana In",
-        "quelle": "Briefs Finance",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDdvbXpmdzJDN3NOUUstSEFLUlNtenY5WjhnV3JRS0NLbGw3VzZOdzlXNmdfS2tNQ3NzaHhSQTRNUFJlQzVCbUlJWllCbzgwR0wxblIxYTExYkF6QS1yQk43RTVUNUdDMDR0cktyQm9JeUd0bzNuc2hBOFNCb3JPdEhtVEUtNExYQmI5aHU2eFZ5Zw?oc=5"
-      },
-      {
-        "titel": "Gemini Predicts Where Solana Could Be by the End of January",
-        "quelle": "24/7 Wall St.",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGFmaW5CUlpWWWtvRWN1TlliTk1HS0paZGM4eTRQYWxsdklKSFR4RzhYWFVMWk13T2hvY0NzajgtQWVWVngyWTdjeUJ0WGZhb3QxRzhCd19EU2xreS1fSUlqbFlhOExQY0ZsLXEtVUF1VXRmelBjNVV4U1FjcFktX1B4QVg3VDc0RUVvN0VXNFpVZWo2dHhlUHZRcVZHbUQyLTE5NktCNmkydzhSSGxYQ0xBWVhNQUdkUkE?oc=5"
-      },
-      {
-        "titel": "Schließung eines großen ETFs stellt Solanas Widerstandsfähigkeit bei eingeschränktem Fondsangebot auf die Probe",
-        "quelle": "Traders Union",
-        "stimmung": "neutral",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeC00Mjg1dXVMSWZVR25USVdyeko2NWtNZGhlaXlEZzcyRUZLV290YXdkbnlRRWJMQzZ2X0NUejJwemMwd0U1VDR1UGtGZ0tkZHR0Nm5YalRSbzAxdzNWY2JmdEJaNUI0SDZ4eHYxVmNZTzM1UUFjcTh0dVBkRG5ONmJrYnJOV3ZmV0NHTFdqM0RLLTRPcVE?oc=5"
       }
     ]
   },
   "fear_greed": {
-    "wert": 19,
+    "wert": 12,
     "stimmung": "extreme Angst",
     "vor_einer_woche": 15
   }
